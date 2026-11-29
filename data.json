@@ -3126,12 +3126,6 @@
         "since": "2026-11-28 20:54"
       },
       {
-        "n": 1356,
-        "head": "Sky Spike: the figure's height snaps 7-8 px in one frame as a dive leaves its reach pose, 19 of 159 dives",
-        "lane": "arcade2",
-        "since": "2026-11-28 20:44"
-      },
-      {
         "n": 1361,
         "head": "BARN BURNER with a friend: the guest's own skater still pops 2-5 times as often as the host's, even on the desk at 0 ms",
         "lane": "arcade2",
@@ -3888,6 +3882,11 @@
     ],
     "shipped": [
       {
+        "n": 1356,
+        "head": "Sky Spike: the figure's height snaps 7-8 px in one frame as a dive leaves its reach pose, 19 of 159 dives",
+        "date": "2026-11-28"
+      },
+      {
         "n": 1354,
         "head": "Topple Pull: on a phone a pulled bottom-floor block slides under the \"drag down to pull it out\" hint",
         "date": "2026-11-28"
@@ -3944,14 +3943,9 @@
         "n": 1318,
         "head": "Broadside Bay: the two-player duel title has never been looked at on a phone held sideways",
         "date": "2026-11-27"
-      },
-      {
-        "n": 1311,
-        "head": "IceHockey: on a phone the room's sign-in toast, stepping down past the how-to card, lands on the far skaters' name tags",
-        "date": "2026-11-27"
       }
     ],
-    "shippedTotal": 1130,
+    "shippedTotal": 1131,
     "shippedOn": {
       "2026-11-22": 62,
       "2026-11-23": 81,
@@ -3959,8 +3953,8 @@
       "2026-11-25": 1,
       "2026-11-26": 48,
       "2026-11-27": 31,
-      "2026-11-28": 3
+      "2026-11-28": 4
     }
   },
-  "changed": "2026-11-29T03:04:14.400Z"
+  "changed": "2026-11-29T03:34:20.750Z"
 }
