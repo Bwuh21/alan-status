@@ -3160,6 +3160,12 @@
         "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
         "lane": "arcade2",
         "since": "2026-11-28 23:29"
+      },
+      {
+        "n": 1370,
+        "head": "HANGTIME: a guest who dunks over ANOTHER guest may see his own slam snap back to the rim while the host holds it",
+        "lane": "arcade2",
+        "since": "2026-11-29 00:00"
       }
     ],
     "next": [
@@ -3237,10 +3243,6 @@
         "n": 1326,
         "head": "Skins: Orchid and Scout are plain robots with small accessories",
         "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)"
-      },
-      {
-        "n": 1370,
-        "head": "HANGTIME: a guest who dunks over ANOTHER guest may see his own slam snap back to the rim while the host holds it"
       },
       {
         "n": 1373,
@@ -3973,5 +3975,5 @@
       "2026-11-28": 11
     }
   },
-  "changed": "2026-11-29T05:59:13.370Z"
+  "changed": "2026-11-29T06:04:20.273Z"
 }
