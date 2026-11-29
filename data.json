@@ -3179,10 +3179,10 @@
         "since": "2026-11-29 04:54"
       },
       {
-        "n": 1384,
-        "head": "TOY FURY: the Chopper (420 tickets) wins about half its races, more than every dearer ride",
-        "lane": "arcade2",
-        "since": "2026-11-29 03:29"
+        "n": 1304,
+        "head": "Team picker: ready marks do not survive the host leaving",
+        "lane": "arcade",
+        "since": "2026-11-29 07:05"
       },
       {
         "n": 1393,
@@ -3193,8 +3193,8 @@
     ],
     "next": [
       {
-        "n": 1304,
-        "head": "Team picker: ready marks do not survive the host leaving"
+        "n": 1656,
+        "head": "restamp and pack the arcade: the room still loads the OLD KeyRace file after a KeyRace ship"
       },
       {
         "n": 1305,
@@ -3977,6 +3977,11 @@
     ],
     "shipped": [
       {
+        "n": 1384,
+        "head": "TOY FURY: the Chopper (420 tickets) wins about half its races, more than every dearer ride",
+        "date": "2026-11-29"
+      },
+      {
         "n": 1383,
         "head": "no game change)",
         "detail": "TOY FURY: an Outside GT spends 61% of the race in company, under the 65% bar, since the field stopped matching dear cars exactly",
@@ -4033,15 +4038,9 @@
         "head": "BAR BOWLING: a computer window that is not focused bowls in slow motion (0.6x)",
         "detail": "the 12 fps background cap meets the 0.05 s step ceiling",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1232,
-        "head": "BAR BOWLING: a soft swipe is a 5-second ball",
-        "detail": "should the slowest ball be quicker? Judge it with a ball in hand, not from a number",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1151,
+    "shippedTotal": 1152,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4049,8 +4048,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 13
+      "2026-11-29": 14
     }
   },
-  "changed": "2026-11-29T13:04:15.740Z"
+  "changed": "2026-11-29T13:09:13.999Z"
 }
