@@ -3149,6 +3149,12 @@
         "head": "LIVE WIRE on the bursty backup line: under load the guest reads 0.15 own pops/s (host 0.05) and one never-touched give a run, and the OLD bu",
         "lane": "arcade2",
         "since": "2026-11-28 21:59"
+      },
+      {
+        "n": 1366,
+        "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
+        "lane": "arcade2",
+        "since": "2026-11-28 23:29"
       }
     ],
     "next": [
@@ -3231,10 +3237,6 @@
         "n": 1326,
         "head": "Skins: Orchid and Scout are plain robots with small accessories",
         "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)"
-      },
-      {
-        "n": 1366,
-        "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228"
       },
       {
         "n": 1370,
@@ -3967,5 +3969,5 @@
       "2026-11-28": 9
     }
   },
-  "changed": "2026-11-29T05:29:13.418Z"
+  "changed": "2026-11-29T05:34:22.850Z"
 }
