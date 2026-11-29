@@ -3164,6 +3164,12 @@
         "since": "2026-11-29 00:55"
       },
       {
+        "n": 1240,
+        "head": "the shared graphics guard holds a party host's frames, which may freeze the guest: test with two browsers and carve parties out if it does",
+        "lane": "arcade",
+        "since": "2026-11-29 01:35"
+      },
+      {
         "n": 1370,
         "head": "HANGTIME: a guest who dunks over ANOTHER guest may see his own slam snap back to the rim while the host holds it",
         "lane": "arcade2",
@@ -3177,10 +3183,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1240,
-        "head": "the shared graphics guard holds a party host's frames, which may freeze the guest: test with two browsers and carve parties out if it does"
-      },
       {
         "n": 1244,
         "head": "BOWLING: the pin rake's two end caps put teal and cream in one plane, because the blade and its rubber lip are both exactly lane-wide"
@@ -3990,5 +3992,5 @@
       "2026-11-29": 4
     }
   },
-  "changed": "2026-11-29T07:34:14.260Z"
+  "changed": "2026-11-29T07:39:14.349Z"
 }
