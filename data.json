@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:56:00.000Z",
+  "updated": "2026-11-29T09:25:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1044,6 +1044,11 @@
       "status": "done",
       "insight": "\"You're thinking of it from a very narrow lens.\" Think through the whole party, not one match.",
       "subtasks": [
+        {
+          "text": "A host whose graphics die no longer freezes the match for friends",
+          "status": "done",
+          "note": "Done 11-29 (row 1240), live. Tested with two real browsers: hockey's host went from 8 to 0 messages a second on the old build, and 19 a second after the fix. The host still sees the 'picture stopped' card."
+        },
         {
           "text": "Pick sides: choose who is on which team",
           "status": "done",
@@ -3163,22 +3168,10 @@
   "stack": {
     "building": [
       {
-        "n": 1240,
-        "head": "the shared graphics guard holds a party host's frames, which may freeze the guest: test with two browsers and carve parties out if it does",
-        "lane": "arcade",
-        "since": "2026-11-29 01:35"
-      },
-      {
         "n": 1244,
         "head": "BOWLING: the pin rake's two end caps put teal and cream in one plane, because the blade and its rubber lip are both exactly lane-wide",
         "lane": "arcade",
         "since": "2026-11-29 03:00"
-      },
-      {
-        "n": 1370,
-        "head": "HANGTIME: a guest who dunks over ANOTHER guest may see his own slam snap back to the rim while the host holds it",
-        "lane": "arcade2",
-        "since": "2026-11-29 00:00"
       },
       {
         "n": 1383,
@@ -3902,6 +3895,22 @@
       {
         "n": 1636,
         "head": "TOY FURY island: the side walls, stand legs and booster within 6 m of the door may still shove you (the check only reads 3 m)"
+      },
+      {
+        "n": 1637,
+        "head": "in a party, the host's \"picture stopped\" card offers LOAD AGAIN, which reloads the page and ends the match for every friend"
+      },
+      {
+        "n": 1638,
+        "head": "the other party games that use the graphics guard: does a host who loses graphics still freeze the guest?"
+      },
+      {
+        "n": 1639,
+        "head": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)"
+      },
+      {
+        "n": 1640,
+        "head": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and th"
       }
     ],
     "waiting": [
@@ -3924,8 +3933,18 @@
     ],
     "shipped": [
       {
+        "n": 1370,
+        "head": "HANGTIME: a guest who dunks over ANOTHER guest may see his own slam snap back to the rim while the host holds it",
+        "date": "2026-11-29"
+      },
+      {
         "n": 1366,
         "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1240,
+        "head": "the shared graphics guard holds a party host's frames, which may freeze the guest: test with two browsers and carve parties out if it does",
         "date": "2026-11-29"
       },
       {
@@ -3974,19 +3993,9 @@
         "n": 1354,
         "head": "Topple Pull: on a phone a pulled bottom-floor block slides under the \"drag down to pull it out\" hint",
         "date": "2026-11-28"
-      },
-      {
-        "n": 1353,
-        "head": "Sky Spike: on the sports-island board the players at the net are small",
-        "date": "2026-11-28"
-      },
-      {
-        "n": 1224,
-        "head": "BAR DARTS with a friend: at leg end the loser's panel shows a big \"0 left\", the winner's number",
-        "date": "2026-11-28"
       }
     ],
-    "shippedTotal": 1143,
+    "shippedTotal": 1145,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -3994,8 +4003,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 5
+      "2026-11-29": 7
     }
   },
-  "changed": "2026-11-29T09:04:15.195Z"
+  "changed": "2026-11-29T09:29:13.948Z"
 }
