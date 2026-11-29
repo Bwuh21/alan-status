@@ -3173,12 +3173,6 @@
   "stack": {
     "building": [
       {
-        "n": 1302,
-        "head": "Team picker: wire Splatflag and Second Wind to it",
-        "lane": "arcade",
-        "since": "2026-11-29 04:40"
-      },
-      {
         "n": 1303,
         "head": "Team picker: show each game's own team names and colours",
         "lane": "arcade",
@@ -3945,6 +3939,22 @@
       {
         "n": 1651,
         "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
+      },
+      {
+        "n": 1652,
+        "head": "Splatflag's own party check: three captures never end the match on either screen"
+      },
+      {
+        "n": 1653,
+        "head": "Second Wind's own party check: both friends down no longer starts a new round"
+      },
+      {
+        "n": 1654,
+        "head": "Team picker: the guest's seat can drop during the 12 s not-ready wait, so their Ready never starts the bell"
+      },
+      {
+        "n": 1655,
+        "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
       }
     ],
     "waiting": [
@@ -3980,6 +3990,11 @@
       {
         "n": 1366,
         "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1302,
+        "head": "Team picker: wire Splatflag and Second Wind to it",
         "date": "2026-11-29"
       },
       {
@@ -4024,14 +4039,9 @@
         "head": "BAR BOWLING: a soft swipe is a 5-second ball",
         "detail": "should the slowest ball be quicker? Judge it with a ball in hand, not from a number",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1225,
-        "head": "MULTIPLAYER, every game that takes a friend: the room is told a player left and the GAME is not, so a friend who drops mid-match just stands",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1150,
+    "shippedTotal": 1151,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4039,8 +4049,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 12
+      "2026-11-29": 13
     }
   },
-  "changed": "2026-11-29T12:42:15.643Z"
+  "changed": "2026-11-29T13:04:15.740Z"
 }
