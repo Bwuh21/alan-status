@@ -3173,22 +3173,10 @@
   "stack": {
     "building": [
       {
-        "n": 1247,
-        "head": "AURA: the green skeleton's Divine is still the smallest step up from its Legendary of the four tiered skins",
-        "lane": "arcade",
-        "since": "2026-11-29 03:29"
-      },
-      {
         "n": 1252,
         "head": "Rusty's work-cycle claim fails on desk: \"he reached, washed and racked an empty, and came home\"",
         "lane": "arcade",
         "since": "2026-11-29 03:55"
-      },
-      {
-        "n": 1383,
-        "head": "TOY FURY: an Outside GT spends 61% of the race in company, under the 65% bar, since the field stopped matching dear cars exactly",
-        "lane": "arcade2",
-        "since": "2026-11-29 00:24"
       },
       {
         "n": 1384,
@@ -3916,6 +3904,11 @@
       {
         "n": 1640,
         "head": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and th"
+      },
+      {
+        "n": 1641,
+        "head": "AURA: in the lobby on a phone the Divine spread reads 1.98x (bar 1.71x)",
+        "detail": "Aurora's curtain paints least, Phoenix most"
       }
     ],
     "waiting": [
@@ -3938,6 +3931,12 @@
     ],
     "shipped": [
       {
+        "n": 1383,
+        "head": "no game change)",
+        "detail": "TOY FURY: an Outside GT spends 61% of the race in company, under the 65% bar, since the field stopped matching dear cars exactly",
+        "date": "2026-11-29"
+      },
+      {
         "n": 1370,
         "head": "HANGTIME: a guest who dunks over ANOTHER guest may see his own slam snap back to the rim while the host holds it",
         "date": "2026-11-29"
@@ -3945,6 +3944,12 @@
       {
         "n": 1366,
         "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1247,
+        "head": "no aura change, no stamp)",
+        "detail": "AURA: the green skeleton's Divine is still the smallest step up from its Legendary of the four tiered skins",
         "date": "2026-11-29"
       },
       {
@@ -3988,19 +3993,9 @@
         "n": 1362,
         "head": "BACK NINE: a wedge chip hit too hard can never lip out, so every chip that reaches the cup drops in (three-morning default taken 2026-11-23)",
         "date": "2026-11-28"
-      },
-      {
-        "n": 1361,
-        "head": "BARN BURNER with a friend: the guest's own skater still pops 2-5 times as often as the host's, even on the desk at 0 ms",
-        "date": "2026-11-28"
-      },
-      {
-        "n": 1356,
-        "head": "Sky Spike: the figure's height snaps 7-8 px in one frame as a dive leaves its reach pose, 19 of 159 dives",
-        "date": "2026-11-28"
       }
     ],
-    "shippedTotal": 1146,
+    "shippedTotal": 1148,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4008,8 +4003,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 8
+      "2026-11-29": 10
     }
   },
-  "changed": "2026-11-29T09:59:14.606Z"
+  "changed": "2026-11-29T10:04:14.044Z"
 }
