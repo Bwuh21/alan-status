@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:10:00.000Z",
+  "updated": "2026-11-29T16:15:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1068,6 +1068,11 @@
           "text": "Ready ticks and teams survive the host leaving",
           "status": "done",
           "note": "Live 11-29 (row 1304). Three browsers: two ready, the host closes its tab, both ticks and teams are still there at the new host and the match starts. The old build fails the same check. Everyone-on-the-backup-road room…"
+        },
+        {
+          "text": "Change teams from the play-again card",
+          "status": "done",
+          "note": "Live 11-29 (row 1305). After a team game (Sky Spike for now), the play-again card has a third button, CHANGE TEAMS. It sits you back down not ready and opens the team picker. A friend who already pressed PLAY AGAIN…"
         },
         {
           "text": "Team sizes beyond 2v2 where the game allows (3v3, 4v4)",
@@ -3183,12 +3188,6 @@
   "stack": {
     "building": [
       {
-        "n": 1305,
-        "head": "Team picker: change teams from the rematch card",
-        "lane": "arcade",
-        "since": "2026-11-29 07:49"
-      },
-      {
         "n": 1306,
         "head": "Team picker: sound on a team change and on READY",
         "lane": "arcade",
@@ -4018,6 +4017,11 @@
         "date": "2026-11-29"
       },
       {
+        "n": 1305,
+        "head": "Team picker: change teams from the rematch card",
+        "date": "2026-11-29"
+      },
+      {
         "n": 1304,
         "head": "Team picker: ready marks do not survive the host leaving",
         "date": "2026-11-29"
@@ -4031,14 +4035,9 @@
         "n": 1302,
         "head": "Team picker: wire Splatflag and Second Wind to it",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1257,
-        "head": "Sideways on a phone, the right-hand touch keys (Jump, emote, Slab City's trick keys) ignore the notch side",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1158,
+    "shippedTotal": 1159,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4046,8 +4045,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 20
+      "2026-11-29": 21
     }
   },
-  "changed": "2026-11-29T15:19:22.690Z"
+  "changed": "2026-11-29T16:09:14.150Z"
 }
