@@ -1,11 +1,16 @@
 {
-  "updated": "2026-11-29T05:56:00.000Z",
+  "updated": "2026-11-29T06:40:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Every game with a friend: when someone's tab dies mid-match, the one left behind was often told nothing (row 1225)",
+          "status": "done",
+          "note": "Live 11-29. Tested by killing a player's browser tab mid-match, not closing it. Worst case: when the HOST dropped, the guest got no words at all (150 seconds of silence in soccer on the old site). Now soccer says HOST…"
+        },
         {
           "text": "Bar air hockey with a friend: the far end heard some goals late, and no phone had played the far end (row 1217)",
           "status": "done",
@@ -3143,23 +3148,11 @@
   "stack": {
     "building": [
       {
-        "n": 1225,
-        "head": "MULTIPLAYER, every game that takes a friend: the room is told a player left and the GAME is not, so a friend who drops mid-match just stands",
-        "lane": "arcade",
-        "since": "2026-11-28 23:24"
-      },
-      {
         "n": 1232,
         "head": "BAR BOWLING: a soft swipe is a 5-second ball",
         "detail": "should the slowest ball be quicker? Judge it with a ball in hand, not from a number",
         "lane": "arcade",
         "since": "2026-11-28 23:49"
-      },
-      {
-        "n": 1366,
-        "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
-        "lane": "arcade2",
-        "since": "2026-11-28 23:29"
       },
       {
         "n": 1370,
@@ -3880,6 +3873,22 @@
       {
         "n": 1629,
         "head": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (hos"
+      },
+      {
+        "n": 1630,
+        "head": "BAR TABLES AND LANES with a friend: when the HOST's tab dies mid-match, prove the guest gets exactly one plain message"
+      },
+      {
+        "n": 1631,
+        "head": "LOBBY after a party match: three.js \"Cannot read properties of undefined (reading 'isReady')\" in checkMaterialsReady on the player left behi"
+      },
+      {
+        "n": 1632,
+        "head": "TRAP DOORS on a phone: the round menu button sits on top of the first player's score card (the name reads \"BER\" for EMBER)"
+      },
+      {
+        "n": 1633,
+        "head": "HANGTIME: the PASS button can say OPEN for a pass the passer's own guard will pick, and the bot's outlet pass has the same blind spot"
       }
     ],
     "waiting": [
@@ -3901,6 +3910,16 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1366,
+        "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1225,
+        "head": "MULTIPLAYER, every game that takes a friend: the room is told a player left and the GAME is not, so a friend who drops mid-match just stands",
+        "date": "2026-11-29"
+      },
       {
         "n": 1363,
         "head": "LIVE WIRE on the bursty backup line: under load the guest reads 0.15 own pops/s (host 0.05) and one never-touched give a run, and the OLD bu",
@@ -3951,29 +3970,18 @@
         "n": 1217,
         "head": "BAR AIR HOCKEY with a friend: on a weak phone the far end hears some goals 300+ ms late, and no phone has played the far end",
         "date": "2026-11-28"
-      },
-      {
-        "n": 1216,
-        "head": "BAR AIR HOCKEY with a friend: the far end's table never heats up",
-        "detail": "send heat in the snapshot",
-        "date": "2026-11-28"
-      },
-      {
-        "n": 1352,
-        "head": "Topple Pull: when the tower falls, the loser cannot see which block did it",
-        "date": "2026-11-27"
       }
     ],
-    "shippedTotal": 1138,
+    "shippedTotal": 1140,
     "shippedOn": {
-      "2026-11-22": 62,
       "2026-11-23": 81,
       "2026-11-24": 43,
       "2026-11-25": 1,
       "2026-11-26": 48,
       "2026-11-27": 31,
-      "2026-11-28": 11
+      "2026-11-28": 11,
+      "2026-11-29": 2
     }
   },
-  "changed": "2026-11-29T06:04:20.273Z"
+  "changed": "2026-11-29T06:24:13.352Z"
 }
