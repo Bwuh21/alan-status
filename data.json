@@ -3194,6 +3194,12 @@
         "since": "2026-11-29 09:14"
       },
       {
+        "n": 1307,
+        "head": "Team picker for the bar tables: 2v2 pool, foosball and ping pong doubles",
+        "lane": "arcade",
+        "since": "2026-11-29 10:10"
+      },
+      {
         "n": 1423,
         "head": "LAUNCH: Skin Kick (soccer)",
         "detail": "2v2 and 3v3, chosen by the host fable",
@@ -3209,10 +3215,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1307,
-        "head": "Team picker for the bar tables: 2v2 pool, foosball and ping pong doubles"
-      },
       {
         "n": 1308,
         "head": "Team picker: a team change made twice inside one round trip can bounce once"
@@ -4048,5 +4050,5 @@
       "2026-11-29": 21
     }
   },
-  "changed": "2026-11-29T16:09:14.150Z"
+  "changed": "2026-11-29T16:14:14.704Z"
 }
