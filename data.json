@@ -3190,12 +3190,6 @@
         "since": "2026-11-29 07:49"
       },
       {
-        "n": 1419,
-        "head": "Rearview: the \"get ahead of a rival\" lesson is a lottery on the first night (seen by row 1269, 2026-11-24)",
-        "lane": "arcade2",
-        "since": "2026-11-29 07:09"
-      },
-      {
         "n": 1422,
         "head": "LAUNCH: Sky Spike (volleyball)",
         "detail": "let the host pick 3v3, so six friends fit fable",
@@ -3981,6 +3975,11 @@
         "date": "2026-11-29"
       },
       {
+        "n": 1419,
+        "head": "Rearview: the \"get ahead of a rival\" lesson is a lottery on the first night (seen by row 1269, 2026-11-24)",
+        "date": "2026-11-29"
+      },
+      {
         "n": 1393,
         "head": "Slab City: now that the wall probe really rides walls, riders who drop off one near the fence get stuck against it, and the drawn board sits",
         "date": "2026-11-29"
@@ -4031,14 +4030,9 @@
         "head": "no aura change, no stamp)",
         "detail": "AURA: the green skeleton's Divine is still the smallest step up from its Legendary of the four tiered skins",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1244,
-        "head": "BOWLING: the pin rake's two end caps put teal and cream in one plane, because the blade and its rubber lip are both exactly lane-wide",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1155,
+    "shippedTotal": 1156,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4046,8 +4040,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 17
+      "2026-11-29": 18
     }
   },
-  "changed": "2026-11-29T13:55:10.611Z"
+  "changed": "2026-11-29T14:31:05.428Z"
 }
