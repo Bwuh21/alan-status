@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:40:00.000Z",
+  "updated": "2026-11-29T15:10:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1063,6 +1063,11 @@
           "text": "The team picker shows each game's own team names and colours",
           "status": "done",
           "note": "Live 11-29 (row 1303). Barn Burner's picker now says BLUE and ORANGE, Comet Clash says BLUE and RED, and Sky Spike says TEAL and ORANGE, each in its jersey colour, and the side buttons carry the same colour dot. The…"
+        },
+        {
+          "text": "Ready ticks and teams survive the host leaving",
+          "status": "done",
+          "note": "Live 11-29 (row 1304). Three browsers: two ready, the host closes its tab, both ticks and teams are still there at the new host and the match starts. The old build fails the same check. Everyone-on-the-backup-road room…"
         },
         {
           "text": "Team sizes beyond 2v2 where the game allows (3v3, 4v4)",
@@ -3178,23 +3183,10 @@
   "stack": {
     "building": [
       {
-        "n": 1304,
-        "head": "Team picker: ready marks do not survive the host leaving",
-        "lane": "arcade",
-        "since": "2026-11-29 07:05"
-      },
-      {
         "n": 1305,
         "head": "Team picker: change teams from the rematch card",
         "lane": "arcade",
         "since": "2026-11-29 07:49"
-      },
-      {
-        "n": 1422,
-        "head": "LAUNCH: Sky Spike (volleyball)",
-        "detail": "let the host pick 3v3, so six friends fit fable",
-        "lane": "arcade2",
-        "since": "2026-11-29 07:40"
       },
       {
         "n": 1423,
@@ -3950,6 +3942,14 @@
       {
         "n": 1657,
         "head": "Team picker: Splatflag and Second Wind in their own teams too"
+      },
+      {
+        "n": 1658,
+        "head": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable"
+      },
+      {
+        "n": 1659,
+        "head": "Host leaves a room where everyone came in by the backup road: the room reopens under a NEW code, so the other friend is stranded"
       }
     ],
     "waiting": [
@@ -3974,6 +3974,12 @@
       {
         "n": 1656,
         "head": "restamp and pack the arcade: the room still loads the OLD KeyRace file after a KeyRace ship",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1422,
+        "head": "LAUNCH: Sky Spike (volleyball)",
+        "detail": "let the host pick 3v3, so six friends fit fable",
         "date": "2026-11-29"
       },
       {
@@ -4008,6 +4014,11 @@
         "date": "2026-11-29"
       },
       {
+        "n": 1304,
+        "head": "Team picker: ready marks do not survive the host leaving",
+        "date": "2026-11-29"
+      },
+      {
         "n": 1303,
         "head": "Team picker: show each game's own team names and colours",
         "date": "2026-11-29"
@@ -4021,20 +4032,9 @@
         "n": 1257,
         "head": "Sideways on a phone, the right-hand touch keys (Jump, emote, Slab City's trick keys) ignore the notch side",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1252,
-        "head": "Rusty's work-cycle claim fails on desk: \"he reached, washed and racked an empty, and came home\"",
-        "date": "2026-11-29"
-      },
-      {
-        "n": 1247,
-        "head": "no aura change, no stamp)",
-        "detail": "AURA: the green skeleton's Divine is still the smallest step up from its Legendary of the four tiered skins",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1156,
+    "shippedTotal": 1158,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4042,8 +4042,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 18
+      "2026-11-29": 20
     }
   },
-  "changed": "2026-11-29T14:50:18.306Z"
+  "changed": "2026-11-29T15:14:13.959Z"
 }
