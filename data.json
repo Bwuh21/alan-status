@@ -3153,13 +3153,6 @@
   "stack": {
     "building": [
       {
-        "n": 1232,
-        "head": "BAR BOWLING: a soft swipe is a 5-second ball",
-        "detail": "should the slowest ball be quicker? Judge it with a ball in hand, not from a number",
-        "lane": "arcade",
-        "since": "2026-11-28 23:49"
-      },
-      {
         "n": 1234,
         "head": "BAR BOWLING: a computer window that is not focused bowls in slow motion (0.6x)",
         "detail": "the 12 fps background cap meets the 0.05 s step ceiling",
@@ -3925,6 +3918,12 @@
         "date": "2026-11-29"
       },
       {
+        "n": 1232,
+        "head": "BAR BOWLING: a soft swipe is a 5-second ball",
+        "detail": "should the slowest ball be quicker? Judge it with a ball in hand, not from a number",
+        "date": "2026-11-29"
+      },
+      {
         "n": 1225,
         "head": "MULTIPLAYER, every game that takes a friend: the room is told a player left and the GAME is not, so a friend who drops mid-match just stands",
         "date": "2026-11-29"
@@ -3974,14 +3973,9 @@
         "head": "BAR DARTS with a friend: a passer-by can't watch a friend leg",
         "detail": "the hall chalkboard keeps showing the idle board",
         "date": "2026-11-28"
-      },
-      {
-        "n": 1217,
-        "head": "BAR AIR HOCKEY with a friend: on a weak phone the far end hears some goals 300+ ms late, and no phone has played the far end",
-        "date": "2026-11-28"
       }
     ],
-    "shippedTotal": 1140,
+    "shippedTotal": 1141,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -3989,8 +3983,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 2
+      "2026-11-29": 3
     }
   },
-  "changed": "2026-11-29T06:49:14.212Z"
+  "changed": "2026-11-29T06:54:14.380Z"
 }
