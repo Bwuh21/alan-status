@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:25:00.000Z",
+  "updated": "2026-11-29T05:55:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -95,6 +95,11 @@
           "text": "Darts with 3-4 throwers: a slow phone dropped the next thrower's early dart and the boards came apart (row 1223)",
           "status": "done",
           "note": "Done 11-28 (row 1223), live. When one phone is slow, the next thrower's dart now waits on that phone and flies once it catches up, so it is never thrown away. Every board keeps the same scores. A \"play again\" that…"
+        },
+        {
+          "text": "Darts with a friend: at leg end the loser's panel showed a big \"0 left\", the winner's number (row 1224)",
+          "status": "done",
+          "note": "Done 11-28 (row 1224), live. When a leg ends, the big number on your panel is now your own score: the loser sees 32 left, the same 32 the banner says, and the winner sees 0. In the test, a full friend leg read 0 on the…"
         },
         {
           "text": "Air hockey with a friend: a puck stuck in a near corner and the match never ended (row 1501)",
@@ -3133,12 +3138,6 @@
   "stack": {
     "building": [
       {
-        "n": 1224,
-        "head": "BAR DARTS with a friend: at leg end the loser's panel shows a big \"0 left\", the winner's number",
-        "lane": "arcade",
-        "since": "2026-11-28 22:29"
-      },
-      {
         "n": 1225,
         "head": "MULTIPLAYER, every game that takes a friend: the room is told a player left and the GAME is not, so a friend who drops mid-match just stands",
         "lane": "arcade",
@@ -3921,6 +3920,11 @@
         "date": "2026-11-28"
       },
       {
+        "n": 1224,
+        "head": "BAR DARTS with a friend: at leg end the loser's panel shows a big \"0 left\", the winner's number",
+        "date": "2026-11-28"
+      },
+      {
         "n": 1223,
         "head": "BAR DARTS with 3-4 throwers: a slow page drops the next thrower's early dart and the boards come apart",
         "date": "2026-11-28"
@@ -3951,14 +3955,9 @@
         "n": 1351,
         "head": "Topple Pull: the mean bot's overhang is its attack, and nothing shows it",
         "date": "2026-11-27"
-      },
-      {
-        "n": 1350,
-        "head": "Topple Pull: the rollout re-creates the turn by hand, and that drift caused both bugs row 1197 found",
-        "date": "2026-11-27"
       }
     ],
-    "shippedTotal": 1136,
+    "shippedTotal": 1137,
     "shippedOn": {
       "2026-11-22": 62,
       "2026-11-23": 81,
@@ -3966,8 +3965,8 @@
       "2026-11-25": 1,
       "2026-11-26": 48,
       "2026-11-27": 31,
-      "2026-11-28": 9
+      "2026-11-28": 10
     }
   },
-  "changed": "2026-11-29T05:34:22.850Z"
+  "changed": "2026-11-29T05:49:17.899Z"
 }
