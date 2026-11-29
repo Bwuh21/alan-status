@@ -3179,17 +3179,25 @@
         "since": "2026-11-29 03:55"
       },
       {
+        "n": 1257,
+        "head": "Sideways on a phone, the right-hand touch keys (Jump, emote, Slab City's trick keys) ignore the notch side",
+        "lane": "arcade",
+        "since": "2026-11-29 04:04"
+      },
+      {
         "n": 1384,
         "head": "TOY FURY: the Chopper (420 tickets) wins about half its races, more than every dearer ride",
         "lane": "arcade2",
         "since": "2026-11-29 03:29"
+      },
+      {
+        "n": 1393,
+        "head": "Slab City: now that the wall probe really rides walls, riders who drop off one near the fence get stuck against it, and the drawn board sits",
+        "lane": "arcade2",
+        "since": "2026-11-29 04:04"
       }
     ],
     "next": [
-      {
-        "n": 1257,
-        "head": "Sideways on a phone, the right-hand touch keys (Jump, emote, Slab City's trick keys) ignore the notch side"
-      },
       {
         "n": 1302,
         "head": "Team picker: wire Splatflag and Second Wind to it"
@@ -3255,10 +3263,6 @@
       {
         "n": 1392,
         "head": "The ROOM, refused WebGL at boot, sits on \"Building the room…\" for ever: its early check passes, then three throws and nothing says so"
-      },
-      {
-        "n": 1393,
-        "head": "Slab City: now that the wall probe really rides walls, riders who drop off one near the fence get stuck against it, and the drawn board sits"
       },
       {
         "n": 1403,
@@ -4006,5 +4010,5 @@
       "2026-11-29": 10
     }
   },
-  "changed": "2026-11-29T10:04:14.044Z"
+  "changed": "2026-11-29T10:09:15.651Z"
 }
