@@ -3113,13 +3113,6 @@
   "stack": {
     "building": [
       {
-        "n": 1216,
-        "head": "BAR AIR HOCKEY with a friend: the far end's table never heats up",
-        "detail": "send heat in the snapshot",
-        "lane": "arcade",
-        "since": "2026-11-28 20:24"
-      },
-      {
         "n": 1217,
         "head": "BAR AIR HOCKEY with a friend: on a weak phone the far end hears some goals 300+ ms late, and no phone has played the far end",
         "lane": "arcade",
@@ -3902,6 +3895,12 @@
         "date": "2026-11-28"
       },
       {
+        "n": 1216,
+        "head": "BAR AIR HOCKEY with a friend: the far end's table never heats up",
+        "detail": "send heat in the snapshot",
+        "date": "2026-11-28"
+      },
+      {
         "n": 1352,
         "head": "Topple Pull: when the tower falls, the loser cannot see which block did it",
         "date": "2026-11-27"
@@ -3952,15 +3951,9 @@
         "n": 1290,
         "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-11-22)",
         "date": "2026-11-27"
-      },
-      {
-        "n": 1215,
-        "head": "BAR AIR HOCKEY: a puck resting in the house's own corner is a dead table",
-        "detail": "the house parks against it forever",
-        "date": "2026-11-27"
       }
     ],
-    "shippedTotal": 1128,
+    "shippedTotal": 1129,
     "shippedOn": {
       "2026-11-22": 62,
       "2026-11-23": 81,
@@ -3968,8 +3961,8 @@
       "2026-11-25": 1,
       "2026-11-26": 48,
       "2026-11-27": 31,
-      "2026-11-28": 1
+      "2026-11-28": 2
     }
   },
-  "changed": "2026-11-29T02:49:15.782Z"
+  "changed": "2026-11-29T02:54:14.237Z"
 }
