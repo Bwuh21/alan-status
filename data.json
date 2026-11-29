@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:52:00.000Z",
+  "updated": "2026-11-29T10:40:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1058,6 +1058,11 @@
           "text": "Pick sides: choose who is on which team",
           "status": "done",
           "note": "Live 10-18. Sit at a team cabinet in a room and you get a SIDE A / SIDE B button, so two friends can be on the same team instead of being dealt opposite each other. It turned out not to be a job for each game at all:…"
+        },
+        {
+          "text": "The team picker shows each game's own team names and colours",
+          "status": "done",
+          "note": "Live 11-29 (row 1303). Barn Burner's picker now says BLUE and ORANGE, Comet Clash says BLUE and RED, and Sky Spike says TEAL and ORANGE, each in its jersey colour, and the side buttons carry the same colour dot. The…"
         },
         {
           "text": "Team sizes beyond 2v2 where the game allows (3v3, 4v4)",
@@ -3173,12 +3178,6 @@
   "stack": {
     "building": [
       {
-        "n": 1303,
-        "head": "Team picker: show each game's own team names and colours",
-        "lane": "arcade",
-        "since": "2026-11-29 04:54"
-      },
-      {
         "n": 1304,
         "head": "Team picker: ready marks do not survive the host leaving",
         "lane": "arcade",
@@ -3189,6 +3188,13 @@
         "head": "Rearview: the \"get ahead of a rival\" lesson is a lottery on the first night (seen by row 1269, 2026-11-24)",
         "lane": "arcade2",
         "since": "2026-11-29 07:09"
+      },
+      {
+        "n": 1422,
+        "head": "LAUNCH: Sky Spike (volleyball)",
+        "detail": "let the host pick 3v3, so six friends fit fable",
+        "lane": "arcade2",
+        "since": "2026-11-29 07:40"
       }
     ],
     "next": [
@@ -3261,11 +3267,6 @@
       {
         "n": 1410,
         "head": "the chips check signs up a real account on the live database every time it runs (seen by row 951, 2026-11-24)"
-      },
-      {
-        "n": 1422,
-        "head": "LAUNCH: Sky Spike (volleyball)",
-        "detail": "let the host pick 3v3, so six friends fit fable"
       },
       {
         "n": 1423,
@@ -4004,6 +4005,11 @@
         "date": "2026-11-29"
       },
       {
+        "n": 1303,
+        "head": "Team picker: show each game's own team names and colours",
+        "date": "2026-11-29"
+      },
+      {
         "n": 1302,
         "head": "Team picker: wire Splatflag and Second Wind to it",
         "date": "2026-11-29"
@@ -4028,14 +4034,9 @@
         "n": 1244,
         "head": "BOWLING: the pin rake's two end caps put teal and cream in one plane, because the blade and its rubber lip are both exactly lane-wide",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1240,
-        "head": "the shared graphics guard holds a party host's frames, which may freeze the guest: test with two browsers and carve parties out if it does",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1154,
+    "shippedTotal": 1155,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4043,8 +4044,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 16
+      "2026-11-29": 17
     }
   },
-  "changed": "2026-11-29T13:39:13.887Z"
+  "changed": "2026-11-29T13:44:14.298Z"
 }
