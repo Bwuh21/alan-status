@@ -3925,6 +3925,14 @@
       {
         "n": 1646,
         "head": "KilnRush's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
+      },
+      {
+        "n": 1647,
+        "head": "LaneDay's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
+      },
+      {
+        "n": 1648,
+        "head": "LastCall's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
       }
     ],
     "waiting": [
@@ -4022,5 +4030,5 @@
       "2026-11-29": 12
     }
   },
-  "changed": "2026-11-29T12:06:30.888Z"
+  "changed": "2026-11-29T12:25:17.066Z"
 }
