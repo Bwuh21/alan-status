@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:40:00.000Z",
+  "updated": "2026-11-29T08:56:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -115,6 +115,11 @@
           "text": "Toy Fury's two islands: clear the walk from where you land to the door (row 1539)",
           "status": "done",
           "note": "Done 11-26 (row 1539), live. On the race island the pit garages stood beside the red carpet and shoved you over a metre sideways on the way to the loop; they sit 2 m further left now. In the toy house, two toy cars…"
+        },
+        {
+          "text": "Toy Fury island: the stepped road up to the loop shoved you off its last steps, twice to the floor (row 1236)",
+          "status": "done",
+          "note": "Done 11-29 (row 1236), live. Two invisible walls by the loop's door reached back over the top steps. On 61 of the 80 spots tested near the door, they pushed you off where you stood, and twice right off the road to the…"
         },
         {
           "text": "Toy Fury: make the racing more fun, five changes from the outside review (row 1543)",
@@ -3158,12 +3163,6 @@
   "stack": {
     "building": [
       {
-        "n": 1236,
-        "head": "TOY FURY's stepped road dumps you off its last stretch before the loop: walls by the door shove you sideways, twice to the ground",
-        "lane": "arcade",
-        "since": "2026-11-29 00:55"
-      },
-      {
         "n": 1240,
         "head": "the shared graphics guard holds a party host's frames, which may freeze the guest: test with two browsers and carve parties out if it does",
         "lane": "arcade",
@@ -3897,6 +3896,10 @@
       {
         "n": 1635,
         "head": "BAR MINI-GAMES, unfocused window: hockey, foosball and ping pong may run slow on a computer window that is not in front, the same 12 fps bac"
+      },
+      {
+        "n": 1636,
+        "head": "TOY FURY island: the side walls, stand legs and booster within 6 m of the door may still shove you (the check only reads 3 m)"
       }
     ],
     "waiting": [
@@ -3921,6 +3924,11 @@
       {
         "n": 1366,
         "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1236,
+        "head": "TOY FURY's stepped road dumps you off its last stretch before the loop: walls by the door shove you sideways, twice to the ground",
         "date": "2026-11-29"
       },
       {
@@ -3974,14 +3982,9 @@
         "n": 1224,
         "head": "BAR DARTS with a friend: at leg end the loser's panel shows a big \"0 left\", the winner's number",
         "date": "2026-11-28"
-      },
-      {
-        "n": 1223,
-        "head": "BAR DARTS with 3-4 throwers: a slow page drops the next thrower's early dart and the boards come apart",
-        "date": "2026-11-28"
       }
     ],
-    "shippedTotal": 1142,
+    "shippedTotal": 1143,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -3989,8 +3992,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 4
+      "2026-11-29": 5
     }
   },
-  "changed": "2026-11-29T07:39:14.349Z"
+  "changed": "2026-11-29T08:59:14.566Z"
 }
