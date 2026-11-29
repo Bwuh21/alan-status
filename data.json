@@ -3155,18 +3155,26 @@
         "since": "2026-11-28 23:49"
       },
       {
+        "n": 1234,
+        "head": "BAR BOWLING: a computer window that is not focused bowls in slow motion (0.6x)",
+        "detail": "the 12 fps background cap meets the 0.05 s step ceiling",
+        "lane": "arcade",
+        "since": "2026-11-29 00:24"
+      },
+      {
         "n": 1370,
         "head": "HANGTIME: a guest who dunks over ANOTHER guest may see his own slam snap back to the rim while the host holds it",
         "lane": "arcade2",
         "since": "2026-11-29 00:00"
+      },
+      {
+        "n": 1383,
+        "head": "TOY FURY: an Outside GT spends 61% of the race in company, under the 65% bar, since the field stopped matching dear cars exactly",
+        "lane": "arcade2",
+        "since": "2026-11-29 00:24"
       }
     ],
     "next": [
-      {
-        "n": 1234,
-        "head": "BAR BOWLING: a computer window that is not focused bowls in slow motion (0.6x)",
-        "detail": "the 12 fps background cap meets the 0.05 s step ceiling"
-      },
       {
         "n": 1236,
         "head": "TOY FURY's stepped road dumps you off its last stretch before the loop: walls by the door shove you sideways, twice to the ground"
@@ -3252,10 +3260,6 @@
       {
         "n": 1380,
         "head": "a game ship that changes a file the LOBBY imports leaves the lobby's ?v= stamp stale, and the next lobby pack refuses"
-      },
-      {
-        "n": 1383,
-        "head": "TOY FURY: an Outside GT spends 61% of the race in company, under the 65% bar, since the field stopped matching dear cars exactly"
       },
       {
         "n": 1384,
@@ -3983,5 +3987,5 @@
       "2026-11-29": 2
     }
   },
-  "changed": "2026-11-29T06:24:13.352Z"
+  "changed": "2026-11-29T06:29:15.578Z"
 }
