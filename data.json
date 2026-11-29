@@ -3126,12 +3126,6 @@
         "since": "2026-11-28 20:29"
       },
       {
-        "n": 1353,
-        "head": "Sky Spike: on the sports-island board the players at the net are small",
-        "lane": "arcade2",
-        "since": "2026-11-28 20:24"
-      },
-      {
         "n": 1354,
         "head": "Topple Pull: on a phone a pulled bottom-floor block slides under the \"drag down to pull it out\" hint",
         "lane": "arcade2",
@@ -3875,6 +3869,10 @@
       {
         "n": 1624,
         "head": "GnomeWatch's own dev/check.mjs went red (nightly instrument sweep, 2026-11-28)"
+      },
+      {
+        "n": 1625,
+        "head": "ship-game.sh cannot ship a new board cover: cover.webp has no copy in the game folder, so a cover-only change deploys only the raw picture"
       }
     ],
     "waiting": [
@@ -3896,6 +3894,11 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1353,
+        "head": "Sky Spike: on the sports-island board the players at the net are small",
+        "date": "2026-11-28"
+      },
       {
         "n": 1352,
         "head": "Topple Pull: when the tower falls, the loser cannot see which block did it",
@@ -3953,23 +3956,18 @@
         "head": "BAR AIR HOCKEY: a puck resting in the house's own corner is a dead table",
         "detail": "the house parks against it forever",
         "date": "2026-11-27"
-      },
-      {
-        "n": 1213,
-        "head": "BAR POOL: does the red-pocket warning actually cut a stranger's scratches? Replay the stranger hand",
-        "date": "2026-11-27"
       }
     ],
-    "shippedTotal": 1127,
+    "shippedTotal": 1128,
     "shippedOn": {
-      "2026-11-21": 69,
       "2026-11-22": 62,
       "2026-11-23": 81,
       "2026-11-24": 43,
       "2026-11-25": 1,
       "2026-11-26": 48,
-      "2026-11-27": 31
+      "2026-11-27": 31,
+      "2026-11-28": 1
     }
   },
-  "changed": "2026-11-29T02:34:15.447Z"
+  "changed": "2026-11-29T02:44:17.764Z"
 }
