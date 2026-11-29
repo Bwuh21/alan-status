@@ -3200,13 +3200,6 @@
         "since": "2026-11-29 10:10"
       },
       {
-        "n": 1423,
-        "head": "LAUNCH: Skin Kick (soccer)",
-        "detail": "2v2 and 3v3, chosen by the host fable",
-        "lane": "arcade2",
-        "since": "2026-11-29 08:46"
-      },
-      {
         "n": 1424,
         "head": "LAUNCH: Hangtime (streetball)",
         "detail": "the table host picks 1v1 / 2v2 on the team screen, and more than two friends can sit fable",
@@ -3955,6 +3948,14 @@
       {
         "n": 1659,
         "head": "Host leaves a room where everyone came in by the backup road: the room reopens under a NEW code, so the other friend is stranded"
+      },
+      {
+        "n": 1660,
+        "head": "Skin Kick: switch on the 2v2 and 3v3 chips and the two real team columns (one row in the lobby's game list) fable"
+      },
+      {
+        "n": 1661,
+        "head": "Skin Kick: two old lobby-flow checks are red before and after the teams build"
       }
     ],
     "waiting": [
@@ -3979,6 +3980,12 @@
       {
         "n": 1656,
         "head": "restamp and pack the arcade: the room still loads the OLD KeyRace file after a KeyRace ship",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1423,
+        "head": "LAUNCH: Skin Kick (soccer)",
+        "detail": "2v2 and 3v3, chosen by the host fable",
         "date": "2026-11-29"
       },
       {
@@ -4032,14 +4039,9 @@
         "n": 1303,
         "head": "Team picker: show each game's own team names and colours",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1302,
-        "head": "Team picker: wire Splatflag and Second Wind to it",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1159,
+    "shippedTotal": 1160,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4047,8 +4049,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 21
+      "2026-11-29": 22
     }
   },
-  "changed": "2026-11-29T16:14:14.704Z"
+  "changed": "2026-11-29T16:19:14.110Z"
 }
