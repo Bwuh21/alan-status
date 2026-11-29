@@ -1648,6 +1648,11 @@
           "text": "Launch check: Back Nine with a friend, and a friend who leaves",
           "status": "done",
           "note": "LIVE 11-26. READY. Two screens, a desk and a phone, with the invite button really pressed: the friend opened the link, accepted, and you played all three holes together. Both screens showed the final card and the same…"
+        },
+        {
+          "text": "A wedge chip hit too hard can lip out (default taken, yours to veto)",
+          "status": "done",
+          "note": "Live 2026-11-28. A chip that slams into the cup too hot now catches the rim and runs out 1 to 3.5 metres, a real putt, and the screen says \"Too hot -- land it short\". A soft chip still drops every time, and a hot one…"
         }
       ]
     },
@@ -3966,5 +3971,5 @@
       "2026-11-28": 8
     }
   },
-  "changed": "2026-11-29T05:19:14.226Z"
+  "changed": "2026-11-29T05:24:13.364Z"
 }
