@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:25:00.000Z",
+  "updated": "2026-11-29T05:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -90,6 +90,11 @@
           "text": "Darts with a friend: someone walking past could not follow the leg -- the hall chalkboard stayed idle (row 1222)",
           "status": "done",
           "note": "Done 11-28 (row 1222), live. While two friends throw, the hall chalkboard shows their leg to anyone walking past: each name with what they have left, an arrow on whoever is throwing, the darts of this visit, the way out…"
+        },
+        {
+          "text": "Darts with 3-4 throwers: a slow phone dropped the next thrower's early dart and the boards came apart (row 1223)",
+          "status": "done",
+          "note": "Done 11-28 (row 1223), live. When one phone is slow, the next thrower's dart now waits on that phone and flies once it catches up, so it is never thrown away. Every board keeps the same scores. A \"play again\" that…"
         },
         {
           "text": "Air hockey with a friend: a puck stuck in a near corner and the match never ended (row 1501)",
@@ -3123,12 +3128,6 @@
   "stack": {
     "building": [
       {
-        "n": 1223,
-        "head": "BAR DARTS with 3-4 throwers: a slow page drops the next thrower's early dart and the boards come apart",
-        "lane": "arcade",
-        "since": "2026-11-28 21:59"
-      },
-      {
         "n": 1224,
         "head": "BAR DARTS with a friend: at leg end the loser's panel shows a big \"0 left\", the winner's number",
         "lane": "arcade",
@@ -3914,6 +3913,11 @@
         "date": "2026-11-28"
       },
       {
+        "n": 1223,
+        "head": "BAR DARTS with 3-4 throwers: a slow page drops the next thrower's early dart and the boards come apart",
+        "date": "2026-11-28"
+      },
+      {
         "n": 1222,
         "head": "BAR DARTS with a friend: a passer-by can't watch a friend leg",
         "detail": "the hall chalkboard keeps showing the idle board",
@@ -3949,14 +3953,9 @@
         "n": 1348,
         "head": "Topple Pull: on a slow phone the decent and mean Ruby play alike, and her think still freezes the screen for 0.85 s",
         "date": "2026-11-27"
-      },
-      {
-        "n": 1347,
-        "head": "Toy Fury: on a phone the SLIPSTREAM meter is up by GO + 2 in some first races, 6 pieces on the glass against first-five's bar of 5",
-        "date": "2026-11-27"
       }
     ],
-    "shippedTotal": 1134,
+    "shippedTotal": 1135,
     "shippedOn": {
       "2026-11-22": 62,
       "2026-11-23": 81,
@@ -3964,8 +3963,8 @@
       "2026-11-25": 1,
       "2026-11-26": 48,
       "2026-11-27": 31,
-      "2026-11-28": 7
+      "2026-11-28": 8
     }
   },
-  "changed": "2026-11-29T04:34:16.552Z"
+  "changed": "2026-11-29T05:19:14.226Z"
 }
