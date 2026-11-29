@@ -3144,6 +3144,13 @@
         "since": "2026-11-28 23:24"
       },
       {
+        "n": 1232,
+        "head": "BAR BOWLING: a soft swipe is a 5-second ball",
+        "detail": "should the slowest ball be quicker? Judge it with a ball in hand, not from a number",
+        "lane": "arcade",
+        "since": "2026-11-28 23:49"
+      },
+      {
         "n": 1363,
         "head": "LIVE WIRE on the bursty backup line: under load the guest reads 0.15 own pops/s (host 0.05) and one never-touched give a run, and the OLD bu",
         "lane": "arcade2",
@@ -3157,11 +3164,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1232,
-        "head": "BAR BOWLING: a soft swipe is a 5-second ball",
-        "detail": "should the slowest ball be quicker? Judge it with a ball in hand, not from a number"
-      },
       {
         "n": 1234,
         "head": "BAR BOWLING: a computer window that is not focused bowls in slow motion (0.6x)",
@@ -3968,5 +3970,5 @@
       "2026-11-28": 10
     }
   },
-  "changed": "2026-11-29T05:49:17.899Z"
+  "changed": "2026-11-29T05:54:13.778Z"
 }
