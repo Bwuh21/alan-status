@@ -3909,6 +3909,10 @@
       {
         "n": 1642,
         "head": "Sideways on a phone, the casino panels and the closer keys still hang flat px from the right edge"
+      },
+      {
+        "n": 1643,
+        "head": "BestLine's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
       }
     ],
     "waiting": [
@@ -4006,5 +4010,5 @@
       "2026-11-29": 12
     }
   },
-  "changed": "2026-11-29T10:59:35.908Z"
+  "changed": "2026-11-29T11:17:29.051Z"
 }
