@@ -3174,17 +3174,25 @@
         "since": "2026-11-29 03:00"
       },
       {
+        "n": 1247,
+        "head": "AURA: the green skeleton's Divine is still the smallest step up from its Legendary of the four tiered skins",
+        "lane": "arcade",
+        "since": "2026-11-29 03:29"
+      },
+      {
         "n": 1383,
         "head": "TOY FURY: an Outside GT spends 61% of the race in company, under the 65% bar, since the field stopped matching dear cars exactly",
         "lane": "arcade2",
         "since": "2026-11-29 00:24"
+      },
+      {
+        "n": 1384,
+        "head": "TOY FURY: the Chopper (420 tickets) wins about half its races, more than every dearer ride",
+        "lane": "arcade2",
+        "since": "2026-11-29 03:29"
       }
     ],
     "next": [
-      {
-        "n": 1247,
-        "head": "AURA: the green skeleton's Divine is still the smallest step up from its Legendary of the four tiered skins"
-      },
       {
         "n": 1252,
         "head": "Rusty's work-cycle claim fails on desk: \"he reached, washed and racked an empty, and came home\""
@@ -3254,10 +3262,6 @@
       {
         "n": 1380,
         "head": "a game ship that changes a file the LOBBY imports leaves the lobby's ?v= stamp stale, and the next lobby pack refuses"
-      },
-      {
-        "n": 1384,
-        "head": "TOY FURY: the Chopper (420 tickets) wins about half its races, more than every dearer ride"
       },
       {
         "n": 1392,
@@ -4006,5 +4010,5 @@
       "2026-11-29": 7
     }
   },
-  "changed": "2026-11-29T09:29:13.948Z"
+  "changed": "2026-11-29T09:34:15.565Z"
 }
