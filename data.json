@@ -3119,10 +3119,11 @@
         "since": "2026-11-28 20:29"
       },
       {
-        "n": 1354,
-        "head": "Topple Pull: on a phone a pulled bottom-floor block slides under the \"drag down to pull it out\" hint",
-        "lane": "arcade2",
-        "since": "2026-11-28 20:29"
+        "n": 1222,
+        "head": "BAR DARTS with a friend: a passer-by can't watch a friend leg",
+        "detail": "the hall chalkboard keeps showing the idle board",
+        "lane": "arcade",
+        "since": "2026-11-28 20:54"
       },
       {
         "n": 1356,
@@ -3132,11 +3133,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1222,
-        "head": "BAR DARTS with a friend: a passer-by can't watch a friend leg",
-        "detail": "the hall chalkboard keeps showing the idle board"
-      },
       {
         "n": 1223,
         "head": "BAR DARTS with 3-4 throwers: a slow page drops the next thrower's early dart and the boards come apart"
@@ -3890,6 +3886,11 @@
     ],
     "shipped": [
       {
+        "n": 1354,
+        "head": "Topple Pull: on a phone a pulled bottom-floor block slides under the \"drag down to pull it out\" hint",
+        "date": "2026-11-28"
+      },
+      {
         "n": 1353,
         "head": "Sky Spike: on the sports-island board the players at the net are small",
         "date": "2026-11-28"
@@ -3946,14 +3947,9 @@
         "n": 1311,
         "head": "IceHockey: on a phone the room's sign-in toast, stepping down past the how-to card, lands on the far skaters' name tags",
         "date": "2026-11-27"
-      },
-      {
-        "n": 1290,
-        "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-11-22)",
-        "date": "2026-11-27"
       }
     ],
-    "shippedTotal": 1129,
+    "shippedTotal": 1130,
     "shippedOn": {
       "2026-11-22": 62,
       "2026-11-23": 81,
@@ -3961,8 +3957,8 @@
       "2026-11-25": 1,
       "2026-11-26": 48,
       "2026-11-27": 31,
-      "2026-11-28": 2
+      "2026-11-28": 3
     }
   },
-  "changed": "2026-11-29T02:54:14.237Z"
+  "changed": "2026-11-29T02:59:17.475Z"
 }
