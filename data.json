@@ -3913,6 +3913,10 @@
       {
         "n": 1643,
         "head": "BestLine's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
+      },
+      {
+        "n": 1644,
+        "head": "Haunt's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
       }
     ],
     "waiting": [
@@ -4010,5 +4014,5 @@
       "2026-11-29": 12
     }
   },
-  "changed": "2026-11-29T11:17:29.051Z"
+  "changed": "2026-11-29T11:57:16.023Z"
 }
