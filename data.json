@@ -3179,6 +3179,12 @@
         "since": "2026-11-29 04:04"
       },
       {
+        "n": 1302,
+        "head": "Team picker: wire Splatflag and Second Wind to it",
+        "lane": "arcade",
+        "since": "2026-11-29 04:40"
+      },
+      {
         "n": 1384,
         "head": "TOY FURY: the Chopper (420 tickets) wins about half its races, more than every dearer ride",
         "lane": "arcade2",
@@ -3192,10 +3198,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1302,
-        "head": "Team picker: wire Splatflag and Second Wind to it"
-      },
       {
         "n": 1303,
         "head": "Team picker: show each game's own team names and colours"
@@ -4004,5 +4006,5 @@
       "2026-11-29": 11
     }
   },
-  "changed": "2026-11-29T10:34:14.158Z"
+  "changed": "2026-11-29T10:44:15.219Z"
 }
