@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:40:00.000Z",
+  "updated": "2026-11-29T06:49:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -815,6 +815,11 @@
           "text": "Bowling: each ball takes too long, 5 s on a desk and 7 s on a phone (queue 1090)",
           "status": "done",
           "note": "Live 11-21. The phone was not slower. Its frames run at full speed. The test's swipe was read twice as hard on a computer as on a phone, so the desk ball flew at 9 m/s and the phone ball at 6. The same swipe now reads…"
+        },
+        {
+          "text": "Bowling: should the slowest ball be quicker? Read real swipes first (queue 1232)",
+          "status": "blocked",
+          "note": "Live 11-29: a hidden swipe meter. Open bwuhgames.com/?bowllog=1 and bowl one game. A line under the scoreboard shows each ball's swipe and the middle swipe so far. Nothing else changed. Our test hand swipes soft, and on…"
         },
         {
           "text": "Bowling: check the ticket line on a real game, and a whole friend game with the ball return on (queue 1091)",
@@ -3987,5 +3992,5 @@
       "2026-11-29": 2
     }
   },
-  "changed": "2026-11-29T06:29:15.578Z"
+  "changed": "2026-11-29T06:49:14.212Z"
 }
