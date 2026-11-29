@@ -3111,13 +3111,22 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1216,
         "head": "BAR AIR HOCKEY with a friend: the far end's table never heats up",
-        "detail": "send heat in the snapshot"
+        "detail": "send heat in the snapshot",
+        "lane": "arcade",
+        "since": "2026-11-28 20:24"
       },
+      {
+        "n": 1353,
+        "head": "Sky Spike: on the sports-island board the players at the net are small",
+        "lane": "arcade2",
+        "since": "2026-11-28 20:24"
+      }
+    ],
+    "next": [
       {
         "n": 1217,
         "head": "BAR AIR HOCKEY with a friend: on a weak phone the far end hears some goals 300+ ms late, and no phone has played the far end"
@@ -3218,10 +3227,6 @@
         "n": 1326,
         "head": "Skins: Orchid and Scout are plain robots with small accessories",
         "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)"
-      },
-      {
-        "n": 1353,
-        "head": "Sky Spike: on the sports-island board the players at the net are small"
       },
       {
         "n": 1354,
@@ -3962,5 +3967,5 @@
       "2026-11-27": 31
     }
   },
-  "changed": "2026-11-28T11:14:14.211Z"
+  "changed": "2026-11-29T02:29:13.784Z"
 }
