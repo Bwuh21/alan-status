@@ -3184,6 +3184,12 @@
         "since": "2026-11-29 07:05"
       },
       {
+        "n": 1305,
+        "head": "Team picker: change teams from the rematch card",
+        "lane": "arcade",
+        "since": "2026-11-29 07:49"
+      },
+      {
         "n": 1419,
         "head": "Rearview: the \"get ahead of a rival\" lesson is a lottery on the first night (seen by row 1269, 2026-11-24)",
         "lane": "arcade2",
@@ -3198,10 +3204,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1305,
-        "head": "Team picker: change teams from the rematch card"
-      },
       {
         "n": 1306,
         "head": "Team picker: sound on a team change and on READY"
@@ -4047,5 +4049,5 @@
       "2026-11-29": 17
     }
   },
-  "changed": "2026-11-29T13:44:14.298Z"
+  "changed": "2026-11-29T13:55:10.611Z"
 }
