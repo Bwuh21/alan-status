@@ -3173,12 +3173,6 @@
   "stack": {
     "building": [
       {
-        "n": 1257,
-        "head": "Sideways on a phone, the right-hand touch keys (Jump, emote, Slab City's trick keys) ignore the notch side",
-        "lane": "arcade",
-        "since": "2026-11-29 04:04"
-      },
-      {
         "n": 1302,
         "head": "Team picker: wire Splatflag and Second Wind to it",
         "lane": "arcade",
@@ -3909,6 +3903,10 @@
         "n": 1641,
         "head": "AURA: in the lobby on a phone the Divine spread reads 1.98x (bar 1.71x)",
         "detail": "Aurora's curtain paints least, Phoenix most"
+      },
+      {
+        "n": 1642,
+        "head": "Sideways on a phone, the casino panels and the closer keys still hang flat px from the right edge"
       }
     ],
     "waiting": [
@@ -3944,6 +3942,11 @@
       {
         "n": 1366,
         "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1257,
+        "head": "Sideways on a phone, the right-hand touch keys (Jump, emote, Slab City's trick keys) ignore the notch side",
         "date": "2026-11-29"
       },
       {
@@ -3988,14 +3991,9 @@
         "n": 1225,
         "head": "MULTIPLAYER, every game that takes a friend: the room is told a player left and the GAME is not, so a friend who drops mid-match just stands",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1363,
-        "head": "LIVE WIRE on the bursty backup line: under load the guest reads 0.15 own pops/s (host 0.05) and one never-touched give a run, and the OLD bu",
-        "date": "2026-11-28"
       }
     ],
-    "shippedTotal": 1149,
+    "shippedTotal": 1150,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4003,8 +4001,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 11
+      "2026-11-29": 12
     }
   },
-  "changed": "2026-11-29T10:44:15.219Z"
+  "changed": "2026-11-29T10:54:14.477Z"
 }
