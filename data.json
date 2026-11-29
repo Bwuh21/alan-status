@@ -3130,6 +3130,12 @@
         "head": "Sky Spike: the figure's height snaps 7-8 px in one frame as a dive leaves its reach pose, 19 of 159 dives",
         "lane": "arcade2",
         "since": "2026-11-28 20:44"
+      },
+      {
+        "n": 1361,
+        "head": "BARN BURNER with a friend: the guest's own skater still pops 2-5 times as often as the host's, even on the desk at 0 ms",
+        "lane": "arcade2",
+        "since": "2026-11-28 20:59"
       }
     ],
     "next": [
@@ -3224,10 +3230,6 @@
         "n": 1326,
         "head": "Skins: Orchid and Scout are plain robots with small accessories",
         "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)"
-      },
-      {
-        "n": 1361,
-        "head": "BARN BURNER with a friend: the guest's own skater still pops 2-5 times as often as the host's, even on the desk at 0 ms"
       },
       {
         "n": 1362,
@@ -3960,5 +3962,5 @@
       "2026-11-28": 3
     }
   },
-  "changed": "2026-11-29T02:59:17.475Z"
+  "changed": "2026-11-29T03:04:14.400Z"
 }
