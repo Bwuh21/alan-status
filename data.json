@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:55:00.000Z",
+  "updated": "2026-11-29T05:56:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1280,6 +1280,11 @@
           "text": "A better map: cover, cut-off routes, something to look at (row 779)",
           "status": "active",
           "note": "Built and live as a PREVIEW only, at bwuhgames.com/games/LiveWire/?map=new. The normal floor has not changed. The new map is a power substation: four bunker walls to hide behind and cut people off, three cable drums,…"
+        },
+        {
+          "text": "Playing with a friend on a bad, choppy connection: the bomb jumped to them when their screen showed them a step short (row 1363)",
+          "status": "done",
+          "note": "Live 11-28. On a choppy connection, your friend's phone could be handed the bomb while their own screen still showed them more than a metre away. The game had two ways to decide a tag, and the older one judged your…"
         }
       ]
     },
@@ -3151,12 +3156,6 @@
         "since": "2026-11-28 23:49"
       },
       {
-        "n": 1363,
-        "head": "LIVE WIRE on the bursty backup line: under load the guest reads 0.15 own pops/s (host 0.05) and one never-touched give a run, and the OLD bu",
-        "lane": "arcade2",
-        "since": "2026-11-28 21:59"
-      },
-      {
         "n": 1366,
         "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
         "lane": "arcade2",
@@ -3875,6 +3874,10 @@
       {
         "n": 1628,
         "head": "BARN BURNER with a friend: on the guest's screen the OTHER skaters may saw at each snapshot during the pause after a goal"
+      },
+      {
+        "n": 1629,
+        "head": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (hos"
       }
     ],
     "waiting": [
@@ -3896,6 +3899,11 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1363,
+        "head": "LIVE WIRE on the bursty backup line: under load the guest reads 0.15 own pops/s (host 0.05) and one never-touched give a run, and the OLD bu",
+        "date": "2026-11-28"
+      },
       {
         "n": 1362,
         "head": "BACK NINE: a wedge chip hit too hard can never lip out, so every chip that reaches the cup drops in (three-morning default taken 2026-11-23)",
@@ -3952,14 +3960,9 @@
         "n": 1352,
         "head": "Topple Pull: when the tower falls, the loser cannot see which block did it",
         "date": "2026-11-27"
-      },
-      {
-        "n": 1351,
-        "head": "Topple Pull: the mean bot's overhang is its attack, and nothing shows it",
-        "date": "2026-11-27"
       }
     ],
-    "shippedTotal": 1137,
+    "shippedTotal": 1138,
     "shippedOn": {
       "2026-11-22": 62,
       "2026-11-23": 81,
@@ -3967,8 +3970,8 @@
       "2026-11-25": 1,
       "2026-11-26": 48,
       "2026-11-27": 31,
-      "2026-11-28": 10
+      "2026-11-28": 11
     }
   },
-  "changed": "2026-11-29T05:54:13.778Z"
+  "changed": "2026-11-29T05:59:13.370Z"
 }
