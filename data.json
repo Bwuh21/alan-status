@@ -3917,6 +3917,14 @@
       {
         "n": 1644,
         "head": "Haunt's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
+      },
+      {
+        "n": 1645,
+        "head": "HordeNight's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
+      },
+      {
+        "n": 1646,
+        "head": "KilnRush's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
       }
     ],
     "waiting": [
@@ -4014,5 +4022,5 @@
       "2026-11-29": 12
     }
   },
-  "changed": "2026-11-29T11:57:16.023Z"
+  "changed": "2026-11-29T12:06:30.888Z"
 }
