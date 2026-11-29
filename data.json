@@ -3120,17 +3120,25 @@
         "since": "2026-11-28 20:24"
       },
       {
+        "n": 1217,
+        "head": "BAR AIR HOCKEY with a friend: on a weak phone the far end hears some goals 300+ ms late, and no phone has played the far end",
+        "lane": "arcade",
+        "since": "2026-11-28 20:29"
+      },
+      {
         "n": 1353,
         "head": "Sky Spike: on the sports-island board the players at the net are small",
         "lane": "arcade2",
         "since": "2026-11-28 20:24"
+      },
+      {
+        "n": 1354,
+        "head": "Topple Pull: on a phone a pulled bottom-floor block slides under the \"drag down to pull it out\" hint",
+        "lane": "arcade2",
+        "since": "2026-11-28 20:29"
       }
     ],
     "next": [
-      {
-        "n": 1217,
-        "head": "BAR AIR HOCKEY with a friend: on a weak phone the far end hears some goals 300+ ms late, and no phone has played the far end"
-      },
       {
         "n": 1222,
         "head": "BAR DARTS with a friend: a passer-by can't watch a friend leg",
@@ -3227,10 +3235,6 @@
         "n": 1326,
         "head": "Skins: Orchid and Scout are plain robots with small accessories",
         "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)"
-      },
-      {
-        "n": 1354,
-        "head": "Topple Pull: on a phone a pulled bottom-floor block slides under the \"drag down to pull it out\" hint"
       },
       {
         "n": 1356,
@@ -3967,5 +3971,5 @@
       "2026-11-27": 31
     }
   },
-  "changed": "2026-11-29T02:29:13.784Z"
+  "changed": "2026-11-29T02:34:15.447Z"
 }
