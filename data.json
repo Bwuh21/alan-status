@@ -3179,6 +3179,12 @@
         "since": "2026-11-29 03:29"
       },
       {
+        "n": 1252,
+        "head": "Rusty's work-cycle claim fails on desk: \"he reached, washed and racked an empty, and came home\"",
+        "lane": "arcade",
+        "since": "2026-11-29 03:55"
+      },
+      {
         "n": 1383,
         "head": "TOY FURY: an Outside GT spends 61% of the race in company, under the 65% bar, since the field stopped matching dear cars exactly",
         "lane": "arcade2",
@@ -3192,10 +3198,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1252,
-        "head": "Rusty's work-cycle claim fails on desk: \"he reached, washed and racked an empty, and came home\""
-      },
       {
         "n": 1257,
         "head": "Sideways on a phone, the right-hand touch keys (Jump, emote, Slab City's trick keys) ignore the notch side"
@@ -4009,5 +4011,5 @@
       "2026-11-29": 8
     }
   },
-  "changed": "2026-11-29T09:54:14.121Z"
+  "changed": "2026-11-29T09:59:14.606Z"
 }
