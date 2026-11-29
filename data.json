@@ -1,11 +1,16 @@
 {
-  "updated": "2026-11-27T20:25:00.000Z",
+  "updated": "2026-11-29T03:40:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Bar air hockey with a friend: the far end heard some goals late, and no phone had played the far end (row 1217)",
+          "status": "done",
+          "note": "Live 11-28. Measured first: the far phone's own drawing was never the cause. A goal waited up to 87 ms for the next scheduled update before it left the host; now it leaves at once. The rest of the wait is the connection…"
+        },
         {
           "text": "Skate: dropping onto a rail snapped the board down in one frame (row 1209)",
           "status": "done",
@@ -3113,23 +3118,11 @@
   "stack": {
     "building": [
       {
-        "n": 1217,
-        "head": "BAR AIR HOCKEY with a friend: on a weak phone the far end hears some goals 300+ ms late, and no phone has played the far end",
-        "lane": "arcade",
-        "since": "2026-11-28 20:29"
-      },
-      {
         "n": 1222,
         "head": "BAR DARTS with a friend: a passer-by can't watch a friend leg",
         "detail": "the hall chalkboard keeps showing the idle board",
         "lane": "arcade",
         "since": "2026-11-28 20:54"
-      },
-      {
-        "n": 1361,
-        "head": "BARN BURNER with a friend: the guest's own skater still pops 2-5 times as often as the host's, even on the desk at 0 ms",
-        "lane": "arcade2",
-        "since": "2026-11-28 20:59"
       },
       {
         "n": 1362,
@@ -3862,6 +3855,19 @@
       {
         "n": 1625,
         "head": "ship-game.sh cannot ship a new board cover: cover.webp has no copy in the game folder, so a cover-only change deploys only the raw picture"
+      },
+      {
+        "n": 1626,
+        "head": "BAR AIR HOCKEY with a friend: after row 1217 the whole goal delay is the ROAD",
+        "detail": "6 to 209 ms between two pages on one desk, and nobody knows whether that is PeerJS, the relay, or the far end's short frames"
+      },
+      {
+        "n": 1627,
+        "head": "pong-party-check is red at HEAD on three lines beyond row 1616's prompt line: a pink volley called the wrong way, under one hit a rally, and"
+      },
+      {
+        "n": 1628,
+        "head": "BARN BURNER with a friend: on the guest's screen the OTHER skaters may saw at each snapshot during the pause after a goal"
       }
     ],
     "waiting": [
@@ -3884,6 +3890,11 @@
     ],
     "shipped": [
       {
+        "n": 1361,
+        "head": "BARN BURNER with a friend: the guest's own skater still pops 2-5 times as often as the host's, even on the desk at 0 ms",
+        "date": "2026-11-28"
+      },
+      {
         "n": 1356,
         "head": "Sky Spike: the figure's height snaps 7-8 px in one frame as a dive leaves its reach pose, 19 of 159 dives",
         "date": "2026-11-28"
@@ -3896,6 +3907,11 @@
       {
         "n": 1353,
         "head": "Sky Spike: on the sports-island board the players at the net are small",
+        "date": "2026-11-28"
+      },
+      {
+        "n": 1217,
+        "head": "BAR AIR HOCKEY with a friend: on a weak phone the far end hears some goals 300+ ms late, and no phone has played the far end",
         "date": "2026-11-28"
       },
       {
@@ -3934,20 +3950,9 @@
         "head": "Broadside Bay: from a frigate up, one perfect broadside still sinks a sloop",
         "detail": "the \"one shot the farther along you get\" complaint, measured",
         "date": "2026-11-27"
-      },
-      {
-        "n": 1333,
-        "head": "Corner Pocket: the end card says \"2 TICKETS\" and the round paid 3",
-        "detail": "read the room's settlement instead of the price (left by row 659, 2026-11-22)",
-        "date": "2026-11-27"
-      },
-      {
-        "n": 1318,
-        "head": "Broadside Bay: the two-player duel title has never been looked at on a phone held sideways",
-        "date": "2026-11-27"
       }
     ],
-    "shippedTotal": 1131,
+    "shippedTotal": 1133,
     "shippedOn": {
       "2026-11-22": 62,
       "2026-11-23": 81,
@@ -3955,8 +3960,8 @@
       "2026-11-25": 1,
       "2026-11-26": 48,
       "2026-11-27": 31,
-      "2026-11-28": 4
+      "2026-11-28": 6
     }
   },
-  "changed": "2026-11-29T03:39:24.508Z"
+  "changed": "2026-11-29T03:59:13.926Z"
 }
