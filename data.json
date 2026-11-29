@@ -3173,12 +3173,6 @@
   "stack": {
     "building": [
       {
-        "n": 1252,
-        "head": "Rusty's work-cycle claim fails on desk: \"he reached, washed and racked an empty, and came home\"",
-        "lane": "arcade",
-        "since": "2026-11-29 03:55"
-      },
-      {
         "n": 1257,
         "head": "Sideways on a phone, the right-hand touch keys (Jump, emote, Slab City's trick keys) ignore the notch side",
         "lane": "arcade",
@@ -3951,6 +3945,11 @@
         "date": "2026-11-29"
       },
       {
+        "n": 1252,
+        "head": "Rusty's work-cycle claim fails on desk: \"he reached, washed and racked an empty, and came home\"",
+        "date": "2026-11-29"
+      },
+      {
         "n": 1247,
         "head": "no aura change, no stamp)",
         "detail": "AURA: the green skeleton's Divine is still the smallest step up from its Legendary of the four tiered skins",
@@ -3992,14 +3991,9 @@
         "n": 1363,
         "head": "LIVE WIRE on the bursty backup line: under load the guest reads 0.15 own pops/s (host 0.05) and one never-touched give a run, and the OLD bu",
         "date": "2026-11-28"
-      },
-      {
-        "n": 1362,
-        "head": "BACK NINE: a wedge chip hit too hard can never lip out, so every chip that reaches the cup drops in (three-morning default taken 2026-11-23)",
-        "date": "2026-11-28"
       }
     ],
-    "shippedTotal": 1148,
+    "shippedTotal": 1149,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4007,8 +4001,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 10
+      "2026-11-29": 11
     }
   },
-  "changed": "2026-11-29T10:09:15.651Z"
+  "changed": "2026-11-29T10:34:14.158Z"
 }
