@@ -3125,17 +3125,25 @@
         "since": "2026-11-28 20:54"
       },
       {
+        "n": 1223,
+        "head": "BAR DARTS with 3-4 throwers: a slow page drops the next thrower's early dart and the boards come apart",
+        "lane": "arcade",
+        "since": "2026-11-28 21:59"
+      },
+      {
         "n": 1362,
         "head": "BACK NINE: a wedge chip hit too hard can never lip out, so every chip that reaches the cup drops in (three-morning default taken 2026-11-23)",
         "lane": "arcade2",
         "since": "2026-11-28 21:38"
+      },
+      {
+        "n": 1363,
+        "head": "LIVE WIRE on the bursty backup line: under load the guest reads 0.15 own pops/s (host 0.05) and one never-touched give a run, and the OLD bu",
+        "lane": "arcade2",
+        "since": "2026-11-28 21:59"
       }
     ],
     "next": [
-      {
-        "n": 1223,
-        "head": "BAR DARTS with 3-4 throwers: a slow page drops the next thrower's early dart and the boards come apart"
-      },
       {
         "n": 1224,
         "head": "BAR DARTS with a friend: at leg end the loser's panel shows a big \"0 left\", the winner's number"
@@ -3223,10 +3231,6 @@
         "n": 1326,
         "head": "Skins: Orchid and Scout are plain robots with small accessories",
         "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)"
-      },
-      {
-        "n": 1363,
-        "head": "LIVE WIRE on the bursty backup line: under load the guest reads 0.15 own pops/s (host 0.05) and one never-touched give a run, and the OLD bu"
       },
       {
         "n": 1366,
@@ -3963,5 +3967,5 @@
       "2026-11-28": 6
     }
   },
-  "changed": "2026-11-29T03:59:13.926Z"
+  "changed": "2026-11-29T04:04:13.988Z"
 }
