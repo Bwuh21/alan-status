@@ -3129,6 +3129,12 @@
         "since": "2026-11-28 21:59"
       },
       {
+        "n": 1224,
+        "head": "BAR DARTS with a friend: at leg end the loser's panel shows a big \"0 left\", the winner's number",
+        "lane": "arcade",
+        "since": "2026-11-28 22:29"
+      },
+      {
         "n": 1362,
         "head": "BACK NINE: a wedge chip hit too hard can never lip out, so every chip that reaches the cup drops in (three-morning default taken 2026-11-23)",
         "lane": "arcade2",
@@ -3142,10 +3148,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1224,
-        "head": "BAR DARTS with a friend: at leg end the loser's panel shows a big \"0 left\", the winner's number"
-      },
       {
         "n": 1225,
         "head": "MULTIPLAYER, every game that takes a friend: the room is told a player left and the GAME is not, so a friend who drops mid-match just stands"
@@ -3965,5 +3967,5 @@
       "2026-11-28": 7
     }
   },
-  "changed": "2026-11-29T04:29:14.166Z"
+  "changed": "2026-11-29T04:34:16.552Z"
 }
