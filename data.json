@@ -3185,12 +3185,6 @@
         "since": "2026-11-29 07:05"
       },
       {
-        "n": 1393,
-        "head": "Slab City: now that the wall probe really rides walls, riders who drop off one near the fence get stuck against it, and the drawn board sits",
-        "lane": "arcade2",
-        "since": "2026-11-29 04:04"
-      },
-      {
         "n": 1419,
         "head": "Rearview: the \"get ahead of a rival\" lesson is a lottery on the first night (seen by row 1269, 2026-11-24)",
         "lane": "arcade2",
@@ -3198,10 +3192,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1656,
-        "head": "restamp and pack the arcade: the room still loads the OLD KeyRace file after a KeyRace ship"
-      },
       {
         "n": 1305,
         "head": "Team picker: change teams from the rematch card"
@@ -3957,6 +3947,10 @@
       {
         "n": 1655,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
+      },
+      {
+        "n": 1657,
+        "head": "Team picker: Splatflag and Second Wind in their own teams too"
       }
     ],
     "waiting": [
@@ -3978,6 +3972,16 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1656,
+        "head": "restamp and pack the arcade: the room still loads the OLD KeyRace file after a KeyRace ship",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1393,
+        "head": "Slab City: now that the wall probe really rides walls, riders who drop off one near the fence get stuck against it, and the drawn board sits",
+        "date": "2026-11-29"
+      },
       {
         "n": 1384,
         "head": "TOY FURY: the Chopper (420 tickets) wins about half its races, more than every dearer ride",
@@ -4029,20 +4033,9 @@
         "n": 1240,
         "head": "the shared graphics guard holds a party host's frames, which may freeze the guest: test with two browsers and carve parties out if it does",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1236,
-        "head": "TOY FURY's stepped road dumps you off its last stretch before the loop: walls by the door shove you sideways, twice to the ground",
-        "date": "2026-11-29"
-      },
-      {
-        "n": 1234,
-        "head": "BAR BOWLING: a computer window that is not focused bowls in slow motion (0.6x)",
-        "detail": "the 12 fps background cap meets the 0.05 s step ceiling",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1152,
+    "shippedTotal": 1154,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4050,8 +4043,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 14
+      "2026-11-29": 16
     }
   },
-  "changed": "2026-11-29T13:14:35.274Z"
+  "changed": "2026-11-29T13:39:13.887Z"
 }
