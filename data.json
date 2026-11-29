@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:15:00.000Z",
+  "updated": "2026-11-29T17:43:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1073,6 +1073,11 @@
           "text": "Change teams from the play-again card",
           "status": "done",
           "note": "Live 11-29 (row 1305). After a team game (Sky Spike for now), the play-again card has a third button, CHANGE TEAMS. It sits you back down not ready and opens the team picker. A friend who already pressed PLAY AGAIN…"
+        },
+        {
+          "text": "Team picker: sound on a team change and on READY",
+          "status": "done",
+          "note": "Live 11-29 (row 1306). The team picker now makes sound from the arcade's real recordings. A card moving to the other team clicks softly, READY plays a brighter chime, and the 3-second bell ticks 3, 2, 1, each a little…"
         },
         {
           "text": "Team sizes beyond 2v2 where the game allows (3v3, 4v4)",
@@ -3188,12 +3193,6 @@
   "stack": {
     "building": [
       {
-        "n": 1306,
-        "head": "Team picker: sound on a team change and on READY",
-        "lane": "arcade",
-        "since": "2026-11-29 09:14"
-      },
-      {
         "n": 1307,
         "head": "Team picker for the bar tables: 2v2 pool, foosball and ping pong doubles",
         "lane": "arcade",
@@ -4028,6 +4027,11 @@
         "date": "2026-11-29"
       },
       {
+        "n": 1306,
+        "head": "Team picker: sound on a team change and on READY",
+        "date": "2026-11-29"
+      },
+      {
         "n": 1305,
         "head": "Team picker: change teams from the rematch card",
         "date": "2026-11-29"
@@ -4036,14 +4040,9 @@
         "n": 1304,
         "head": "Team picker: ready marks do not survive the host leaving",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1303,
-        "head": "Team picker: show each game's own team names and colours",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1160,
+    "shippedTotal": 1161,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4051,8 +4050,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 22
+      "2026-11-29": 23
     }
   },
-  "changed": "2026-11-29T16:25:58.861Z"
+  "changed": "2026-11-29T17:44:13.770Z"
 }
