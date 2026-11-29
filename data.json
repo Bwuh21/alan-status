@@ -3197,13 +3197,6 @@
         "head": "Team picker for the bar tables: 2v2 pool, foosball and ping pong doubles",
         "lane": "arcade",
         "since": "2026-11-29 10:10"
-      },
-      {
-        "n": 1425,
-        "head": "LAUNCH: Space Golf",
-        "detail": "six golfers in one round fable",
-        "lane": "arcade2",
-        "since": "2026-11-29 10:19"
       }
     ],
     "next": [
@@ -3962,6 +3955,18 @@
       {
         "n": 1664,
         "head": "Hangtime: tell the room who won, so a stake can be paid"
+      },
+      {
+        "n": 1665,
+        "head": "Golf table: seat six (one line in the room; the game already takes six) fable"
+      },
+      {
+        "n": 1666,
+        "head": "Back Nine: the check the queue names tests a game that no longer exists"
+      },
+      {
+        "n": 1667,
+        "head": "Back Nine: six real screens, not six frames"
       }
     ],
     "waiting": [
@@ -3986,6 +3991,12 @@
       {
         "n": 1656,
         "head": "restamp and pack the arcade: the room still loads the OLD KeyRace file after a KeyRace ship",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1425,
+        "head": "LAUNCH: Space Golf",
+        "detail": "six golfers in one round fable",
         "date": "2026-11-29"
       },
       {
@@ -4041,14 +4052,9 @@
         "n": 1306,
         "head": "Team picker: sound on a team change and on READY",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1305,
-        "head": "Team picker: change teams from the rematch card",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1162,
+    "shippedTotal": 1163,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4056,8 +4062,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 24
+      "2026-11-29": 25
     }
   },
-  "changed": "2026-11-29T17:49:13.675Z"
+  "changed": "2026-11-29T21:14:15.037Z"
 }
