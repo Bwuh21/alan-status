@@ -3160,6 +3160,12 @@
         "since": "2026-11-29 00:24"
       },
       {
+        "n": 1236,
+        "head": "TOY FURY's stepped road dumps you off its last stretch before the loop: walls by the door shove you sideways, twice to the ground",
+        "lane": "arcade",
+        "since": "2026-11-29 00:55"
+      },
+      {
         "n": 1370,
         "head": "HANGTIME: a guest who dunks over ANOTHER guest may see his own slam snap back to the rim while the host holds it",
         "lane": "arcade2",
@@ -3173,10 +3179,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1236,
-        "head": "TOY FURY's stepped road dumps you off its last stretch before the loop: walls by the door shove you sideways, twice to the ground"
-      },
       {
         "n": 1240,
         "head": "the shared graphics guard holds a party host's frames, which may freeze the guest: test with two browsers and carve parties out if it does"
@@ -3986,5 +3988,5 @@
       "2026-11-29": 3
     }
   },
-  "changed": "2026-11-29T06:54:14.380Z"
+  "changed": "2026-11-29T06:59:16.642Z"
 }
