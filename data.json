@@ -3199,13 +3199,6 @@
         "since": "2026-11-29 10:10"
       },
       {
-        "n": 1424,
-        "head": "LAUNCH: Hangtime (streetball)",
-        "detail": "the table host picks 1v1 / 2v2 on the team screen, and more than two friends can sit fable",
-        "lane": "arcade2",
-        "since": "2026-11-29 09:14"
-      },
-      {
         "n": 1425,
         "head": "LAUNCH: Space Golf",
         "detail": "six golfers in one round fable",
@@ -3957,6 +3950,18 @@
       {
         "n": 1661,
         "head": "Skin Kick: two old lobby-flow checks are red before and after the teams build"
+      },
+      {
+        "n": 1662,
+        "head": "Hangtime: switch on the 1v1 / 2v2 chips, four seats and the two team columns (one row and one word in the lobby) fable"
+      },
+      {
+        "n": 1663,
+        "head": "Hangtime: 3v3 on the half court (PASS has to choose between two teammates first) fable"
+      },
+      {
+        "n": 1664,
+        "head": "Hangtime: tell the room who won, so a stake can be paid"
       }
     ],
     "waiting": [
@@ -3981,6 +3986,12 @@
       {
         "n": 1656,
         "head": "restamp and pack the arcade: the room still loads the OLD KeyRace file after a KeyRace ship",
+        "date": "2026-11-29"
+      },
+      {
+        "n": 1424,
+        "head": "LAUNCH: Hangtime (streetball)",
+        "detail": "the table host picks 1v1 / 2v2 on the team screen, and more than two friends can sit fable",
         "date": "2026-11-29"
       },
       {
@@ -4035,14 +4046,9 @@
         "n": 1305,
         "head": "Team picker: change teams from the rematch card",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1304,
-        "head": "Team picker: ready marks do not survive the host leaving",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1161,
+    "shippedTotal": 1162,
     "shippedOn": {
       "2026-11-23": 81,
       "2026-11-24": 43,
@@ -4050,8 +4056,8 @@
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 23
+      "2026-11-29": 24
     }
   },
-  "changed": "2026-11-29T17:44:13.770Z"
+  "changed": "2026-11-29T17:49:13.675Z"
 }
