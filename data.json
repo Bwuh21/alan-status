@@ -3179,6 +3179,12 @@
         "since": "2026-11-29 04:40"
       },
       {
+        "n": 1303,
+        "head": "Team picker: show each game's own team names and colours",
+        "lane": "arcade",
+        "since": "2026-11-29 04:54"
+      },
+      {
         "n": 1384,
         "head": "TOY FURY: the Chopper (420 tickets) wins about half its races, more than every dearer ride",
         "lane": "arcade2",
@@ -3192,10 +3198,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1303,
-        "head": "Team picker: show each game's own team names and colours"
-      },
       {
         "n": 1304,
         "head": "Team picker: ready marks do not survive the host leaving"
@@ -4004,5 +4006,5 @@
       "2026-11-29": 12
     }
   },
-  "changed": "2026-11-29T10:54:14.477Z"
+  "changed": "2026-11-29T10:59:35.908Z"
 }
