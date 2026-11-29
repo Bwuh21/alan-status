@@ -3205,6 +3205,13 @@
         "detail": "the table host picks 1v1 / 2v2 on the team screen, and more than two friends can sit fable",
         "lane": "arcade2",
         "since": "2026-11-29 09:14"
+      },
+      {
+        "n": 1425,
+        "head": "LAUNCH: Space Golf",
+        "detail": "six golfers in one round fable",
+        "lane": "arcade2",
+        "since": "2026-11-29 10:19"
       }
     ],
     "next": [
@@ -3265,11 +3272,6 @@
       {
         "n": 1410,
         "head": "the chips check signs up a real account on the live database every time it runs (seen by row 951, 2026-11-24)"
-      },
-      {
-        "n": 1425,
-        "head": "LAUNCH: Space Golf",
-        "detail": "six golfers in one round fable"
       },
       {
         "n": 1426,
@@ -4052,5 +4054,5 @@
       "2026-11-29": 22
     }
   },
-  "changed": "2026-11-29T16:19:14.110Z"
+  "changed": "2026-11-29T16:25:58.861Z"
 }
