@@ -3189,18 +3189,27 @@
         "since": "2026-11-29 07:49"
       },
       {
+        "n": 1306,
+        "head": "Team picker: sound on a team change and on READY",
+        "lane": "arcade",
+        "since": "2026-11-29 09:14"
+      },
+      {
         "n": 1423,
         "head": "LAUNCH: Skin Kick (soccer)",
         "detail": "2v2 and 3v3, chosen by the host fable",
         "lane": "arcade2",
         "since": "2026-11-29 08:46"
+      },
+      {
+        "n": 1424,
+        "head": "LAUNCH: Hangtime (streetball)",
+        "detail": "the table host picks 1v1 / 2v2 on the team screen, and more than two friends can sit fable",
+        "lane": "arcade2",
+        "since": "2026-11-29 09:14"
       }
     ],
     "next": [
-      {
-        "n": 1306,
-        "head": "Team picker: sound on a team change and on READY"
-      },
       {
         "n": 1307,
         "head": "Team picker for the bar tables: 2v2 pool, foosball and ping pong doubles"
@@ -3262,11 +3271,6 @@
       {
         "n": 1410,
         "head": "the chips check signs up a real account on the live database every time it runs (seen by row 951, 2026-11-24)"
-      },
-      {
-        "n": 1424,
-        "head": "LAUNCH: Hangtime (streetball)",
-        "detail": "the table host picks 1v1 / 2v2 on the team screen, and more than two friends can sit fable"
       },
       {
         "n": 1425,
@@ -4045,5 +4049,5 @@
       "2026-11-29": 20
     }
   },
-  "changed": "2026-11-29T15:14:13.959Z"
+  "changed": "2026-11-29T15:19:22.690Z"
 }
