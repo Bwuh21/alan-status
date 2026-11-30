@@ -3254,9 +3254,49 @@
         "head": "Skin Kick's edge knee (softPan) is a per-frame step, so the lens eases toward the wall faster on a 120 Hz screen than on 60 Hz",
         "lane": "arcade2",
         "since": "2026-11-30 11:19"
+      },
+      {
+        "n": 1493,
+        "head": "LOBBY LOOSE ENDS: the small things the public lobby still gets wrong (found building row 1467) region-lobby",
+        "lane": "arcade2",
+        "since": "2026-11-30 11:34"
       }
     ],
     "next": [
+      {
+        "n": 1695,
+        "head": "LAUNCH: BOXING comes off the site"
+      },
+      {
+        "n": 1696,
+        "head": "LAUNCH: THE LOBBY WHILE IT SPINS",
+        "detail": "some things are not showing (Zack, keyboard, 2026-11-30) fable"
+      },
+      {
+        "n": 1697,
+        "head": "LAUNCH: AIR HOCKEY",
+        "detail": "the puck goes INTO the goal"
+      },
+      {
+        "n": 1698,
+        "head": "LAUNCH: POOL",
+        "detail": "touch up the table, the pockets first (Zack, keyboard, 2026-11-30) fable game-cornerpocket"
+      },
+      {
+        "n": 1699,
+        "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
+        "detail": "every bar table and every game in the room"
+      },
+      {
+        "n": 1700,
+        "head": "LAUNCH: THE PLAY MENU on every game",
+        "detail": "play a bot, wait for a person, or see who is looking for a game (Zack, keyboard, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1701,
+        "head": "LAUNCH: TOY FURY",
+        "detail": "it needs more room (Zack, keyboard, 2026-11-30) fable game-keyrace"
+      },
       {
         "n": 1432,
         "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)"
@@ -3278,10 +3318,6 @@
       {
         "n": 1456,
         "head": "Shuffleboard with a friend: the guest hears no slide and no knock"
-      },
-      {
-        "n": 1493,
-        "head": "LOBBY LOOSE ENDS: the small things the public lobby still gets wrong (found building row 1467) region-lobby"
       },
       {
         "n": 1494,
@@ -4107,5 +4143,5 @@
       "2026-11-30": 21
     }
   },
-  "changed": "2026-11-30T17:34:13.889Z"
+  "changed": "2026-11-30T17:39:14.497Z"
 }
