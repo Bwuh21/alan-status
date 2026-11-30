@@ -3254,6 +3254,12 @@
         "head": "Shuffleboard: the house is now the weaker player, because you can aim and it still guesses",
         "lane": "arcade2",
         "since": "2026-11-30 09:09"
+      },
+      {
+        "n": 1456,
+        "head": "Shuffleboard with a friend: the guest hears no slide and no knock",
+        "lane": "arcade2",
+        "since": "2026-11-30 09:19"
       }
     ],
     "next": [
@@ -3294,10 +3300,6 @@
       {
         "n": 1444,
         "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul"
-      },
-      {
-        "n": 1456,
-        "head": "Shuffleboard with a friend: the guest hears no slide and no knock"
       },
       {
         "n": 1459,
@@ -4121,5 +4123,5 @@
       "2026-11-30": 15
     }
   },
-  "changed": "2026-11-30T15:19:14.369Z"
+  "changed": "2026-11-30T15:24:14.649Z"
 }
