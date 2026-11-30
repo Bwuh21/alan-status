@@ -3252,6 +3252,13 @@
         "since": "2026-11-30 13:19"
       },
       {
+        "n": 1707,
+        "head": "LAUNCH: THE PLAY MENU at DARTS",
+        "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-11-30 16:19"
+      },
+      {
         "n": 1701,
         "head": "LAUNCH: TOY FURY",
         "detail": "it needs more room (Zack, keyboard, 2026-11-30) fable game-keyrace",
@@ -3284,11 +3291,6 @@
         "n": 1699,
         "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
         "detail": "every bar table and every game in the room"
-      },
-      {
-        "n": 1707,
-        "head": "LAUNCH: THE PLAY MENU at DARTS",
-        "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1708,
@@ -3844,5 +3846,5 @@
       "2026-11-30": 27
     }
   },
-  "changed": "2026-11-30T22:19:15.266Z"
+  "changed": "2026-11-30T22:24:15.574Z"
 }
