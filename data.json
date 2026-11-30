@@ -3204,17 +3204,25 @@
         "since": "2026-11-30 01:04"
       },
       {
+        "n": 1322,
+        "head": "Six link-only games (DoubleOut, HordeNight, LaneDay, Pinball, TopplePull, WreckingBall) were never looked at on a phone held sideways",
+        "lane": "arcade",
+        "since": "2026-11-30 01:09"
+      },
+      {
         "n": 1427,
         "head": "Skin Kick: a friend's body on the guest's screen is drawn from raw snapshots, unmeasured for choppiness",
         "lane": "arcade2",
         "since": "2026-11-30 01:04"
+      },
+      {
+        "n": 1428,
+        "head": "Skin Kick: the camera still starts from a dead stop on the desk (2.6% held frames before it eases in)",
+        "lane": "arcade2",
+        "since": "2026-11-30 01:09"
       }
     ],
     "next": [
-      {
-        "n": 1322,
-        "head": "Six link-only games (DoubleOut, HordeNight, LaneDay, Pinball, TopplePull, WreckingBall) were never looked at on a phone held sideways"
-      },
       {
         "n": 1323,
         "head": "HordeNight and DoubleOut: on an upright phone the room's menu key sits on the title screen's top-left HUD"
@@ -3268,10 +3276,6 @@
       {
         "n": 1426,
         "head": "SERVER JOB: the team screen with six REAL players on a phone fable"
-      },
-      {
-        "n": 1428,
-        "head": "Skin Kick: the camera still starts from a dead stop on the desk (2.6% held frames before it eases in)"
       },
       {
         "n": 1429,
@@ -4072,5 +4076,5 @@
       "2026-11-29": 26
     }
   },
-  "changed": "2026-11-30T07:09:13.722Z"
+  "changed": "2026-11-30T07:14:34.748Z"
 }
