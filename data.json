@@ -3257,6 +3257,13 @@
         "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-11-30 16:59"
+      },
+      {
+        "n": 1709,
+        "head": "LAUNCH: THE PLAY MENU at every PARTY CABINET and the TOY FURY stands",
+        "detail": "the same three choices (found by row 1700, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-11-30 17:29"
       }
     ],
     "next": [
@@ -3274,11 +3281,6 @@
         "n": 1699,
         "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
         "detail": "every bar table and every game in the room"
-      },
-      {
-        "n": 1709,
-        "head": "LAUNCH: THE PLAY MENU at every PARTY CABINET and the TOY FURY stands",
-        "detail": "the same three choices (found by row 1700, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1710,
@@ -3853,5 +3855,5 @@
       "2026-11-30": 34
     }
   },
-  "changed": "2026-11-30T23:29:13.932Z"
+  "changed": "2026-11-30T23:34:13.956Z"
 }
