@@ -4023,6 +4023,10 @@
       {
         "n": 1682,
         "head": "Pinball's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
+      },
+      {
+        "n": 1683,
+        "head": "RailRat's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
       }
     ],
     "waiting": [
@@ -4120,5 +4124,5 @@
       "2026-11-30": 10
     }
   },
-  "changed": "2026-11-30T13:46:08.734Z"
+  "changed": "2026-11-30T13:49:18.318Z"
 }
