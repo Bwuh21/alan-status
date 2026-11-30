@@ -3214,6 +3214,12 @@
         "since": "2026-11-30 01:09"
       },
       {
+        "n": 1323,
+        "head": "HordeNight and DoubleOut: on an upright phone the room's menu key sits on the title screen's top-left HUD",
+        "lane": "arcade",
+        "since": "2026-11-30 02:34"
+      },
+      {
         "n": 1428,
         "head": "Skin Kick: the camera still starts from a dead stop on the desk (2.6% held frames before it eases in)",
         "lane": "arcade2",
@@ -3227,10 +3233,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1323,
-        "head": "HordeNight and DoubleOut: on an upright phone the room's menu key sits on the title screen's top-left HUD"
-      },
       {
         "n": 1325,
         "head": "Skins: Emperor and Floe are one penguin in two colours",
@@ -4088,5 +4090,5 @@
       "2026-11-30": 2
     }
   },
-  "changed": "2026-11-30T08:29:14.496Z"
+  "changed": "2026-11-30T08:39:14.873Z"
 }
