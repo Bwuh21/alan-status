@@ -3239,6 +3239,12 @@
         "since": "2026-11-30 03:54"
       },
       {
+        "n": 1374,
+        "head": "Coin pusher: held lines count on the clamped machine clock, so a 6 s line can stand ~12 s on a slow device",
+        "lane": "arcade",
+        "since": "2026-11-30 04:29"
+      },
+      {
         "n": 1438,
         "head": "Slab City: a friend's tuck crouches and leans but their arms stay out",
         "detail": "bring them in like your own (found building row 1276, 2026-11-24) region-skate",
@@ -3254,10 +3260,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1374,
-        "head": "Coin pusher: held lines count on the clamped machine clock, so a 6 s line can stand ~12 s on a slow device"
-      },
       {
         "n": 1376,
         "head": "the shared teach card covers the middle of the screen on a sideways phone: in Deep Line it sits on the string"
@@ -4103,5 +4105,5 @@
       "2026-11-30": 8
     }
   },
-  "changed": "2026-11-30T10:29:18.221Z"
+  "changed": "2026-11-30T10:34:14.962Z"
 }
