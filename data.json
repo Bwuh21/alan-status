@@ -3244,17 +3244,25 @@
         "since": "2026-11-30 10:06"
       },
       {
+        "n": 1426,
+        "head": "SERVER JOB: the team screen with six REAL players on a phone fable",
+        "lane": "arcade",
+        "since": "2026-11-30 10:59"
+      },
+      {
         "n": 1459,
         "head": "Toy Fury coast: the REPAIR gantry is hidden behind the walled bend until the car is almost under it",
         "lane": "arcade2",
         "since": "2026-11-30 09:39"
+      },
+      {
+        "n": 1460,
+        "head": "Toy Fury road: zone-ride never touches the rumble band at s 39.68-43.78",
+        "lane": "arcade2",
+        "since": "2026-11-30 10:59"
       }
     ],
     "next": [
-      {
-        "n": 1426,
-        "head": "SERVER JOB: the team screen with six REAL players on a phone fable"
-      },
       {
         "n": 1431,
         "head": "Bar hall: the BOWLING lanes get the join screen too (row 1415 did the five tables)"
@@ -3280,10 +3288,6 @@
       {
         "n": 1456,
         "head": "Shuffleboard with a friend: the guest hears no slide and no knock"
-      },
-      {
-        "n": 1460,
-        "head": "Toy Fury road: zone-ride never touches the rumble band at s 39.68-43.78"
       },
       {
         "n": 1492,
@@ -4109,5 +4113,5 @@
       "2026-11-30": 18
     }
   },
-  "changed": "2026-11-30T16:59:14.032Z"
+  "changed": "2026-11-30T17:04:14.016Z"
 }
