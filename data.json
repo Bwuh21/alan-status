@@ -3244,6 +3244,12 @@
         "since": "2026-11-30 09:56"
       },
       {
+        "n": 1410,
+        "head": "the chips check signs up a real account on the live database every time it runs (seen by row 951, 2026-11-24)",
+        "lane": "arcade",
+        "since": "2026-11-30 10:06"
+      },
+      {
         "n": 1456,
         "head": "Shuffleboard with a friend: the guest hears no slide and no knock",
         "lane": "arcade2",
@@ -3257,10 +3263,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1410,
-        "head": "the chips check signs up a real account on the live database every time it runs (seen by row 951, 2026-11-24)"
-      },
       {
         "n": 1426,
         "head": "SERVER JOB: the team screen with six REAL players on a phone fable"
@@ -4115,5 +4117,5 @@
       "2026-11-30": 17
     }
   },
-  "changed": "2026-11-30T16:04:13.306Z"
+  "changed": "2026-11-30T16:11:30.604Z"
 }
