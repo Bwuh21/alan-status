@@ -3258,13 +3258,6 @@
         "since": "2026-11-30 13:19"
       },
       {
-        "n": 1698,
-        "head": "LAUNCH: POOL",
-        "detail": "touch up the table, the pockets first (Zack, keyboard, 2026-11-30) fable game-cornerpocket",
-        "lane": "arcade2",
-        "since": "2026-11-30 13:04"
-      },
-      {
         "n": 1700,
         "head": "LAUNCH: THE PLAY MENU on every game",
         "detail": "play a bot, wait for a person, or see who is looking for a game (Zack, keyboard, 2026-11-30) fable region-lobby",
@@ -3282,6 +3275,11 @@
         "n": 1697,
         "head": "LAUNCH: AIR HOCKEY",
         "detail": "the puck goes INTO the goal"
+      },
+      {
+        "n": 1698,
+        "head": "LAUNCH: POOL",
+        "detail": "port the six rebuilt pockets into the bar table (Zack, keyboard, 2026-11-30) fable"
       },
       {
         "n": 1699,
@@ -3832,5 +3830,5 @@
       "2026-11-30": 25
     }
   },
-  "changed": "2026-11-30T19:49:13.408Z"
+  "changed": "2026-11-30T20:49:14.474Z"
 }
