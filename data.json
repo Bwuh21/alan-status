@@ -3238,12 +3238,6 @@
   "stack": {
     "building": [
       {
-        "n": 1426,
-        "head": "SERVER JOB: the team screen with six REAL players on a phone fable",
-        "lane": "arcade",
-        "since": "2026-11-30 10:59"
-      },
-      {
         "n": 1431,
         "head": "Bar hall: the BOWLING lanes get the join screen too (row 1415 did the five tables)",
         "lane": "arcade",
@@ -3733,6 +3727,10 @@
       {
         "n": 1694,
         "head": "Toy Fury party and out: is the REPAIR gantry seen in time? Both bays sit 9 m after the start, past a 170 / 148 degree turn"
+      },
+      {
+        "n": 1704,
+        "head": "the six-player team screen SIDEWAYS, and 4v4 with eight real players"
       }
     ],
     "waiting": [
@@ -3797,6 +3795,11 @@
         "date": "2026-11-30"
       },
       {
+        "n": 1426,
+        "head": "SERVER JOB: the team screen with six REAL players on a phone fable",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1410,
         "head": "the chips check signs up a real account on the live database every time it runs (seen by row 951, 2026-11-24)",
         "date": "2026-11-30"
@@ -3810,14 +3813,9 @@
         "n": 1403,
         "head": "skin card price: measure it against the real skins table, not a stand-in (left by row 941, 2026-11-23)",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1392,
-        "head": "The ROOM, refused WebGL at boot, sits on \"Building the room…\" for ever: its early check passes, then three throws and nothing says so",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1185,
+    "shippedTotal": 1186,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -3825,8 +3823,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 21
+      "2026-11-30": 22
     }
   },
-  "changed": "2026-11-30T17:44:14.556Z"
+  "changed": "2026-11-30T17:49:14.284Z"
 }
