@@ -4027,6 +4027,10 @@
       {
         "n": 1683,
         "head": "RailRat's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
+      },
+      {
+        "n": 1684,
+        "head": "Riposte's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
       }
     ],
     "waiting": [
@@ -4124,5 +4128,5 @@
       "2026-11-30": 10
     }
   },
-  "changed": "2026-11-30T13:49:18.318Z"
+  "changed": "2026-11-30T13:57:39.747Z"
 }
