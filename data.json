@@ -3238,21 +3238,9 @@
   "stack": {
     "building": [
       {
-        "n": 1376,
-        "head": "the shared teach card covers the middle of the screen on a sideways phone: in Deep Line it sits on the string",
-        "lane": "arcade",
-        "since": "2026-11-30 07:36"
-      },
-      {
         "n": 1380,
         "head": "a game ship that changes a file the LOBBY imports leaves the lobby's ?v= stamp stale, and the next lobby pack refuses",
         "lane": "arcade",
-        "since": "2026-11-30 08:34"
-      },
-      {
-        "n": 1444,
-        "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul",
-        "lane": "arcade2",
         "since": "2026-11-30 08:34"
       },
       {
@@ -3304,6 +3292,10 @@
         "n": 1439,
         "head": "Bar hall: a GUEST's foosball or ping pong game is still invisible to the room",
         "detail": "the host never passes it on"
+      },
+      {
+        "n": 1444,
+        "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul"
       },
       {
         "n": 1455,
@@ -4034,6 +4026,10 @@
       {
         "n": 1688,
         "head": "Barn Burner: from 7-10 m a person's full-wind shot beats a SQUARE keeper about every time, on every rung"
+      },
+      {
+        "n": 1689,
+        "head": "teach-check-lint is red on five games' how-to checks: a step-advance wait is shorter than the card's 5.9 s hold"
       }
     ],
     "waiting": [
@@ -4083,6 +4079,11 @@
         "date": "2026-11-30"
       },
       {
+        "n": 1376,
+        "head": "the shared teach card covers the middle of the screen on a sideways phone: in Deep Line it sits on the string",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1374,
         "head": "Coin pusher: held lines count on the clamped machine clock, so a 6 s line can stand ~12 s on a slow device",
         "date": "2026-11-30"
@@ -4113,14 +4114,9 @@
         "n": 1322,
         "head": "Six link-only games (DoubleOut, HordeNight, LaneDay, Pinball, TopplePull, WreckingBall) were never looked at on a phone held sideways",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1308,
-        "head": "Team picker: a team change made twice inside one round trip can bounce once",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1176,
+    "shippedTotal": 1177,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -4128,8 +4124,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 12
+      "2026-11-30": 13
     }
   },
-  "changed": "2026-11-30T14:59:15.698Z"
+  "changed": "2026-11-30T15:09:14.164Z"
 }
