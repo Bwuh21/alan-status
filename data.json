@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:28:00.000Z",
+  "updated": "2026-11-30T09:15:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1090,6 +1090,11 @@
           "note": "Live 11-30 (row 1308). On a slow connection, tapping one team, the other, then back again could flash the middle team for a moment after you'd already moved, and pressing READY right after a team change could throw your…"
         },
         {
+          "text": "Six more games fill a sideways phone (DoubleOut, HordeNight, LaneDay, Pinball, TopplePull, WreckingBall)",
+          "status": "done",
+          "note": "Live 11-30 (row 1322). These six had never been looked at on a phone turned sideways, so the arcade kept them in a small letterboxed box. I played each one sideways through the room and looked at the pictures: all six…"
+        },
+        {
           "text": "Team sizes beyond 2v2 where the game allows (3v3, 4v4)",
           "status": "done",
           "note": "Live 10-18, and \"where the game allows\" is doing real work here. Ice Hockey plays 3v3 AND 4v4 — the rink is wide enough for eight and both are formats real hockey plays. Splatflag and Dodgeball go to 3v3 and stop: the…"
@@ -1605,6 +1610,11 @@
           "text": "With a friend: is the other player choppy on the guest's screen? (row 1427)",
           "status": "done",
           "note": "Live 11-30. Measured on two screens playing each other, desk and phone, on a normal and a bad connection. On the guest's screen your friend is not choppier than on the host's, so I did not add a delay to smooth them. I…"
+        },
+        {
+          "text": "Skin Kick: the camera on a computer screen still started from a dead stop (row 1428)",
+          "status": "done",
+          "note": "Live 11-30. Watched in slow motion, the 'dead stop' was a smooth ease, so I left that alone. I did find one real lurch: near the top edge the camera sat still and then jumped into motion in a single frame. It now eases…"
         }
       ]
     },
@@ -3208,22 +3218,10 @@
   "stack": {
     "building": [
       {
-        "n": 1322,
-        "head": "Six link-only games (DoubleOut, HordeNight, LaneDay, Pinball, TopplePull, WreckingBall) were never looked at on a phone held sideways",
-        "lane": "arcade",
-        "since": "2026-11-30 01:09"
-      },
-      {
         "n": 1323,
         "head": "HordeNight and DoubleOut: on an upright phone the room's menu key sits on the title screen's top-left HUD",
         "lane": "arcade",
         "since": "2026-11-30 02:34"
-      },
-      {
-        "n": 1428,
-        "head": "Skin Kick: the camera still starts from a dead stop on the desk (2.6% held frames before it eases in)",
-        "lane": "arcade2",
-        "since": "2026-11-30 01:09"
       },
       {
         "n": 1429,
@@ -3992,6 +3990,10 @@
       {
         "n": 1672,
         "head": "Host handover check: the room takes ~90 s to notice the host left, so the second guest never re-sits inside the check"
+      },
+      {
+        "n": 1673,
+        "head": "Pinball: the attract screen's side-panel lines print over each other on a wide screen"
       }
     ],
     "waiting": [
@@ -4014,8 +4016,18 @@
     ],
     "shipped": [
       {
+        "n": 1428,
+        "head": "Skin Kick: the camera still starts from a dead stop on the desk (2.6% held frames before it eases in)",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1427,
         "head": "Skin Kick: a friend's body on the guest's screen is drawn from raw snapshots, unmeasured for choppiness",
+        "date": "2026-11-30"
+      },
+      {
+        "n": 1322,
+        "head": "Six link-only games (DoubleOut, HordeNight, LaneDay, Pinball, TopplePull, WreckingBall) were never looked at on a phone held sideways",
         "date": "2026-11-30"
       },
       {
@@ -4066,20 +4078,9 @@
         "n": 1384,
         "head": "TOY FURY: the Chopper (420 tickets) wins about half its races, more than every dearer ride",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1383,
-        "head": "no game change)",
-        "detail": "TOY FURY: an Outside GT spends 61% of the race in company, under the 65% bar, since the field stopped matching dear cars exactly",
-        "date": "2026-11-29"
-      },
-      {
-        "n": 1370,
-        "head": "HANGTIME: a guest who dunks over ANOTHER guest may see his own slam snap back to the rim while the host holds it",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1166,
+    "shippedTotal": 1168,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -4087,8 +4088,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 2
+      "2026-11-30": 4
     }
   },
-  "changed": "2026-11-30T08:39:14.873Z"
+  "changed": "2026-11-30T09:04:14.223Z"
 }
