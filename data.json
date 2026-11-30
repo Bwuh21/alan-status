@@ -3245,13 +3245,6 @@
         "since": "2026-11-30 04:29"
       },
       {
-        "n": 1438,
-        "head": "Slab City: a friend's tuck crouches and leans but their arms stay out",
-        "detail": "bring them in like your own (found building row 1276, 2026-11-24) region-skate",
-        "lane": "arcade2",
-        "since": "2026-11-30 03:49"
-      },
-      {
         "n": 1439,
         "head": "Bar hall: a GUEST's foosball or ping pong game is still invisible to the room",
         "detail": "the host never passes it on",
@@ -4007,6 +4000,11 @@
       {
         "n": 1676,
         "head": "Orchid bloom + Scout pack: check them on a REMOTE player (lean) and under the bar-hall camera (left by arcade building row 1326, 2026-11-30)"
+      },
+      {
+        "n": 1677,
+        "head": "Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30)",
+        "detail": "body-probe's one red line, on HEAD (found building row 1438, 2026-11-30) region-skate"
       }
     ],
     "waiting": [
@@ -4028,6 +4026,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1438,
+        "head": "Slab City: a friend's tuck crouches and leans but their arms stay out",
+        "detail": "bring them in like your own (found building row 1276, 2026-11-24) region-skate",
+        "date": "2026-11-30"
+      },
       {
         "n": 1429,
         "head": "Volleyball: does the aura stay standing while the body dives? Photograph a dive first fable",
@@ -4086,15 +4090,9 @@
         "head": "LAUNCH: Hangtime (streetball)",
         "detail": "the table host picks 1v1 / 2v2 on the team screen, and more than two friends can sit fable",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1423,
-        "head": "LAUNCH: Skin Kick (soccer)",
-        "detail": "2v2 and 3v3, chosen by the host fable",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1172,
+    "shippedTotal": 1173,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -4102,8 +4100,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 8
+      "2026-11-30": 9
     }
   },
-  "changed": "2026-11-30T10:34:14.962Z"
+  "changed": "2026-11-30T10:39:14.341Z"
 }
