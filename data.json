@@ -3235,18 +3235,26 @@
         "since": "2026-11-30 03:04"
       },
       {
+        "n": 1326,
+        "head": "Skins: Orchid and Scout are plain robots with small accessories",
+        "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)",
+        "lane": "arcade",
+        "since": "2026-11-30 03:24"
+      },
+      {
         "n": 1431,
         "head": "Bar hall: the BOWLING lanes get the join screen too (row 1415 did the five tables)",
         "lane": "arcade2",
         "since": "2026-11-30 03:04"
+      },
+      {
+        "n": 1432,
+        "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)",
+        "lane": "arcade2",
+        "since": "2026-11-30 03:24"
       }
     ],
     "next": [
-      {
-        "n": 1326,
-        "head": "Skins: Orchid and Scout are plain robots with small accessories",
-        "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)"
-      },
       {
         "n": 1373,
         "head": "Auras on other PALE floors: survey which games need setAuraGround"
@@ -3286,10 +3294,6 @@
       {
         "n": 1426,
         "head": "SERVER JOB: the team screen with six REAL players on a phone fable"
-      },
-      {
-        "n": 1432,
-        "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)"
       },
       {
         "n": 1433,
@@ -4101,5 +4105,5 @@
       "2026-11-30": 6
     }
   },
-  "changed": "2026-11-30T09:24:14.253Z"
+  "changed": "2026-11-30T09:29:13.610Z"
 }
