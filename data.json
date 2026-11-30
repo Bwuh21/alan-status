@@ -3238,13 +3238,6 @@
   "stack": {
     "building": [
       {
-        "n": 1703,
-        "head": "LAUNCH: SHUFFLEBOARD",
-        "detail": "the real table: way longer, played from BOTH ends, two or four players (Zack, keyboard, 2026-11-30) fable",
-        "lane": "arcade",
-        "since": "2026-11-30 12:59"
-      },
-      {
         "n": 1702,
         "head": "LAUNCH: PING PONG",
         "detail": "point and swing: place the ball where you want it, with time to react (Zack, keyboard, 2026-11-30) fable",
@@ -3267,11 +3260,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1706,
-        "head": "LAUNCH: SHUFFLEBOARD",
-        "detail": "make the table LONGER: 6.0 m, the full-size table"
-      },
       {
         "n": 1696,
         "head": "LAUNCH: THE LOBBY WHILE IT SPINS",
@@ -3346,10 +3334,6 @@
         "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul"
       },
       {
-        "n": 1456,
-        "head": "Shuffleboard with a friend: the guest hears no slide and no knock"
-      },
-      {
         "n": 1497,
         "head": "BAR POOL: sideways on a phone the card sits on the cue ball",
         "detail": "move it to a left rail"
@@ -3369,10 +3353,6 @@
       {
         "n": 1504,
         "head": "verify/foos-check.mjs still tests the FOOSBALL table that row 1176 replaced with shuffleboard: retarget or retire it"
-      },
-      {
-        "n": 1505,
-        "head": "SHUFFLEBOARD never says what scores: a newcomer thinks every puck on the board counts"
       },
       {
         "n": 1506,
@@ -3745,10 +3725,6 @@
         "head": "teach-check-lint is red on five games' how-to checks: a step-advance wait is shorter than the card's 5.9 s hold"
       },
       {
-        "n": 1690,
-        "head": "Shuffleboard: the house wins about 70% against a steady player, because its knock-off clears 74% of the time"
-      },
-      {
         "n": 1691,
         "head": "quick chat: \"Play a game?\" is cut to dots on a phone by 0.14 px"
       },
@@ -3771,6 +3747,10 @@
       {
         "n": 1705,
         "head": "the phone friend's \"... is waiting at Lane 2\" call is gone before anyone can tap Join"
+      },
+      {
+        "n": 1717,
+        "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
       }
     ],
     "waiting": [
@@ -3793,6 +3773,18 @@
     ],
     "shipped": [
       {
+        "n": 1706,
+        "head": "LAUNCH: SHUFFLEBOARD",
+        "detail": "make the table LONGER: 6.0 m, the full-size table",
+        "date": "2026-11-30"
+      },
+      {
+        "n": 1703,
+        "head": "LAUNCH: SHUFFLEBOARD",
+        "detail": "the real table: way longer, played from BOTH ends, two or four players (Zack, keyboard, 2026-11-30) fable",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1701,
         "head": "LAUNCH: TOY FURY",
         "detail": "it needs more room (Zack, keyboard, 2026-11-30) fable game-keyrace",
@@ -3807,6 +3799,16 @@
       {
         "n": 1695,
         "head": "LAUNCH: BOXING comes off the site",
+        "date": "2026-11-30"
+      },
+      {
+        "n": 1690,
+        "head": "Shuffleboard: the house wins about 70% against a steady player, because its knock-off clears 74% of the time",
+        "date": "2026-11-30"
+      },
+      {
+        "n": 1505,
+        "head": "SHUFFLEBOARD never says what scores: a newcomer thinks every puck on the board counts",
         "date": "2026-11-30"
       },
       {
@@ -3830,34 +3832,12 @@
         "date": "2026-11-30"
       },
       {
-        "n": 1447,
-        "head": "Bar ping pong: on a desk screen your own head covers the near-left of the table",
-        "date": "2026-11-30"
-      },
-      {
-        "n": 1443,
-        "head": "the ask was the hockey keeper; clone d910610, deploy success)",
-        "detail": "Sky Spike: make Ace beatable -- his keeper stops 99 of every 100 shots he is square for (default taken by the 2026-11-24 nightly reflection on the three-morning rule, ask ace-keeper-more-beatable-2026",
-        "date": "2026-11-30"
-      },
-      {
-        "n": 1438,
-        "head": "Slab City: a friend's tuck crouches and leans but their arms stay out",
-        "detail": "bring them in like your own (found building row 1276, 2026-11-24) region-skate",
-        "date": "2026-11-30"
-      },
-      {
-        "n": 1431,
-        "head": "Bar hall: the BOWLING lanes get the join screen too (row 1415 did the five tables)",
-        "date": "2026-11-30"
-      },
-      {
-        "n": 1429,
-        "head": "Volleyball: does the aura stay standing while the body dives? Photograph a dive first fable",
+        "n": 1456,
+        "head": "Shuffleboard with a friend: the guest hears no slide and no knock",
         "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1192,
+    "shippedTotal": 1197,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -3865,8 +3845,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 28
+      "2026-11-30": 33
     }
   },
-  "changed": "2026-11-30T23:04:20.546Z"
+  "changed": "2026-11-30T23:24:14.328Z"
 }
