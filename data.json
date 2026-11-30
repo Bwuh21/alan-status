@@ -3257,13 +3257,6 @@
         "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-11-30 16:19"
-      },
-      {
-        "n": 1701,
-        "head": "LAUNCH: TOY FURY",
-        "detail": "it needs more room (Zack, keyboard, 2026-11-30) fable game-keyrace",
-        "lane": "arcade2",
-        "since": "2026-11-30 14:50"
       }
     ],
     "next": [
@@ -3305,6 +3298,32 @@
       {
         "n": 1710,
         "head": "LAUNCH: SEE WHO IS LOOKING from ANOTHER lobby, and a guest with nobody online (found by row 1700, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1711,
+        "head": "TOY FURY: the rivals do not use the wider road",
+        "detail": "they still run nose to tail down the middle (found by row 1701, 2026-11-30) fable game-keyrace"
+      },
+      {
+        "n": 1712,
+        "head": "TOY FURY: OUTSIDE gets the roomy pass, only if Zack prefers the Upstairs sample (found by row 1701, 2026-11-30) fable game-keyrace"
+      },
+      {
+        "n": 1713,
+        "head": "TOY FURY: GRAND TOUR gets the roomy pass, only if Zack prefers the Upstairs sample (found by row 1701, 2026-11-30) fable game-keyrace"
+      },
+      {
+        "n": 1714,
+        "head": "TOY FURY: PARTY (the cake) is the tightest map by the numbers and cannot be widened in place (found by row 1701, 2026-11-30) fable game-keyr"
+      },
+      {
+        "n": 1715,
+        "head": "TOY FURY Upstairs: the hamper hairpin and the teddy S are still 0.48 m, and that is now where a driver rubs the rail (found by row 1701, 202"
+      },
+      {
+        "n": 1716,
+        "head": "TOY FURY Upstairs: the repair strip never fires for the player",
+        "detail": "zone-ride has been red on it on the old road too (found by row 1701, 2026-11-30) fable game-keyrace"
       },
       {
         "n": 1432,
@@ -3772,6 +3791,12 @@
     ],
     "shipped": [
       {
+        "n": 1701,
+        "head": "LAUNCH: TOY FURY",
+        "detail": "it needs more room (Zack, keyboard, 2026-11-30) fable game-keyrace",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1700,
         "head": "LAUNCH: THE PLAY MENU on every game",
         "detail": "play a bot, wait for a person, or see who is looking for a game (Zack, keyboard, 2026-11-30) fable region-lobby",
@@ -3828,14 +3853,9 @@
         "n": 1429,
         "head": "Volleyball: does the aura stay standing while the body dives? Photograph a dive first fable",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1428,
-        "head": "Skin Kick: the camera still starts from a dead stop on the desk (2.6% held frames before it eases in)",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1191,
+    "shippedTotal": 1192,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -3843,8 +3863,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 27
+      "2026-11-30": 28
     }
   },
-  "changed": "2026-11-30T22:24:15.574Z"
+  "changed": "2026-11-30T22:59:14.879Z"
 }
