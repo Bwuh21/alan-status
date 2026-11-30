@@ -3251,6 +3251,13 @@
         "since": "2026-11-30 12:59"
       },
       {
+        "n": 1702,
+        "head": "LAUNCH: PING PONG",
+        "detail": "point and swing: place the ball where you want it, with time to react (Zack, keyboard, 2026-11-30) fable",
+        "lane": "arcade",
+        "since": "2026-11-30 13:19"
+      },
+      {
         "n": 1698,
         "head": "LAUNCH: POOL",
         "detail": "touch up the table, the pockets first (Zack, keyboard, 2026-11-30) fable game-cornerpocket",
@@ -3265,11 +3272,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1702,
-        "head": "LAUNCH: PING PONG",
-        "detail": "point and swing: place the ball where you want it, with time to react (Zack, keyboard, 2026-11-30) fable"
-      },
       {
         "n": 1696,
         "head": "LAUNCH: THE LOBBY WHILE IT SPINS",
@@ -3834,5 +3836,5 @@
       "2026-11-30": 24
     }
   },
-  "changed": "2026-11-30T19:09:14.661Z"
+  "changed": "2026-11-30T19:25:13.820Z"
 }
