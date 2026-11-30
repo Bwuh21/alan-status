@@ -3244,10 +3244,10 @@
         "since": "2026-11-30 10:59"
       },
       {
-        "n": 1459,
-        "head": "Toy Fury coast: the REPAIR gantry is hidden behind the walled bend until the car is almost under it",
-        "lane": "arcade2",
-        "since": "2026-11-30 09:39"
+        "n": 1431,
+        "head": "Bar hall: the BOWLING lanes get the join screen too (row 1415 did the five tables)",
+        "lane": "arcade",
+        "since": "2026-11-30 11:14"
       },
       {
         "n": 1460,
@@ -3257,10 +3257,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1431,
-        "head": "Bar hall: the BOWLING lanes get the join screen too (row 1415 did the five tables)"
-      },
       {
         "n": 1432,
         "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)"
@@ -4016,6 +4012,10 @@
       {
         "n": 1693,
         "head": "nine more checks sign up a real account on the live database every run"
+      },
+      {
+        "n": 1694,
+        "head": "Toy Fury party and out: is the REPAIR gantry seen in time? Both bays sit 9 m after the start, past a 170 / 148 degree turn"
       }
     ],
     "waiting": [
@@ -4037,6 +4037,11 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1459,
+        "head": "Toy Fury coast: the REPAIR gantry is hidden behind the walled bend until the car is almost under it",
+        "date": "2026-11-30"
+      },
       {
         "n": 1447,
         "head": "Bar ping pong: on a desk screen your own head covers the near-left of the table",
@@ -4093,14 +4098,9 @@
         "n": 1380,
         "head": "a game ship that changes a file the LOBBY imports leaves the lobby's ?v= stamp stale, and the next lobby pack refuses",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1376,
-        "head": "the shared teach card covers the middle of the screen on a sideways phone: in Deep Line it sits on the string",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1183,
+    "shippedTotal": 1184,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -4108,8 +4108,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 19
+      "2026-11-30": 20
     }
   },
-  "changed": "2026-11-30T17:09:14.075Z"
+  "changed": "2026-11-30T17:19:13.805Z"
 }
