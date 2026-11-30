@@ -3233,13 +3233,6 @@
   "stack": {
     "building": [
       {
-        "n": 1326,
-        "head": "Skins: Orchid and Scout are plain robots with small accessories",
-        "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)",
-        "lane": "arcade",
-        "since": "2026-11-30 03:24"
-      },
-      {
         "n": 1373,
         "head": "Auras on other PALE floors: survey which games need setAuraGround",
         "lane": "arcade",
@@ -3251,6 +3244,13 @@
         "detail": "bring them in like your own (found building row 1276, 2026-11-24) region-skate",
         "lane": "arcade2",
         "since": "2026-11-30 03:49"
+      },
+      {
+        "n": 1439,
+        "head": "Bar hall: a GUEST's foosball or ping pong game is still invisible to the room",
+        "detail": "the host never passes it on",
+        "lane": "arcade2",
+        "since": "2026-11-30 04:24"
       }
     ],
     "next": [
@@ -3302,11 +3302,6 @@
         "n": 1433,
         "head": "Bar tables: the join screen says SIDE A / SIDE B",
         "detail": "name the real ends"
-      },
-      {
-        "n": 1439,
-        "head": "Bar hall: a GUEST's foosball or ping pong game is still invisible to the room",
-        "detail": "the host never passes it on"
       },
       {
         "n": 1441,
@@ -4006,6 +4001,10 @@
       {
         "n": 1675,
         "head": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable"
+      },
+      {
+        "n": 1676,
+        "head": "Orchid bloom + Scout pack: check them on a REMOTE player (lean) and under the bar-hall camera (left by arcade building row 1326, 2026-11-30)"
       }
     ],
     "waiting": [
@@ -4040,6 +4039,12 @@
       {
         "n": 1427,
         "head": "Skin Kick: a friend's body on the guest's screen is drawn from raw snapshots, unmeasured for choppiness",
+        "date": "2026-11-30"
+      },
+      {
+        "n": 1326,
+        "head": "Skins: Orchid and Scout are plain robots with small accessories",
+        "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)",
         "date": "2026-11-30"
       },
       {
@@ -4085,15 +4090,9 @@
         "head": "LAUNCH: Skin Kick (soccer)",
         "detail": "2v2 and 3v3, chosen by the host fable",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1422,
-        "head": "LAUNCH: Sky Spike (volleyball)",
-        "detail": "let the host pick 3v3, so six friends fit fable",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1171,
+    "shippedTotal": 1172,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -4101,8 +4100,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 7
+      "2026-11-30": 8
     }
   },
-  "changed": "2026-11-30T10:19:13.702Z"
+  "changed": "2026-11-30T10:29:18.221Z"
 }
