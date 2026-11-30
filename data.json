@@ -3244,6 +3244,12 @@
         "since": "2026-11-30 09:14"
       },
       {
+        "n": 1404,
+        "head": "two server refusals still lose their last word on a 360 px phone (left by row 942, 2026-11-23)",
+        "lane": "arcade",
+        "since": "2026-11-30 09:34"
+      },
+      {
         "n": 1456,
         "head": "Shuffleboard with a friend: the guest hears no slide and no knock",
         "lane": "arcade2",
@@ -3251,10 +3257,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1404,
-        "head": "two server refusals still lose their last word on a 360 px phone (left by row 942, 2026-11-23)"
-      },
       {
         "n": 1408,
         "head": "a signed-in name spills out of the account button on a phone (seen by row 951, 2026-11-24)"
@@ -4114,5 +4116,5 @@
       "2026-11-30": 16
     }
   },
-  "changed": "2026-11-30T15:29:14.294Z"
+  "changed": "2026-11-30T15:39:15.632Z"
 }
