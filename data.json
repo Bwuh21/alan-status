@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:45:00.000Z",
+  "updated": "2026-11-30T14:55:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1414,6 +1414,11 @@
           "text": "Launch check: Barn Burner with a friend, and a friend who leaves",
           "status": "done",
           "note": "LIVE 11-26. Two screens, a desk and a phone, with the invite button really pressed: the friend opened the link, got asked to join, and the two of you played a whole match to the horn with the same score on both screens.…"
+        },
+        {
+          "text": "Barn Burner: make the Ace keeper beatable (row 1443, your 11-09 ask)",
+          "status": "done",
+          "note": "LIVE 11-30. From mid-range, a squared-up Ace keeper used to stop every shot: 0 of 20 from you, 0 of 864 from the bots. Now 4 of your 20 go in. Make him slide first and all 20 still go in. Ace is still the hardest rung:…"
         },
         {
           "text": "Launch check: Eight-ball at the bar with a friend, and a friend who leaves",
@@ -3245,13 +3250,6 @@
         "since": "2026-11-30 08:34"
       },
       {
-        "n": 1443,
-        "head": "Sky Spike: make Ace beatable",
-        "detail": "his keeper stops 99 of every 100 shots he is square for (default taken by the 2026-11-24 nightly reflection on the three-morning rule, ask ace-keeper-more-beatable-20261109)",
-        "lane": "arcade2",
-        "since": "2026-11-30 08:24"
-      },
-      {
         "n": 1444,
         "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul",
         "lane": "arcade2",
@@ -4030,6 +4028,10 @@
       {
         "n": 1687,
         "head": "Coin pusher on a slow desk: the cup does not end inside 40 s after the last drop, so coinp-check's desk software run goes red"
+      },
+      {
+        "n": 1688,
+        "head": "Barn Burner: from 7-10 m a person's full-wind shot beats a SQUARE keeper about every time, on every rung"
       }
     ],
     "waiting": [
@@ -4051,6 +4053,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1443,
+        "head": "the ask was the hockey keeper; clone d910610, deploy success)",
+        "detail": "Sky Spike: make Ace beatable -- his keeper stops 99 of every 100 shots he is square for (default taken by the 2026-11-24 nightly reflection on the three-morning rule, ask ace-keeper-more-beatable-2026",
+        "date": "2026-11-30"
+      },
       {
         "n": 1438,
         "head": "Slab City: a friend's tuck crouches and leans but their arms stay out",
@@ -4108,14 +4116,9 @@
         "n": 1308,
         "head": "Team picker: a team change made twice inside one round trip can bounce once",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1656,
-        "head": "restamp and pack the arcade: the room still loads the OLD KeyRace file after a KeyRace ship",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1175,
+    "shippedTotal": 1176,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -4123,8 +4126,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 11
+      "2026-11-30": 12
     }
   },
-  "changed": "2026-11-30T14:39:17.879Z"
+  "changed": "2026-11-30T14:49:15.038Z"
 }
