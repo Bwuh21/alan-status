@@ -3250,6 +3250,12 @@
         "detail": "the host never passes it on",
         "lane": "arcade2",
         "since": "2026-11-30 04:24"
+      },
+      {
+        "n": 1441,
+        "head": "One account, one seat: a game opened on its OWN (not from the lobby) still lets a second tab of the same account in",
+        "lane": "arcade2",
+        "since": "2026-11-30 04:39"
       }
     ],
     "next": [
@@ -3297,10 +3303,6 @@
         "n": 1433,
         "head": "Bar tables: the join screen says SIDE A / SIDE B",
         "detail": "name the real ends"
-      },
-      {
-        "n": 1441,
-        "head": "One account, one seat: a game opened on its OWN (not from the lobby) still lets a second tab of the same account in"
       },
       {
         "n": 1442,
@@ -4103,5 +4105,5 @@
       "2026-11-30": 9
     }
   },
-  "changed": "2026-11-30T10:39:14.341Z"
+  "changed": "2026-11-30T10:53:19.196Z"
 }
