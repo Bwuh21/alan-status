@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:40:00.000Z",
+  "updated": "2026-11-30T07:45:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1595,6 +1595,11 @@
           "text": "Launch check: Skin Kick with a friend, and a friend who leaves",
           "status": "done",
           "note": "LIVE 11-26. READY with a friend: a full match finished with the same score on both screens. Two players without accounts used to both read PLAYER; now it is YOU and FRIEND. When a friend leaves, a bot takes their spot…"
+        },
+        {
+          "text": "With a friend: is the other player choppy on the guest's screen? (row 1427)",
+          "status": "done",
+          "note": "Live 11-30. Measured on two screens playing each other, desk and phone, on a normal and a bad connection. On the guest's screen your friend is not choppier than on the host's, so I did not add a delay to smooth them. I…"
         }
       ]
     },
@@ -3210,12 +3215,6 @@
         "since": "2026-11-30 01:09"
       },
       {
-        "n": 1427,
-        "head": "Skin Kick: a friend's body on the guest's screen is drawn from raw snapshots, unmeasured for choppiness",
-        "lane": "arcade2",
-        "since": "2026-11-30 01:04"
-      },
-      {
         "n": 1428,
         "head": "Skin Kick: the camera still starts from a dead stop on the desk (2.6% held frames before it eases in)",
         "lane": "arcade2",
@@ -3978,6 +3977,10 @@
       {
         "n": 1668,
         "head": "Pool: 2v2 Scotch doubles at the bar table, partners take turns at the cue"
+      },
+      {
+        "n": 1670,
+        "head": "Skin Kick: measure a friend's body on the guest's screen in 2v2 and 3v3 (row 1427 measured 1v1 only)"
       }
     ],
     "waiting": [
@@ -3999,6 +4002,11 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1427,
+        "head": "Skin Kick: a friend's body on the guest's screen is drawn from raw snapshots, unmeasured for choppiness",
+        "date": "2026-11-30"
+      },
       {
         "n": 1656,
         "head": "restamp and pack the arcade: the room still loads the OLD KeyRace file after a KeyRace ship",
@@ -4058,23 +4066,18 @@
         "n": 1366,
         "head": "HANGTIME: a bot teammate's lob to a HUMAN jumping at the rim still mostly ends in a pick, after row 1228",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1307,
-        "head": "Team picker for the bar tables: 2v2 pool, foosball and ping pong doubles",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1164,
+    "shippedTotal": 1165,
     "shippedOn": {
-      "2026-11-23": 81,
       "2026-11-24": 43,
       "2026-11-25": 1,
       "2026-11-26": 48,
       "2026-11-27": 31,
       "2026-11-28": 11,
-      "2026-11-29": 26
+      "2026-11-29": 26,
+      "2026-11-30": 1
     }
   },
-  "changed": "2026-11-30T07:14:34.748Z"
+  "changed": "2026-11-30T07:39:14.286Z"
 }
