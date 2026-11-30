@@ -3263,6 +3263,13 @@
         "detail": "play a bot, wait for a person, or see who is looking for a game (Zack, keyboard, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-11-30 13:44"
+      },
+      {
+        "n": 1701,
+        "head": "LAUNCH: TOY FURY",
+        "detail": "it needs more room (Zack, keyboard, 2026-11-30) fable game-keyrace",
+        "lane": "arcade2",
+        "since": "2026-11-30 14:50"
       }
     ],
     "next": [
@@ -3285,11 +3292,6 @@
         "n": 1699,
         "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
         "detail": "every bar table and every game in the room"
-      },
-      {
-        "n": 1701,
-        "head": "LAUNCH: TOY FURY",
-        "detail": "it needs more room (Zack, keyboard, 2026-11-30) fable game-keyrace"
       },
       {
         "n": 1432,
@@ -3830,5 +3832,5 @@
       "2026-11-30": 25
     }
   },
-  "changed": "2026-11-30T20:49:14.474Z"
+  "changed": "2026-11-30T20:54:14.719Z"
 }
