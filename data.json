@@ -3251,6 +3251,13 @@
         "since": "2026-11-30 12:59"
       },
       {
+        "n": 1698,
+        "head": "LAUNCH: POOL",
+        "detail": "touch up the table, the pockets first (Zack, keyboard, 2026-11-30) fable game-cornerpocket",
+        "lane": "arcade2",
+        "since": "2026-11-30 13:04"
+      },
+      {
         "n": 1493,
         "head": "LOBBY LOOSE ENDS: the small things the public lobby still gets wrong (found building row 1467) region-lobby",
         "lane": "arcade2",
@@ -3272,11 +3279,6 @@
         "n": 1697,
         "head": "LAUNCH: AIR HOCKEY",
         "detail": "the puck goes INTO the goal"
-      },
-      {
-        "n": 1698,
-        "head": "LAUNCH: POOL",
-        "detail": "touch up the table, the pockets first (Zack, keyboard, 2026-11-30) fable game-cornerpocket"
       },
       {
         "n": 1699,
@@ -3832,5 +3834,5 @@
       "2026-11-30": 24
     }
   },
-  "changed": "2026-11-30T19:04:14.828Z"
+  "changed": "2026-11-30T19:09:14.661Z"
 }
