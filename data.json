@@ -3240,6 +3240,12 @@
         "since": "2026-11-30 03:24"
       },
       {
+        "n": 1373,
+        "head": "Auras on other PALE floors: survey which games need setAuraGround",
+        "lane": "arcade",
+        "since": "2026-11-30 03:54"
+      },
+      {
         "n": 1432,
         "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)",
         "lane": "arcade2",
@@ -3254,10 +3260,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1373,
-        "head": "Auras on other PALE floors: survey which games need setAuraGround"
-      },
       {
         "n": 1374,
         "head": "Coin pusher: held lines count on the clamped machine clock, so a 6 s line can stand ~12 s on a slow device"
@@ -4104,5 +4106,5 @@
       "2026-11-30": 7
     }
   },
-  "changed": "2026-11-30T09:54:13.365Z"
+  "changed": "2026-11-30T10:03:09.332Z"
 }
