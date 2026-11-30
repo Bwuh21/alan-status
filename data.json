@@ -3242,12 +3242,6 @@
         "since": "2026-11-30 03:24"
       },
       {
-        "n": 1431,
-        "head": "Bar hall: the BOWLING lanes get the join screen too (row 1415 did the five tables)",
-        "lane": "arcade2",
-        "since": "2026-11-30 03:04"
-      },
-      {
         "n": 1432,
         "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)",
         "lane": "arcade2",
@@ -3294,6 +3288,10 @@
       {
         "n": 1426,
         "head": "SERVER JOB: the team screen with six REAL players on a phone fable"
+      },
+      {
+        "n": 1431,
+        "head": "Bar hall: the BOWLING lanes get the join screen too (row 1415 did the five tables)"
       },
       {
         "n": 1433,
@@ -4105,5 +4103,5 @@
       "2026-11-30": 6
     }
   },
-  "changed": "2026-11-30T09:29:13.610Z"
+  "changed": "2026-11-30T09:49:13.399Z"
 }
