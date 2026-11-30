@@ -3263,6 +3263,13 @@
         "detail": "touch up the table, the pockets first (Zack, keyboard, 2026-11-30) fable game-cornerpocket",
         "lane": "arcade2",
         "since": "2026-11-30 13:04"
+      },
+      {
+        "n": 1700,
+        "head": "LAUNCH: THE PLAY MENU on every game",
+        "detail": "play a bot, wait for a person, or see who is looking for a game (Zack, keyboard, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-11-30 13:44"
       }
     ],
     "next": [
@@ -3280,11 +3287,6 @@
         "n": 1699,
         "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
         "detail": "every bar table and every game in the room"
-      },
-      {
-        "n": 1700,
-        "head": "LAUNCH: THE PLAY MENU on every game",
-        "detail": "play a bot, wait for a person, or see who is looking for a game (Zack, keyboard, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1701,
@@ -3830,5 +3832,5 @@
       "2026-11-30": 25
     }
   },
-  "changed": "2026-11-30T19:44:13.356Z"
+  "changed": "2026-11-30T19:49:13.408Z"
 }
