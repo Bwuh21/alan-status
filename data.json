@@ -3245,11 +3245,11 @@
         "since": "2026-11-30 13:19"
       },
       {
-        "n": 1707,
-        "head": "LAUNCH: THE PLAY MENU at DARTS",
-        "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby",
-        "lane": "arcade2",
-        "since": "2026-11-30 16:19"
+        "n": 1696,
+        "head": "LAUNCH: THE LOBBY WHILE IT SPINS",
+        "detail": "some things are not showing (Zack, keyboard, 2026-11-30) fable",
+        "lane": "arcade",
+        "since": "2026-11-30 17:24"
       },
       {
         "n": 1708,
@@ -3260,11 +3260,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1696,
-        "head": "LAUNCH: THE LOBBY WHILE IT SPINS",
-        "detail": "some things are not showing (Zack, keyboard, 2026-11-30) fable"
-      },
       {
         "n": 1697,
         "head": "LAUNCH: AIR HOCKEY",
@@ -3751,6 +3746,15 @@
       {
         "n": 1717,
         "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
+      },
+      {
+        "n": 1718,
+        "head": "DARTS: the room call still says \"is waiting at the oche\"",
+        "detail": "say \"at the dart board\" (found by row 1707, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1719,
+        "head": "DARTS: \"Play a bot\" takes two taps when signed in, and the Rusty pick reads \"the leg pays 1 tickets\" with a button that says \"Pick above\" (f"
       }
     ],
     "waiting": [
@@ -3772,6 +3776,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1707,
+        "head": "LAUNCH: THE PLAY MENU at DARTS",
+        "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby",
+        "date": "2026-11-30"
+      },
       {
         "n": 1706,
         "head": "LAUNCH: SHUFFLEBOARD",
@@ -3830,14 +3840,9 @@
         "n": 1459,
         "head": "Toy Fury coast: the REPAIR gantry is hidden behind the walled bend until the car is almost under it",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1456,
-        "head": "Shuffleboard with a friend: the guest hears no slide and no knock",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1197,
+    "shippedTotal": 1198,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -3845,8 +3850,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 33
+      "2026-11-30": 34
     }
   },
-  "changed": "2026-11-30T23:24:14.328Z"
+  "changed": "2026-11-30T23:29:13.932Z"
 }
