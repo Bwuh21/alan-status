@@ -3320,18 +3320,6 @@
         "head": "Shuffleboard with a friend: the guest hears no slide and no knock"
       },
       {
-        "n": 1494,
-        "head": "Barn Burner with a friend: both people read \"PLAYER\" on the rink and on the end card"
-      },
-      {
-        "n": 1495,
-        "head": "Barn Burner on a phone: a newcomer cannot tell which skater is theirs, and the left thumb has nothing drawn"
-      },
-      {
-        "n": 1496,
-        "head": "Barn Burner with a friend: the guest's screen flashes WAITING FOR THE HOST in the first minute"
-      },
-      {
         "n": 1497,
         "head": "BAR POOL: sideways on a phone the card sits on the cue ball",
         "detail": "move it to a left rail"
@@ -3361,40 +3349,12 @@
         "head": "the lobby's island warm throws reading 'isReady' in a two-browser room, so verify/volleyball-party-check.mjs is red on every run"
       },
       {
-        "n": 1507,
-        "head": "Sky Spike with a friend: after a friend leaves, the bot in their seat still wears their name"
-      },
-      {
-        "n": 1508,
-        "head": "BestLine's own check.mjs went red (nightly instrument sweep, 2026-11-26)"
-      },
-      {
         "n": 1510,
         "head": "a guest's first go at a bar table on a phone: the \"Guests play bots free\" toast sits on top of the one-line lesson"
       },
       {
-        "n": 1511,
-        "head": "Hangtime: the team name is cut off on the scoreboard, and a party loss card says \"Run it back.\" over a BACK TO THE ARCADE button"
-      },
-      {
-        "n": 1512,
-        "head": "LaneDay's own check.mjs went red (nightly instrument sweep, 2026-11-26)"
-      },
-      {
-        "n": 1513,
-        "head": "LiarsDice's own check.mjs went red (nightly instrument sweep, 2026-11-26)"
-      },
-      {
         "n": 1514,
         "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-26)"
-      },
-      {
-        "n": 1516,
-        "head": "Skin Kick: after a friend leaves mid-match, the host's bot win counts toward the solo streak"
-      },
-      {
-        "n": 1517,
-        "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-11-26)"
       },
       {
         "n": 1518,
@@ -3402,48 +3362,8 @@
         "detail": "land the proven fix"
       },
       {
-        "n": 1519,
-        "head": "Head or Body: the bot keeps punching through the live-fire lesson, so a first-timer is scored on before they have thrown a punch"
-      },
-      {
-        "n": 1520,
-        "head": "Head or Body: on a sideways phone the title's move list is faint over the lit ring floor"
-      },
-      {
-        "n": 1521,
-        "head": "Head or Body: the host's 3D view lost its graphics context once on the end screen with several browsers open"
-      },
-      {
-        "n": 1522,
-        "head": "Head or Body: no check covers the GUEST giving up on a host who goes silent mid-fight"
-      },
-      {
-        "n": 1523,
-        "head": "Riposte: the host's desk view lost its graphics context with only two browsers open"
-      },
-      {
-        "n": 1524,
-        "head": "Riposte: on a sideways phone the big \"ALLEZ\" call sits on top of the YOU / opponent name tags"
-      },
-      {
-        "n": 1525,
-        "head": "Riposte: no check covers the GUEST side of the 10 s silence rule, or a phone coming back from the background"
-      },
-      {
         "n": 1526,
         "head": "ARCADE: a phone put away for more than ~10 s during a party game loses its seat for good, and the game cannot take it back"
-      },
-      {
-        "n": 1527,
-        "head": "the portal's golf party check tests the retired turn-based golf and fails 6 of 6: rewrite it for party golf or retire it"
-      },
-      {
-        "n": 1528,
-        "head": "Back Nine on a sideways phone: the title card's bottom line is cut off, and the how-to card sits on top of the shot callout"
-      },
-      {
-        "n": 1529,
-        "head": "Sideways: a guest who joins but never sends a single packet leaves the host on WAITING"
       },
       {
         "n": 1530,
@@ -3458,41 +3378,8 @@
         "head": "Ping pong: a PASSER-BY watching two friends play still sees both players stand off their bats"
       },
       {
-        "n": 1544,
-        "head": "BARN BURNER: a full-charge shot from the slot may be the one answer",
-        "detail": "make the finish a real choice of corner (Codex sports review, 2026-11-26)"
-      },
-      {
         "n": 1545,
         "head": "COMET CLASH: a tied round on the clock is decided by hits from EARLIER rounds, and the catch is taught too late (Codex sports review, 2026-1"
-      },
-      {
-        "n": 1546,
-        "head": "BACK NINE: if a rival's planner fails the round can never go on, and the first swing does not teach itself (Codex sports review, 2026-11-26)"
-      },
-      {
-        "n": 1547,
-        "head": "SKY SPIKE: say why a spike missed, and make tip-versus-spike a choice you can feel (Codex sports review, 2026-11-26)"
-      },
-      {
-        "n": 1548,
-        "head": "HANGTIME: the defender never learns your favourite move (Codex sports review, 2026-11-26)"
-      },
-      {
-        "n": 1549,
-        "head": "SKIN KICK: the held kick is the game's best decision and nobody is told it exists (Codex sports review, 2026-11-26)"
-      },
-      {
-        "n": 1550,
-        "head": "HEAD OR BODY: teach block-then-counter first, and let a big punch be read (Codex sports review, 2026-11-26)"
-      },
-      {
-        "n": 1552,
-        "head": "skate-check: the phone ollie leg fails a clean ollie under load (seen by row 1486, 2026-11-26)"
-      },
-      {
-        "n": 1553,
-        "head": "skate-landscape-hud: gate the tutorial at EVERY step, not step 1 as a note (seen by row 1486, 2026-11-26)"
       },
       {
         "n": 1554,
@@ -3524,10 +3411,6 @@
         "head": "Toy Fury: on a phone the Upstairs robot is a small grey shape you barely see 1 s before it hits you (seen by arcade2 row 1540, 2026-11-26)"
       },
       {
-        "n": 1561,
-        "head": "UNDERCROFT: film its own camera in a tight corridor (left by arcade building row 1538, 2026-11-26)"
-      },
-      {
         "n": 1562,
         "head": "ARCADE: \"Cannot read properties of undefined (reading 'isReady')\" thrown once after a teleport (seen by arcade building row 1538, 2026-11-26"
       },
@@ -3550,10 +3433,6 @@
       {
         "n": 1567,
         "head": "TOY FURY: the Grand Tour rug short cut does not punish a sloppy line, and the three drift-meter sounds have not been heard by a person (left"
-      },
-      {
-        "n": 1568,
-        "head": "CHECK: Slab City's sideways-HUD check reads the step banner the moment a delayed \"NEW BOARD\" pop lands on it (left over from row 1486, 2026-"
       },
       {
         "n": 1569,
@@ -3679,24 +3558,8 @@
         "head": "Broadside Bay's rating-check fails two input steps on and off: \"the wheel answers a drag\" and \"the arrows walk the gold patch out\""
       },
       {
-        "n": 1599,
-        "head": "KilnRush's own check.mjs went red (nightly instrument sweep, 2026-11-27)"
-      },
-      {
-        "n": 1600,
-        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-11-27)"
-      },
-      {
-        "n": 1601,
-        "head": "KnockOn's own check.mjs went red (nightly instrument sweep, 2026-11-27)"
-      },
-      {
         "n": 1602,
         "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-11-27)"
-      },
-      {
-        "n": 1603,
-        "head": "Riposte's own check.mjs went red (nightly instrument sweep, 2026-11-27)"
       },
       {
         "n": 1604,
@@ -3735,10 +3598,6 @@
         "head": "Toy Fury's first-five-check goes red on luck twice: a no-items race makes \"?\" read \"1 of 4\", and once the ITEM button was missing from the c"
       },
       {
-        "n": 1614,
-        "head": "Topple Pull: on a slow phone the pull and settle frames run 100-180 ms"
-      },
-      {
         "n": 1615,
         "head": "Ping pong on a phone: at the far left and far right of your reach your own arm settles stretched (1.24 / 1.19 of its length, bar 1.12)"
       },
@@ -3755,28 +3614,8 @@
         "head": "pong-see-check: \"the far half is 146 px (5%)\" reads 137 px on the tip without row 1194 too"
       },
       {
-        "n": 1619,
-        "head": "Topple Pull: the rollout picks which end to pull from the camera at think time, the real turn at the tap"
-      },
-      {
-        "n": 1620,
-        "head": "skate-fuzz --plant=1 reads \"planted 8, caught 6: PLANT MISSED\" on HEAD too"
-      },
-      {
-        "n": 1621,
-        "head": "Skate: catching a rail from BELOW still lifts the true height up to ~0.3 m in one step"
-      },
-      {
-        "n": 1622,
-        "head": "Topple Pull: check.mjs's bot ladder never measures the mean bot's attack"
-      },
-      {
         "n": 1623,
         "head": "Bar air hockey: a puck resting in the house's own goal-mouth pocket can go in its own net when the house digs it out"
-      },
-      {
-        "n": 1624,
-        "head": "GnomeWatch's own dev/check.mjs went red (nightly instrument sweep, 2026-11-28)"
       },
       {
         "n": 1625,
@@ -3790,10 +3629,6 @@
       {
         "n": 1627,
         "head": "pong-party-check is red at HEAD on three lines beyond row 1616's prompt line: a pink volley called the wrong way, under one hit a rally, and"
-      },
-      {
-        "n": 1628,
-        "head": "BARN BURNER with a friend: on the guest's screen the OTHER skaters may saw at each snapshot during the pause after a goal"
       },
       {
         "n": 1629,
@@ -3812,10 +3647,6 @@
         "head": "TRAP DOORS on a phone: the round menu button sits on top of the first player's score card (the name reads \"BER\" for EMBER)"
       },
       {
-        "n": 1633,
-        "head": "HANGTIME: the PASS button can say OPEN for a pass the passer's own guard will pick, and the bot's outlet pass has the same blind spot"
-      },
-      {
         "n": 1635,
         "head": "BAR MINI-GAMES, unfocused window: hockey, foosball and ping pong may run slow on a computer window that is not in front, the same 12 fps bac"
       },
@@ -3832,53 +3663,12 @@
         "head": "the other party games that use the graphics guard: does a host who loses graphics still freeze the guest?"
       },
       {
-        "n": 1639,
-        "head": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)"
-      },
-      {
-        "n": 1640,
-        "head": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and th"
-      },
-      {
-        "n": 1641,
-        "head": "AURA: in the lobby on a phone the Divine spread reads 1.98x (bar 1.71x)",
-        "detail": "Aurora's curtain paints least, Phoenix most"
-      },
-      {
-        "n": 1642,
-        "head": "Sideways on a phone, the casino panels and the closer keys still hang flat px from the right edge"
-      },
-      {
-        "n": 1643,
-        "head": "BestLine's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
-      },
-      {
-        "n": 1644,
-        "head": "Haunt's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
-      },
-      {
-        "n": 1645,
-        "head": "HordeNight's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
-      },
-      {
-        "n": 1646,
-        "head": "KilnRush's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
-      },
-      {
-        "n": 1647,
-        "head": "LaneDay's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
-      },
-      {
         "n": 1648,
         "head": "LastCall's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
       },
       {
         "n": 1649,
         "head": "LastHex's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
-      },
-      {
-        "n": 1650,
-        "head": "LiarsDice's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
       },
       {
         "n": 1651,
@@ -3893,121 +3683,24 @@
         "head": "Second Wind's own party check: both friends down no longer starts a new round"
       },
       {
-        "n": 1654,
-        "head": "Team picker: the guest's seat can drop during the 12 s not-ready wait, so their Ready never starts the bell"
-      },
-      {
-        "n": 1655,
-        "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
-      },
-      {
         "n": 1657,
         "head": "Team picker: Splatflag and Second Wind in their own teams too"
-      },
-      {
-        "n": 1658,
-        "head": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable"
       },
       {
         "n": 1659,
         "head": "Host leaves a room where everyone came in by the backup road: the room reopens under a NEW code, so the other friend is stranded"
       },
       {
-        "n": 1660,
-        "head": "Skin Kick: switch on the 2v2 and 3v3 chips and the two real team columns (one row in the lobby's game list) fable"
-      },
-      {
-        "n": 1661,
-        "head": "Skin Kick: two old lobby-flow checks are red before and after the teams build"
-      },
-      {
-        "n": 1662,
-        "head": "Hangtime: switch on the 1v1 / 2v2 chips, four seats and the two team columns (one row and one word in the lobby) fable"
-      },
-      {
-        "n": 1663,
-        "head": "Hangtime: 3v3 on the half court (PASS has to choose between two teammates first) fable"
-      },
-      {
-        "n": 1664,
-        "head": "Hangtime: tell the room who won, so a stake can be paid"
-      },
-      {
-        "n": 1665,
-        "head": "Golf table: seat six (one line in the room; the game already takes six) fable"
-      },
-      {
-        "n": 1666,
-        "head": "Back Nine: the check the queue names tests a game that no longer exists"
-      },
-      {
-        "n": 1667,
-        "head": "Back Nine: six real screens, not six frames"
-      },
-      {
         "n": 1668,
         "head": "Pool: 2v2 Scotch doubles at the bar table, partners take turns at the cue"
-      },
-      {
-        "n": 1670,
-        "head": "Skin Kick: measure a friend's body on the guest's screen in 2v2 and 3v3 (row 1427 measured 1v1 only)"
-      },
-      {
-        "n": 1671,
-        "head": "Team picker check: the HUD-colour step reads nothing on Ice Hockey, before row 1308 too"
       },
       {
         "n": 1672,
         "head": "Host handover check: the room takes ~90 s to notice the host left, so the second guest never re-sits inside the check"
       },
       {
-        "n": 1673,
-        "head": "Pinball: the attract screen's side-panel lines print over each other on a wide screen"
-      },
-      {
-        "n": 1674,
-        "head": "Boxing: does the aura stay standing when the body is knocked down? Photograph a knockdown first fable"
-      },
-      {
-        "n": 1675,
-        "head": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable"
-      },
-      {
-        "n": 1676,
-        "head": "Orchid bloom + Scout pack: check them on a REMOTE player (lean) and under the bar-hall camera (left by arcade building row 1326, 2026-11-30)"
-      },
-      {
-        "n": 1677,
-        "head": "Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30)",
-        "detail": "body-probe's one red line, on HEAD (found building row 1438, 2026-11-30) region-skate"
-      },
-      {
-        "n": 1678,
-        "head": "Darts's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
-      },
-      {
         "n": 1679,
         "head": "Dodgeball's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
-      },
-      {
-        "n": 1680,
-        "head": "DoubleOut's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
-      },
-      {
-        "n": 1681,
-        "head": "KnockOn's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
-      },
-      {
-        "n": 1682,
-        "head": "Pinball's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
-      },
-      {
-        "n": 1683,
-        "head": "RailRat's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
-      },
-      {
-        "n": 1684,
-        "head": "Riposte's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
       },
       {
         "n": 1685,
@@ -4016,14 +3709,6 @@
       {
         "n": 1686,
         "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start"
-      },
-      {
-        "n": 1687,
-        "head": "Coin pusher on a slow desk: the cup does not end inside 40 s after the last drop, so coinp-check's desk software run goes red"
-      },
-      {
-        "n": 1688,
-        "head": "Barn Burner: from 7-10 m a person's full-wind shot beats a SQUARE keeper about every time, on every rung"
       },
       {
         "n": 1689,
@@ -4143,5 +3828,5 @@
       "2026-11-30": 21
     }
   },
-  "changed": "2026-11-30T17:39:14.497Z"
+  "changed": "2026-11-30T17:44:14.556Z"
 }
