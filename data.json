@@ -4013,6 +4013,10 @@
       {
         "n": 1680,
         "head": "DoubleOut's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
+      },
+      {
+        "n": 1681,
+        "head": "KnockOn's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
       }
     ],
     "waiting": [
@@ -4110,5 +4114,5 @@
       "2026-11-30": 10
     }
   },
-  "changed": "2026-11-30T12:47:14.641Z"
+  "changed": "2026-11-30T13:08:05.567Z"
 }
