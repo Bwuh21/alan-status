@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:15:00.000Z",
+  "updated": "2026-11-30T10:45:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1098,6 +1098,11 @@
           "text": "Double Out and Horde Night: the menu button no longer covers your score on an upright phone",
           "status": "done",
           "note": "Live 11-30 (row 1323). The round menu button in the top-left corner was sitting on Double Out's YOU name and score -- not just on the title screen as we thought, but the whole match. Your score panel now starts just…"
+        },
+        {
+          "text": "Emperor and Floe: two penguins that looked the same from behind",
+          "status": "done",
+          "note": "Live 11-30 (row 1325). From behind, both penguin skins were the same black shape in two colours. Emperor now wears a purple cape with a white ermine hem and a ruff round the neck. It flares out past the body and sways a…"
         },
         {
           "text": "Team sizes beyond 2v2 where the game allows (3v3, 4v4)",
@@ -3228,13 +3233,6 @@
   "stack": {
     "building": [
       {
-        "n": 1325,
-        "head": "Skins: Emperor and Floe are one penguin in two colours",
-        "detail": "give each its own back shape (left by arcade building row 649, 2026-11-22)",
-        "lane": "arcade",
-        "since": "2026-11-30 03:04"
-      },
-      {
         "n": 1326,
         "head": "Skins: Orchid and Scout are plain robots with small accessories",
         "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)",
@@ -3246,6 +3244,13 @@
         "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)",
         "lane": "arcade2",
         "since": "2026-11-30 03:24"
+      },
+      {
+        "n": 1438,
+        "head": "Slab City: a friend's tuck crouches and leans but their arms stay out",
+        "detail": "bring them in like your own (found building row 1276, 2026-11-24) region-skate",
+        "lane": "arcade2",
+        "since": "2026-11-30 03:49"
       }
     ],
     "next": [
@@ -3297,11 +3302,6 @@
         "n": 1433,
         "head": "Bar tables: the join screen says SIDE A / SIDE B",
         "detail": "name the real ends"
-      },
-      {
-        "n": 1438,
-        "head": "Slab City: a friend's tuck crouches and leans but their arms stay out",
-        "detail": "bring them in like your own (found building row 1276, 2026-11-24) region-skate"
       },
       {
         "n": 1439,
@@ -4043,6 +4043,12 @@
         "date": "2026-11-30"
       },
       {
+        "n": 1325,
+        "head": "Skins: Emperor and Floe are one penguin in two colours",
+        "detail": "give each its own back shape (left by arcade building row 649, 2026-11-22)",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1323,
         "head": "HordeNight and DoubleOut: on an upright phone the room's menu key sits on the title screen's top-left HUD",
         "date": "2026-11-30"
@@ -4085,14 +4091,9 @@
         "head": "LAUNCH: Sky Spike (volleyball)",
         "detail": "let the host pick 3v3, so six friends fit fable",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1419,
-        "head": "Rearview: the \"get ahead of a rival\" lesson is a lottery on the first night (seen by row 1269, 2026-11-24)",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1170,
+    "shippedTotal": 1171,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -4100,8 +4101,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 6
+      "2026-11-30": 7
     }
   },
-  "changed": "2026-11-30T09:49:13.399Z"
+  "changed": "2026-11-30T09:54:13.365Z"
 }
