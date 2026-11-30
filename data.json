@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:15:00.000Z",
+  "updated": "2026-11-30T09:40:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1093,6 +1093,11 @@
           "text": "Six more games fill a sideways phone (DoubleOut, HordeNight, LaneDay, Pinball, TopplePull, WreckingBall)",
           "status": "done",
           "note": "Live 11-30 (row 1322). These six had never been looked at on a phone turned sideways, so the arcade kept them in a small letterboxed box. I played each one sideways through the room and looked at the pictures: all six…"
+        },
+        {
+          "text": "Double Out and Horde Night: the menu button no longer covers your score on an upright phone",
+          "status": "done",
+          "note": "Live 11-30 (row 1323). The round menu button in the top-left corner was sitting on Double Out's YOU name and score -- not just on the title screen as we thought, but the whole match. Your score panel now starts just…"
         },
         {
           "text": "Team sizes beyond 2v2 where the game allows (3v3, 4v4)",
@@ -3218,23 +3223,11 @@
   "stack": {
     "building": [
       {
-        "n": 1323,
-        "head": "HordeNight and DoubleOut: on an upright phone the room's menu key sits on the title screen's top-left HUD",
-        "lane": "arcade",
-        "since": "2026-11-30 02:34"
-      },
-      {
         "n": 1325,
         "head": "Skins: Emperor and Floe are one penguin in two colours",
         "detail": "give each its own back shape (left by arcade building row 649, 2026-11-22)",
         "lane": "arcade",
         "since": "2026-11-30 03:04"
-      },
-      {
-        "n": 1429,
-        "head": "Volleyball: does the aura stay standing while the body dives? Photograph a dive first fable",
-        "lane": "arcade2",
-        "since": "2026-11-30 01:45"
       },
       {
         "n": 1431,
@@ -3998,6 +3991,14 @@
       {
         "n": 1673,
         "head": "Pinball: the attract screen's side-panel lines print over each other on a wide screen"
+      },
+      {
+        "n": 1674,
+        "head": "Boxing: does the aura stay standing when the body is knocked down? Photograph a knockdown first fable"
+      },
+      {
+        "n": 1675,
+        "head": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable"
       }
     ],
     "waiting": [
@@ -4020,6 +4021,11 @@
     ],
     "shipped": [
       {
+        "n": 1429,
+        "head": "Volleyball: does the aura stay standing while the body dives? Photograph a dive first fable",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1428,
         "head": "Skin Kick: the camera still starts from a dead stop on the desk (2.6% held frames before it eases in)",
         "date": "2026-11-30"
@@ -4027,6 +4033,11 @@
       {
         "n": 1427,
         "head": "Skin Kick: a friend's body on the guest's screen is drawn from raw snapshots, unmeasured for choppiness",
+        "date": "2026-11-30"
+      },
+      {
+        "n": 1323,
+        "head": "HordeNight and DoubleOut: on an upright phone the room's menu key sits on the title screen's top-left HUD",
         "date": "2026-11-30"
       },
       {
@@ -4072,19 +4083,9 @@
         "n": 1419,
         "head": "Rearview: the \"get ahead of a rival\" lesson is a lottery on the first night (seen by row 1269, 2026-11-24)",
         "date": "2026-11-29"
-      },
-      {
-        "n": 1393,
-        "head": "Slab City: now that the wall probe really rides walls, riders who drop off one near the fence get stuck against it, and the drawn board sits",
-        "date": "2026-11-29"
-      },
-      {
-        "n": 1384,
-        "head": "TOY FURY: the Chopper (420 tickets) wins about half its races, more than every dearer ride",
-        "date": "2026-11-29"
       }
     ],
-    "shippedTotal": 1168,
+    "shippedTotal": 1170,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -4092,8 +4093,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 4
+      "2026-11-30": 6
     }
   },
-  "changed": "2026-11-30T09:09:14.519Z"
+  "changed": "2026-11-30T09:19:14.280Z"
 }
