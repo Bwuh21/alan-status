@@ -3244,6 +3244,13 @@
         "since": "2026-11-30 11:49"
       },
       {
+        "n": 1703,
+        "head": "LAUNCH: SHUFFLEBOARD",
+        "detail": "the real table: way longer, played from BOTH ends, two or four players (Zack, keyboard, 2026-11-30) fable",
+        "lane": "arcade",
+        "since": "2026-11-30 12:59"
+      },
+      {
         "n": 1493,
         "head": "LOBBY LOOSE ENDS: the small things the public lobby still gets wrong (found building row 1467) region-lobby",
         "lane": "arcade2",
@@ -3251,11 +3258,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1703,
-        "head": "LAUNCH: SHUFFLEBOARD",
-        "detail": "the real table: way longer, played from BOTH ends, two or four players (Zack, keyboard, 2026-11-30) fable"
-      },
       {
         "n": 1702,
         "head": "LAUNCH: PING PONG",
@@ -3830,5 +3832,5 @@
       "2026-11-30": 24
     }
   },
-  "changed": "2026-11-30T18:59:14.222Z"
+  "changed": "2026-11-30T19:04:14.828Z"
 }
