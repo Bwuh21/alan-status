@@ -3257,6 +3257,13 @@
         "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-11-30 16:19"
+      },
+      {
+        "n": 1708,
+        "head": "LAUNCH: THE PLAY MENU at the BOWLING LANES",
+        "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-11-30 16:59"
       }
     ],
     "next": [
@@ -3284,11 +3291,6 @@
         "n": 1699,
         "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
         "detail": "every bar table and every game in the room"
-      },
-      {
-        "n": 1708,
-        "head": "LAUNCH: THE PLAY MENU at the BOWLING LANES",
-        "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1709,
@@ -3866,5 +3868,5 @@
       "2026-11-30": 28
     }
   },
-  "changed": "2026-11-30T22:59:14.879Z"
+  "changed": "2026-11-30T23:04:20.546Z"
 }
