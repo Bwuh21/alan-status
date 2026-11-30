@@ -3238,22 +3238,10 @@
   "stack": {
     "building": [
       {
-        "n": 1392,
-        "head": "The ROOM, refused WebGL at boot, sits on \"Building the room…\" for ever: its early check passes, then three throws and nothing says so",
-        "lane": "arcade",
-        "since": "2026-11-30 09:09"
-      },
-      {
         "n": 1403,
         "head": "skin card price: measure it against the real skins table, not a stand-in (left by row 941, 2026-11-23)",
         "lane": "arcade",
         "since": "2026-11-30 09:14"
-      },
-      {
-        "n": 1455,
-        "head": "Shuffleboard: the house is now the weaker player, because you can aim and it still guesses",
-        "lane": "arcade2",
-        "since": "2026-11-30 09:09"
       },
       {
         "n": 1456,
@@ -4026,6 +4014,10 @@
       {
         "n": 1689,
         "head": "teach-check-lint is red on five games' how-to checks: a step-advance wait is shorter than the card's 5.9 s hold"
+      },
+      {
+        "n": 1690,
+        "head": "Shuffleboard: the house wins about 70% against a steady player, because its knock-off clears 74% of the time"
       }
     ],
     "waiting": [
@@ -4080,6 +4072,11 @@
         "date": "2026-11-30"
       },
       {
+        "n": 1392,
+        "head": "The ROOM, refused WebGL at boot, sits on \"Building the room…\" for ever: its early check passes, then three throws and nothing says so",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1380,
         "head": "a game ship that changes a file the LOBBY imports leaves the lobby's ?v= stamp stale, and the next lobby pack refuses",
         "date": "2026-11-30"
@@ -4104,15 +4101,9 @@
         "head": "Skins: Orchid and Scout are plain robots with small accessories",
         "detail": "make the accessory the read, or retire them (left by arcade building row 649, 2026-11-22)",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1325,
-        "head": "Skins: Emperor and Floe are one penguin in two colours",
-        "detail": "give each its own back shape (left by arcade building row 649, 2026-11-22)",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1179,
+    "shippedTotal": 1180,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -4120,8 +4111,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 15
+      "2026-11-30": 16
     }
   },
-  "changed": "2026-11-30T15:24:14.649Z"
+  "changed": "2026-11-30T15:29:14.294Z"
 }
