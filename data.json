@@ -4007,6 +4007,10 @@
         "n": 1677,
         "head": "Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30)",
         "detail": "body-probe's one red line, on HEAD (found building row 1438, 2026-11-30) region-skate"
+      },
+      {
+        "n": 1678,
+        "head": "Darts's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
       }
     ],
     "waiting": [
@@ -4105,5 +4109,5 @@
       "2026-11-30": 9
     }
   },
-  "changed": "2026-11-30T10:53:19.196Z"
+  "changed": "2026-11-30T11:37:55.508Z"
 }
