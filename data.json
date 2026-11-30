@@ -3252,13 +3252,6 @@
         "since": "2026-11-30 13:19"
       },
       {
-        "n": 1700,
-        "head": "LAUNCH: THE PLAY MENU on every game",
-        "detail": "play a bot, wait for a person, or see who is looking for a game (Zack, keyboard, 2026-11-30) fable region-lobby",
-        "lane": "arcade2",
-        "since": "2026-11-30 13:44"
-      },
-      {
         "n": 1701,
         "head": "LAUNCH: TOY FURY",
         "detail": "it needs more room (Zack, keyboard, 2026-11-30) fable game-keyrace",
@@ -3291,6 +3284,25 @@
         "n": 1699,
         "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
         "detail": "every bar table and every game in the room"
+      },
+      {
+        "n": 1707,
+        "head": "LAUNCH: THE PLAY MENU at DARTS",
+        "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1708,
+        "head": "LAUNCH: THE PLAY MENU at the BOWLING LANES",
+        "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1709,
+        "head": "LAUNCH: THE PLAY MENU at every PARTY CABINET and the TOY FURY stands",
+        "detail": "the same three choices (found by row 1700, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1710,
+        "head": "LAUNCH: SEE WHO IS LOOKING from ANOTHER lobby, and a guest with nobody online (found by row 1700, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1432,
@@ -3758,6 +3770,12 @@
     ],
     "shipped": [
       {
+        "n": 1700,
+        "head": "LAUNCH: THE PLAY MENU on every game",
+        "detail": "play a bot, wait for a person, or see who is looking for a game (Zack, keyboard, 2026-11-30) fable region-lobby",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1695,
         "head": "LAUNCH: BOXING comes off the site",
         "date": "2026-11-30"
@@ -3813,14 +3831,9 @@
         "n": 1428,
         "head": "Skin Kick: the camera still starts from a dead stop on the desk (2.6% held frames before it eases in)",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1427,
-        "head": "Skin Kick: a friend's body on the guest's screen is drawn from raw snapshots, unmeasured for choppiness",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1190,
+    "shippedTotal": 1191,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -3828,8 +3841,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 26
+      "2026-11-30": 27
     }
   },
-  "changed": "2026-11-30T20:59:18.366Z"
+  "changed": "2026-11-30T22:19:15.266Z"
 }
