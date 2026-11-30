@@ -3246,12 +3246,6 @@
         "since": "2026-11-30 03:54"
       },
       {
-        "n": 1432,
-        "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)",
-        "lane": "arcade2",
-        "since": "2026-11-30 03:24"
-      },
-      {
         "n": 1438,
         "head": "Slab City: a friend's tuck crouches and leans but their arms stay out",
         "detail": "bring them in like your own (found building row 1276, 2026-11-24) region-skate",
@@ -3299,6 +3293,10 @@
       {
         "n": 1431,
         "head": "Bar hall: the BOWLING lanes get the join screen too (row 1415 did the five tables)"
+      },
+      {
+        "n": 1432,
+        "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)"
       },
       {
         "n": 1433,
@@ -4106,5 +4104,5 @@
       "2026-11-30": 7
     }
   },
-  "changed": "2026-11-30T10:03:09.332Z"
+  "changed": "2026-11-30T10:19:13.702Z"
 }
