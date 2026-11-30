@@ -3239,18 +3239,26 @@
         "since": "2026-11-30 07:36"
       },
       {
+        "n": 1380,
+        "head": "a game ship that changes a file the LOBBY imports leaves the lobby's ?v= stamp stale, and the next lobby pack refuses",
+        "lane": "arcade",
+        "since": "2026-11-30 08:34"
+      },
+      {
         "n": 1443,
         "head": "Sky Spike: make Ace beatable",
         "detail": "his keeper stops 99 of every 100 shots he is square for (default taken by the 2026-11-24 nightly reflection on the three-morning rule, ask ace-keeper-more-beatable-20261109)",
         "lane": "arcade2",
         "since": "2026-11-30 08:24"
+      },
+      {
+        "n": 1444,
+        "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul",
+        "lane": "arcade2",
+        "since": "2026-11-30 08:34"
       }
     ],
     "next": [
-      {
-        "n": 1380,
-        "head": "a game ship that changes a file the LOBBY imports leaves the lobby's ?v= stamp stale, and the next lobby pack refuses"
-      },
       {
         "n": 1392,
         "head": "The ROOM, refused WebGL at boot, sits on \"Building the room…\" for ever: its early check passes, then three throws and nothing says so"
@@ -3292,10 +3300,6 @@
         "n": 1439,
         "head": "Bar hall: a GUEST's foosball or ping pong game is still invisible to the room",
         "detail": "the host never passes it on"
-      },
-      {
-        "n": 1444,
-        "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul"
       },
       {
         "n": 1447,
@@ -4122,5 +4126,5 @@
       "2026-11-30": 11
     }
   },
-  "changed": "2026-11-30T14:34:14.139Z"
+  "changed": "2026-11-30T14:39:17.879Z"
 }
