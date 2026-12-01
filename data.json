@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:56:00.000Z",
+  "updated": "2026-12-01T10:12:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1604,6 +1604,11 @@
           "text": "Launch check: Comet Clash with a friend, and a friend who leaves",
           "status": "done",
           "note": "LIVE 11-26. READY with a friend. Two screens, a desk and a phone, with the invite button really pressed: the friend opened the link, was asked to join, and you played a whole match to 5-4 with the same score on both…"
+        },
+        {
+          "text": "Comet Clash held sideways: the court sits small and far away (row 1498)",
+          "status": "done",
+          "note": "Live 12-01. Held sideways, the court now fills the screen's full height, left of the thumb buttons. Before, it hid in a thin strip with gym floor under it. You are about 1.5x bigger, and nearly 2x once play starts. The…"
         }
       ]
     },
@@ -3249,12 +3254,6 @@
         "since": "2026-12-01 03:44"
       },
       {
-        "n": 1498,
-        "head": "Comet Clash sideways on a phone: the court sits small and far, with scenery filling the bottom half",
-        "lane": "arcade2",
-        "since": "2026-12-01 03:09"
-      },
-      {
         "n": 1499,
         "head": "Comet Clash: you wear your arcade colours, which can be red while you play for BLUE",
         "lane": "arcade2",
@@ -3798,6 +3797,11 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1498,
+        "head": "Comet Clash sideways on a phone: the court sits small and far, with scenery filling the bottom half",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1497,
         "head": "BAR POOL: sideways on a phone the card sits on the cue ball",
         "detail": "move it to a left rail",
@@ -3819,15 +3823,9 @@
         "n": 1432,
         "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1711,
-        "head": "TOY FURY: the rivals do not use the wider road",
-        "detail": "they still run nose to tail down the middle (found by row 1701, 2026-11-30) fable game-keyrace",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1220,
+    "shippedTotal": 1221,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3835,8 +3833,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 11
+      "2026-12-01": 12
     }
   },
-  "changed": "2026-12-01T10:04:14.441Z"
+  "changed": "2026-12-01T10:09:15.701Z"
 }
