@@ -3323,6 +3323,11 @@
         "detail": "the spare cue leaves the table during a game, and you can see your own head in the overhead view"
       },
       {
+        "n": 1767,
+        "head": "LAUNCH: A BOWLING PIN FLOATS by the entrance",
+        "detail": "find it, photograph it, put it on something"
+      },
+      {
         "n": 1762,
         "head": "LAUNCH: POOL 2v2",
         "detail": "teams on the play menu, a bot can fill a seat"
@@ -3345,6 +3350,16 @@
         "n": 1766,
         "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
         "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable"
+      },
+      {
+        "n": 1768,
+        "head": "LAUNCH: BOWLING",
+        "detail": "every knocked-down pin stays in view until it is swept into the back, and a real gutter the ball drops INTO (Zack, keyboard, 2026-12-01: \"next in queue is bowling\") fable"
+      },
+      {
+        "n": 1769,
+        "head": "LAUNCH: AIR HOCKEY",
+        "detail": "the puck stays ROUND when it moves"
       },
       {
         "n": 1570,
@@ -3881,5 +3896,5 @@
       "2026-12-01": 34
     }
   },
-  "changed": "2026-12-01T19:54:15.442Z"
+  "changed": "2026-12-01T19:59:14.215Z"
 }
