@@ -3248,12 +3248,6 @@
   "stack": {
     "building": [
       {
-        "n": 1500,
-        "head": "Comet Clash teach-check: the phone half sometimes reads a card that is not there",
-        "lane": "arcade",
-        "since": "2026-12-01 04:44"
-      },
-      {
         "n": 1504,
         "head": "verify/foos-check.mjs still tests the FOOSBALL table that row 1176 replaced with shuffleboard: retarget or retire it",
         "lane": "arcade2",
@@ -3805,6 +3799,11 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1500,
+        "head": "Comet Clash teach-check: the phone half sometimes reads a card that is not there",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1499,
         "head": "Comet Clash: you wear your arcade colours, which can be red while you play for BLUE",
         "date": "2026-12-01"
@@ -3824,15 +3823,9 @@
         "n": 1444,
         "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1439,
-        "head": "Bar hall: a GUEST's foosball or ping pong game is still invisible to the room",
-        "detail": "the host never passes it on",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1223,
+    "shippedTotal": 1224,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3840,8 +3833,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 14
+      "2026-12-01": 15
     }
   },
-  "changed": "2026-12-01T11:09:21.783Z"
+  "changed": "2026-12-01T11:14:14.209Z"
 }
