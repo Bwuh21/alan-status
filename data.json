@@ -3258,20 +3258,24 @@
         "head": "verify/foos-check.mjs still tests the FOOSBALL table that row 1176 replaced with shuffleboard: retarget or retire it",
         "lane": "arcade2",
         "since": "2026-12-01 04:44"
+      },
+      {
+        "n": 1506,
+        "head": "the lobby's island warm throws reading 'isReady' in a two-browser room, so verify/volleyball-party-check.mjs is red on every run",
+        "lane": "arcade2",
+        "since": "2026-12-01 04:49"
+      },
+      {
+        "n": 1514,
+        "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-26)",
+        "lane": "arcade",
+        "since": "2026-12-01 04:49"
       }
     ],
     "next": [
       {
-        "n": 1506,
-        "head": "the lobby's island warm throws reading 'isReady' in a two-browser room, so verify/volleyball-party-check.mjs is red on every run"
-      },
-      {
         "n": 1510,
         "head": "a guest's first go at a bar table on a phone: the \"Guests play bots free\" toast sits on top of the one-line lesson"
-      },
-      {
-        "n": 1514,
-        "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-26)"
       },
       {
         "n": 1518,
@@ -3831,5 +3835,5 @@
       "2026-12-01": 14
     }
   },
-  "changed": "2026-12-01T10:49:13.820Z"
+  "changed": "2026-12-01T10:54:14.860Z"
 }
