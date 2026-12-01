@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:50:00.000Z",
+  "updated": "2026-12-01T20:30:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -175,6 +175,11 @@
           "text": "Toy Fury: show a rival's slipstream, let you shake a tow, then give rivals a slipstream (row 1566)",
           "status": "done",
           "note": "Done 12-01 (row 1566), live. A car being tailed now trails a streaky wake: pale blue when it is you tailing, the rival's colour when a rival is. If a rival tucks in behind you, the top bar says TOWING YOU and SWERVE;…"
+        },
+        {
+          "text": "Toy Fury: the Grand Tour rug short cut should punish a sloppy line, and the drift meter's three sounds should read as charged (row 1567)",
+          "status": "done",
+          "note": "Done 12-01 (row 1567), live. A blue and yellow bouncy ball now sits against the rug's inside rail, past half way round. Holding the fringe line still slips past it: 0.37 s faster than the middle, no bonks. A car that…"
         },
         {
           "text": "Broadside Bay: Uncommon and Rare skins showed no glow on your ship, and Aurora's top glow was half size (row 1249)",
@@ -3293,22 +3298,10 @@
   "stack": {
     "building": [
       {
-        "n": 1564,
-        "head": "TOY HOUSE: a four-track directory inside the front door, with floor arrows to each track stand (Codex deep dive 11-26, filed by arcade build",
-        "lane": "arcade",
-        "since": "2026-12-01 13:14"
-      },
-      {
         "n": 1565,
         "head": "ARCADE: a launch pad near the Toy Fury race island has something solid standing 1.7 m inside it (seen by arcade building row 1539, 2026-11-2",
         "lane": "arcade",
         "since": "2026-12-01 13:24"
-      },
-      {
-        "n": 1567,
-        "head": "TOY FURY: the Grand Tour rug short cut does not punish a sloppy line, and the three drift-meter sounds have not been heard by a person (left",
-        "lane": "arcade2",
-        "since": "2026-12-01 13:14"
       }
     ],
     "next": [
@@ -3819,6 +3812,10 @@
       {
         "n": 1759,
         "head": "Toy Fury: draw the slipstream wake behind a FRIEND's car too (left over from row 1566, 2026-12-01)"
+      },
+      {
+        "n": 1774,
+        "head": "VERIFY: walk.mjs's phone house-home lane overshoots onto the toy house's front launch pad under load"
       }
     ],
     "waiting": [
@@ -3874,8 +3871,18 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1567,
+        "head": "TOY FURY: the Grand Tour rug short cut does not punish a sloppy line, and the three drift-meter sounds have not been heard by a person (left",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1566,
         "head": "TOY FURY: show a rival's wake before rivals are given a slipstream (left over from row 1543, measured 2026-11-26)",
+        "date": "2026-12-01"
+      },
+      {
+        "n": 1564,
+        "head": "TOY HOUSE: a four-track directory inside the front door, with floor arrows to each track stand (Codex deep dive 11-26, filed by arcade build",
         "date": "2026-12-01"
       },
       {
@@ -3892,20 +3899,9 @@
         "n": 1560,
         "head": "Toy Fury: on a phone the Upstairs robot is a small grey shape you barely see 1 s before it hits you (seen by arcade2 row 1540, 2026-11-26)",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1559,
-        "head": "Toy Fury: a put-back after a fall checks only for gaps, never for a mover or a car (Codex item, true in code, not reproduced; arcade2 row 15",
-        "date": "2026-12-01"
-      },
-      {
-        "n": 1558,
-        "head": "Toy Fury: the last car bodies through room parts",
-        "detail": "Party 26 frames, Outside 18, Upstairs 15 (left by arcade2 building row 1540, 2026-11-26)",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1243,
+    "shippedTotal": 1245,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3913,8 +3909,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 34
+      "2026-12-01": 36
     }
   },
-  "changed": "2026-12-01T20:14:14.132Z"
+  "changed": "2026-12-01T20:24:13.959Z"
 }
