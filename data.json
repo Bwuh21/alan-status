@@ -3354,32 +3354,32 @@
       {
         "n": 1768,
         "head": "LAUNCH: BOWLING",
-        "detail": "every knocked-down pin stays in view until it is swept into the back, and a real gutter the ball drops INTO (Zack, keyboard, 2026-12-01: \"next in queue is bowling\") fable"
+        "detail": "every knocked-down pin stays in view until it is swept into the back, and a real gutter the ball drops INTO (Zack, keyboard, 2026-12-01: \"next in queue is bowling\") fable region-bowl"
       },
       {
         "n": 1769,
         "head": "LAUNCH: AIR HOCKEY",
-        "detail": "the puck stays ROUND when it moves"
+        "detail": "the puck stays ROUND when it moves (Zack, keyboard, 2026-12-01) region-hockey"
       },
       {
         "n": 1770,
         "head": "LAUNCH: SHUFFLEBOARD LOOK",
-        "detail": "the 1 2 3 engraved into the wood, not green paint, and you can SEE YOUR PLAYER at the table (Zack, keyboard, 2026-12-01) fable"
+        "detail": "the 1 2 3 engraved into the wood, not green paint, and you can SEE YOUR PLAYER at the table (Zack, keyboard, 2026-12-01) fable region-shuffle"
       },
       {
         "n": 1771,
         "head": "LAUNCH: SHUFFLEBOARD HARDER",
-        "detail": "it should take real mastery to get it down (Zack, keyboard, 2026-12-01) fable"
+        "detail": "it should take real mastery to get it down (Zack, keyboard, 2026-12-01) fable region-shuffle"
       },
       {
         "n": 1772,
         "head": "LAUNCH: PING PONG",
-        "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke"
+        "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke (Zack, keyboard, 2026-12-01) region-pong"
       },
       {
         "n": 1773,
         "head": "LAUNCH: SKATE",
-        "detail": "a FRONTFLIP and a BACKFLIP (Zack, keyboard, 2026-12-01) fable"
+        "detail": "a FRONTFLIP and a BACKFLIP (Zack, keyboard, 2026-12-01) fable region-skate"
       },
       {
         "n": 1570,
@@ -3916,5 +3916,5 @@
       "2026-12-01": 34
     }
   },
-  "changed": "2026-12-01T20:09:14.381Z"
+  "changed": "2026-12-01T20:14:14.132Z"
 }
