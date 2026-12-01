@@ -3264,12 +3264,6 @@
         "since": "2026-12-01 08:09"
       },
       {
-        "n": 1554,
-        "head": "PING PONG with a friend: the two-page party check cannot finish its match on a loaded machine (6-4 after 410 s at 2-3 fps), so \"the match pl",
-        "lane": "arcade",
-        "since": "2026-12-01 08:09"
-      },
-      {
         "n": 1555,
         "head": "Toy Fury: rival cars poke 2-7 cm through the rail on Upstairs, the Grand Tour and Outside (left by arcade2 building row 1540, 2026-11-26)",
         "lane": "arcade",
@@ -3806,6 +3800,11 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1554,
+        "head": "PING PONG with a friend: the two-page party check cannot finish its match on a loaded machine (6-4 after 410 s at 2-3 fps), so \"the match pl",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1545,
         "head": "COMET CLASH: a tied round on the clock is decided by hits from EARLIER rounds, and the catch is taught too late (Codex sports review, 2026-1",
         "date": "2026-12-01"
@@ -3824,15 +3823,9 @@
         "n": 1526,
         "head": "ARCADE: a phone put away for more than ~10 s during a party game loses its seat for good, and the game cannot take it back",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1518,
-        "head": "bowling with a friend: when the friend leaves on their turn, the host's \"left the lane\" line is wiped at once by \"Your ball!\"",
-        "detail": "land the proven fix",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1232,
+    "shippedTotal": 1234,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3840,8 +3833,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 23
+      "2026-12-01": 25
     }
   },
-  "changed": "2026-12-01T14:20:04.144Z"
+  "changed": "2026-12-01T14:54:16.815Z"
 }
