@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-01T12:06:00.000Z",
+  "updated": "2026-12-01T13:10:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Every game with a friend: a phone put away mid-round lost its seat for good (row 1526)",
+          "status": "done",
+          "note": "Live 12-01. A short break already worked; the old test never really brought the phone back. The real break was the phone's connection dying while it was away: the host dropped the seat, and on return the friend's round…"
+        },
         {
           "text": "Launch: people watching can see you play, at every bar table and game in the room (Zack, 2026-11-30, row 1699)",
           "status": "done",
@@ -3254,12 +3259,6 @@
         "since": "2026-12-01 05:34"
       },
       {
-        "n": 1526,
-        "head": "ARCADE: a phone put away for more than ~10 s during a party game loses its seat for good, and the game cannot take it back",
-        "lane": "arcade",
-        "since": "2026-12-01 05:14"
-      },
-      {
         "n": 1531,
         "head": "Toy Fury sideways: title blurb over the wordmark, stacked race notices, cut-off garage name",
         "lane": "arcade",
@@ -3727,6 +3726,18 @@
       {
         "n": 1748,
         "head": "verify/pong-check.mjs predates row 1709's play menu: its desk run fails 4 lines on HEAD"
+      },
+      {
+        "n": 1749,
+        "head": "ARCADE: a phone put away on the backup road (relay) is not covered by row 1526's seat hold"
+      },
+      {
+        "n": 1750,
+        "head": "ARCADE: the HOST putting their own phone away still ends the round for everyone"
+      },
+      {
+        "n": 1751,
+        "head": "Party launch harnesses tap the host button that lobby mode hid behind the Create tab: 10 of them cannot open a room"
       }
     ],
     "waiting": [
@@ -3792,6 +3803,11 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1526,
+        "head": "ARCADE: a phone put away for more than ~10 s during a party game loses its seat for good, and the game cannot take it back",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1514,
         "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-26)",
         "date": "2026-12-01"
@@ -3805,14 +3821,9 @@
         "n": 1500,
         "head": "Comet Clash teach-check: the phone half sometimes reads a card that is not there",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1499,
-        "head": "Comet Clash: you wear your arcade colours, which can be red while you play for BLUE",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1227,
+    "shippedTotal": 1228,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3820,8 +3831,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 18
+      "2026-12-01": 19
     }
   },
-  "changed": "2026-12-01T12:09:14.226Z"
+  "changed": "2026-12-01T12:24:14.086Z"
 }
