@@ -3270,16 +3270,18 @@
         "head": "Toy Fury sideways: title blurb over the wordmark, stacked race notices, cut-off garage name",
         "lane": "arcade",
         "since": "2026-12-01 05:34"
+      },
+      {
+        "n": 1545,
+        "head": "COMET CLASH: a tied round on the clock is decided by hits from EARLIER rounds, and the catch is taught too late (Codex sports review, 2026-1",
+        "lane": "arcade",
+        "since": "2026-12-01 06:29"
       }
     ],
     "next": [
       {
         "n": 1530,
         "head": "Arcade: an invited guest who has never played Toy Fury meets the forced solo tutorial before they can race their friend"
-      },
-      {
-        "n": 1545,
-        "head": "COMET CLASH: a tied round on the clock is decided by hits from EARLIER rounds, and the catch is taught too late (Codex sports review, 2026-1"
       },
       {
         "n": 1554,
@@ -3836,5 +3838,5 @@
       "2026-12-01": 19
     }
   },
-  "changed": "2026-12-01T12:29:14.026Z"
+  "changed": "2026-12-01T12:34:14.312Z"
 }
