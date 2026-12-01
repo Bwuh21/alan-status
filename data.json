@@ -3256,14 +3256,16 @@
         "head": "TOY FURY Upstairs: the hamper hairpin and the teddy S are still 0.48 m, and that is now where a driver rubs the rail (found by row 1701, 202",
         "lane": "arcade2",
         "since": "2026-11-30 23:44"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1716,
         "head": "TOY FURY Upstairs: the repair strip never fires for the player",
-        "detail": "zone-ride has been red on it on the old road too (found by row 1701, 2026-11-30) fable game-keyrace"
-      },
+        "detail": "zone-ride has been red on it on the old road too (found by row 1701, 2026-11-30) fable game-keyrace",
+        "lane": "arcade2",
+        "since": "2026-11-30 23:49"
+      }
+    ],
+    "next": [
       {
         "n": 1432,
         "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)"
@@ -3882,5 +3884,5 @@
       "2026-11-30": 44
     }
   },
-  "changed": "2026-12-01T05:49:14.115Z"
+  "changed": "2026-12-01T05:54:14.513Z"
 }
