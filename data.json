@@ -3289,24 +3289,28 @@
         "since": "2026-12-01 13:09"
       },
       {
+        "n": 1564,
+        "head": "TOY HOUSE: a four-track directory inside the front door, with floor arrows to each track stand (Codex deep dive 11-26, filed by arcade build",
+        "lane": "arcade",
+        "since": "2026-12-01 13:14"
+      },
+      {
         "n": 1566,
         "head": "TOY FURY: show a rival's wake before rivals are given a slipstream (left over from row 1543, measured 2026-11-26)",
         "lane": "arcade2",
         "since": "2026-12-01 13:09"
+      },
+      {
+        "n": 1567,
+        "head": "TOY FURY: the Grand Tour rug short cut does not punish a sloppy line, and the three drift-meter sounds have not been heard by a person (left",
+        "lane": "arcade2",
+        "since": "2026-12-01 13:14"
       }
     ],
     "next": [
       {
-        "n": 1564,
-        "head": "TOY HOUSE: a four-track directory inside the front door, with floor arrows to each track stand (Codex deep dive 11-26, filed by arcade build"
-      },
-      {
         "n": 1565,
         "head": "ARCADE: a launch pad near the Toy Fury race island has something solid standing 1.7 m inside it (seen by arcade building row 1539, 2026-11-2"
-      },
-      {
-        "n": 1567,
-        "head": "TOY FURY: the Grand Tour rug short cut does not punish a sloppy line, and the three drift-meter sounds have not been heard by a person (left"
       },
       {
         "n": 1570,
@@ -3843,5 +3847,5 @@
       "2026-12-01": 32
     }
   },
-  "changed": "2026-12-01T19:14:13.804Z"
+  "changed": "2026-12-01T19:19:14.090Z"
 }
