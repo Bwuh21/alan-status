@@ -3257,6 +3257,12 @@
         "detail": "the same three choices (found by row 1700, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-11-30 17:29"
+      },
+      {
+        "n": 1710,
+        "head": "LAUNCH: SEE WHO IS LOOKING from ANOTHER lobby, and a guest with nobody online (found by row 1700, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-11-30 19:44"
       }
     ],
     "next": [
@@ -3274,10 +3280,6 @@
         "n": 1699,
         "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
         "detail": "every bar table and every game in the room"
-      },
-      {
-        "n": 1710,
-        "head": "LAUNCH: SEE WHO IS LOOKING from ANOTHER lobby, and a guest with nobody online (found by row 1700, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1711,
@@ -3861,5 +3863,5 @@
       "2026-11-30": 35
     }
   },
-  "changed": "2026-12-01T01:44:14.405Z"
+  "changed": "2026-12-01T01:49:13.999Z"
 }
