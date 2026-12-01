@@ -3256,16 +3256,21 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1530,
-        "head": "Arcade: an invited guest who has never played Toy Fury meets the forced solo tutorial before they can race their friend"
+        "head": "Arcade: an invited guest who has never played Toy Fury meets the forced solo tutorial before they can race their friend",
+        "lane": "arcade2",
+        "since": "2026-12-01 08:09"
       },
       {
         "n": 1554,
-        "head": "PING PONG with a friend: the two-page party check cannot finish its match on a loaded machine (6-4 after 410 s at 2-3 fps), so \"the match pl"
-      },
+        "head": "PING PONG with a friend: the two-page party check cannot finish its match on a loaded machine (6-4 after 410 s at 2-3 fps), so \"the match pl",
+        "lane": "arcade",
+        "since": "2026-12-01 08:09"
+      }
+    ],
+    "next": [
       {
         "n": 1555,
         "head": "Toy Fury: rival cars poke 2-7 cm through the rail on Upstairs, the Grand Tour and Outside (left by arcade2 building row 1540, 2026-11-26)"
@@ -3834,5 +3839,5 @@
       "2026-12-01": 23
     }
   },
-  "changed": "2026-12-01T13:34:15.009Z"
+  "changed": "2026-12-01T14:14:14.168Z"
 }
