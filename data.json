@@ -3741,6 +3741,10 @@
       {
         "n": 1746,
         "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-01)"
+      },
+      {
+        "n": 1747,
+        "head": "BestLine's own check.mjs went red (nightly instrument sweep, 2026-12-01)"
       }
     ],
     "waiting": [
@@ -3839,5 +3843,5 @@
       "2026-12-01": 14
     }
   },
-  "changed": "2026-12-01T11:04:22.523Z"
+  "changed": "2026-12-01T11:09:21.783Z"
 }
