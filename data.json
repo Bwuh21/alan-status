@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:10:00.000Z",
+  "updated": "2026-12-01T12:25:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -3259,6 +3259,13 @@
         "since": "2026-12-01 05:34"
       },
       {
+        "n": 1518,
+        "head": "bowling with a friend: when the friend leaves on their turn, the host's \"left the lane\" line is wiped at once by \"Your ball!\"",
+        "detail": "land the proven fix",
+        "lane": "arcade2",
+        "since": "2026-12-01 06:24"
+      },
+      {
         "n": 1531,
         "head": "Toy Fury sideways: title blurb over the wordmark, stacked race notices, cut-off garage name",
         "lane": "arcade",
@@ -3266,11 +3273,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1518,
-        "head": "bowling with a friend: when the friend leaves on their turn, the host's \"left the lane\" line is wiped at once by \"Your ball!\"",
-        "detail": "land the proven fix"
-      },
       {
         "n": 1530,
         "head": "Arcade: an invited guest who has never played Toy Fury meets the forced solo tutorial before they can race their friend"
@@ -3834,5 +3836,5 @@
       "2026-12-01": 19
     }
   },
-  "changed": "2026-12-01T12:24:14.086Z"
+  "changed": "2026-12-01T12:29:14.026Z"
 }
