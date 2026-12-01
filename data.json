@@ -3248,12 +3248,6 @@
   "stack": {
     "building": [
       {
-        "n": 1504,
-        "head": "verify/foos-check.mjs still tests the FOOSBALL table that row 1176 replaced with shuffleboard: retarget or retire it",
-        "lane": "arcade2",
-        "since": "2026-12-01 04:44"
-      },
-      {
         "n": 1506,
         "head": "the lobby's island warm throws reading 'isReady' in a two-browser room, so verify/volleyball-party-check.mjs is red on every run",
         "lane": "arcade2",
@@ -3264,6 +3258,12 @@
         "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-26)",
         "lane": "arcade",
         "since": "2026-12-01 04:49"
+      },
+      {
+        "n": 1526,
+        "head": "ARCADE: a phone put away for more than ~10 s during a party game loses its seat for good, and the game cannot take it back",
+        "lane": "arcade",
+        "since": "2026-12-01 05:14"
       }
     ],
     "next": [
@@ -3275,10 +3275,6 @@
         "n": 1518,
         "head": "bowling with a friend: when the friend leaves on their turn, the host's \"left the lane\" line is wiped at once by \"Your ball!\"",
         "detail": "land the proven fix"
-      },
-      {
-        "n": 1526,
-        "head": "ARCADE: a phone put away for more than ~10 s during a party game loses its seat for good, and the game cannot take it back"
       },
       {
         "n": 1530,
@@ -3836,5 +3832,5 @@
       "2026-12-01": 15
     }
   },
-  "changed": "2026-12-01T11:14:14.209Z"
+  "changed": "2026-12-01T11:19:16.595Z"
 }
