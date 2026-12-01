@@ -3274,13 +3274,15 @@
         "head": "Toy Fury: the chase camera has no wall test, so it swings through poles and walls (Codex item, reproduced by arcade2 row 1540, 2026-11-26)",
         "lane": "arcade2",
         "since": "2026-12-01 08:14"
+      },
+      {
+        "n": 1557,
+        "head": "Toy Fury: cars in a pack overlap each other by 2-3 cm, and two cars in the air pass through each other (left by arcade2 building row 1540, 2",
+        "lane": "arcade",
+        "since": "2026-12-01 08:55"
       }
     ],
     "next": [
-      {
-        "n": 1557,
-        "head": "Toy Fury: cars in a pack overlap each other by 2-3 cm, and two cars in the air pass through each other (left by arcade2 building row 1540, 2"
-      },
       {
         "n": 1558,
         "head": "Toy Fury: the last car bodies through room parts",
@@ -3836,5 +3838,5 @@
       "2026-12-01": 25
     }
   },
-  "changed": "2026-12-01T14:54:16.815Z"
+  "changed": "2026-12-01T14:59:15.309Z"
 }
