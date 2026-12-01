@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:35:00.000Z",
+  "updated": "2026-12-01T17:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -150,6 +150,11 @@
           "text": "Toy Fury: cars in a pack sank 2-3 cm into each other, and two cars in the air flew through each other (row 1557)",
           "status": "done",
           "note": "Done 12-01 (row 1557), live. Over one Grand Tour race, cars sat inside each other on 498, 731 and 318 car frames (three seeds). Now it is 46, 66 and 7, and across all seven tracks 4395 became 221, with nothing left…"
+        },
+        {
+          "text": "Toy Fury: on a phone the Upstairs robot was a small grey shape you saw 1 s before it hit you (row 1560)",
+          "status": "done",
+          "note": "Done 12-01 (row 1560), live. Every moving toy on every track now carries a red-and-white flashing lamp on a stalk, with a red glow, and casts a dark shadow on the road. The flashing runs on the race clock, so friends…"
         },
         {
           "text": "Broadside Bay: Uncommon and Rare skins showed no glow on your ship, and Aurora's top glow was half size (row 1249)",
@@ -3279,12 +3284,6 @@
         "head": "Toy Fury: a put-back after a fall checks only for gaps, never for a mover or a car (Codex item, true in code, not reproduced; arcade2 row 15",
         "lane": "arcade2",
         "since": "2026-12-01 09:59"
-      },
-      {
-        "n": 1560,
-        "head": "Toy Fury: on a phone the Upstairs robot is a small grey shape you barely see 1 s before it hits you (seen by arcade2 row 1540, 2026-11-26)",
-        "lane": "arcade",
-        "since": "2026-12-01 10:04"
       }
     ],
     "next": [
@@ -3806,6 +3805,11 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1560,
+        "head": "Toy Fury: on a phone the Upstairs robot is a small grey shape you barely see 1 s before it hits you (seen by arcade2 row 1540, 2026-11-26)",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1557,
         "head": "Toy Fury: cars in a pack overlap each other by 2-3 cm, and two cars in the air pass through each other (left by arcade2 building row 1540, 2",
         "date": "2026-12-01"
@@ -3824,14 +3828,9 @@
         "n": 1554,
         "head": "PING PONG with a friend: the two-page party check cannot finish its match on a loaded machine (6-4 after 410 s at 2-3 fps), so \"the match pl",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1545,
-        "head": "COMET CLASH: a tied round on the clock is decided by hits from EARLIER rounds, and the catch is taught too late (Codex sports review, 2026-1",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1238,
+    "shippedTotal": 1239,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3839,8 +3838,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 29
+      "2026-12-01": 30
     }
   },
-  "changed": "2026-12-01T16:34:13.801Z"
+  "changed": "2026-12-01T16:49:14.120Z"
 }
