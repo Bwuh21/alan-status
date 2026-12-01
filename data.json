@@ -3256,6 +3256,13 @@
         "head": "LAUNCH: SEE WHO IS LOOKING from ANOTHER lobby, and a guest with nobody online (found by row 1700, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-11-30 19:44"
+      },
+      {
+        "n": 1711,
+        "head": "TOY FURY: the rivals do not use the wider road",
+        "detail": "they still run nose to tail down the middle (found by row 1701, 2026-11-30) fable game-keyrace",
+        "lane": "arcade2",
+        "since": "2026-11-30 21:19"
       }
     ],
     "next": [
@@ -3263,11 +3270,6 @@
         "n": 1699,
         "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
         "detail": "every bar table and every game in the room"
-      },
-      {
-        "n": 1711,
-        "head": "TOY FURY: the rivals do not use the wider road",
-        "detail": "they still run nose to tail down the middle (found by row 1701, 2026-11-30) fable game-keyrace"
       },
       {
         "n": 1712,
@@ -3881,5 +3883,5 @@
       "2026-11-30": 41
     }
   },
-  "changed": "2026-12-01T03:19:16.995Z"
+  "changed": "2026-12-01T03:25:29.164Z"
 }
