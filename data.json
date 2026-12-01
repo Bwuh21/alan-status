@@ -3737,6 +3737,10 @@
       {
         "n": 1745,
         "head": "Strike City: cut the dead ball-return fetch code left by row 1444"
+      },
+      {
+        "n": 1746,
+        "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-01)"
       }
     ],
     "waiting": [
@@ -3835,5 +3839,5 @@
       "2026-12-01": 14
     }
   },
-  "changed": "2026-12-01T10:54:14.860Z"
+  "changed": "2026-12-01T11:04:22.523Z"
 }
