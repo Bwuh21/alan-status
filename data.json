@@ -3313,6 +3313,40 @@
     ],
     "next": [
       {
+        "n": 1760,
+        "head": "LAUNCH: POOL RULES",
+        "detail": "the cue ball FALLS before SCRATCH is called, and every rack is standard 8-ball"
+      },
+      {
+        "n": 1761,
+        "head": "LAUNCH: POOL LOOK",
+        "detail": "the spare cue leaves the table during a game, and you can see your own head in the overhead view"
+      },
+      {
+        "n": 1762,
+        "head": "LAUNCH: POOL 2v2",
+        "detail": "teams on the play menu, a bot can fill a seat"
+      },
+      {
+        "n": 1763,
+        "head": "LAUNCH: POOL HOST SETTINGS",
+        "detail": "the first player at the table picks 1v1 or 2v2, the bot's level, and the aim line on or off"
+      },
+      {
+        "n": 1764,
+        "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first"
+      },
+      {
+        "n": 1765,
+        "head": "LAUNCH: GOT NEXT",
+        "detail": "one game per pool table, and a line to play the winner"
+      },
+      {
+        "n": 1766,
+        "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
+        "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable"
+      },
+      {
         "n": 1570,
         "head": "POOL with a friend: what a friend sees of the balls under delay was never measured"
       },
@@ -3531,10 +3565,6 @@
       {
         "n": 1659,
         "head": "Host leaves a room where everyone came in by the backup road: the room reopens under a NEW code, so the other friend is stranded"
-      },
-      {
-        "n": 1668,
-        "head": "Pool: 2v2 Scotch doubles at the bar table, partners take turns at the cue"
       },
       {
         "n": 1672,
@@ -3851,5 +3881,5 @@
       "2026-12-01": 34
     }
   },
-  "changed": "2026-12-01T19:49:14.306Z"
+  "changed": "2026-12-01T19:54:15.442Z"
 }
