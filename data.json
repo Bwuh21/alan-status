@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-01T01:57:00.000Z",
+  "updated": "2026-12-01T07:56:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Launch: people watching can see you play, at every bar table and game in the room (Zack, 2026-11-30, row 1699)",
+          "status": "done",
+          "note": "Live 12-01. Watch now shows up at a table where someone is playing the house, not only two friends. Darts can be watched: the board, the chalk and the points left, about a second behind. So can someone bowling alone:…"
+        },
         {
           "text": "Every game with a friend: when someone's tab dies mid-match, the one left behind was often told nothing (row 1225)",
           "status": "done",
@@ -3243,13 +3248,6 @@
         "detail": "port the six rebuilt pockets into the bar table (Zack, keyboard, 2026-11-30) fable",
         "lane": "arcade",
         "since": "2026-11-30 21:04"
-      },
-      {
-        "n": 1699,
-        "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
-        "detail": "every bar table and every game in the room",
-        "lane": "arcade",
-        "since": "2026-11-30 23:44"
       }
     ],
     "next": [
@@ -3261,11 +3259,6 @@
         "n": 1433,
         "head": "Bar tables: the join screen says SIDE A / SIDE B",
         "detail": "name the real ends"
-      },
-      {
-        "n": 1439,
-        "head": "Bar hall: a GUEST's foosball or ping pong game is still invisible to the room",
-        "detail": "the host never passes it on"
       },
       {
         "n": 1444,
@@ -3320,10 +3313,6 @@
       {
         "n": 1531,
         "head": "Toy Fury sideways: title blurb over the wordmark, stacked race notices, cut-off garage name"
-      },
-      {
-        "n": 1536,
-        "head": "Ping pong: a PASSER-BY watching two friends play still sees both players stand off their bats"
       },
       {
         "n": 1545,
@@ -3504,26 +3493,6 @@
       {
         "n": 1602,
         "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-11-27)"
-      },
-      {
-        "n": 1604,
-        "head": "Bowling WATCH strip: show the frame score, not only who is up"
-      },
-      {
-        "n": 1605,
-        "head": "WATCH for darts and the other bar games that have a live match"
-      },
-      {
-        "n": 1606,
-        "head": "Phone WATCH at pool: the near player's body can cover the cue ball"
-      },
-      {
-        "n": 1607,
-        "head": "WATCH strip reads as one run-on word to a screen reader"
-      },
-      {
-        "n": 1608,
-        "head": "The watcher's figure stays standing at the rail and can block the players' view"
       },
       {
         "n": 1609,
@@ -3767,6 +3736,18 @@
       {
         "n": 1740,
         "head": "CHECKS: the air hockey table check stops at \"E opens the table\" since row 1710's play menu"
+      },
+      {
+        "n": 1741,
+        "head": "CHECKS: the pool rules and rack checks are red at HEAD since the play menu"
+      },
+      {
+        "n": 1742,
+        "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands"
+      },
+      {
+        "n": 1743,
+        "head": "PROPOSAL (build nothing yet): show the room what friends are playing in a party game or Toy Fury"
       }
     ],
     "waiting": [
@@ -3800,6 +3781,39 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1699,
+        "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
+        "detail": "every bar table and every game in the room",
+        "date": "2026-12-01"
+      },
+      {
+        "n": 1607,
+        "head": "WATCH strip reads as one run-on word to a screen reader",
+        "date": "2026-12-01"
+      },
+      {
+        "n": 1605,
+        "head": "WATCH for darts and the other bar games that have a live match",
+        "date": "2026-12-01"
+      },
+      {
+        "n": 1604,
+        "head": "the lane screen draws no frames for a watcher)",
+        "detail": "Bowling WATCH strip: show the frame score, not only who is up",
+        "date": "2026-12-01"
+      },
+      {
+        "n": 1536,
+        "head": "Ping pong: a PASSER-BY watching two friends play still sees both players stand off their bats",
+        "date": "2026-12-01"
+      },
+      {
+        "n": 1439,
+        "head": "Bar hall: a GUEST's foosball or ping pong game is still invisible to the room",
+        "detail": "the host never passes it on",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1711,
         "head": "TOY FURY: the rivals do not use the wider road",
         "detail": "they still run nose to tail down the middle (found by row 1701, 2026-11-30) fable game-keyrace",
@@ -3821,45 +3835,9 @@
         "head": "LAUNCH: THE PLAY MENU at the BOWLING LANES",
         "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1707,
-        "head": "LAUNCH: THE PLAY MENU at DARTS",
-        "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby",
-        "date": "2026-11-30"
-      },
-      {
-        "n": 1706,
-        "head": "LAUNCH: SHUFFLEBOARD",
-        "detail": "make the table LONGER: 6.0 m, the full-size table",
-        "date": "2026-11-30"
-      },
-      {
-        "n": 1703,
-        "head": "LAUNCH: SHUFFLEBOARD",
-        "detail": "the real table: way longer, played from BOTH ends, two or four players (Zack, keyboard, 2026-11-30) fable",
-        "date": "2026-11-30"
-      },
-      {
-        "n": 1702,
-        "head": "LAUNCH: PING PONG",
-        "detail": "point and swing: place the ball where you want it, with time to react (Zack, keyboard, 2026-11-30) fable",
-        "date": "2026-11-30"
-      },
-      {
-        "n": 1701,
-        "head": "LAUNCH: TOY FURY",
-        "detail": "it needs more room (Zack, keyboard, 2026-11-30) fable game-keyrace",
-        "date": "2026-11-30"
-      },
-      {
-        "n": 1700,
-        "head": "LAUNCH: THE PLAY MENU on every game",
-        "detail": "play a bot, wait for a person, or see who is looking for a game (Zack, keyboard, 2026-11-30) fable region-lobby",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1210,
+    "shippedTotal": 1216,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3867,8 +3845,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 44,
-      "2026-12-01": 2
+      "2026-12-01": 8
     }
   },
-  "changed": "2026-12-01T07:04:14.265Z"
+  "changed": "2026-12-01T07:54:13.340Z"
 }
