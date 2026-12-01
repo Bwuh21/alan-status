@@ -3249,6 +3249,13 @@
         "since": "2026-12-01 03:09"
       },
       {
+        "n": 1433,
+        "head": "Bar tables: the join screen says SIDE A / SIDE B",
+        "detail": "name the real ends",
+        "lane": "arcade",
+        "since": "2026-12-01 03:14"
+      },
+      {
         "n": 1497,
         "head": "BAR POOL: sideways on a phone the card sits on the cue ball",
         "detail": "move it to a left rail",
@@ -3263,11 +3270,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1433,
-        "head": "Bar tables: the join screen says SIDE A / SIDE B",
-        "detail": "name the real ends"
-      },
       {
         "n": 1444,
         "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul"
@@ -3852,5 +3854,5 @@
       "2026-12-01": 8
     }
   },
-  "changed": "2026-12-01T09:14:14.012Z"
+  "changed": "2026-12-01T09:21:27.831Z"
 }
