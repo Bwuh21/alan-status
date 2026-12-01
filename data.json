@@ -3250,6 +3250,12 @@
         "since": "2026-12-01 03:14"
       },
       {
+        "n": 1444,
+        "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul",
+        "lane": "arcade",
+        "since": "2026-12-01 03:44"
+      },
+      {
         "n": 1497,
         "head": "BAR POOL: sideways on a phone the card sits on the cue ball",
         "detail": "move it to a left rail",
@@ -3264,10 +3270,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1444,
-        "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul"
-      },
       {
         "n": 1499,
         "head": "Comet Clash: you wear your arcade colours, which can be red while you play for BLUE"
@@ -3847,5 +3849,5 @@
       "2026-12-01": 9
     }
   },
-  "changed": "2026-12-01T09:44:13.669Z"
+  "changed": "2026-12-01T09:49:42.660Z"
 }
