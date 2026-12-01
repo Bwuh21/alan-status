@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:58:00.000Z",
+  "updated": "2026-12-01T16:35:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -145,6 +145,11 @@
           "text": "Toy Fury: rival cars poked through the side rails on Upstairs, the Grand Tour and Outside (row 1555)",
           "status": "done",
           "note": "Done 12-01 (row 1555), live. Over one race, rival cars poked through the rails on 254 frames on Upstairs, 273 on the Grand Tour and 703 on Outside. Now it is 0, 7 and 7, and Party went from 283 to 0. Four causes. The…"
+        },
+        {
+          "text": "Toy Fury: cars in a pack sank 2-3 cm into each other, and two cars in the air flew through each other (row 1557)",
+          "status": "done",
+          "note": "Done 12-01 (row 1557), live. Over one Grand Tour race, cars sat inside each other on 498, 731 and 318 car frames (three seeds). Now it is 46, 66 and 7, and across all seven tracks 4395 became 221, with nothing left…"
         },
         {
           "text": "Broadside Bay: Uncommon and Rare skins showed no glow on your ship, and Aurora's top glow was half size (row 1249)",
@@ -3263,12 +3268,6 @@
   "stack": {
     "building": [
       {
-        "n": 1557,
-        "head": "Toy Fury: cars in a pack overlap each other by 2-3 cm, and two cars in the air pass through each other (left by arcade2 building row 1540, 2",
-        "lane": "arcade",
-        "since": "2026-12-01 08:55"
-      },
-      {
         "n": 1558,
         "head": "Toy Fury: the last car bodies through room parts",
         "detail": "Party 26 frames, Outside 18, Upstairs 15 (left by arcade2 building row 1540, 2026-11-26)",
@@ -3743,6 +3742,10 @@
       {
         "n": 1757,
         "head": "Toy Fury: a car that falls to the floor sits drawn into the floor or furniture before it is put back (left by arcade building row 1555, 2026"
+      },
+      {
+        "n": 1758,
+        "head": "Toy Fury: a car spun by an item just before Outside's pool jump falls in the water"
       }
     ],
     "waiting": [
@@ -3803,6 +3806,11 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1557,
+        "head": "Toy Fury: cars in a pack overlap each other by 2-3 cm, and two cars in the air pass through each other (left by arcade2 building row 1540, 2",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1556,
         "head": "Toy Fury: the chase camera has no wall test, so it swings through poles and walls (Codex item, reproduced by arcade2 row 1540, 2026-11-26)",
         "date": "2026-12-01"
@@ -3821,14 +3829,9 @@
         "n": 1545,
         "head": "COMET CLASH: a tied round on the clock is decided by hits from EARLIER rounds, and the catch is taught too late (Codex sports review, 2026-1",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1536,
-        "head": "Ping pong: a PASSER-BY watching two friends play still sees both players stand off their bats",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1237,
+    "shippedTotal": 1238,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3836,8 +3839,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 28
+      "2026-12-01": 29
     }
   },
-  "changed": "2026-12-01T16:09:13.714Z"
+  "changed": "2026-12-01T16:34:13.801Z"
 }
