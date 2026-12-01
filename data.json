@@ -3260,13 +3260,15 @@
         "head": "Comet Clash sideways on a phone: the court sits small and far, with scenery filling the bottom half",
         "lane": "arcade2",
         "since": "2026-12-01 03:09"
+      },
+      {
+        "n": 1499,
+        "head": "Comet Clash: you wear your arcade colours, which can be red while you play for BLUE",
+        "lane": "arcade2",
+        "since": "2026-12-01 03:55"
       }
     ],
     "next": [
-      {
-        "n": 1499,
-        "head": "Comet Clash: you wear your arcade colours, which can be red while you play for BLUE"
-      },
       {
         "n": 1500,
         "head": "Comet Clash teach-check: the phone half sometimes reads a card that is not there"
@@ -3842,5 +3844,5 @@
       "2026-12-01": 10
     }
   },
-  "changed": "2026-12-01T09:54:19.120Z"
+  "changed": "2026-12-01T09:59:14.193Z"
 }
