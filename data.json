@@ -3362,6 +3362,21 @@
         "detail": "the puck stays ROUND when it moves"
       },
       {
+        "n": 1770,
+        "head": "LAUNCH: SHUFFLEBOARD LOOK",
+        "detail": "the 1 2 3 engraved into the wood, not green paint, and you can SEE YOUR PLAYER at the table (Zack, keyboard, 2026-12-01) fable"
+      },
+      {
+        "n": 1771,
+        "head": "LAUNCH: SHUFFLEBOARD HARDER",
+        "detail": "it should take real mastery to get it down (Zack, keyboard, 2026-12-01) fable"
+      },
+      {
+        "n": 1772,
+        "head": "LAUNCH: PING PONG",
+        "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke"
+      },
+      {
         "n": 1570,
         "head": "POOL with a friend: what a friend sees of the balls under delay was never measured"
       },
@@ -3896,5 +3911,5 @@
       "2026-12-01": 34
     }
   },
-  "changed": "2026-12-01T19:59:14.215Z"
+  "changed": "2026-12-01T20:04:14.145Z"
 }
