@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:15:00.000Z",
+  "updated": "2026-12-01T01:57:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -3047,7 +3047,7 @@
         {
           "text": "Ping pong rework: your paddle is your hand, the swing is the shot (row 1034, Zack 2026-11-18: 'ping pong sucks')",
           "status": "done",
-          "note": "Live 2026-11-18. No more tapping at the right moment. The paddle follows your mouse or thumb, and how you move it IS the shot: push up into the ball and it flies faster, sweep sideways and it goes to that side and…"
+          "note": "REPLACED 2026-11-30 by point and swing (row 1702, live): point a gold ring where you want the ball, click or let go as the white ring closes; you get 1.1 s to react at the first gear and 0.7 s at the top. What follows…"
         },
         {
           "text": "Ping pong, left over: see the ball better (the camera, your paddle over the incoming ball, the score card on a phone) (row 1044)",
@@ -3237,13 +3237,6 @@
   ],
   "stack": {
     "building": [
-      {
-        "n": 1702,
-        "head": "LAUNCH: PING PONG",
-        "detail": "point and swing: place the ball where you want it, with time to react (Zack, keyboard, 2026-11-30) fable",
-        "lane": "arcade",
-        "since": "2026-11-30 13:19"
-      },
       {
         "n": 1696,
         "head": "LAUNCH: THE LOBBY WHILE IT SPINS",
@@ -3437,10 +3430,6 @@
         "head": "TOY FURY: the Grand Tour rug short cut does not punish a sloppy line, and the three drift-meter sounds have not been heard by a person (left"
       },
       {
-        "n": 1569,
-        "head": "PING PONG with a friend: the ball jumps 17 times every 10 s on a friend's screen at 80 ms, and the HOST's own ball jumps too"
-      },
-      {
         "n": 1570,
         "head": "POOL with a friend: what a friend sees of the balls under delay was never measured"
       },
@@ -3600,16 +3589,8 @@
         "head": "Toy Fury's first-five-check goes red on luck twice: a no-items race makes \"?\" read \"1 of 4\", and once the ITEM button was missing from the c"
       },
       {
-        "n": 1615,
-        "head": "Ping pong on a phone: at the far left and far right of your reach your own arm settles stretched (1.24 / 1.19 of its length, bar 1.12)"
-      },
-      {
         "n": 1616,
         "head": "pong-party-check: \"the pink end's prompt offers an end too\" is red on the live site"
-      },
-      {
-        "n": 1617,
-        "head": "Ping pong: the house never lifts its bat, so its hardest shot looks like its softest"
       },
       {
         "n": 1618,
@@ -3764,6 +3745,24 @@
       {
         "n": 1722,
         "head": "BOWLING on a phone: while your friend bowls, your camera looks at the room, not at their ball (found by row 1708, 2026-11-30) fable region-l"
+      },
+      {
+        "n": 1723,
+        "head": "PING PONG: the house is too soft for a sharp timer",
+        "detail": "a swing within 30 ms wins 96 to 100 points in 100 at every gear (found by row 1702, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1724,
+        "head": "PING PONG on a phone: a wide ball, its closing rings and your own bat run off the side of the screen (found by row 1702, 2026-11-30) fable r"
+      },
+      {
+        "n": 1725,
+        "head": "PING PONG with a friend: the last jump",
+        "detail": "about 1 in 27 s on either screen when a correction is larger than 1.6 m (found by row 1702, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1726,
+        "head": "PING PONG checks: six older checks still drive the old paddle-is-your-hand table (found by row 1702, 2026-11-30) fable region-lobby"
       }
     ],
     "waiting": [
@@ -3810,6 +3809,12 @@
         "date": "2026-11-30"
       },
       {
+        "n": 1702,
+        "head": "LAUNCH: PING PONG",
+        "detail": "point and swing: place the ball where you want it, with time to react (Zack, keyboard, 2026-11-30) fable",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1701,
         "head": "LAUNCH: TOY FURY",
         "detail": "it needs more room (Zack, keyboard, 2026-11-30) fable game-keyrace",
@@ -3832,27 +3837,22 @@
         "date": "2026-11-30"
       },
       {
-        "n": 1505,
-        "head": "SHUFFLEBOARD never says what scores: a newcomer thinks every puck on the board counts",
+        "n": 1617,
+        "head": "Ping pong: the house never lifts its bat, so its hardest shot looks like its softest",
         "date": "2026-11-30"
       },
       {
-        "n": 1493,
-        "head": "LOBBY LOOSE ENDS: the small things the public lobby still gets wrong (found building row 1467) region-lobby",
+        "n": 1615,
+        "head": "Ping pong on a phone: at the far left and far right of your reach your own arm settles stretched (1.24 / 1.19 of its length, bar 1.12)",
         "date": "2026-11-30"
       },
       {
-        "n": 1492,
-        "head": "Skin Kick's edge knee (softPan) is a per-frame step, so the lens eases toward the wall faster on a 120 Hz screen than on 60 Hz",
-        "date": "2026-11-30"
-      },
-      {
-        "n": 1460,
-        "head": "Toy Fury road: zone-ride never touches the rumble band at s 39.68-43.78",
+        "n": 1569,
+        "head": "PING PONG with a friend: the ball jumps 17 times every 10 s on a friend's screen at 80 ms, and the HOST's own ball jumps too",
         "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1199,
+    "shippedTotal": 1203,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -3860,8 +3860,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 35
+      "2026-11-30": 39
     }
   },
-  "changed": "2026-12-01T01:49:13.999Z"
+  "changed": "2026-12-01T01:59:13.820Z"
 }
