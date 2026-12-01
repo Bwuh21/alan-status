@@ -3252,12 +3252,6 @@
         "since": "2026-11-30 21:04"
       },
       {
-        "n": 1710,
-        "head": "LAUNCH: SEE WHO IS LOOKING from ANOTHER lobby, and a guest with nobody online (found by row 1700, 2026-11-30) fable region-lobby",
-        "lane": "arcade2",
-        "since": "2026-11-30 19:44"
-      },
-      {
         "n": 1711,
         "head": "TOY FURY: the rivals do not use the wider road",
         "detail": "they still run nose to tail down the middle (found by row 1701, 2026-11-30) fable game-keyrace",
@@ -3781,6 +3775,15 @@
       {
         "n": 1732,
         "head": "THE PLAY MENU: a first-timer who waits alone at a cabinet never sees how to play (found by row 1709, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1734,
+        "head": "THE PLAY MENU: the other-lobby list shows ONE table per lobby, four lobbies, and only tables on the island you stand on (found by row 1710, "
+      },
+      {
+        "n": 1735,
+        "head": "THE PLAY MENU: a guest who taps \"Sign in to wait for a player\"",
+        "detail": "prove the whole walk with a REAL sign-in (found by row 1710, 2026-11-30) fable region-lobby"
       }
     ],
     "waiting": [
@@ -3802,6 +3805,11 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1710,
+        "head": "LAUNCH: SEE WHO IS LOOKING from ANOTHER lobby, and a guest with nobody online (found by row 1700, 2026-11-30) fable region-lobby",
+        "date": "2026-11-30"
+      },
       {
         "n": 1709,
         "head": "LAUNCH: THE PLAY MENU at every PARTY CABINET and the TOY FURY stands",
@@ -3865,14 +3873,9 @@
         "n": 1690,
         "head": "Shuffleboard: the house wins about 70% against a steady player, because its knock-off clears 74% of the time",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1617,
-        "head": "Ping pong: the house never lifts its bat, so its hardest shot looks like its softest",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1205,
+    "shippedTotal": 1206,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -3880,8 +3883,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 41
+      "2026-11-30": 42
     }
   },
-  "changed": "2026-12-01T03:25:29.164Z"
+  "changed": "2026-12-01T04:04:14.957Z"
 }
