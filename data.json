@@ -3252,13 +3252,6 @@
         "since": "2026-11-30 21:04"
       },
       {
-        "n": 1711,
-        "head": "TOY FURY: the rivals do not use the wider road",
-        "detail": "they still run nose to tail down the middle (found by row 1701, 2026-11-30) fable game-keyrace",
-        "lane": "arcade2",
-        "since": "2026-11-30 21:19"
-      },
-      {
         "n": 1712,
         "head": "TOY FURY: OUTSIDE gets the roomy pass, only if Zack prefers the Upstairs sample (found by row 1701, 2026-11-30) fable game-keyrace",
         "lane": "arcade2",
@@ -3786,6 +3779,14 @@
         "n": 1735,
         "head": "THE PLAY MENU: a guest who taps \"Sign in to wait for a player\"",
         "detail": "prove the whole walk with a REAL sign-in (found by row 1710, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1736,
+        "head": "TOY FURY: on every standard-width track the rivals still run in one file (found by row 1711, 2026-11-30) fable game-keyrace"
+      },
+      {
+        "n": 1737,
+        "head": "CHECKS: Toy Fury's zone-ride is red on Upstairs and the Grand Tour on the build BEFORE row 1711 too, and frame-profile cannot start a desk r"
       }
     ],
     "waiting": [
@@ -3807,6 +3808,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1711,
+        "head": "TOY FURY: the rivals do not use the wider road",
+        "detail": "they still run nose to tail down the middle (found by row 1701, 2026-11-30) fable game-keyrace",
+        "date": "2026-11-30"
+      },
       {
         "n": 1710,
         "head": "LAUNCH: SEE WHO IS LOOKING from ANOTHER lobby, and a guest with nobody online (found by row 1700, 2026-11-30) fable region-lobby",
@@ -3870,14 +3877,9 @@
         "n": 1695,
         "head": "LAUNCH: BOXING comes off the site",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1690,
-        "head": "Shuffleboard: the house wins about 70% against a steady player, because its knock-off clears 74% of the time",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1206,
+    "shippedTotal": 1207,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -3885,8 +3887,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 42
+      "2026-11-30": 43
     }
   },
-  "changed": "2026-12-01T04:09:16.172Z"
+  "changed": "2026-12-01T04:39:14.274Z"
 }
