@@ -3268,17 +3268,21 @@
         "head": "PING PONG with a friend: the two-page party check cannot finish its match on a loaded machine (6-4 after 410 s at 2-3 fps), so \"the match pl",
         "lane": "arcade",
         "since": "2026-12-01 08:09"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1555,
-        "head": "Toy Fury: rival cars poke 2-7 cm through the rail on Upstairs, the Grand Tour and Outside (left by arcade2 building row 1540, 2026-11-26)"
+        "head": "Toy Fury: rival cars poke 2-7 cm through the rail on Upstairs, the Grand Tour and Outside (left by arcade2 building row 1540, 2026-11-26)",
+        "lane": "arcade",
+        "since": "2026-12-01 08:14"
       },
       {
         "n": 1556,
-        "head": "Toy Fury: the chase camera has no wall test, so it swings through poles and walls (Codex item, reproduced by arcade2 row 1540, 2026-11-26)"
-      },
+        "head": "Toy Fury: the chase camera has no wall test, so it swings through poles and walls (Codex item, reproduced by arcade2 row 1540, 2026-11-26)",
+        "lane": "arcade2",
+        "since": "2026-12-01 08:14"
+      }
+    ],
+    "next": [
       {
         "n": 1557,
         "head": "Toy Fury: cars in a pack overlap each other by 2-3 cm, and two cars in the air pass through each other (left by arcade2 building row 1540, 2"
@@ -3839,5 +3843,5 @@
       "2026-12-01": 23
     }
   },
-  "changed": "2026-12-01T14:14:14.168Z"
+  "changed": "2026-12-01T14:20:04.144Z"
 }
