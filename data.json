@@ -3245,6 +3245,13 @@
         "since": "2026-11-30 17:24"
       },
       {
+        "n": 1697,
+        "head": "LAUNCH: AIR HOCKEY",
+        "detail": "the puck goes INTO the goal",
+        "lane": "arcade",
+        "since": "2026-11-30 20:00"
+      },
+      {
         "n": 1709,
         "head": "LAUNCH: THE PLAY MENU at every PARTY CABINET and the TOY FURY stands",
         "detail": "the same three choices (found by row 1700, 2026-11-30) fable region-lobby",
@@ -3259,11 +3266,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1697,
-        "head": "LAUNCH: AIR HOCKEY",
-        "detail": "the puck goes INTO the goal"
-      },
       {
         "n": 1698,
         "head": "LAUNCH: POOL",
@@ -3863,5 +3865,5 @@
       "2026-11-30": 39
     }
   },
-  "changed": "2026-12-01T01:59:13.820Z"
+  "changed": "2026-12-01T02:04:17.898Z"
 }
