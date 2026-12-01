@@ -3254,12 +3254,6 @@
         "since": "2026-12-01 04:49"
       },
       {
-        "n": 1514,
-        "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-26)",
-        "lane": "arcade",
-        "since": "2026-12-01 04:49"
-      },
-      {
         "n": 1526,
         "head": "ARCADE: a phone put away for more than ~10 s during a party game loses its seat for good, and the game cannot take it back",
         "lane": "arcade",
@@ -3795,6 +3789,11 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1514,
+        "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-26)",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1500,
         "head": "Comet Clash teach-check: the phone half sometimes reads a card that is not there",
         "date": "2026-12-01"
@@ -3814,14 +3813,9 @@
         "head": "BAR POOL: sideways on a phone the card sits on the cue ball",
         "detail": "move it to a left rail",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1444,
-        "head": "Strike City: take the walk to the ball return out between balls (default taken by the 2026-11-24 nightly reflection on the three-morning rul",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1224,
+    "shippedTotal": 1225,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3829,8 +3823,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 15
+      "2026-12-01": 16
     }
   },
-  "changed": "2026-12-01T11:19:16.595Z"
+  "changed": "2026-12-01T11:34:15.297Z"
 }
