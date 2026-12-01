@@ -3377,6 +3377,11 @@
         "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke"
       },
       {
+        "n": 1773,
+        "head": "LAUNCH: SKATE",
+        "detail": "a FRONTFLIP and a BACKFLIP (Zack, keyboard, 2026-12-01) fable"
+      },
+      {
         "n": 1570,
         "head": "POOL with a friend: what a friend sees of the balls under delay was never measured"
       },
@@ -3911,5 +3916,5 @@
       "2026-12-01": 34
     }
   },
-  "changed": "2026-12-01T20:04:14.145Z"
+  "changed": "2026-12-01T20:09:14.381Z"
 }
