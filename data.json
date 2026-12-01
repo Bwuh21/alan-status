@@ -3274,13 +3274,15 @@
         "detail": "Party 26 frames, Outside 18, Upstairs 15 (left by arcade2 building row 1540, 2026-11-26)",
         "lane": "arcade2",
         "since": "2026-12-01 09:49"
+      },
+      {
+        "n": 1559,
+        "head": "Toy Fury: a put-back after a fall checks only for gaps, never for a mover or a car (Codex item, true in code, not reproduced; arcade2 row 15",
+        "lane": "arcade2",
+        "since": "2026-12-01 09:59"
       }
     ],
     "next": [
-      {
-        "n": 1559,
-        "head": "Toy Fury: a put-back after a fall checks only for gaps, never for a mover or a car (Codex item, true in code, not reproduced; arcade2 row 15"
-      },
       {
         "n": 1560,
         "head": "Toy Fury: on a phone the Upstairs robot is a small grey shape you barely see 1 s before it hits you (seen by arcade2 row 1540, 2026-11-26)"
@@ -3738,10 +3740,6 @@
       },
       {
         "n": 1757,
-        "head": "Toy Fury Outside: cars flying the jump at s 26-27 pass through room parts and clutter (left by arcade building row 1555, 2026-12-01)"
-      },
-      {
-        "n": 1758,
         "head": "Toy Fury: a car that falls to the floor sits drawn into the floor or furniture before it is put back (left by arcade building row 1555, 2026"
       }
     ],
@@ -3839,5 +3837,5 @@
       "2026-12-01": 28
     }
   },
-  "changed": "2026-12-01T15:59:13.544Z"
+  "changed": "2026-12-01T16:04:13.680Z"
 }
