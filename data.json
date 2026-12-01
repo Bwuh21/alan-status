@@ -3246,16 +3246,21 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1500,
-        "head": "Comet Clash teach-check: the phone half sometimes reads a card that is not there"
+        "head": "Comet Clash teach-check: the phone half sometimes reads a card that is not there",
+        "lane": "arcade",
+        "since": "2026-12-01 04:44"
       },
       {
         "n": 1504,
-        "head": "verify/foos-check.mjs still tests the FOOSBALL table that row 1176 replaced with shuffleboard: retarget or retire it"
-      },
+        "head": "verify/foos-check.mjs still tests the FOOSBALL table that row 1176 replaced with shuffleboard: retarget or retire it",
+        "lane": "arcade2",
+        "since": "2026-12-01 04:44"
+      }
+    ],
+    "next": [
       {
         "n": 1506,
         "head": "the lobby's island warm throws reading 'isReady' in a two-browser room, so verify/volleyball-party-check.mjs is red on every run"
@@ -3826,5 +3831,5 @@
       "2026-12-01": 14
     }
   },
-  "changed": "2026-12-01T10:44:13.740Z"
+  "changed": "2026-12-01T10:49:13.820Z"
 }
