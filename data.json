@@ -3294,6 +3294,12 @@
         "since": "2026-12-01 13:14"
       },
       {
+        "n": 1565,
+        "head": "ARCADE: a launch pad near the Toy Fury race island has something solid standing 1.7 m inside it (seen by arcade building row 1539, 2026-11-2",
+        "lane": "arcade",
+        "since": "2026-12-01 13:24"
+      },
+      {
         "n": 1566,
         "head": "TOY FURY: show a rival's wake before rivals are given a slipstream (left over from row 1543, measured 2026-11-26)",
         "lane": "arcade2",
@@ -3307,10 +3313,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1565,
-        "head": "ARCADE: a launch pad near the Toy Fury race island has something solid standing 1.7 m inside it (seen by arcade building row 1539, 2026-11-2"
-      },
       {
         "n": 1570,
         "head": "POOL with a friend: what a friend sees of the balls under delay was never measured"
@@ -3846,5 +3848,5 @@
       "2026-12-01": 33
     }
   },
-  "changed": "2026-12-01T19:24:13.948Z"
+  "changed": "2026-12-01T19:29:14.489Z"
 }
