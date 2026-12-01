@@ -3280,13 +3280,15 @@
         "head": "Toy Fury: a put-back after a fall checks only for gaps, never for a mover or a car (Codex item, true in code, not reproduced; arcade2 row 15",
         "lane": "arcade2",
         "since": "2026-12-01 09:59"
+      },
+      {
+        "n": 1560,
+        "head": "Toy Fury: on a phone the Upstairs robot is a small grey shape you barely see 1 s before it hits you (seen by arcade2 row 1540, 2026-11-26)",
+        "lane": "arcade",
+        "since": "2026-12-01 10:04"
       }
     ],
     "next": [
-      {
-        "n": 1560,
-        "head": "Toy Fury: on a phone the Upstairs robot is a small grey shape you barely see 1 s before it hits you (seen by arcade2 row 1540, 2026-11-26)"
-      },
       {
         "n": 1563,
         "head": "Toy Fury: two friends who reach one item box in the same instant can both get an item (Codex review of row 1540, 2026-11-26)"
@@ -3837,5 +3839,5 @@
       "2026-12-01": 28
     }
   },
-  "changed": "2026-12-01T16:04:13.680Z"
+  "changed": "2026-12-01T16:09:13.714Z"
 }
