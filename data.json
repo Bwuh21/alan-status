@@ -3254,17 +3254,25 @@
         "since": "2026-12-01 04:49"
       },
       {
+        "n": 1510,
+        "head": "a guest's first go at a bar table on a phone: the \"Guests play bots free\" toast sits on top of the one-line lesson",
+        "lane": "arcade2",
+        "since": "2026-12-01 05:34"
+      },
+      {
         "n": 1526,
         "head": "ARCADE: a phone put away for more than ~10 s during a party game loses its seat for good, and the game cannot take it back",
         "lane": "arcade",
         "since": "2026-12-01 05:14"
+      },
+      {
+        "n": 1531,
+        "head": "Toy Fury sideways: title blurb over the wordmark, stacked race notices, cut-off garage name",
+        "lane": "arcade",
+        "since": "2026-12-01 05:34"
       }
     ],
     "next": [
-      {
-        "n": 1510,
-        "head": "a guest's first go at a bar table on a phone: the \"Guests play bots free\" toast sits on top of the one-line lesson"
-      },
       {
         "n": 1518,
         "head": "bowling with a friend: when the friend leaves on their turn, the host's \"left the lane\" line is wiped at once by \"Your ball!\"",
@@ -3273,10 +3281,6 @@
       {
         "n": 1530,
         "head": "Arcade: an invited guest who has never played Toy Fury meets the forced solo tutorial before they can race their friend"
-      },
-      {
-        "n": 1531,
-        "head": "Toy Fury sideways: title blurb over the wordmark, stacked race notices, cut-off garage name"
       },
       {
         "n": 1545,
@@ -3826,5 +3830,5 @@
       "2026-12-01": 16
     }
   },
-  "changed": "2026-12-01T11:34:15.297Z"
+  "changed": "2026-12-01T11:40:04.810Z"
 }
