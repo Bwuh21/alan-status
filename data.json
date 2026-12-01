@@ -3298,6 +3298,20 @@
   "stack": {
     "building": [
       {
+        "n": 1760,
+        "head": "LAUNCH: POOL RULES",
+        "detail": "the cue ball FALLS before SCRATCH is called, and every rack is standard 8-ball",
+        "lane": "arcade",
+        "since": "2026-12-01 14:51"
+      },
+      {
+        "n": 1768,
+        "head": "LAUNCH: BOWLING",
+        "detail": "every knocked-down pin stays in view until it is swept into the back, and a real gutter the ball drops INTO (Zack, keyboard, 2026-12-01: \"next in queue is bowling\") fable region-bowl",
+        "lane": "arcade2",
+        "since": "2026-12-01 14:51"
+      },
+      {
         "n": 1565,
         "head": "ARCADE: a launch pad near the Toy Fury race island has something solid standing 1.7 m inside it (seen by arcade building row 1539, 2026-11-2",
         "lane": "arcade",
@@ -3305,11 +3319,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1760,
-        "head": "LAUNCH: POOL RULES",
-        "detail": "the cue ball FALLS before SCRATCH is called, and every rack is standard 8-ball"
-      },
       {
         "n": 1761,
         "head": "LAUNCH: POOL LOOK",
@@ -3343,11 +3352,6 @@
         "n": 1766,
         "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
         "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable"
-      },
-      {
-        "n": 1768,
-        "head": "LAUNCH: BOWLING",
-        "detail": "every knocked-down pin stays in view until it is swept into the back, and a real gutter the ball drops INTO (Zack, keyboard, 2026-12-01: \"next in queue is bowling\") fable region-bowl"
       },
       {
         "n": 1769,
@@ -3912,5 +3916,5 @@
       "2026-12-01": 36
     }
   },
-  "changed": "2026-12-01T20:24:13.959Z"
+  "changed": "2026-12-01T20:54:14.635Z"
 }
