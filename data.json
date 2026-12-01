@@ -3253,13 +3253,6 @@
   "stack": {
     "building": [
       {
-        "n": 1518,
-        "head": "bowling with a friend: when the friend leaves on their turn, the host's \"left the lane\" line is wiped at once by \"Your ball!\"",
-        "detail": "land the proven fix",
-        "lane": "arcade2",
-        "since": "2026-12-01 06:24"
-      },
-      {
         "n": 1545,
         "head": "COMET CLASH: a tied round on the clock is decided by hits from EARLIER rounds, and the catch is taught too late (Codex sports review, 2026-1",
         "lane": "arcade",
@@ -3742,6 +3735,10 @@
       {
         "n": 1754,
         "head": "Toy Fury: the lesson card is a tall empty box around one line of words, upright and sideways"
+      },
+      {
+        "n": 1755,
+        "head": "bowling party check: it still expects the lone bowler's button to read \"Bowl solo\", but since row 1708 it reads \"Bowl\""
       }
     ],
     "waiting": [
@@ -3817,17 +3814,18 @@
         "date": "2026-12-01"
       },
       {
-        "n": 1514,
-        "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-26)",
+        "n": 1518,
+        "head": "bowling with a friend: when the friend leaves on their turn, the host's \"left the lane\" line is wiped at once by \"Your ball!\"",
+        "detail": "land the proven fix",
         "date": "2026-12-01"
       },
       {
-        "n": 1510,
-        "head": "a guest's first go at a bar table on a phone: the \"Guests play bots free\" toast sits on top of the one-line lesson",
+        "n": 1514,
+        "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-26)",
         "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1230,
+    "shippedTotal": 1231,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3835,8 +3833,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 21
+      "2026-12-01": 22
     }
   },
-  "changed": "2026-12-01T13:04:14.124Z"
+  "changed": "2026-12-01T13:09:14.442Z"
 }
