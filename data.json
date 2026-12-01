@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:25:00.000Z",
+  "updated": "2026-12-01T13:33:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1614,6 +1614,11 @@
           "text": "Comet Clash held sideways: the court sits small and far away (row 1498)",
           "status": "done",
           "note": "Live 12-01. Held sideways, the court now fills the screen's full height, left of the thumb buttons. Before, it hid in a thin strip with gym floor under it. You are about 1.5x bigger, and nearly 2x once play starts. The…"
+        },
+        {
+          "text": "Comet Clash: a tied round on the clock is decided by hits from EARLIER rounds, the catch is taught too late, and the wait between rounds drags (row 1545, Codex sports review 11-26)",
+          "status": "done",
+          "note": "Live 12-01. A round that runs out the clock with the same number standing now goes to whoever hit more in THAT round. Before, it counted the whole match, so a team that won round 1 3-0 took a later round it lost 0-2.…"
         }
       ]
     },
@@ -3251,14 +3256,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1545,
-        "head": "COMET CLASH: a tied round on the clock is decided by hits from EARLIER rounds, and the catch is taught too late (Codex sports review, 2026-1",
-        "lane": "arcade",
-        "since": "2026-12-01 06:29"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1530,
@@ -3799,6 +3797,11 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1545,
+        "head": "COMET CLASH: a tied round on the clock is decided by hits from EARLIER rounds, and the catch is taught too late (Codex sports review, 2026-1",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1536,
         "head": "Ping pong: a PASSER-BY watching two friends play still sees both players stand off their bats",
         "date": "2026-12-01"
@@ -3818,14 +3821,9 @@
         "head": "bowling with a friend: when the friend leaves on their turn, the host's \"left the lane\" line is wiped at once by \"Your ball!\"",
         "detail": "land the proven fix",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1514,
-        "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-26)",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1231,
+    "shippedTotal": 1232,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3833,8 +3831,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 22
+      "2026-12-01": 23
     }
   },
-  "changed": "2026-12-01T13:09:14.442Z"
+  "changed": "2026-12-01T13:34:15.009Z"
 }
