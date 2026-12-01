@@ -3238,24 +3238,11 @@
   "stack": {
     "building": [
       {
-        "n": 1697,
-        "head": "LAUNCH: AIR HOCKEY",
-        "detail": "the puck goes INTO the goal",
-        "lane": "arcade",
-        "since": "2026-11-30 20:00"
-      },
-      {
         "n": 1698,
         "head": "LAUNCH: POOL",
         "detail": "port the six rebuilt pockets into the bar table (Zack, keyboard, 2026-11-30) fable",
         "lane": "arcade",
         "since": "2026-11-30 21:04"
-      },
-      {
-        "n": 1712,
-        "head": "TOY FURY: OUTSIDE gets the roomy pass, only if Zack prefers the Upstairs sample (found by row 1701, 2026-11-30) fable game-keyrace",
-        "lane": "arcade2",
-        "since": "2026-11-30 22:04"
       }
     ],
     "next": [
@@ -3263,14 +3250,6 @@
         "n": 1699,
         "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
         "detail": "every bar table and every game in the room"
-      },
-      {
-        "n": 1713,
-        "head": "TOY FURY: GRAND TOUR gets the roomy pass, only if Zack prefers the Upstairs sample (found by row 1701, 2026-11-30) fable game-keyrace"
-      },
-      {
-        "n": 1714,
-        "head": "TOY FURY: PARTY (the cake) is the tightest map by the numbers and cannot be widened in place (found by row 1701, 2026-11-30) fable game-keyr"
       },
       {
         "n": 1715,
@@ -3578,10 +3557,6 @@
         "head": "pong-see-check: \"the far half is 146 px (5%)\" reads 137 px on the tip without row 1194 too"
       },
       {
-        "n": 1623,
-        "head": "Bar air hockey: a puck resting in the house's own goal-mouth pocket can go in its own net when the house digs it out"
-      },
-      {
         "n": 1625,
         "head": "ship-game.sh cannot ship a new board cover: cover.webp has no copy in the game folder, so a cover-only change deploys only the raw picture"
       },
@@ -3787,6 +3762,18 @@
       {
         "n": 1737,
         "head": "CHECKS: Toy Fury's zone-ride is red on Upstairs and the Grand Tour on the build BEFORE row 1711 too, and frame-profile cannot start a desk r"
+      },
+      {
+        "n": 1738,
+        "head": "CHECKS: the air hockey friend check's 250 ms goal-timing bar sits on the noise line when the machine is busy"
+      },
+      {
+        "n": 1739,
+        "head": "Bar air hockey: the house still puts 31-33 of 322 corner pucks into its own net; the target is 28 or fewer"
+      },
+      {
+        "n": 1740,
+        "head": "CHECKS: the air hockey table check stops at \"E opens the table\" since row 1710's play menu"
       }
     ],
     "waiting": [
@@ -3868,18 +3855,19 @@
         "date": "2026-11-30"
       },
       {
+        "n": 1697,
+        "head": "LAUNCH: AIR HOCKEY",
+        "detail": "the puck goes INTO the goal",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1696,
         "head": "LAUNCH: THE LOBBY WHILE IT SPINS",
         "detail": "some things are not showing (Zack, keyboard, 2026-11-30) fable",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1695,
-        "head": "LAUNCH: BOXING comes off the site",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1207,
+    "shippedTotal": 1208,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -3887,8 +3875,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 43
+      "2026-11-30": 44
     }
   },
-  "changed": "2026-12-01T04:39:14.274Z"
+  "changed": "2026-12-01T04:44:14.629Z"
 }
