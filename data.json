@@ -3243,12 +3243,6 @@
   "stack": {
     "building": [
       {
-        "n": 1432,
-        "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)",
-        "lane": "arcade",
-        "since": "2026-12-01 03:09"
-      },
-      {
         "n": 1433,
         "head": "Bar tables: the join screen says SIDE A / SIDE B",
         "detail": "name the real ends",
@@ -3820,6 +3814,11 @@
         "date": "2026-12-01"
       },
       {
+        "n": 1432,
+        "head": "Bar tables: the host picks the match length on the join screen (first to 5 / 7 / 11, darts 301 / 501)",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1711,
         "head": "TOY FURY: the rivals do not use the wider road",
         "detail": "they still run nose to tail down the middle (found by row 1701, 2026-11-30) fable game-keyrace",
@@ -3835,15 +3834,9 @@
         "head": "LAUNCH: THE PLAY MENU at every PARTY CABINET and the TOY FURY stands",
         "detail": "the same three choices (found by row 1700, 2026-11-30) fable region-lobby",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1708,
-        "head": "LAUNCH: THE PLAY MENU at the BOWLING LANES",
-        "detail": "the same card the four bar tables got (found by row 1700, 2026-11-30) fable region-lobby",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1217,
+    "shippedTotal": 1218,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3851,8 +3844,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 8
+      "2026-12-01": 9
     }
   },
-  "changed": "2026-12-01T09:21:27.831Z"
+  "changed": "2026-12-01T09:44:13.669Z"
 }
