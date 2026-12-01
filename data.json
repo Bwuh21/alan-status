@@ -3238,13 +3238,6 @@
   "stack": {
     "building": [
       {
-        "n": 1696,
-        "head": "LAUNCH: THE LOBBY WHILE IT SPINS",
-        "detail": "some things are not showing (Zack, keyboard, 2026-11-30) fable",
-        "lane": "arcade",
-        "since": "2026-11-30 17:24"
-      },
-      {
         "n": 1697,
         "head": "LAUNCH: AIR HOCKEY",
         "detail": "the puck goes INTO the goal",
@@ -3765,6 +3758,19 @@
       {
         "n": 1726,
         "head": "PING PONG checks: six older checks still drive the old paddle-is-your-hand table (found by row 1702, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1727,
+        "head": "FRONT DOOR on a slow phone: the spin may have lost frames now that the islands are drawn whole (found by row 1696, 2026-11-30) fable region-"
+      },
+      {
+        "n": 1728,
+        "head": "FRONT DOOR on a phone held upright: the spin flies through the plaza's arches and star posts (found by row 1696, 2026-11-30) fable region-lo"
+      },
+      {
+        "n": 1729,
+        "head": "CHECKS: gate-check.mjs is stale",
+        "detail": "one red line and a crash that are the check's own (found by row 1696, 2026-11-30) fable region-lobby"
       }
     ],
     "waiting": [
@@ -3829,6 +3835,12 @@
         "date": "2026-11-30"
       },
       {
+        "n": 1696,
+        "head": "LAUNCH: THE LOBBY WHILE IT SPINS",
+        "detail": "some things are not showing (Zack, keyboard, 2026-11-30) fable",
+        "date": "2026-11-30"
+      },
+      {
         "n": 1695,
         "head": "LAUNCH: BOXING comes off the site",
         "date": "2026-11-30"
@@ -3847,14 +3859,9 @@
         "n": 1615,
         "head": "Ping pong on a phone: at the far left and far right of your reach your own arm settles stretched (1.24 / 1.19 of its length, bar 1.12)",
         "date": "2026-11-30"
-      },
-      {
-        "n": 1569,
-        "head": "PING PONG with a friend: the ball jumps 17 times every 10 s on a friend's screen at 80 ms, and the HOST's own ball jumps too",
-        "date": "2026-11-30"
       }
     ],
-    "shippedTotal": 1203,
+    "shippedTotal": 1204,
     "shippedOn": {
       "2026-11-24": 43,
       "2026-11-25": 1,
@@ -3862,8 +3869,8 @@
       "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
-      "2026-11-30": 39
+      "2026-11-30": 40
     }
   },
-  "changed": "2026-12-01T02:04:17.898Z"
+  "changed": "2026-12-01T03:04:20.430Z"
 }
