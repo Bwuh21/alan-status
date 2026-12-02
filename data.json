@@ -3333,12 +3333,6 @@
   "stack": {
     "building": [
       {
-        "n": 1797,
-        "head": "LAUNCH: CONNECT DISCORD pays 200 tickets, not one spin",
-        "lane": "arcade",
-        "since": "2026-12-02 10:34"
-      },
-      {
         "n": 1800,
         "head": "LAUNCH: TICKET SHOP",
         "detail": "the packs stop promising a Rare / Legendary / Divine skin, because a skin can no longer be bought outright",
@@ -3957,6 +3951,12 @@
     ],
     "shipped": [
       {
+        "n": 1797,
+        "head": "/api/discord?ready answers false; SQL discord-join-2026-11-26.sql HELD FOR ALAN'S REVIEWED PASS) arcade",
+        "detail": "LAUNCH: CONNECT DISCORD pays 200 tickets, not one spin",
+        "date": "2026-12-02"
+      },
+      {
         "n": 1796,
         "head": "LAUNCH: SKIN SHOP",
         "detail": "only the six skins on today's shelf can be bought with tickets (20% off); every other skin comes from the case; every skin comes around",
@@ -4020,15 +4020,9 @@
         "n": 1715,
         "head": "TOY FURY Upstairs: the hamper hairpin and the teddy S are still 0.48 m, and that is now where a driver rubs the rail (found by row 1701, 202",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1699,
-        "head": "LAUNCH: PEOPLE WATCHING CAN SEE YOU PLAY",
-        "detail": "every bar table and every game in the room",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1255,
+    "shippedTotal": 1256,
     "shippedOn": {
       "2026-11-26": 48,
       "2026-11-27": 31,
@@ -4036,8 +4030,8 @@
       "2026-11-29": 26,
       "2026-11-30": 45,
       "2026-12-01": 39,
-      "2026-12-02": 7
+      "2026-12-02": 8
     }
   },
-  "changed": "2026-12-02T17:09:14.042Z"
+  "changed": "2026-12-02T18:14:13.110Z"
 }
