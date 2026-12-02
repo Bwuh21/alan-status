@@ -3326,13 +3326,16 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1796,
         "head": "LAUNCH: SKIN SHOP",
-        "detail": "only the six skins on today's shelf can be bought with tickets (20% off); every other skin comes from the case; every skin comes around"
-      },
+        "detail": "only the six skins on today's shelf can be bought with tickets (20% off); every other skin comes from the case; every skin comes around",
+        "lane": "arcade",
+        "since": "2026-12-02 10:30"
+      }
+    ],
+    "next": [
       {
         "n": 1797,
         "head": "LAUNCH: CONNECT DISCORD pays 200 tickets, not one spin"
@@ -3341,6 +3344,16 @@
         "n": 1794,
         "head": "LAUNCH: POOL POCKETS",
         "detail": "a slow ball near a pocket is never PULLED in; it drops only when it rolls over the edge on its own"
+      },
+      {
+        "n": 1798,
+        "head": "LAUNCH: POOL RULES",
+        "detail": "sinking one of the OTHER side's balls ends your turn, even if you sank your own on the same shot"
+      },
+      {
+        "n": 1799,
+        "head": "LAUNCH: POOL AIM",
+        "detail": "the game never lines the shot up for you; aiming is the player's job"
       },
       {
         "n": 1795,
@@ -4002,5 +4015,5 @@
       "2026-12-02": 6
     }
   },
-  "changed": "2026-12-02T16:29:14.667Z"
+  "changed": "2026-12-02T16:34:13.969Z"
 }
