@@ -3338,14 +3338,16 @@
         "detail": "a slow ball near a pocket is never PULLED in; it drops only when it rolls over the edge on its own",
         "lane": "arcade",
         "since": "2026-12-02 12:44"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1798,
         "head": "LAUNCH: POOL RULES",
-        "detail": "sinking one of the OTHER side's balls ends your turn, even if you sank your own on the same shot"
-      },
+        "detail": "sinking one of the OTHER side's balls ends your turn, even if you sank your own on the same shot",
+        "lane": "arcade",
+        "since": "2026-12-02 13:09"
+      }
+    ],
+    "next": [
       {
         "n": 1799,
         "head": "LAUNCH: POOL AIM",
@@ -4024,5 +4026,5 @@
       "2026-12-02": 10
     }
   },
-  "changed": "2026-12-02T19:09:13.270Z"
+  "changed": "2026-12-02T19:14:13.217Z"
 }
