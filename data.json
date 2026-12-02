@@ -3329,6 +3329,16 @@
     "building": [],
     "next": [
       {
+        "n": 1794,
+        "head": "LAUNCH: POOL POCKETS",
+        "detail": "a slow ball near a pocket is never PULLED in; it drops only when it rolls over the edge on its own"
+      },
+      {
+        "n": 1795,
+        "head": "LAUNCH: POOL CUE",
+        "detail": "the gap in the stick just before the tip"
+      },
+      {
         "n": 1763,
         "head": "LAUNCH: POOL HOST SETTINGS",
         "detail": "the first player at the table picks 1v1 or 2v2, the bot's level, and the aim line on or off"
@@ -3983,5 +3993,5 @@
       "2026-12-02": 6
     }
   },
-  "changed": "2026-12-02T13:44:13.888Z"
+  "changed": "2026-12-02T16:24:14.706Z"
 }
