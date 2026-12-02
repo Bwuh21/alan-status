@@ -3859,6 +3859,10 @@
       {
         "n": 1784,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
+      },
+      {
+        "n": 1785,
+        "head": "FloodWorks's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
       }
     ],
     "waiting": [
@@ -3960,5 +3964,5 @@
       "2026-12-02": 3
     }
   },
-  "changed": "2026-12-02T11:33:02.199Z"
+  "changed": "2026-12-02T11:40:13.844Z"
 }
