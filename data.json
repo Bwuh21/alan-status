@@ -3306,15 +3306,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1768,
-        "head": "LAUNCH: BOWLING",
-        "detail": "every knocked-down pin stays in view until it is swept into the back, and a real gutter the ball drops INTO (Zack, keyboard, 2026-12-01: \"next in queue is bowling\") fable region-bowl",
-        "lane": "arcade2",
-        "since": "2026-12-01 14:51"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1761,
@@ -3821,6 +3813,10 @@
       {
         "n": 1775,
         "head": "ARCADE: two launch pads on Party Planet have a game board's posts standing on their lit deck"
+      },
+      {
+        "n": 1776,
+        "head": "ARCADE: Strike City island's SHOW lane still hides its fallen pins and has a painted gutter strip"
       }
     ],
     "waiting": [
@@ -3842,6 +3838,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1768,
+        "head": "LAUNCH: BOWLING",
+        "detail": "every knocked-down pin stays in view until it is swept into the back, and a real gutter the ball drops INTO (Zack, keyboard, 2026-12-01: \"next in queue is bowling\") fable region-bowl",
+        "date": "2026-12-01"
+      },
       {
         "n": 1760,
         "head": "LAUNCH: POOL RULES",
@@ -3900,14 +3902,9 @@
         "n": 1564,
         "head": "TOY HOUSE: a four-track directory inside the front door, with floor arrows to each track stand (Codex deep dive 11-26, filed by arcade build",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1563,
-        "head": "Toy Fury: two friends who reach one item box in the same instant can both get an item (Codex review of row 1540, 2026-11-26)",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1247,
+    "shippedTotal": 1248,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3915,8 +3912,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 38
+      "2026-12-01": 39
     }
   },
-  "changed": "2026-12-02T00:44:13.728Z"
+  "changed": "2026-12-02T00:54:13.715Z"
 }
