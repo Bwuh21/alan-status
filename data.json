@@ -3333,13 +3333,6 @@
   "stack": {
     "building": [
       {
-        "n": 1805,
-        "head": "LAUNCH: the big ARCADE can still be entered from the all-islands selector",
-        "detail": "close that way in",
-        "lane": "arcade",
-        "since": "2026-12-02 12:14"
-      },
-      {
         "n": 1794,
         "head": "LAUNCH: POOL POCKETS",
         "detail": "a slow ball near a pocket is never PULLED in; it drops only when it rolls over the edge on its own",
@@ -3948,6 +3941,12 @@
     ],
     "shipped": [
       {
+        "n": 1805,
+        "head": "LAUNCH: the big ARCADE can still be entered from the all-islands selector",
+        "detail": "close that way in",
+        "date": "2026-12-02"
+      },
+      {
         "n": 1800,
         "head": "LAUNCH: TICKET SHOP",
         "detail": "the packs stop promising a Rare / Legendary / Divine skin, because a skin can no longer be bought outright",
@@ -4012,15 +4011,9 @@
         "head": "LAUNCH: POOL RULES",
         "detail": "the cue ball FALLS before SCRATCH is called, and every rack is standard 8-ball",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1716,
-        "head": "TOY FURY Upstairs: the repair strip never fires for the player",
-        "detail": "zone-ride has been red on it on the old road too (found by row 1701, 2026-11-30) fable game-keyrace",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1257,
+    "shippedTotal": 1258,
     "shippedOn": {
       "2026-11-26": 48,
       "2026-11-27": 31,
@@ -4028,8 +4021,8 @@
       "2026-11-29": 26,
       "2026-11-30": 45,
       "2026-12-01": 39,
-      "2026-12-02": 9
+      "2026-12-02": 10
     }
   },
-  "changed": "2026-12-02T18:49:13.295Z"
+  "changed": "2026-12-02T19:09:13.270Z"
 }
