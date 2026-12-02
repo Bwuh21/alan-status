@@ -3338,14 +3338,16 @@
         "detail": "close that way in",
         "lane": "arcade",
         "since": "2026-12-02 12:14"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1794,
         "head": "LAUNCH: POOL POCKETS",
-        "detail": "a slow ball near a pocket is never PULLED in; it drops only when it rolls over the edge on its own"
-      },
+        "detail": "a slow ball near a pocket is never PULLED in; it drops only when it rolls over the edge on its own",
+        "lane": "arcade",
+        "since": "2026-12-02 12:44"
+      }
+    ],
+    "next": [
       {
         "n": 1798,
         "head": "LAUNCH: POOL RULES",
@@ -4029,5 +4031,5 @@
       "2026-12-02": 9
     }
   },
-  "changed": "2026-12-02T18:39:13.137Z"
+  "changed": "2026-12-02T18:49:13.295Z"
 }
