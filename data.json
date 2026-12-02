@@ -3863,6 +3863,10 @@
       {
         "n": 1785,
         "head": "FloodWorks's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
+      },
+      {
+        "n": 1786,
+        "head": "GnomeWatch's own dev/check.mjs went red (nightly instrument sweep, 2026-12-02)"
       }
     ],
     "waiting": [
@@ -3964,5 +3968,5 @@
       "2026-12-02": 3
     }
   },
-  "changed": "2026-12-02T11:40:13.844Z"
+  "changed": "2026-12-02T11:49:41.856Z"
 }
