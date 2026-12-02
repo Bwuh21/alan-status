@@ -3872,6 +3872,10 @@
       {
         "n": 1789,
         "head": "CHECKS: the shuffleboard checks are stale or cannot finish on a busy box"
+      },
+      {
+        "n": 1790,
+        "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
       }
     ],
     "waiting": [
@@ -3974,5 +3978,5 @@
       "2026-12-02": 4
     }
   },
-  "changed": "2026-12-02T11:54:15.965Z"
+  "changed": "2026-12-02T12:04:15.638Z"
 }
