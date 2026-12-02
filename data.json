@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:45:00.000Z",
+  "updated": "2026-12-02T09:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -848,6 +848,11 @@
           "text": "Pool: the white has to fall in before Scratch is called, and every rack is real 8-ball (Zack, 2026-12-01, row 1760)",
           "status": "done",
           "note": "Live 12-01, read back off the domain. Scratch used to be called the moment the white reached the pocket, while it was still on the cloth. Now the word, its sound, the foul and ball in hand all wait until the white has…"
+        },
+        {
+          "text": "Pool: the spare cue leaves the table during a game, and you can see yourself in the overhead view (Zack, 2026-12-01, row 1761)",
+          "status": "done",
+          "note": "Live 12-02, read back off the domain. The cue leaning at the foot of the table is now put away from the break to the end of the match, for both players and anyone watching, and comes back when the table is free. In the…"
         }
       ]
     },
@@ -3313,13 +3318,6 @@
   "stack": {
     "building": [
       {
-        "n": 1761,
-        "head": "LAUNCH: POOL LOOK",
-        "detail": "the spare cue leaves the table during a game, and you can see your own head in the overhead view",
-        "lane": "arcade",
-        "since": "2026-12-02 00:54"
-      },
-      {
         "n": 1767,
         "head": "LAUNCH: A BOWLING PIN FLOATS by the entrance",
         "detail": "find it, photograph it, put it on something",
@@ -3332,6 +3330,13 @@
         "detail": "the 1 2 3 engraved into the wood, not green paint, and you can SEE YOUR PLAYER at the table (Zack, keyboard, 2026-12-01) fable region-shuffle",
         "lane": "arcade2",
         "since": "2026-12-02 00:59"
+      },
+      {
+        "n": 1771,
+        "head": "LAUNCH: SHUFFLEBOARD HARDER",
+        "detail": "it should take real mastery to get it down (Zack, keyboard, 2026-12-01) fable region-shuffle",
+        "lane": "arcade2",
+        "since": "2026-12-02 02:49"
       }
     ],
     "next": [
@@ -3358,11 +3363,6 @@
         "n": 1766,
         "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
         "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable"
-      },
-      {
-        "n": 1771,
-        "head": "LAUNCH: SHUFFLEBOARD HARDER",
-        "detail": "it should take real mastery to get it down (Zack, keyboard, 2026-12-01) fable region-shuffle"
       },
       {
         "n": 1772,
@@ -3833,6 +3833,11 @@
       {
         "n": 1778,
         "head": "TOOLS: land-worktree.mjs refuses the whole landing when the shared disk copy of arcade.html is behind HEAD, though its recipe says that case"
+      },
+      {
+        "n": 1779,
+        "head": "ARCADE: BarPool desk overhead",
+        "detail": "the table sits under the LEAVE GAME button and the bottom tray covers part of the cloth (pre-existing, seen in row 1761 shots, 2026-12-02)"
       }
     ],
     "waiting": [
@@ -3858,6 +3863,12 @@
         "n": 1769,
         "head": "LAUNCH: AIR HOCKEY",
         "detail": "the puck stays ROUND when it moves (Zack, keyboard, 2026-12-01) region-hockey",
+        "date": "2026-12-02"
+      },
+      {
+        "n": 1761,
+        "head": "LAUNCH: POOL LOOK",
+        "detail": "the spare cue leaves the table during a game, and you can see your own head in the overhead view",
         "date": "2026-12-02"
       },
       {
@@ -3914,14 +3925,9 @@
         "n": 1566,
         "head": "TOY FURY: show a rival's wake before rivals are given a slipstream (left over from row 1543, measured 2026-11-26)",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1565,
-        "head": "ARCADE: a launch pad near the Toy Fury race island has something solid standing 1.7 m inside it (seen by arcade building row 1539, 2026-11-2",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1249,
+    "shippedTotal": 1250,
     "shippedOn": {
       "2026-11-26": 48,
       "2026-11-27": 31,
@@ -3929,8 +3935,8 @@
       "2026-11-29": 26,
       "2026-11-30": 45,
       "2026-12-01": 39,
-      "2026-12-02": 1
+      "2026-12-02": 2
     }
   },
-  "changed": "2026-12-02T08:49:13.833Z"
+  "changed": "2026-12-02T08:54:14.893Z"
 }
