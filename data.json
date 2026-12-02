@@ -3855,6 +3855,10 @@
       {
         "n": 1783,
         "head": "DarkRoom's own dev/check.mjs went red (nightly instrument sweep, 2026-12-02)"
+      },
+      {
+        "n": 1784,
+        "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
       }
     ],
     "waiting": [
@@ -3956,5 +3960,5 @@
       "2026-12-02": 3
     }
   },
-  "changed": "2026-12-02T11:24:33.957Z"
+  "changed": "2026-12-02T11:33:02.199Z"
 }
