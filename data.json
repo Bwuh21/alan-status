@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-02T09:05:00.000Z",
+  "updated": "2026-12-02T09:52:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "A bowling pin floating by the entrance -- find it and put it on something (Zack, 2026-12-01, row 1767)",
+          "status": "done",
+          "note": "Live 12-02, read back off the domain. It was the big glowing pin inside the bowling hall, just beside the door you walk in by. It hung on two wires too thin for any screen to show, so it looked like it was floating. Now…"
+        },
         {
           "text": "Air hockey: the puck stays round when it moves, no more morphing into an oval (Zack, 2026-12-01, row 1769)",
           "status": "done",
@@ -3318,13 +3323,6 @@
   "stack": {
     "building": [
       {
-        "n": 1767,
-        "head": "LAUNCH: A BOWLING PIN FLOATS by the entrance",
-        "detail": "find it, photograph it, put it on something",
-        "lane": "arcade",
-        "since": "2026-12-02 00:59"
-      },
-      {
         "n": 1762,
         "head": "LAUNCH: POOL 2v2",
         "detail": "teams on the play menu, a bot can fill a seat",
@@ -3840,6 +3838,11 @@
         "n": 1779,
         "head": "ARCADE: BarPool desk overhead",
         "detail": "the table sits under the LEAVE GAME button and the bottom tray covers part of the cloth (pre-existing, seen in row 1761 shots, 2026-12-02)"
+      },
+      {
+        "n": 1780,
+        "head": "ARCADE: bowling hall paper lanterns over the lanes hang on 6 mm wires no screen draws",
+        "detail": "check they do not read as floating (seen while fixing row 1767, 2026-12-02)"
       }
     ],
     "waiting": [
@@ -3865,6 +3868,12 @@
         "n": 1769,
         "head": "LAUNCH: AIR HOCKEY",
         "detail": "the puck stays ROUND when it moves (Zack, keyboard, 2026-12-01) region-hockey",
+        "date": "2026-12-02"
+      },
+      {
+        "n": 1767,
+        "head": "LAUNCH: A BOWLING PIN FLOATS by the entrance",
+        "detail": "find it, photograph it, put it on something",
         "date": "2026-12-02"
       },
       {
@@ -3922,14 +3931,9 @@
         "n": 1567,
         "head": "TOY FURY: the Grand Tour rug short cut does not punish a sloppy line, and the three drift-meter sounds have not been heard by a person (left",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1566,
-        "head": "TOY FURY: show a rival's wake before rivals are given a slipstream (left over from row 1543, measured 2026-11-26)",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1250,
+    "shippedTotal": 1251,
     "shippedOn": {
       "2026-11-26": 48,
       "2026-11-27": 31,
@@ -3937,8 +3941,8 @@
       "2026-11-29": 26,
       "2026-11-30": 45,
       "2026-12-01": 39,
-      "2026-12-02": 2
+      "2026-12-02": 3
     }
   },
-  "changed": "2026-12-02T09:04:21.004Z"
+  "changed": "2026-12-02T09:55:05.829Z"
 }
