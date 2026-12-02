@@ -3326,15 +3326,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1771,
-        "head": "LAUNCH: SHUFFLEBOARD HARDER",
-        "detail": "it should take real mastery to get it down (Zack, keyboard, 2026-12-01) fable region-shuffle",
-        "lane": "arcade2",
-        "since": "2026-12-02 02:49"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1763,
@@ -3883,6 +3875,11 @@
       {
         "n": 1792,
         "head": "CHECKS: pool-tie-check line A reads \"Room seats: 0 / 2\" (pre-existing, seen on row 1762, 2026-12-02)"
+      },
+      {
+        "n": 1793,
+        "head": "ARCADE: shuffleboard",
+        "detail": "let a player PICK the house level on the play menu (left over from row 1771, 2026-12-02)"
       }
     ],
     "waiting": [
@@ -3904,6 +3901,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1771,
+        "head": "LAUNCH: SHUFFLEBOARD HARDER",
+        "detail": "it should take real mastery to get it down (Zack, keyboard, 2026-12-01) fable region-shuffle",
+        "date": "2026-12-02"
+      },
       {
         "n": 1770,
         "head": "LAUNCH: SHUFFLEBOARD LOOK",
@@ -3967,14 +3970,9 @@
         "n": 1607,
         "head": "WATCH strip reads as one run-on word to a screen reader",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1605,
-        "head": "WATCH for darts and the other bar games that have a live match",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1253,
+    "shippedTotal": 1254,
     "shippedOn": {
       "2026-11-26": 48,
       "2026-11-27": 31,
@@ -3982,8 +3980,8 @@
       "2026-11-29": 26,
       "2026-11-30": 45,
       "2026-12-01": 39,
-      "2026-12-02": 5
+      "2026-12-02": 6
     }
   },
-  "changed": "2026-12-02T12:19:17.173Z"
+  "changed": "2026-12-02T13:44:13.888Z"
 }
