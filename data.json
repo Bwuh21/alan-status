@@ -3329,6 +3329,15 @@
     "building": [],
     "next": [
       {
+        "n": 1796,
+        "head": "LAUNCH: SKIN SHOP",
+        "detail": "only the six skins on today's shelf can be bought with tickets (20% off); every other skin comes from the case; every skin comes around"
+      },
+      {
+        "n": 1797,
+        "head": "LAUNCH: CONNECT DISCORD pays 200 tickets, not one spin"
+      },
+      {
         "n": 1794,
         "head": "LAUNCH: POOL POCKETS",
         "detail": "a slow ball near a pocket is never PULLED in; it drops only when it rolls over the edge on its own"
@@ -3993,5 +4002,5 @@
       "2026-12-02": 6
     }
   },
-  "changed": "2026-12-02T16:24:14.706Z"
+  "changed": "2026-12-02T16:29:14.667Z"
 }
