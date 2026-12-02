@@ -3338,6 +3338,12 @@
   "stack": {
     "building": [
       {
+        "n": 1806,
+        "head": "POOL HOUSE RE-TUNE after row 1794's real pockets: the house pots 6 to 10 points less, so its win rates moved",
+        "lane": "arcade",
+        "since": "2026-12-02 17:04"
+      },
+      {
         "n": 1798,
         "head": "LAUNCH: POOL RULES",
         "detail": "sinking one of the OTHER side's balls ends your turn, even if you sank your own on the same shot",
@@ -3346,10 +3352,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1806,
-        "head": "POOL HOUSE RE-TUNE after row 1794's real pockets: the house pots 6 to 10 points less, so its win rates moved"
-      },
       {
         "n": 1799,
         "head": "LAUNCH: POOL AIM",
@@ -4028,5 +4030,5 @@
       "2026-12-02": 11
     }
   },
-  "changed": "2026-12-02T23:04:13.260Z"
+  "changed": "2026-12-02T23:09:14.199Z"
 }
