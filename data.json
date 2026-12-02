@@ -3843,6 +3843,10 @@
         "n": 1780,
         "head": "ARCADE: bowling hall paper lanterns over the lanes hang on 6 mm wires no screen draws",
         "detail": "check they do not read as floating (seen while fixing row 1767, 2026-12-02)"
+      },
+      {
+        "n": 1781,
+        "head": "Chalkline's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
       }
     ],
     "waiting": [
@@ -3944,5 +3948,5 @@
       "2026-12-02": 3
     }
   },
-  "changed": "2026-12-02T09:55:05.829Z"
+  "changed": "2026-12-02T11:19:26.705Z"
 }
