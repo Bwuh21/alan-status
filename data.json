@@ -3306,13 +3306,23 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1761,
         "head": "LAUNCH: POOL LOOK",
-        "detail": "the spare cue leaves the table during a game, and you can see your own head in the overhead view"
+        "detail": "the spare cue leaves the table during a game, and you can see your own head in the overhead view",
+        "lane": "arcade",
+        "since": "2026-12-02 00:54"
       },
+      {
+        "n": 1769,
+        "head": "LAUNCH: AIR HOCKEY",
+        "detail": "the puck stays ROUND when it moves (Zack, keyboard, 2026-12-01) region-hockey",
+        "lane": "arcade2",
+        "since": "2026-12-02 00:54"
+      }
+    ],
+    "next": [
       {
         "n": 1767,
         "head": "LAUNCH: A BOWLING PIN FLOATS by the entrance",
@@ -3341,11 +3351,6 @@
         "n": 1766,
         "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
         "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable"
-      },
-      {
-        "n": 1769,
-        "head": "LAUNCH: AIR HOCKEY",
-        "detail": "the puck stays ROUND when it moves (Zack, keyboard, 2026-12-01) region-hockey"
       },
       {
         "n": 1770,
@@ -3915,5 +3920,5 @@
       "2026-12-01": 39
     }
   },
-  "changed": "2026-12-02T00:54:13.715Z"
+  "changed": "2026-12-02T06:59:13.399Z"
 }
