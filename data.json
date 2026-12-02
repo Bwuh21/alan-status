@@ -3325,6 +3325,13 @@
         "since": "2026-12-02 00:59"
       },
       {
+        "n": 1762,
+        "head": "LAUNCH: POOL 2v2",
+        "detail": "teams on the play menu, a bot can fill a seat",
+        "lane": "arcade",
+        "since": "2026-12-02 02:59"
+      },
+      {
         "n": 1770,
         "head": "LAUNCH: SHUFFLEBOARD LOOK",
         "detail": "the 1 2 3 engraved into the wood, not green paint, and you can SEE YOUR PLAYER at the table (Zack, keyboard, 2026-12-01) fable region-shuffle",
@@ -3340,11 +3347,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1762,
-        "head": "LAUNCH: POOL 2v2",
-        "detail": "teams on the play menu, a bot can fill a seat"
-      },
       {
         "n": 1763,
         "head": "LAUNCH: POOL HOST SETTINGS",
@@ -3938,5 +3940,5 @@
       "2026-12-02": 2
     }
   },
-  "changed": "2026-12-02T08:54:14.893Z"
+  "changed": "2026-12-02T09:04:21.004Z"
 }
