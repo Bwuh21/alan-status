@@ -3333,13 +3333,15 @@
         "detail": "only the six skins on today's shelf can be bought with tickets (20% off); every other skin comes from the case; every skin comes around",
         "lane": "arcade",
         "since": "2026-12-02 10:30"
+      },
+      {
+        "n": 1797,
+        "head": "LAUNCH: CONNECT DISCORD pays 200 tickets, not one spin",
+        "lane": "arcade",
+        "since": "2026-12-02 10:34"
       }
     ],
     "next": [
-      {
-        "n": 1797,
-        "head": "LAUNCH: CONNECT DISCORD pays 200 tickets, not one spin"
-      },
       {
         "n": 1794,
         "head": "LAUNCH: POOL POCKETS",
@@ -4015,5 +4017,5 @@
       "2026-12-02": 6
     }
   },
-  "changed": "2026-12-02T16:34:13.969Z"
+  "changed": "2026-12-02T16:39:14.399Z"
 }
