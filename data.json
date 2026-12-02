@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:15:00.000Z",
+  "updated": "2026-12-01T22:40:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -838,6 +838,11 @@
           "text": "The free practice rack at the bar pool table was too hard to win on a first go",
           "status": "done",
           "note": "LIVE 11-20, read back off the domain. A first-timer was losing every practice rack: the house ran 4-5 balls a visit, and the commonest way to lose was knocking the 8 in by accident before your own balls were down. Two…"
+        },
+        {
+          "text": "Pool: the white has to fall in before Scratch is called, and every rack is real 8-ball (Zack, 2026-12-01, row 1760)",
+          "status": "done",
+          "note": "Live 12-01, read back off the domain. Scratch used to be called the moment the white reached the pocket, while it was still on the cloth. Now the word, its sound, the foul and ball in hand all wait until the white has…"
         }
       ]
     },
@@ -3303,13 +3308,6 @@
   "stack": {
     "building": [
       {
-        "n": 1760,
-        "head": "LAUNCH: POOL RULES",
-        "detail": "the cue ball FALLS before SCRATCH is called, and every rack is standard 8-ball",
-        "lane": "arcade",
-        "since": "2026-12-01 14:51"
-      },
-      {
         "n": 1768,
         "head": "LAUNCH: BOWLING",
         "detail": "every knocked-down pin stays in view until it is swept into the back, and a real gutter the ball drops INTO (Zack, keyboard, 2026-12-01: \"next in queue is bowling\") fable region-bowl",
@@ -3845,6 +3843,12 @@
     ],
     "shipped": [
       {
+        "n": 1760,
+        "head": "LAUNCH: POOL RULES",
+        "detail": "the cue ball FALLS before SCRATCH is called, and every rack is standard 8-ball",
+        "date": "2026-12-01"
+      },
+      {
         "n": 1716,
         "head": "TOY FURY Upstairs: the repair strip never fires for the player",
         "detail": "zone-ride has been red on it on the old road too (found by row 1701, 2026-11-30) fable game-keyrace",
@@ -3901,14 +3905,9 @@
         "n": 1563,
         "head": "Toy Fury: two friends who reach one item box in the same instant can both get an item (Codex review of row 1540, 2026-11-26)",
         "date": "2026-12-01"
-      },
-      {
-        "n": 1562,
-        "head": "ARCADE: \"Cannot read properties of undefined (reading 'isReady')\" thrown once after a teleport (seen by arcade building row 1538, 2026-11-26",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1246,
+    "shippedTotal": 1247,
     "shippedOn": {
       "2026-11-25": 1,
       "2026-11-26": 48,
@@ -3916,8 +3915,8 @@
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
-      "2026-12-01": 37
+      "2026-12-01": 38
     }
   },
-  "changed": "2026-12-01T21:09:14.751Z"
+  "changed": "2026-12-02T00:44:13.728Z"
 }
