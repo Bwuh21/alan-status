@@ -3356,13 +3356,23 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1763,
         "head": "LAUNCH: POOL HOST SETTINGS",
-        "detail": "the first player at the table picks 1v1 or 2v2, the bot's level, and the aim line on or off"
+        "detail": "the first player at the table picks 1v1 or 2v2, the bot's level, and the aim line on or off",
+        "lane": "arcade",
+        "since": "2026-12-03 08:49"
       },
+      {
+        "n": 1773,
+        "head": "LAUNCH: SKATE",
+        "detail": "a FRONTFLIP and a BACKFLIP (Zack, keyboard, 2026-12-01) fable region-skate",
+        "lane": "arcade2",
+        "since": "2026-12-03 08:49"
+      }
+    ],
+    "next": [
       {
         "n": 1764,
         "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first"
@@ -3385,11 +3395,6 @@
         "n": 1766,
         "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
         "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable"
-      },
-      {
-        "n": 1773,
-        "head": "LAUNCH: SKATE",
-        "detail": "a FRONTFLIP and a BACKFLIP (Zack, keyboard, 2026-12-01) fable region-skate"
       },
       {
         "n": 1570,
@@ -4024,5 +4029,5 @@
       "2026-12-03": 4
     }
   },
-  "changed": "2026-12-03T10:14:13.713Z"
+  "changed": "2026-12-03T14:54:13.410Z"
 }
