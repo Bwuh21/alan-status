@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-03T10:12:21.468Z",
+  "updated": "2026-12-03T19:15:45.107Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Skate park: a frontflip and a backflip. Hold one button in the air to tuck and turn, let go to open out, land wheels down (Zack, 2026-12-01, row 1773)",
+          "status": "done",
+          "note": "Live 12-03, read back off the domain. In the air, hold V for a frontflip or Z for a backflip (BACK and FRONT buttons on a phone). Holding tucks you and turns you fast, letting go opens you out. Land close to upright and…"
+        },
         {
           "text": "Ping pong: the bat stops bobbing up and down with the ball; it waits at a ready height and rises once into the stroke (Zack, 2026-12-01, row 1772)",
           "status": "done",
@@ -3364,13 +3369,6 @@
         "since": "2026-12-03 08:54"
       },
       {
-        "n": 1773,
-        "head": "LAUNCH: SKATE",
-        "detail": "a FRONTFLIP and a BACKFLIP (Zack, keyboard, 2026-12-01) fable region-skate",
-        "lane": "arcade2",
-        "since": "2026-12-03 08:49"
-      },
-      {
         "n": 1575,
         "head": "PING PONG with a friend: when the friend drops mid-match, the host's card never says they left",
         "lane": "arcade2",
@@ -3922,6 +3920,16 @@
         "n": 1807,
         "head": "ARCADE: pool watcher",
         "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02)"
+      },
+      {
+        "n": 1809,
+        "head": "POOL: team-pick-check has been stale since row 1709",
+        "detail": "it fails at HEAD as well, so it proves nothing about pool's team pick. Rewrite it for the card that shows only once a second player sits, and the host settings from row 1763"
+      },
+      {
+        "n": 1810,
+        "head": "SHIP TOOLING: the clone lock does not stop a second ship",
+        "detail": "on 2026-12-03 13:11 the pool row 1763 ship committed and pushed the deploy clone while arcade2 held the lock (taken ~13:05, arcade2's packed lobby already sitting in the clone's working tree)"
       }
     ],
     "waiting": [
@@ -3959,6 +3967,12 @@
         "n": 1795,
         "head": "LAUNCH: POOL CUE",
         "detail": "the gap in the stick just before the tip",
+        "date": "2026-12-03"
+      },
+      {
+        "n": 1773,
+        "head": "LAUNCH: SKATE",
+        "detail": "a FRONTFLIP and a BACKFLIP (Zack, keyboard, 2026-12-01) fable region-skate",
         "date": "2026-12-03"
       },
       {
@@ -4007,15 +4021,9 @@
         "head": "LAUNCH: SKIN SHOP",
         "detail": "only the six skins on today's shelf can be bought with tickets (20% off); every other skin comes from the case; every skin comes around",
         "date": "2026-12-02"
-      },
-      {
-        "n": 1794,
-        "head": "LAUNCH: POOL POCKETS",
-        "detail": "a slow ball near a pocket is never PULLED in; it drops only when it rolls over the edge on its own",
-        "date": "2026-12-02"
       }
     ],
-    "shippedTotal": 1266,
+    "shippedTotal": 1267,
     "shippedOn": {
       "2026-11-27": 31,
       "2026-11-28": 11,
@@ -4023,8 +4031,8 @@
       "2026-11-30": 45,
       "2026-12-01": 39,
       "2026-12-02": 13,
-      "2026-12-03": 5
+      "2026-12-03": 6
     }
   },
-  "changed": "2026-12-03T19:14:13.291Z"
+  "changed": "2026-12-03T19:24:14.565Z"
 }
