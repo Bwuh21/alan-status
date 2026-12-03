@@ -3345,6 +3345,13 @@
         "since": "2026-12-02 20:44"
       },
       {
+        "n": 1795,
+        "head": "LAUNCH: POOL CUE",
+        "detail": "the gap in the stick just before the tip",
+        "lane": "arcade",
+        "since": "2026-12-02 23:04"
+      },
+      {
         "n": 1803,
         "head": "LAUNCH: SHUFFLEBOARD gets the POOL TABLE treatment",
         "detail": "it looks amazing and it feels smooth (Zack, keyboard, 2026-12-02) fable region-shuffle",
@@ -3360,11 +3367,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1795,
-        "head": "LAUNCH: POOL CUE",
-        "detail": "the gap in the stick just before the tip"
-      },
       {
         "n": 1763,
         "head": "LAUNCH: POOL HOST SETTINGS",
@@ -4027,5 +4029,5 @@
       "2026-12-02": 13
     }
   },
-  "changed": "2026-12-03T05:04:13.882Z"
+  "changed": "2026-12-03T05:09:14.116Z"
 }
