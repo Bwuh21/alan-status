@@ -3344,6 +3344,13 @@
         "since": "2026-12-02 17:04"
       },
       {
+        "n": 1799,
+        "head": "LAUNCH: POOL AIM",
+        "detail": "the game never lines the shot up for you; aiming is the player's job",
+        "lane": "arcade",
+        "since": "2026-12-02 20:44"
+      },
+      {
         "n": 1803,
         "head": "LAUNCH: SHUFFLEBOARD gets the POOL TABLE treatment",
         "detail": "it looks amazing and it feels smooth (Zack, keyboard, 2026-12-02) fable region-shuffle",
@@ -3359,11 +3366,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1799,
-        "head": "LAUNCH: POOL AIM",
-        "detail": "the game never lines the shot up for you; aiming is the player's job"
-      },
       {
         "n": 1795,
         "head": "LAUNCH: POOL CUE",
@@ -4032,5 +4034,5 @@
       "2026-12-02": 12
     }
   },
-  "changed": "2026-12-03T02:09:16.398Z"
+  "changed": "2026-12-03T02:49:14.198Z"
 }
