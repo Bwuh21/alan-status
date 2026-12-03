@@ -3377,10 +3377,6 @@
     ],
     "next": [
       {
-        "n": 1808,
-        "head": "UNDERCROFT HANDOFF: write tools-needs.md for Ben and push it to the shared repo"
-      },
-      {
         "n": 1804,
         "head": "LAUNCH: STARDUST SOCIAL",
         "detail": "the outside of the building matches the inside"
@@ -3745,5 +3741,5 @@
       "2026-12-03": 6
     }
   },
-  "changed": "2026-12-03T19:44:13.382Z"
+  "changed": "2026-12-03T19:49:20.672Z"
 }
