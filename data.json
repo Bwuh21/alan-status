@@ -3367,14 +3367,23 @@
         "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first",
         "lane": "arcade",
         "since": "2026-12-03 08:54"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1804,
         "head": "LAUNCH: STARDUST SOCIAL",
-        "detail": "the outside of the building matches the inside"
+        "detail": "the outside of the building matches the inside",
+        "lane": "arcade",
+        "since": "2026-12-03 16:31"
       },
+      {
+        "n": 1718,
+        "head": "DARTS: the room call still says \"is waiting at the oche\"",
+        "detail": "say \"at the dart board\" (found by row 1707, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-03 16:31"
+      }
+    ],
+    "next": [
       {
         "n": 1765,
         "head": "LAUNCH: GOT NEXT",
@@ -3493,11 +3502,6 @@
       {
         "n": 1717,
         "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
-      },
-      {
-        "n": 1718,
-        "head": "DARTS: the room call still says \"is waiting at the oche\"",
-        "detail": "say \"at the dart board\" (found by row 1707, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1719,
@@ -3733,5 +3737,5 @@
       "2026-12-03": 8
     }
   },
-  "changed": "2026-12-03T22:26:08.242Z"
+  "changed": "2026-12-03T22:34:35.128Z"
 }
