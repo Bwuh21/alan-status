@@ -3377,6 +3377,10 @@
         "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first"
       },
       {
+        "n": 1808,
+        "head": "UNDERCROFT HANDOFF: write tools-needs.md for Ben and push it to the shared repo"
+      },
+      {
         "n": 1804,
         "head": "LAUNCH: STARDUST SOCIAL",
         "detail": "the outside of the building matches the inside"
@@ -4029,5 +4033,5 @@
       "2026-12-02": 13
     }
   },
-  "changed": "2026-12-03T05:09:14.116Z"
+  "changed": "2026-12-03T06:29:25.571Z"
 }
