@@ -3400,91 +3400,12 @@
         "head": "POOL with a friend: what a friend sees of the balls under delay was never measured"
       },
       {
-        "n": 1571,
-        "head": "BOWLING with a friend: what a friend sees of the ball under delay was never measured"
-      },
-      {
         "n": 1572,
         "head": "AIR HOCKEY with a friend: the puck is still one trip late on a slow connection, and 9 to 13 jumps per 10 s remain (left over from row 1541, "
       },
       {
         "n": 1573,
         "head": "Multiplayer: a host slowed 20x still sends friends only 5 updates a second (left over from row 1177, 2026-11-26)"
-      },
-      {
-        "n": 1574,
-        "head": "The front-door check is broken: it pokes a coins readout the lobby no longer has, and dies before its signed-in half"
-      },
-      {
-        "n": 1576,
-        "head": "two old Party Planet checks still read PARTY_ROUNDS / partyBag, which row 770 removed"
-      },
-      {
-        "n": 1577,
-        "head": "OUT OF THE SUN: one frame fault seen once in the party bell run, never caught again"
-      },
-      {
-        "n": 1578,
-        "head": "BROADSIDE BAY: half the quick rounds end on the clock with two ships afloat",
-        "detail": "close the bay in the last 30 seconds"
-      },
-      {
-        "n": 1579,
-        "head": "BROADSIDE BAY: the watching captain",
-        "detail": "a sunk player should see every sinking land and get a smooth cut when the leader changes"
-      },
-      {
-        "n": 1580,
-        "head": "LAST HEX: the ghost crack's loose ends",
-        "detail": "a refused tap gives no answer, and no party test drives a guest whose own fall the host overrules"
-      },
-      {
-        "n": 1581,
-        "head": "LIVE WIRE loose ends after the want-the-bomb flip"
-      },
-      {
-        "n": 1582,
-        "head": "arcade: the Live Wire party blurb still describes the OLD rule"
-      },
-      {
-        "n": 1583,
-        "head": "SPLATFLAG: clear out the flag-era leftovers after the freeze-tag rebuild"
-      },
-      {
-        "n": 1584,
-        "head": "arcade: the Splatflag party blurb still says capture the flag"
-      },
-      {
-        "n": 1585,
-        "head": "SPLATFLAG: its picture still shows the flag game"
-      },
-      {
-        "n": 1586,
-        "head": "arcade: the row 770 party test no longer presses READY"
-      },
-      {
-        "n": 1587,
-        "head": "LastCall: a first-timer walks into holes the bots leave in the first 10 seconds"
-      },
-      {
-        "n": 1588,
-        "head": "LastCall: the skill ladder's difficulty order does not hold at 8 seeds, before row 963 and after"
-      },
-      {
-        "n": 1589,
-        "head": "SecondWind on a phone: the stranger saw a half-cut round button and two unlabeled colored bars"
-      },
-      {
-        "n": 1590,
-        "head": "SecondWind: when your partner goes down, draw a line from you to their beacon labeled \"YOUR PARTNER CAN BLINK HERE\" (Codex 2026-11-26 deep d"
-      },
-      {
-        "n": 1591,
-        "head": "SecondWind's party check fails one step: \"both friends down ends the round, and a new one starts with everyone up\""
-      },
-      {
-        "n": 1592,
-        "head": "Broadside Bay duel on a phone held sideways: the \"QUIT EARLY AND EVERY STAKE COMES BACK\" line runs under the how-to card"
       },
       {
         "n": 1593,
@@ -3503,18 +3424,6 @@
         "head": "the room's solo-paid names no receipt, so a game cannot tell which round a slow settle belongs to"
       },
       {
-        "n": 1597,
-        "head": "bowling with 3 in a room: the phone friend standing by the alley bench never sees \"X is waiting at Lane 2 · Join\""
-      },
-      {
-        "n": 1598,
-        "head": "Broadside Bay's rating-check fails two input steps on and off: \"the wheel answers a drag\" and \"the arrows walk the gold patch out\""
-      },
-      {
-        "n": 1602,
-        "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-11-27)"
-      },
-      {
         "n": 1609,
         "head": "A player re-holding a table after a friend leaves can lose it to the line"
       },
@@ -3525,10 +3434,6 @@
       {
         "n": 1611,
         "head": "Shuffleboard and ping pong solo-house legs in seat-lock-check"
-      },
-      {
-        "n": 1613,
-        "head": "Toy Fury's first-five-check goes red on luck twice: a no-items race makes \"?\" read \"1 of 4\", and once the ITEM button was missing from the c"
       },
       {
         "n": 1616,
@@ -3552,10 +3457,6 @@
         "head": "pong-party-check is red at HEAD on three lines beyond row 1616's prompt line: a pink volley called the wrong way, under one hit a rally, and"
       },
       {
-        "n": 1629,
-        "head": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (hos"
-      },
-      {
         "n": 1630,
         "head": "BAR TABLES AND LANES with a friend: when the HOST's tab dies mid-match, prove the guest gets exactly one plain message"
       },
@@ -3564,16 +3465,8 @@
         "head": "LOBBY after a party match: three.js \"Cannot read properties of undefined (reading 'isReady')\" in checkMaterialsReady on the player left behi"
       },
       {
-        "n": 1632,
-        "head": "TRAP DOORS on a phone: the round menu button sits on top of the first player's score card (the name reads \"BER\" for EMBER)"
-      },
-      {
         "n": 1635,
         "head": "BAR MINI-GAMES, unfocused window: hockey, foosball and ping pong may run slow on a computer window that is not in front, the same 12 fps bac"
-      },
-      {
-        "n": 1636,
-        "head": "TOY FURY island: the side walls, stand legs and booster within 6 m of the door may still shove you (the check only reads 3 m)"
       },
       {
         "n": 1637,
@@ -3584,30 +3477,6 @@
         "head": "the other party games that use the graphics guard: does a host who loses graphics still freeze the guest?"
       },
       {
-        "n": 1648,
-        "head": "LastCall's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
-      },
-      {
-        "n": 1649,
-        "head": "LastHex's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
-      },
-      {
-        "n": 1651,
-        "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-11-29)"
-      },
-      {
-        "n": 1652,
-        "head": "Splatflag's own party check: three captures never end the match on either screen"
-      },
-      {
-        "n": 1653,
-        "head": "Second Wind's own party check: both friends down no longer starts a new round"
-      },
-      {
-        "n": 1657,
-        "head": "Team picker: Splatflag and Second Wind in their own teams too"
-      },
-      {
         "n": 1659,
         "head": "Host leaves a room where everyone came in by the backup road: the room reopens under a NEW code, so the other friend is stranded"
       },
@@ -3616,20 +3485,8 @@
         "head": "Host handover check: the room takes ~90 s to notice the host left, so the second guest never re-sits inside the check"
       },
       {
-        "n": 1679,
-        "head": "Dodgeball's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
-      },
-      {
-        "n": 1685,
-        "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
-      },
-      {
         "n": 1686,
         "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start"
-      },
-      {
-        "n": 1689,
-        "head": "teach-check-lint is red on five games' how-to checks: a step-advance wait is shorter than the card's 5.9 s hold"
       },
       {
         "n": 1691,
@@ -3644,18 +3501,6 @@
         "head": "nine more checks sign up a real account on the live database every run"
       },
       {
-        "n": 1694,
-        "head": "Toy Fury party and out: is the REPAIR gantry seen in time? Both bays sit 9 m after the start, past a 170 / 148 degree turn"
-      },
-      {
-        "n": 1704,
-        "head": "the six-player team screen SIDEWAYS, and 4v4 with eight real players"
-      },
-      {
-        "n": 1705,
-        "head": "the phone friend's \"... is waiting at Lane 2\" call is gone before anyone can tap Join"
-      },
-      {
         "n": 1717,
         "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
       },
@@ -3667,18 +3512,6 @@
       {
         "n": 1719,
         "head": "DARTS: \"Play a bot\" takes two taps when signed in, and the Rusty pick reads \"the leg pays 1 tickets\" with a button that says \"Pick above\" (f"
-      },
-      {
-        "n": 1720,
-        "head": "BOWLING with a friend: a ball thrown early can be lost, and then both screens wait for ever (found by row 1708, 2026-11-30) fable region-lob"
-      },
-      {
-        "n": 1721,
-        "head": "BOWLING play menu: three things row 1708 built but did not prove (found by row 1708, 2026-11-30) fable region-lobby"
-      },
-      {
-        "n": 1722,
-        "head": "BOWLING on a phone: while your friend bowls, your camera looks at the room, not at their ball (found by row 1708, 2026-11-30) fable region-l"
       },
       {
         "n": 1723,
@@ -3699,14 +3532,6 @@
         "head": "PING PONG checks: six older checks still drive the old paddle-is-your-hand table (found by row 1702, 2026-11-30) fable region-lobby"
       },
       {
-        "n": 1727,
-        "head": "FRONT DOOR on a slow phone: the spin may have lost frames now that the islands are drawn whole (found by row 1696, 2026-11-30) fable region-"
-      },
-      {
-        "n": 1728,
-        "head": "FRONT DOOR on a phone held upright: the spin flies through the plaza's arches and star posts (found by row 1696, 2026-11-30) fable region-lo"
-      },
-      {
         "n": 1729,
         "head": "CHECKS: gate-check.mjs is stale",
         "detail": "one red line and a crash that are the check's own (found by row 1696, 2026-11-30) fable region-lobby"
@@ -3714,11 +3539,6 @@
       {
         "n": 1730,
         "head": "THE PLAY MENU: someone waiting on ANOTHER ISLAND is missing from \"Looking for a game\" (found by row 1709, 2026-11-30) fable region-lobby"
-      },
-      {
-        "n": 1731,
-        "head": "CHECKS: party-check.mjs is red inside Shove Off on the build BEFORE row 1709 too",
-        "detail": "guests barely move, no champion (found by row 1709, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1732,
@@ -3732,14 +3552,6 @@
         "n": 1735,
         "head": "THE PLAY MENU: a guest who taps \"Sign in to wait for a player\"",
         "detail": "prove the whole walk with a REAL sign-in (found by row 1710, 2026-11-30) fable region-lobby"
-      },
-      {
-        "n": 1736,
-        "head": "TOY FURY: on every standard-width track the rivals still run in one file (found by row 1711, 2026-11-30) fable game-keyrace"
-      },
-      {
-        "n": 1737,
-        "head": "CHECKS: Toy Fury's zone-ride is red on Upstairs and the Grand Tour on the build BEFORE row 1711 too, and frame-profile cannot start a desk r"
       },
       {
         "n": 1738,
@@ -3762,25 +3574,9 @@
         "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands"
       },
       {
-        "n": 1743,
-        "head": "PROPOSAL (build nothing yet): show the room what friends are playing in a party game or Toy Fury"
-      },
-      {
         "n": 1744,
         "head": "CHAIN: a SHIPPED row was handed out a second time",
         "detail": "row 1698, 2026-12-01 03:04"
-      },
-      {
-        "n": 1745,
-        "head": "Strike City: cut the dead ball-return fetch code left by row 1444"
-      },
-      {
-        "n": 1746,
-        "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-01)"
-      },
-      {
-        "n": 1747,
-        "head": "BestLine's own check.mjs went red (nightly instrument sweep, 2026-12-01)"
       },
       {
         "n": 1748,
@@ -3793,54 +3589,6 @@
       {
         "n": 1750,
         "head": "ARCADE: the HOST putting their own phone away still ends the round for everyone"
-      },
-      {
-        "n": 1751,
-        "head": "Party launch harnesses tap the host button that lobby mode hid behind the Create tab: 10 of them cannot open a room"
-      },
-      {
-        "n": 1752,
-        "head": "Row 737's guest-toast check cannot start Volleyball: the toast never shows and no solo run is recorded, the same on the unchanged lobby"
-      },
-      {
-        "n": 1753,
-        "head": "Toy Fury's first-minute check can no longer play its PARTY leg: a lone host now waits at \"Lining up\" for a second player"
-      },
-      {
-        "n": 1754,
-        "head": "Toy Fury: the lesson card is a tall empty box around one line of words, upright and sideways"
-      },
-      {
-        "n": 1755,
-        "head": "bowling party check: it still expects the lone bowler's button to read \"Bowl solo\", but since row 1708 it reads \"Bowl\""
-      },
-      {
-        "n": 1756,
-        "head": "Splatflag: tutorial-gate-check's \"real input finished move and shoot\" step fails"
-      },
-      {
-        "n": 1757,
-        "head": "Toy Fury: a car that falls to the floor sits drawn into the floor or furniture before it is put back (left by arcade building row 1555, 2026"
-      },
-      {
-        "n": 1758,
-        "head": "Toy Fury: a car spun by an item just before Outside's pool jump falls in the water"
-      },
-      {
-        "n": 1759,
-        "head": "Toy Fury: draw the slipstream wake behind a FRIEND's car too (left over from row 1566, 2026-12-01)"
-      },
-      {
-        "n": 1774,
-        "head": "VERIFY: walk.mjs's phone house-home lane overshoots onto the toy house's front launch pad under load"
-      },
-      {
-        "n": 1775,
-        "head": "ARCADE: two launch pads on Party Planet have a game board's posts standing on their lit deck"
-      },
-      {
-        "n": 1776,
-        "head": "ARCADE: Strike City island's SHOW lane still hides its fallen pins and has a painted gutter strip"
       },
       {
         "n": 1777,
@@ -3857,41 +3605,8 @@
         "detail": "the table sits under the LEAVE GAME button and the bottom tray covers part of the cloth (pre-existing, seen in row 1761 shots, 2026-12-02)"
       },
       {
-        "n": 1780,
-        "head": "ARCADE: bowling hall paper lanterns over the lanes hang on 6 mm wires no screen draws",
-        "detail": "check they do not read as floating (seen while fixing row 1767, 2026-12-02)"
-      },
-      {
-        "n": 1781,
-        "head": "Chalkline's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
-      },
-      {
-        "n": 1782,
-        "head": "CornerPocket's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
-      },
-      {
-        "n": 1783,
-        "head": "DarkRoom's own dev/check.mjs went red (nightly instrument sweep, 2026-12-02)"
-      },
-      {
-        "n": 1784,
-        "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
-      },
-      {
-        "n": 1785,
-        "head": "FloodWorks's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
-      },
-      {
-        "n": 1786,
-        "head": "GnomeWatch's own dev/check.mjs went red (nightly instrument sweep, 2026-12-02)"
-      },
-      {
         "n": 1789,
         "head": "CHECKS: the shuffleboard checks are stale or cannot finish on a busy box"
-      },
-      {
-        "n": 1790,
-        "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-12-02)"
       },
       {
         "n": 1791,
@@ -3911,10 +3626,6 @@
         "n": 1801,
         "head": "SKIN SHOP: the SQL IS APPLIED (keyboard session 2026-12-02 ~11:15: steps 1-3 done, combined test passed, read-back 6 | 0 | t | 79 | 79, MIGR",
         "detail": "ONLY STEP 4 IS LEFT: walk the live shop (follows row 1796)"
-      },
-      {
-        "n": 1802,
-        "head": "SKIN SHOP phone: say \"from the case\" on the skin card, not only on the rack tag (follows row 1796)"
       },
       {
         "n": 1807,
@@ -4034,5 +3745,5 @@
       "2026-12-03": 6
     }
   },
-  "changed": "2026-12-03T19:24:14.565Z"
+  "changed": "2026-12-03T19:44:13.382Z"
 }
