@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:00:00.000Z",
+  "updated": "2026-12-03T02:10:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -3344,13 +3344,6 @@
         "since": "2026-12-02 17:04"
       },
       {
-        "n": 1798,
-        "head": "LAUNCH: POOL RULES",
-        "detail": "sinking one of the OTHER side's balls ends your turn, even if you sank your own on the same shot",
-        "lane": "arcade",
-        "since": "2026-12-02 13:09"
-      },
-      {
         "n": 1803,
         "head": "LAUNCH: SHUFFLEBOARD gets the POOL TABLE treatment",
         "detail": "it looks amazing and it feels smooth (Zack, keyboard, 2026-12-02) fable region-shuffle",
@@ -3929,6 +3922,11 @@
       {
         "n": 1802,
         "head": "SKIN SHOP phone: say \"from the case\" on the skin card, not only on the rack tag (follows row 1796)"
+      },
+      {
+        "n": 1807,
+        "head": "ARCADE: pool watcher",
+        "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02)"
       }
     ],
     "waiting": [
@@ -3960,6 +3958,12 @@
         "n": 1800,
         "head": "LAUNCH: TICKET SHOP",
         "detail": "the packs stop promising a Rare / Legendary / Divine skin, because a skin can no longer be bought outright",
+        "date": "2026-12-02"
+      },
+      {
+        "n": 1798,
+        "head": "LAUNCH: POOL RULES",
+        "detail": "sinking one of the OTHER side's balls ends your turn, even if you sank your own on the same shot",
         "date": "2026-12-02"
       },
       {
@@ -4015,15 +4019,9 @@
         "head": "LAUNCH: POOL LOOK",
         "detail": "the spare cue leaves the table during a game, and you can see your own head in the overhead view",
         "date": "2026-12-02"
-      },
-      {
-        "n": 1768,
-        "head": "LAUNCH: BOWLING",
-        "detail": "every knocked-down pin stays in view until it is swept into the back, and a real gutter the ball drops INTO (Zack, keyboard, 2026-12-01: \"next in queue is bowling\") fable region-bowl",
-        "date": "2026-12-01"
       }
     ],
-    "shippedTotal": 1259,
+    "shippedTotal": 1260,
     "shippedOn": {
       "2026-11-26": 48,
       "2026-11-27": 31,
@@ -4031,8 +4029,8 @@
       "2026-11-29": 26,
       "2026-11-30": 45,
       "2026-12-01": 39,
-      "2026-12-02": 11
+      "2026-12-02": 12
     }
   },
-  "changed": "2026-12-03T01:34:52.915Z"
+  "changed": "2026-12-03T02:09:16.398Z"
 }
