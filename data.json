@@ -3365,18 +3365,26 @@
         "since": "2026-12-03 08:49"
       },
       {
+        "n": 1764,
+        "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first",
+        "lane": "arcade",
+        "since": "2026-12-03 08:54"
+      },
+      {
         "n": 1773,
         "head": "LAUNCH: SKATE",
         "detail": "a FRONTFLIP and a BACKFLIP (Zack, keyboard, 2026-12-01) fable region-skate",
         "lane": "arcade2",
         "since": "2026-12-03 08:49"
+      },
+      {
+        "n": 1575,
+        "head": "PING PONG with a friend: when the friend drops mid-match, the host's card never says they left",
+        "lane": "arcade2",
+        "since": "2026-12-03 08:54"
       }
     ],
     "next": [
-      {
-        "n": 1764,
-        "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first"
-      },
       {
         "n": 1808,
         "head": "UNDERCROFT HANDOFF: write tools-needs.md for Ben and push it to the shared repo"
@@ -3415,10 +3423,6 @@
       {
         "n": 1574,
         "head": "The front-door check is broken: it pokes a coins readout the lobby no longer has, and dies before its signed-in half"
-      },
-      {
-        "n": 1575,
-        "head": "PING PONG with a friend: when the friend drops mid-match, the host's card never says they left"
       },
       {
         "n": 1576,
@@ -4029,5 +4033,5 @@
       "2026-12-03": 4
     }
   },
-  "changed": "2026-12-03T14:54:13.410Z"
+  "changed": "2026-12-03T14:59:13.452Z"
 }
