@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:52:00.000Z",
+  "updated": "2026-12-03T08:16:10.284Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -10,6 +10,11 @@
           "text": "Pool cue: the gap in the stick just before the tip (Zack, 2026-12-02, row 1795)",
           "status": "done",
           "note": "Live 12-03, read back off the domain. It was real: the wood stopped about 6 mm short of the cream band behind the blue tip, so a slit of cloth showed through. It was always there, not caused by the swing. The wood now…"
+        },
+        {
+          "text": "Shuffleboard gets the pool table treatment: it looks the part and it feels smooth (Zack, 2026-12-02, row 1803)",
+          "status": "done",
+          "note": "Live 12-03, read back off the domain. ONE QUESTION FOR YOU: does it now stand next to the pool table, yes or no, and what is the one thing that still looks or feels cheap? What changed. The throw is a flick, like…"
         },
         {
           "text": "Pool pockets: a slow ball is never pulled in; it drops only when it rolls over the edge on its own (Zack, 2026-12-02, row 1794)",
@@ -3348,13 +3353,6 @@
   "stack": {
     "building": [
       {
-        "n": 1803,
-        "head": "LAUNCH: SHUFFLEBOARD gets the POOL TABLE treatment",
-        "detail": "it looks amazing and it feels smooth (Zack, keyboard, 2026-12-02) fable region-shuffle",
-        "lane": "arcade2",
-        "since": "2026-12-02 17:57"
-      },
-      {
         "n": 1772,
         "head": "LAUNCH: PING PONG",
         "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke (Zack, keyboard, 2026-12-01) region-pong",
@@ -3947,6 +3945,12 @@
     ],
     "shipped": [
       {
+        "n": 1803,
+        "head": "LAUNCH: SHUFFLEBOARD gets the POOL TABLE treatment",
+        "detail": "it looks amazing and it feels smooth (Zack, keyboard, 2026-12-02) fable region-shuffle",
+        "date": "2026-12-03"
+      },
+      {
         "n": 1799,
         "head": "LAUNCH: POOL AIM",
         "detail": "the game never lines the shot up for you; aiming is the player's job",
@@ -4010,15 +4014,9 @@
         "head": "LAUNCH: SHUFFLEBOARD LOOK",
         "detail": "the 1 2 3 engraved into the wood, not green paint, and you can SEE YOUR PLAYER at the table (Zack, keyboard, 2026-12-01) fable region-shuffle",
         "date": "2026-12-02"
-      },
-      {
-        "n": 1769,
-        "head": "LAUNCH: AIR HOCKEY",
-        "detail": "the puck stays ROUND when it moves (Zack, keyboard, 2026-12-01) region-hockey",
-        "date": "2026-12-02"
       }
     ],
-    "shippedTotal": 1263,
+    "shippedTotal": 1264,
     "shippedOn": {
       "2026-11-27": 31,
       "2026-11-28": 11,
@@ -4026,8 +4024,8 @@
       "2026-11-30": 45,
       "2026-12-01": 39,
       "2026-12-02": 13,
-      "2026-12-03": 2
+      "2026-12-03": 3
     }
   },
-  "changed": "2026-12-03T07:54:14.046Z"
+  "changed": "2026-12-03T08:19:13.230Z"
 }
