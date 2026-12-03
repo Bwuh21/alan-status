@@ -3358,13 +3358,6 @@
   "stack": {
     "building": [
       {
-        "n": 1763,
-        "head": "LAUNCH: POOL HOST SETTINGS",
-        "detail": "the first player at the table picks 1v1 or 2v2, the bot's level, and the aim line on or off",
-        "lane": "arcade",
-        "since": "2026-12-03 08:49"
-      },
-      {
         "n": 1764,
         "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first",
         "lane": "arcade",
@@ -3975,6 +3968,12 @@
         "date": "2026-12-03"
       },
       {
+        "n": 1763,
+        "head": "LAUNCH: POOL HOST SETTINGS",
+        "detail": "the first player at the table picks 1v1 or 2v2, the bot's level, and the aim line on or off",
+        "date": "2026-12-03"
+      },
+      {
         "n": 1806,
         "head": "POOL HOUSE RE-TUNE after row 1794's real pockets: the house pots 6 to 10 points less, so its win rates moved",
         "date": "2026-12-02"
@@ -4014,15 +4013,9 @@
         "head": "LAUNCH: POOL POCKETS",
         "detail": "a slow ball near a pocket is never PULLED in; it drops only when it rolls over the edge on its own",
         "date": "2026-12-02"
-      },
-      {
-        "n": 1771,
-        "head": "LAUNCH: SHUFFLEBOARD HARDER",
-        "detail": "it should take real mastery to get it down (Zack, keyboard, 2026-12-01) fable region-shuffle",
-        "date": "2026-12-02"
       }
     ],
-    "shippedTotal": 1265,
+    "shippedTotal": 1266,
     "shippedOn": {
       "2026-11-27": 31,
       "2026-11-28": 11,
@@ -4030,8 +4023,8 @@
       "2026-11-30": 45,
       "2026-12-01": 39,
       "2026-12-02": 13,
-      "2026-12-03": 4
+      "2026-12-03": 5
     }
   },
-  "changed": "2026-12-03T14:59:13.452Z"
+  "changed": "2026-12-03T19:14:13.291Z"
 }
