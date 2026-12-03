@@ -3653,6 +3653,11 @@
     ],
     "shipped": [
       {
+        "n": 1808,
+        "head": "UNDERCROFT HANDOFF: write tools-needs.md for Ben and push it to the shared repo",
+        "date": "2026-12-03"
+      },
+      {
         "n": 1803,
         "head": "LAUNCH: SHUFFLEBOARD gets the POOL TABLE treatment",
         "detail": "it looks amazing and it feels smooth (Zack, keyboard, 2026-12-02) fable region-shuffle",
@@ -3715,15 +3720,9 @@
         "head": "LAUNCH: POOL RULES",
         "detail": "sinking one of the OTHER side's balls ends your turn, even if you sank your own on the same shot",
         "date": "2026-12-02"
-      },
-      {
-        "n": 1797,
-        "head": "/api/discord?ready answers false; SQL discord-join-2026-11-26.sql HELD FOR ALAN'S REVIEWED PASS) arcade",
-        "detail": "LAUNCH: CONNECT DISCORD pays 200 tickets, not one spin",
-        "date": "2026-12-02"
       }
     ],
-    "shippedTotal": 1268,
+    "shippedTotal": 1269,
     "shippedOn": {
       "2026-11-27": 31,
       "2026-11-28": 11,
@@ -3731,8 +3730,8 @@
       "2026-11-30": 45,
       "2026-12-01": 39,
       "2026-12-02": 13,
-      "2026-12-03": 7
+      "2026-12-03": 8
     }
   },
-  "changed": "2026-12-03T19:54:14.377Z"
+  "changed": "2026-12-03T22:26:08.242Z"
 }
