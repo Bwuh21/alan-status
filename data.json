@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-03T08:16:10.284Z",
+  "updated": "2026-12-03T10:12:21.468Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Ping pong: the bat stops bobbing up and down with the ball; it waits at a ready height and rises once into the stroke (Zack, 2026-12-01, row 1772)",
+          "status": "done",
+          "note": "Live 12-03, read back off the domain. The bat used to follow the ball's height the whole way across the table, so it rode up and down with every bounce. Now it waits at one ready height and, in the last moment before…"
+        },
         {
           "text": "Pool cue: the gap in the stick just before the tip (Zack, 2026-12-02, row 1795)",
           "status": "done",
@@ -3351,15 +3356,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1772,
-        "head": "LAUNCH: PING PONG",
-        "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke (Zack, keyboard, 2026-12-01) region-pong",
-        "lane": "arcade2",
-        "since": "2026-12-02 19:32"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1763,
@@ -3963,6 +3960,12 @@
         "date": "2026-12-03"
       },
       {
+        "n": 1772,
+        "head": "LAUNCH: PING PONG",
+        "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke (Zack, keyboard, 2026-12-01) region-pong",
+        "date": "2026-12-03"
+      },
+      {
         "n": 1806,
         "head": "POOL HOUSE RE-TUNE after row 1794's real pockets: the house pots 6 to 10 points less, so its win rates moved",
         "date": "2026-12-02"
@@ -4008,15 +4011,9 @@
         "head": "LAUNCH: SHUFFLEBOARD HARDER",
         "detail": "it should take real mastery to get it down (Zack, keyboard, 2026-12-01) fable region-shuffle",
         "date": "2026-12-02"
-      },
-      {
-        "n": 1770,
-        "head": "LAUNCH: SHUFFLEBOARD LOOK",
-        "detail": "the 1 2 3 engraved into the wood, not green paint, and you can SEE YOUR PLAYER at the table (Zack, keyboard, 2026-12-01) fable region-shuffle",
-        "date": "2026-12-02"
       }
     ],
-    "shippedTotal": 1264,
+    "shippedTotal": 1265,
     "shippedOn": {
       "2026-11-27": 31,
       "2026-11-28": 11,
@@ -4024,8 +4021,8 @@
       "2026-11-30": 45,
       "2026-12-01": 39,
       "2026-12-02": 13,
-      "2026-12-03": 3
+      "2026-12-03": 4
     }
   },
-  "changed": "2026-12-03T08:19:13.230Z"
+  "changed": "2026-12-03T10:14:13.713Z"
 }
