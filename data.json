@@ -3356,6 +3356,13 @@
         "detail": "it looks amazing and it feels smooth (Zack, keyboard, 2026-12-02) fable region-shuffle",
         "lane": "arcade2",
         "since": "2026-12-02 17:57"
+      },
+      {
+        "n": 1772,
+        "head": "LAUNCH: PING PONG",
+        "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke (Zack, keyboard, 2026-12-01) region-pong",
+        "lane": "arcade2",
+        "since": "2026-12-02 19:32"
       }
     ],
     "next": [
@@ -3392,11 +3399,6 @@
         "n": 1766,
         "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
         "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable"
-      },
-      {
-        "n": 1772,
-        "head": "LAUNCH: PING PONG",
-        "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke (Zack, keyboard, 2026-12-01) region-pong"
       },
       {
         "n": 1773,
@@ -4032,5 +4034,5 @@
       "2026-12-02": 11
     }
   },
-  "changed": "2026-12-03T00:01:23.073Z"
+  "changed": "2026-12-03T01:34:52.915Z"
 }
