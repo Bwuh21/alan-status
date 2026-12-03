@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-03T07:26:00.000Z",
+  "updated": "2026-12-03T07:52:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Pool cue: the gap in the stick just before the tip (Zack, 2026-12-02, row 1795)",
+          "status": "done",
+          "note": "Live 12-03, read back off the domain. It was real: the wood stopped about 6 mm short of the cream band behind the blue tip, so a slit of cloth showed through. It was always there, not caused by the swing. The wood now…"
+        },
         {
           "text": "Pool pockets: a slow ball is never pulled in; it drops only when it rolls over the edge on its own (Zack, 2026-12-02, row 1794)",
           "status": "done",
@@ -3343,13 +3348,6 @@
   "stack": {
     "building": [
       {
-        "n": 1795,
-        "head": "LAUNCH: POOL CUE",
-        "detail": "the gap in the stick just before the tip",
-        "lane": "arcade",
-        "since": "2026-12-02 23:04"
-      },
-      {
         "n": 1803,
         "head": "LAUNCH: SHUFFLEBOARD gets the POOL TABLE treatment",
         "detail": "it looks amazing and it feels smooth (Zack, keyboard, 2026-12-02) fable region-shuffle",
@@ -3955,6 +3953,12 @@
         "date": "2026-12-03"
       },
       {
+        "n": 1795,
+        "head": "LAUNCH: POOL CUE",
+        "detail": "the gap in the stick just before the tip",
+        "date": "2026-12-03"
+      },
+      {
         "n": 1806,
         "head": "POOL HOUSE RE-TUNE after row 1794's real pockets: the house pots 6 to 10 points less, so its win rates moved",
         "date": "2026-12-02"
@@ -4012,15 +4016,9 @@
         "head": "LAUNCH: AIR HOCKEY",
         "detail": "the puck stays ROUND when it moves (Zack, keyboard, 2026-12-01) region-hockey",
         "date": "2026-12-02"
-      },
-      {
-        "n": 1767,
-        "head": "LAUNCH: A BOWLING PIN FLOATS by the entrance",
-        "detail": "find it, photograph it, put it on something",
-        "date": "2026-12-02"
       }
     ],
-    "shippedTotal": 1262,
+    "shippedTotal": 1263,
     "shippedOn": {
       "2026-11-27": 31,
       "2026-11-28": 11,
@@ -4028,8 +4026,8 @@
       "2026-11-30": 45,
       "2026-12-01": 39,
       "2026-12-02": 13,
-      "2026-12-03": 1
+      "2026-12-03": 2
     }
   },
-  "changed": "2026-12-03T07:29:14.036Z"
+  "changed": "2026-12-03T07:54:14.046Z"
 }
