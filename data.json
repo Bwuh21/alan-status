@@ -3377,12 +3377,6 @@
         "since": "2026-12-04 01:44"
       },
       {
-        "n": 1719,
-        "head": "DARTS: \"Play a bot\" takes two taps when signed in, and the Rusty pick reads \"the leg pays 1 tickets\" with a button that says \"Pick above\" (f",
-        "lane": "arcade2",
-        "since": "2026-12-04 01:40"
-      },
-      {
         "n": 1723,
         "head": "PING PONG: the house is too soft for a sharp timer",
         "detail": "a swing within 30 ms wins 96 to 100 points in 100 at every gear (found by row 1702, 2026-11-30) fable region-lobby",
@@ -3627,6 +3621,11 @@
       {
         "n": 1811,
         "head": "POOL: prove 2v2 at table 2 and the end of rack 2 at both tables, on the server"
+      },
+      {
+        "n": 1812,
+        "head": "DARTS: two standing checks have been stale since the play menu",
+        "detail": "darts-check and darts-teach-check fail at HEAD, so they prove nothing"
       }
     ],
     "waiting": [
@@ -3648,6 +3647,11 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1719,
+        "head": "DARTS: \"Play a bot\" takes two taps when signed in, and the Rusty pick reads \"the leg pays 1 tickets\" with a button that says \"Pick above\" (f",
+        "date": "2026-12-04"
+      },
       {
         "n": 1808,
         "head": "UNDERCROFT HANDOFF: write tools-needs.md for Ben and push it to the shared repo",
@@ -3710,23 +3714,18 @@
         "n": 1575,
         "head": "PING PONG with a friend: when the friend drops mid-match, the host's card never says they left",
         "date": "2026-12-03"
-      },
-      {
-        "n": 1806,
-        "head": "POOL HOUSE RE-TUNE after row 1794's real pockets: the house pots 6 to 10 points less, so its win rates moved",
-        "date": "2026-12-02"
       }
     ],
-    "shippedTotal": 1272,
+    "shippedTotal": 1273,
     "shippedOn": {
-      "2026-11-27": 31,
       "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
       "2026-12-01": 39,
       "2026-12-02": 13,
-      "2026-12-03": 11
+      "2026-12-03": 11,
+      "2026-12-04": 1
     }
   },
-  "changed": "2026-12-04T07:49:15.465Z"
+  "changed": "2026-12-04T08:29:14.521Z"
 }
