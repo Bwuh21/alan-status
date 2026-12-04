@@ -3401,6 +3401,12 @@
         "detail": "one red line and a crash that are the check's own (found by row 1696, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-12-04 10:39"
+      },
+      {
+        "n": 1730,
+        "head": "THE PLAY MENU: someone waiting on ANOTHER ISLAND is missing from \"Looking for a game\" (found by row 1709, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-04 11:19"
       }
     ],
     "next": [
@@ -3500,10 +3506,6 @@
       {
         "n": 1717,
         "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
-      },
-      {
-        "n": 1730,
-        "head": "THE PLAY MENU: someone waiting on ANOTHER ISLAND is missing from \"Looking for a game\" (found by row 1709, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1732,
@@ -3763,5 +3765,5 @@
       "2026-12-04": 8
     }
   },
-  "changed": "2026-12-04T17:19:13.311Z"
+  "changed": "2026-12-04T17:24:17.316Z"
 }
