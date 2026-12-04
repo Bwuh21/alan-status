@@ -3395,6 +3395,12 @@
         "since": "2026-12-04 14:14"
       },
       {
+        "n": 1595,
+        "head": "pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen",
+        "lane": "arcade",
+        "since": "2026-12-04 14:24"
+      },
+      {
         "n": 1735,
         "head": "THE PLAY MENU: a guest who taps \"Sign in to wait for a player\"",
         "detail": "prove the whole walk with a REAL sign-in (found by row 1710, 2026-11-30) fable region-lobby",
@@ -3409,10 +3415,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1595,
-        "head": "pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen"
-      },
       {
         "n": 1596,
         "head": "the room's solo-paid names no receipt, so a game cannot tell which round a slow settle belongs to"
@@ -3753,5 +3755,5 @@
       "2026-12-04": 14
     }
   },
-  "changed": "2026-12-04T20:24:14.287Z"
+  "changed": "2026-12-04T20:29:14.343Z"
 }
