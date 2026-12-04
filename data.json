@@ -3396,12 +3396,6 @@
         "since": "2026-12-04 10:29"
       },
       {
-        "n": 1730,
-        "head": "THE PLAY MENU: someone waiting on ANOTHER ISLAND is missing from \"Looking for a game\" (found by row 1709, 2026-11-30) fable region-lobby",
-        "lane": "arcade2",
-        "since": "2026-12-04 11:19"
-      },
-      {
         "n": 1732,
         "head": "THE PLAY MENU: a first-timer who waits alone at a cabinet never sees how to play (found by row 1709, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
@@ -3664,6 +3658,18 @@
       {
         "n": 1827,
         "head": "THE TOUR: \"Follow the red carpet\" sends a newcomer to the party games, where no door stands, so the door cards are never shown (found by row"
+      },
+      {
+        "n": 1829,
+        "head": "THE PLAY MENU: someone waiting at Party Planet's podium is not in \"Looking for a game\" (found by row 1730, 2026-12-04) fable region-lobby"
+      },
+      {
+        "n": 1830,
+        "head": "CHECKS: verify/_r1700/look.mjs reads \"tap: 0\" eight times because it measures the hidden sign-in button (found by row 1730, 2026-12-04) regi"
+      },
+      {
+        "n": 1831,
+        "head": "SHOVE OFF with a friend from the play menu: the two-browser check never sees a champion (found by row 1730, 2026-12-04) region-lobby"
       }
     ],
     "waiting": [
@@ -3695,6 +3701,11 @@
         "n": 1765,
         "head": "LAUNCH: GOT NEXT",
         "detail": "one game per pool table, and a line to play the winner",
+        "date": "2026-12-04"
+      },
+      {
+        "n": 1730,
+        "head": "THE PLAY MENU: someone waiting on ANOTHER ISLAND is missing from \"Looking for a game\" (found by row 1709, 2026-11-30) fable region-lobby",
         "date": "2026-12-04"
       },
       {
@@ -3745,15 +3756,9 @@
         "head": "LAUNCH: STARDUST SOCIAL",
         "detail": "the outside of the building matches the inside",
         "date": "2026-12-03"
-      },
-      {
-        "n": 1803,
-        "head": "LAUNCH: SHUFFLEBOARD gets the POOL TABLE treatment",
-        "detail": "it looks amazing and it feels smooth (Zack, keyboard, 2026-12-02) fable region-shuffle",
-        "date": "2026-12-03"
       }
     ],
-    "shippedTotal": 1281,
+    "shippedTotal": 1282,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3761,8 +3766,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 9
+      "2026-12-04": 10
     }
   },
-  "changed": "2026-12-04T17:49:13.753Z"
+  "changed": "2026-12-04T19:44:13.300Z"
 }
