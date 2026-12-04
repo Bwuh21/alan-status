@@ -3363,12 +3363,6 @@
   "stack": {
     "building": [
       {
-        "n": 1764,
-        "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first",
-        "lane": "arcade",
-        "since": "2026-12-03 08:54"
-      },
-      {
         "n": 1804,
         "head": "LAUNCH: STARDUST SOCIAL",
         "detail": "the outside of the building matches the inside",
@@ -3628,6 +3622,10 @@
         "n": 1810,
         "head": "SHIP TOOLING: the clone lock does not stop a second ship",
         "detail": "on 2026-12-03 13:11 the pool row 1763 ship committed and pushed the deploy clone while arcade2 held the lock (taken ~13:05, arcade2's packed lobby already sitting in the clone's working tree)"
+      },
+      {
+        "n": 1811,
+        "head": "POOL: prove 2v2 at table 2 and the end of rack 2 at both tables, on the server"
       }
     ],
     "waiting": [
@@ -3685,6 +3683,11 @@
         "date": "2026-12-03"
       },
       {
+        "n": 1764,
+        "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first",
+        "date": "2026-12-03"
+      },
+      {
         "n": 1763,
         "head": "LAUNCH: POOL HOST SETTINGS",
         "detail": "the first player at the table picks 1v1 or 2v2, the bot's level, and the aim line on or off",
@@ -3711,15 +3714,9 @@
         "head": "LAUNCH: the big ARCADE can still be entered from the all-islands selector",
         "detail": "close that way in",
         "date": "2026-12-02"
-      },
-      {
-        "n": 1800,
-        "head": "LAUNCH: TICKET SHOP",
-        "detail": "the packs stop promising a Rare / Legendary / Divine skin, because a skin can no longer be bought outright",
-        "date": "2026-12-02"
       }
     ],
-    "shippedTotal": 1270,
+    "shippedTotal": 1271,
     "shippedOn": {
       "2026-11-27": 31,
       "2026-11-28": 11,
@@ -3727,8 +3724,8 @@
       "2026-11-30": 45,
       "2026-12-01": 39,
       "2026-12-02": 13,
-      "2026-12-03": 9
+      "2026-12-03": 10
     }
   },
-  "changed": "2026-12-04T01:04:14.900Z"
+  "changed": "2026-12-04T01:14:13.449Z"
 }
