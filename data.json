@@ -3396,12 +3396,6 @@
         "since": "2026-12-04 10:29"
       },
       {
-        "n": 1726,
-        "head": "PING PONG checks: six older checks still drive the old paddle-is-your-hand table (found by row 1702, 2026-11-30) fable region-lobby",
-        "lane": "arcade2",
-        "since": "2026-12-04 10:00"
-      },
-      {
         "n": 1729,
         "head": "CHECKS: gate-check.mjs is stale",
         "detail": "one red line and a crash that are the check's own (found by row 1696, 2026-11-30) fable region-lobby",
@@ -3661,6 +3655,14 @@
       {
         "n": 1824,
         "head": "PING PONG with a friend: the host replays a mistimed block its own way, so the two screens fly different balls region-lobby"
+      },
+      {
+        "n": 1825,
+        "head": "PING PONG: the waiting line still says Space or a tap plays the house, but only the card's Play a bot does region-lobby"
+      },
+      {
+        "n": 1826,
+        "head": "TOOLS: 84 checks in verify/ hard-code the shared vault path, so they measure whatever arcade.html is on the shared disk"
       }
     ],
     "waiting": [
@@ -3692,6 +3694,11 @@
         "n": 1765,
         "head": "LAUNCH: GOT NEXT",
         "detail": "one game per pool table, and a line to play the winner",
+        "date": "2026-12-04"
+      },
+      {
+        "n": 1726,
+        "head": "PING PONG checks: six older checks still drive the old paddle-is-your-hand table (found by row 1702, 2026-11-30) fable region-lobby",
         "date": "2026-12-04"
       },
       {
@@ -3743,15 +3750,9 @@
         "head": "LAUNCH: POOL AIM",
         "detail": "the game never lines the shot up for you; aiming is the player's job",
         "date": "2026-12-03"
-      },
-      {
-        "n": 1795,
-        "head": "LAUNCH: POOL CUE",
-        "detail": "the gap in the stick just before the tip",
-        "date": "2026-12-03"
       }
     ],
-    "shippedTotal": 1279,
+    "shippedTotal": 1280,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3759,8 +3760,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 7
+      "2026-12-04": 8
     }
   },
-  "changed": "2026-12-04T16:44:13.682Z"
+  "changed": "2026-12-04T17:19:13.311Z"
 }
