@@ -3379,12 +3379,6 @@
   "stack": {
     "building": [
       {
-        "n": 1570,
-        "head": "POOL with a friend: what a friend sees of the balls under delay was never measured",
-        "lane": "arcade",
-        "since": "2026-12-04 09:09"
-      },
-      {
         "n": 1572,
         "head": "AIR HOCKEY with a friend: the puck is still one trip late on a slow connection, and 9 to 13 jumps per 10 s remain (left over from row 1541, ",
         "lane": "arcade",
@@ -3653,6 +3647,14 @@
       {
         "n": 1821,
         "head": "PING PONG on a phone: raise the table's hanging lamp so the camera can sit higher and show a bigger far half"
+      },
+      {
+        "n": 1822,
+        "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570"
+      },
+      {
+        "n": 1823,
+        "head": "The room's relay: measure how many messages a second the host sends with a full room, against the relay's 200 a second limit"
       }
     ],
     "waiting": [
@@ -3703,6 +3705,11 @@
         "date": "2026-12-04"
       },
       {
+        "n": 1570,
+        "head": "POOL with a friend: what a friend sees of the balls under delay was never measured",
+        "date": "2026-12-04"
+      },
+      {
         "n": 1808,
         "head": "UNDERCROFT HANDOFF: write tools-needs.md for Ben and push it to the shared repo",
         "date": "2026-12-03"
@@ -3736,15 +3743,9 @@
         "head": "LAUNCH: SKATE",
         "detail": "a FRONTFLIP and a BACKFLIP (Zack, keyboard, 2026-12-01) fable region-skate",
         "date": "2026-12-03"
-      },
-      {
-        "n": 1772,
-        "head": "LAUNCH: PING PONG",
-        "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke (Zack, keyboard, 2026-12-01) region-pong",
-        "date": "2026-12-03"
       }
     ],
-    "shippedTotal": 1277,
+    "shippedTotal": 1278,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3752,8 +3753,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 5
+      "2026-12-04": 6
     }
   },
-  "changed": "2026-12-04T16:04:14.160Z"
+  "changed": "2026-12-04T16:24:13.403Z"
 }
