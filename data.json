@@ -3412,6 +3412,12 @@
         "detail": "darts-check and darts-teach-check fail at HEAD, so they prove nothing",
         "lane": "arcade2",
         "since": "2026-12-04 14:49"
+      },
+      {
+        "n": 1813,
+        "head": "POOL: on a phone the table tag's small line (the line, \"NEXT: ...\") sits behind the lamp",
+        "lane": "arcade2",
+        "since": "2026-12-04 15:53"
       }
     ],
     "next": [
@@ -3586,10 +3592,6 @@
         "head": "POOL: prove 2v2 at table 2 and the end of rack 2 at both tables, on the server"
       },
       {
-        "n": 1813,
-        "head": "POOL: on a phone the table tag's small line (the line, \"NEXT: ...\") sits behind the lamp"
-      },
-      {
         "n": 1814,
         "head": "POOL: when the house beats a lone player at a busy table, the line does not move"
       },
@@ -3755,5 +3757,5 @@
       "2026-12-04": 16
     }
   },
-  "changed": "2026-12-04T21:44:54.226Z"
+  "changed": "2026-12-04T21:54:34.611Z"
 }
