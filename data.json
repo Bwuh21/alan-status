@@ -3395,18 +3395,26 @@
         "since": "2026-12-04 13:49"
       },
       {
+        "n": 1594,
+        "head": "BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
+        "lane": "arcade",
+        "since": "2026-12-04 14:14"
+      },
+      {
         "n": 1735,
         "head": "THE PLAY MENU: a guest who taps \"Sign in to wait for a player\"",
         "detail": "prove the whole walk with a REAL sign-in (found by row 1710, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-12-04 14:04"
+      },
+      {
+        "n": 1789,
+        "head": "CHECKS: the shuffleboard checks are stale or cannot finish on a busy box",
+        "lane": "arcade2",
+        "since": "2026-12-04 14:14"
       }
     ],
     "next": [
-      {
-        "n": 1594,
-        "head": "BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text"
-      },
       {
         "n": 1595,
         "head": "pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen"
@@ -3546,10 +3554,6 @@
         "n": 1779,
         "head": "ARCADE: BarPool desk overhead",
         "detail": "the table sits under the LEAVE GAME button and the bottom tray covers part of the cloth (pre-existing, seen in row 1761 shots, 2026-12-02)"
-      },
-      {
-        "n": 1789,
-        "head": "CHECKS: the shuffleboard checks are stale or cannot finish on a busy box"
       },
       {
         "n": 1791,
@@ -3755,5 +3759,5 @@
       "2026-12-04": 13
     }
   },
-  "changed": "2026-12-04T20:14:13.298Z"
+  "changed": "2026-12-04T20:19:17.859Z"
 }
