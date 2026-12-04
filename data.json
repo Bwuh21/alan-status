@@ -3401,6 +3401,12 @@
         "since": "2026-12-04 14:24"
       },
       {
+        "n": 1596,
+        "head": "the room's solo-paid names no receipt, so a game cannot tell which round a slow settle belongs to",
+        "lane": "arcade",
+        "since": "2026-12-04 15:34"
+      },
+      {
         "n": 1789,
         "head": "CHECKS: the shuffleboard checks are stale or cannot finish on a busy box",
         "lane": "arcade2",
@@ -3415,10 +3421,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1596,
-        "head": "the room's solo-paid names no receipt, so a game cannot tell which round a slow settle belongs to"
-      },
       {
         "n": 1609,
         "head": "A player re-holding a table after a friend leaves can lose it to the line"
@@ -3759,5 +3761,5 @@
       "2026-12-04": 15
     }
   },
-  "changed": "2026-12-04T20:54:25.079Z"
+  "changed": "2026-12-04T21:39:35.911Z"
 }
