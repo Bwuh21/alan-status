@@ -3370,18 +3370,27 @@
         "since": "2026-12-04 01:39"
       },
       {
+        "n": 1766,
+        "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
+        "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable",
+        "lane": "arcade",
+        "since": "2026-12-04 01:44"
+      },
+      {
         "n": 1719,
         "head": "DARTS: \"Play a bot\" takes two taps when signed in, and the Rusty pick reads \"the leg pays 1 tickets\" with a button that says \"Pick above\" (f",
         "lane": "arcade2",
         "since": "2026-12-04 01:40"
+      },
+      {
+        "n": 1723,
+        "head": "PING PONG: the house is too soft for a sharp timer",
+        "detail": "a swing within 30 ms wins 96 to 100 points in 100 at every gear (found by row 1702, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-04 01:44"
       }
     ],
     "next": [
-      {
-        "n": 1766,
-        "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
-        "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable"
-      },
       {
         "n": 1570,
         "head": "POOL with a friend: what a friend sees of the balls under delay was never measured"
@@ -3490,11 +3499,6 @@
       {
         "n": 1717,
         "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
-      },
-      {
-        "n": 1723,
-        "head": "PING PONG: the house is too soft for a sharp timer",
-        "detail": "a swing within 30 ms wins 96 to 100 points in 100 at every gear (found by row 1702, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1724,
@@ -3724,5 +3728,5 @@
       "2026-12-03": 11
     }
   },
-  "changed": "2026-12-04T07:44:14.116Z"
+  "changed": "2026-12-04T07:49:15.465Z"
 }
