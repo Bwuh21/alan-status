@@ -3396,6 +3396,12 @@
         "detail": "about 1 in 27 s on either screen when a correction is larger than 1.6 m (found by row 1702, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-12-04 09:14"
+      },
+      {
+        "n": 1726,
+        "head": "PING PONG checks: six older checks still drive the old paddle-is-your-hand table (found by row 1702, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-04 10:00"
       }
     ],
     "next": [
@@ -3499,10 +3505,6 @@
       {
         "n": 1717,
         "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
-      },
-      {
-        "n": 1726,
-        "head": "PING PONG checks: six older checks still drive the old paddle-is-your-hand table (found by row 1702, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1729,
@@ -3753,5 +3755,5 @@
       "2026-12-04": 5
     }
   },
-  "changed": "2026-12-04T15:59:22.145Z"
+  "changed": "2026-12-04T16:04:14.160Z"
 }
