@@ -3380,17 +3380,26 @@
         "since": "2026-12-04 09:09"
       },
       {
+        "n": 1572,
+        "head": "AIR HOCKEY with a friend: the puck is still one trip late on a slow connection, and 9 to 13 jumps per 10 s remain (left over from row 1541, ",
+        "lane": "arcade",
+        "since": "2026-12-04 09:14"
+      },
+      {
         "n": 1724,
         "head": "PING PONG on a phone: a wide ball, its closing rings and your own bat run off the side of the screen (found by row 1702, 2026-11-30) fable r",
         "lane": "arcade2",
         "since": "2026-12-04 09:09"
+      },
+      {
+        "n": 1725,
+        "head": "PING PONG with a friend: the last jump",
+        "detail": "about 1 in 27 s on either screen when a correction is larger than 1.6 m (found by row 1702, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-04 09:14"
       }
     ],
     "next": [
-      {
-        "n": 1572,
-        "head": "AIR HOCKEY with a friend: the puck is still one trip late on a slow connection, and 9 to 13 jumps per 10 s remain (left over from row 1541, "
-      },
       {
         "n": 1573,
         "head": "Multiplayer: a host slowed 20x still sends friends only 5 updates a second (left over from row 1177, 2026-11-26)"
@@ -3491,11 +3500,6 @@
       {
         "n": 1717,
         "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
-      },
-      {
-        "n": 1725,
-        "head": "PING PONG with a friend: the last jump",
-        "detail": "about 1 in 27 s on either screen when a correction is larger than 1.6 m (found by row 1702, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1726,
@@ -3746,5 +3750,5 @@
       "2026-12-04": 4
     }
   },
-  "changed": "2026-12-04T15:14:13.973Z"
+  "changed": "2026-12-04T15:19:14.220Z"
 }
