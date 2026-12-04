@@ -3402,10 +3402,11 @@
         "since": "2026-12-04 13:49"
       },
       {
-        "n": 1734,
-        "head": "THE PLAY MENU: the other-lobby list shows ONE table per lobby, four lobbies, and only tables on the island you stand on (found by row 1710, ",
+        "n": 1735,
+        "head": "THE PLAY MENU: a guest who taps \"Sign in to wait for a player\"",
+        "detail": "prove the whole walk with a REAL sign-in (found by row 1710, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
-        "since": "2026-12-04 13:44"
+        "since": "2026-12-04 14:04"
       }
     ],
     "next": [
@@ -3501,11 +3502,6 @@
       {
         "n": 1717,
         "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
-      },
-      {
-        "n": 1735,
-        "head": "THE PLAY MENU: a guest who taps \"Sign in to wait for a player\"",
-        "detail": "prove the whole walk with a REAL sign-in (found by row 1710, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1738,
@@ -3766,5 +3762,5 @@
       "2026-12-04": 11
     }
   },
-  "changed": "2026-12-04T20:04:15.753Z"
+  "changed": "2026-12-04T20:09:13.712Z"
 }
