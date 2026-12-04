@@ -3407,12 +3407,6 @@
         "since": "2026-12-04 15:34"
       },
       {
-        "n": 1789,
-        "head": "CHECKS: the shuffleboard checks are stale or cannot finish on a busy box",
-        "lane": "arcade2",
-        "since": "2026-12-04 14:14"
-      },
-      {
         "n": 1812,
         "head": "DARTS: two standing checks have been stale since the play menu",
         "detail": "darts-check and darts-teach-check fail at HEAD, so they prove nothing",
@@ -3684,6 +3678,11 @@
     ],
     "shipped": [
       {
+        "n": 1789,
+        "head": "CHECKS: the shuffleboard checks are stale or cannot finish on a busy box",
+        "date": "2026-12-04"
+      },
+      {
         "n": 1766,
         "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
         "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable",
@@ -3743,14 +3742,9 @@
         "n": 1719,
         "head": "DARTS: \"Play a bot\" takes two taps when signed in, and the Rusty pick reads \"the leg pays 1 tickets\" with a button that says \"Pick above\" (f",
         "date": "2026-12-04"
-      },
-      {
-        "n": 1593,
-        "head": "the nightly instrument sweep files a slow box's TIMEOUT as a red game: rerun a TIMEOUT once, alone, before filing it",
-        "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1287,
+    "shippedTotal": 1288,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3758,8 +3752,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 15
+      "2026-12-04": 16
     }
   },
-  "changed": "2026-12-04T21:39:35.911Z"
+  "changed": "2026-12-04T21:44:54.226Z"
 }
