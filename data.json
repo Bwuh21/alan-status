@@ -3401,13 +3401,6 @@
         "since": "2026-12-04 14:24"
       },
       {
-        "n": 1735,
-        "head": "THE PLAY MENU: a guest who taps \"Sign in to wait for a player\"",
-        "detail": "prove the whole walk with a REAL sign-in (found by row 1710, 2026-11-30) fable region-lobby",
-        "lane": "arcade2",
-        "since": "2026-12-04 14:04"
-      },
-      {
         "n": 1789,
         "head": "CHECKS: the shuffleboard checks are stale or cannot finish on a busy box",
         "lane": "arcade2",
@@ -3657,6 +3650,14 @@
       {
         "n": 1831,
         "head": "SHOVE OFF with a friend from the play menu: the two-browser check never sees a champion (found by row 1730, 2026-12-04) region-lobby"
+      },
+      {
+        "n": 1833,
+        "head": "THE PLAY MENU: a guest who sits while the page is still trying a lobby gets a bot with no card (found by row 1735, 2026-12-04) fable region-"
+      },
+      {
+        "n": 1834,
+        "head": "THE PLAY MENU: after \"Sign in to wait for a player\" the account sheet stays up and has to be closed by hand (found by row 1735, 2026-12-04) "
       }
     ],
     "waiting": [
@@ -3688,6 +3689,12 @@
         "n": 1765,
         "head": "LAUNCH: GOT NEXT",
         "detail": "one game per pool table, and a line to play the winner",
+        "date": "2026-12-04"
+      },
+      {
+        "n": 1735,
+        "head": "THE PLAY MENU: a guest who taps \"Sign in to wait for a player\"",
+        "detail": "prove the whole walk with a REAL sign-in (found by row 1710, 2026-11-30) fable region-lobby",
         "date": "2026-12-04"
       },
       {
@@ -3737,14 +3744,9 @@
         "n": 1593,
         "head": "the nightly instrument sweep files a slow box's TIMEOUT as a red game: rerun a TIMEOUT once, alone, before filing it",
         "date": "2026-12-04"
-      },
-      {
-        "n": 1573,
-        "head": "Multiplayer: a host slowed 20x still sends friends only 5 updates a second (left over from row 1177, 2026-11-26)",
-        "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1286,
+    "shippedTotal": 1287,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3752,8 +3754,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 14
+      "2026-12-04": 15
     }
   },
-  "changed": "2026-12-04T20:29:14.343Z"
+  "changed": "2026-12-04T20:49:14.983Z"
 }
