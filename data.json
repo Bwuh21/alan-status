@@ -3401,12 +3401,6 @@
         "since": "2026-12-04 14:24"
       },
       {
-        "n": 1596,
-        "head": "the room's solo-paid names no receipt, so a game cannot tell which round a slow settle belongs to",
-        "lane": "arcade",
-        "since": "2026-12-04 15:34"
-      },
-      {
         "n": 1609,
         "head": "A player re-holding a table after a friend leaves can lose it to the line",
         "lane": "arcade",
@@ -3744,7 +3738,7 @@
         "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1289,
+    "shippedTotal": 1290,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3752,8 +3746,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 17
+      "2026-12-04": 18
     }
   },
-  "changed": "2026-12-04T22:39:14.298Z"
+  "changed": "2026-12-04T22:49:15.160Z"
 }
