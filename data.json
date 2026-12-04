@@ -3389,12 +3389,6 @@
   "stack": {
     "building": [
       {
-        "n": 1593,
-        "head": "the nightly instrument sweep files a slow box's TIMEOUT as a red game: rerun a TIMEOUT once, alone, before filing it",
-        "lane": "arcade",
-        "since": "2026-12-04 13:49"
-      },
-      {
         "n": 1594,
         "head": "BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
         "lane": "arcade",
@@ -3738,17 +3732,17 @@
         "date": "2026-12-04"
       },
       {
-        "n": 1573,
-        "head": "Multiplayer: a host slowed 20x still sends friends only 5 updates a second (left over from row 1177, 2026-11-26)",
+        "n": 1593,
+        "head": "the nightly instrument sweep files a slow box's TIMEOUT as a red game: rerun a TIMEOUT once, alone, before filing it",
         "date": "2026-12-04"
       },
       {
-        "n": 1572,
-        "head": "AIR HOCKEY with a friend: the friend's puck is on time on a slow connection (ping), and the jumps at the friend's own mallet are gone; the t",
+        "n": 1573,
+        "head": "Multiplayer: a host slowed 20x still sends friends only 5 updates a second (left over from row 1177, 2026-11-26)",
         "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1285,
+    "shippedTotal": 1286,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3756,8 +3750,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 13
+      "2026-12-04": 14
     }
   },
-  "changed": "2026-12-04T20:19:17.859Z"
+  "changed": "2026-12-04T20:24:14.287Z"
 }
