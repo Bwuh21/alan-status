@@ -3385,6 +3385,12 @@
         "since": "2026-12-04 09:14"
       },
       {
+        "n": 1573,
+        "head": "Multiplayer: a host slowed 20x still sends friends only 5 updates a second (left over from row 1177, 2026-11-26)",
+        "lane": "arcade",
+        "since": "2026-12-04 10:29"
+      },
+      {
         "n": 1725,
         "head": "PING PONG with a friend: the last jump",
         "detail": "about 1 in 27 s on either screen when a correction is larger than 1.6 m (found by row 1702, 2026-11-30) fable region-lobby",
@@ -3399,10 +3405,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1573,
-        "head": "Multiplayer: a host slowed 20x still sends friends only 5 updates a second (left over from row 1177, 2026-11-26)"
-      },
       {
         "n": 1593,
         "head": "the nightly instrument sweep files a slow box's TIMEOUT as a red game: rerun a TIMEOUT once, alone, before filing it"
@@ -3756,5 +3758,5 @@
       "2026-12-04": 6
     }
   },
-  "changed": "2026-12-04T16:24:13.403Z"
+  "changed": "2026-12-04T16:34:13.565Z"
 }
