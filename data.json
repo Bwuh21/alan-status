@@ -3363,13 +3363,6 @@
   "stack": {
     "building": [
       {
-        "n": 1766,
-        "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
-        "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable",
-        "lane": "arcade",
-        "since": "2026-12-04 01:44"
-      },
-      {
         "n": 1723,
         "head": "PING PONG: the house is too soft for a sharp timer",
         "detail": "a swing within 30 ms wins 96 to 100 points in 100 at every gear (found by row 1702, 2026-11-30) fable region-lobby",
@@ -3649,6 +3642,12 @@
     ],
     "shipped": [
       {
+        "n": 1766,
+        "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
+        "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable",
+        "date": "2026-12-04"
+      },
+      {
         "n": 1765,
         "head": "LAUNCH: GOT NEXT",
         "detail": "one game per pool table, and a line to play the winner",
@@ -3710,15 +3709,9 @@
         "head": "LAUNCH: POOL HOST SETTINGS",
         "detail": "the first player at the table picks 1v1 or 2v2, the bot's level, and the aim line on or off",
         "date": "2026-12-03"
-      },
-      {
-        "n": 1718,
-        "head": "DARTS: the room call still says \"is waiting at the oche\"",
-        "detail": "say \"at the dart board\" (found by row 1707, 2026-11-30) fable region-lobby",
-        "date": "2026-12-03"
       }
     ],
-    "shippedTotal": 1274,
+    "shippedTotal": 1275,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3726,8 +3719,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 2
+      "2026-12-04": 3
     }
   },
-  "changed": "2026-12-04T09:49:16.148Z"
+  "changed": "2026-12-04T10:49:15.919Z"
 }
