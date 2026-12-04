@@ -3400,6 +3400,12 @@
         "head": "THE PLAY MENU: someone waiting on ANOTHER ISLAND is missing from \"Looking for a game\" (found by row 1709, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-12-04 11:19"
+      },
+      {
+        "n": 1732,
+        "head": "THE PLAY MENU: a first-timer who waits alone at a cabinet never sees how to play (found by row 1709, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-04 11:44"
       }
     ],
     "next": [
@@ -3499,10 +3505,6 @@
       {
         "n": 1717,
         "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
-      },
-      {
-        "n": 1732,
-        "head": "THE PLAY MENU: a first-timer who waits alone at a cabinet never sees how to play (found by row 1709, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1734,
@@ -3762,5 +3764,5 @@
       "2026-12-04": 9
     }
   },
-  "changed": "2026-12-04T17:44:13.592Z"
+  "changed": "2026-12-04T17:49:13.753Z"
 }
