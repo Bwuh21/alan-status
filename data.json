@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-03T19:52:30.000Z",
+  "updated": "2026-12-04T15:56:53.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Ping pong on a phone: a wide ball, its white ring and your bat no longer run off the side of the screen (row 1724)",
+          "status": "done",
+          "note": "Live 2026-12-04. The phone camera sits a little higher and further back. A ball at the very edge of the table now shows its whole ring, 24 to 29 pixels inside the screen on a normal and a small phone; before, the ring…"
+        },
         {
           "text": "Skate park: a frontflip and a backflip. Hold one button in the air to tuck and turn, let go to open out, land wheels down (Zack, 2026-12-01, row 1773)",
           "status": "done",
@@ -3386,12 +3391,6 @@
         "since": "2026-12-04 09:14"
       },
       {
-        "n": 1724,
-        "head": "PING PONG on a phone: a wide ball, its closing rings and your own bat run off the side of the screen (found by row 1702, 2026-11-30) fable r",
-        "lane": "arcade2",
-        "since": "2026-12-04 09:09"
-      },
-      {
         "n": 1725,
         "head": "PING PONG with a friend: the last jump",
         "detail": "about 1 in 27 s on either screen when a correction is larger than 1.6 m (found by row 1702, 2026-11-30) fable region-lobby",
@@ -3642,12 +3641,16 @@
         "head": "PING PONG: prove with two pages that a friend game never gets a HOT smash, and re-measure whole matches"
       },
       {
-        "n": 1818,
-        "head": "PING PONG on a phone: the timing ring can sit partly off the right edge on a wide ball"
-      },
-      {
         "n": 1819,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-04)"
+      },
+      {
+        "n": 1820,
+        "head": "PING PONG on a phone: the white ring starts so wide that its first instant still touches the screen edge on a sideline ball"
+      },
+      {
+        "n": 1821,
+        "head": "PING PONG on a phone: raise the table's hanging lamp so the camera can sit higher and show a bigger far half"
       }
     ],
     "waiting": [
@@ -3679,6 +3682,11 @@
         "n": 1765,
         "head": "LAUNCH: GOT NEXT",
         "detail": "one game per pool table, and a line to play the winner",
+        "date": "2026-12-04"
+      },
+      {
+        "n": 1724,
+        "head": "PING PONG on a phone: a wide ball, its closing rings and your own bat run off the side of the screen (found by row 1702, 2026-11-30) fable r",
         "date": "2026-12-04"
       },
       {
@@ -3732,14 +3740,9 @@
         "head": "LAUNCH: PING PONG",
         "detail": "the bat stops bobbing up and down with the ball; it waits at a ready height and rises ONCE into the stroke (Zack, keyboard, 2026-12-01) region-pong",
         "date": "2026-12-03"
-      },
-      {
-        "n": 1764,
-        "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first",
-        "date": "2026-12-03"
       }
     ],
-    "shippedTotal": 1276,
+    "shippedTotal": 1277,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3747,8 +3750,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 4
+      "2026-12-04": 5
     }
   },
-  "changed": "2026-12-04T15:19:14.220Z"
+  "changed": "2026-12-04T15:59:22.145Z"
 }
