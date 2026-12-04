@@ -3361,15 +3361,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1723,
-        "head": "PING PONG: the house is too soft for a sharp timer",
-        "detail": "a swing within 30 ms wins 96 to 100 points in 100 at every gear (found by row 1702, 2026-11-30) fable region-lobby",
-        "lane": "arcade2",
-        "since": "2026-12-04 01:44"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1570,
@@ -3620,6 +3612,18 @@
       {
         "n": 1814,
         "head": "POOL: when the house beats a lone player at a busy table, the line does not move"
+      },
+      {
+        "n": 1816,
+        "head": "PING PONG: the older timing checks test a frozen copy of the page, not the page"
+      },
+      {
+        "n": 1817,
+        "head": "PING PONG: prove with two pages that a friend game never gets a HOT smash, and re-measure whole matches"
+      },
+      {
+        "n": 1818,
+        "head": "PING PONG on a phone: the timing ring can sit partly off the right edge on a wide ball"
       }
     ],
     "waiting": [
@@ -3651,6 +3655,12 @@
         "n": 1765,
         "head": "LAUNCH: GOT NEXT",
         "detail": "one game per pool table, and a line to play the winner",
+        "date": "2026-12-04"
+      },
+      {
+        "n": 1723,
+        "head": "PING PONG: the house is too soft for a sharp timer",
+        "detail": "a swing within 30 ms wins 96 to 100 points in 100 at every gear (found by row 1702, 2026-11-30) fable region-lobby",
         "date": "2026-12-04"
       },
       {
@@ -3703,15 +3713,9 @@
         "n": 1764,
         "head": "LAUNCH: A SECOND POOL TABLE in the bar, right beside the first",
         "date": "2026-12-03"
-      },
-      {
-        "n": 1763,
-        "head": "LAUNCH: POOL HOST SETTINGS",
-        "detail": "the first player at the table picks 1v1 or 2v2, the bot's level, and the aim line on or off",
-        "date": "2026-12-03"
       }
     ],
-    "shippedTotal": 1275,
+    "shippedTotal": 1276,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3719,8 +3723,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 3
+      "2026-12-04": 4
     }
   },
-  "changed": "2026-12-04T10:49:15.919Z"
+  "changed": "2026-12-04T11:39:14.111Z"
 }
