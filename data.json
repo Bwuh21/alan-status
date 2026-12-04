@@ -3400,6 +3400,13 @@
         "head": "PING PONG checks: six older checks still drive the old paddle-is-your-hand table (found by row 1702, 2026-11-30) fable region-lobby",
         "lane": "arcade2",
         "since": "2026-12-04 10:00"
+      },
+      {
+        "n": 1729,
+        "head": "CHECKS: gate-check.mjs is stale",
+        "detail": "one red line and a crash that are the check's own (found by row 1696, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-04 10:39"
       }
     ],
     "next": [
@@ -3499,11 +3506,6 @@
       {
         "n": 1717,
         "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
-      },
-      {
-        "n": 1729,
-        "head": "CHECKS: gate-check.mjs is stale",
-        "detail": "one red line and a crash that are the check's own (found by row 1696, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1730,
@@ -3760,5 +3762,5 @@
       "2026-12-04": 7
     }
   },
-  "changed": "2026-12-04T16:39:13.396Z"
+  "changed": "2026-12-04T16:44:13.682Z"
 }
