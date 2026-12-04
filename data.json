@@ -3402,12 +3402,6 @@
         "since": "2026-12-04 13:49"
       },
       {
-        "n": 1732,
-        "head": "THE PLAY MENU: a first-timer who waits alone at a cabinet never sees how to play (found by row 1709, 2026-11-30) fable region-lobby",
-        "lane": "arcade2",
-        "since": "2026-12-04 11:44"
-      },
-      {
         "n": 1734,
         "head": "THE PLAY MENU: the other-lobby list shows ONE table per lobby, four lobbies, and only tables on the island you stand on (found by row 1710, ",
         "lane": "arcade2",
@@ -3708,6 +3702,11 @@
         "date": "2026-12-04"
       },
       {
+        "n": 1732,
+        "head": "THE PLAY MENU: a first-timer who waits alone at a cabinet never sees how to play (found by row 1709, 2026-11-30) fable region-lobby",
+        "date": "2026-12-04"
+      },
+      {
         "n": 1730,
         "head": "THE PLAY MENU: someone waiting on ANOTHER ISLAND is missing from \"Looking for a game\" (found by row 1709, 2026-11-30) fable region-lobby",
         "date": "2026-12-04"
@@ -3754,15 +3753,9 @@
         "n": 1808,
         "head": "UNDERCROFT HANDOFF: write tools-needs.md for Ben and push it to the shared repo",
         "date": "2026-12-03"
-      },
-      {
-        "n": 1804,
-        "head": "LAUNCH: STARDUST SOCIAL",
-        "detail": "the outside of the building matches the inside",
-        "date": "2026-12-03"
       }
     ],
-    "shippedTotal": 1282,
+    "shippedTotal": 1283,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3770,8 +3763,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 10
+      "2026-12-04": 11
     }
   },
-  "changed": "2026-12-04T19:54:15.135Z"
+  "changed": "2026-12-04T20:04:15.753Z"
 }
