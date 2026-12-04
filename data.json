@@ -3407,11 +3407,10 @@
         "since": "2026-12-04 15:34"
       },
       {
-        "n": 1812,
-        "head": "DARTS: two standing checks have been stale since the play menu",
-        "detail": "darts-check and darts-teach-check fail at HEAD, so they prove nothing",
-        "lane": "arcade2",
-        "since": "2026-12-04 14:49"
+        "n": 1609,
+        "head": "A player re-holding a table after a friend leaves can lose it to the line",
+        "lane": "arcade",
+        "since": "2026-12-04 16:24"
       },
       {
         "n": 1813,
@@ -3421,10 +3420,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1609,
-        "head": "A player re-holding a table after a friend leaves can lose it to the line"
-      },
       {
         "n": 1610,
         "head": "A false \"friend left\" after a 10 s network stall cannot re-hold the seat"
@@ -3680,6 +3675,12 @@
     ],
     "shipped": [
       {
+        "n": 1812,
+        "head": "DARTS: two standing checks have been stale since the play menu",
+        "detail": "darts-check and darts-teach-check fail at HEAD, so they prove nothing",
+        "date": "2026-12-04"
+      },
+      {
         "n": 1789,
         "head": "CHECKS: the shuffleboard checks are stale or cannot finish on a busy box",
         "date": "2026-12-04"
@@ -3739,14 +3740,9 @@
         "head": "PING PONG: the house is too soft for a sharp timer",
         "detail": "a swing within 30 ms wins 96 to 100 points in 100 at every gear (found by row 1702, 2026-11-30) fable region-lobby",
         "date": "2026-12-04"
-      },
-      {
-        "n": 1719,
-        "head": "DARTS: \"Play a bot\" takes two taps when signed in, and the Rusty pick reads \"the leg pays 1 tickets\" with a button that says \"Pick above\" (f",
-        "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1288,
+    "shippedTotal": 1289,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3754,8 +3750,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 16
+      "2026-12-04": 17
     }
   },
-  "changed": "2026-12-04T21:54:34.611Z"
+  "changed": "2026-12-04T22:29:14.860Z"
 }
