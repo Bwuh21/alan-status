@@ -3407,6 +3407,12 @@
         "since": "2026-12-04 16:24"
       },
       {
+        "n": 1610,
+        "head": "A false \"friend left\" after a 10 s network stall cannot re-hold the seat",
+        "lane": "arcade",
+        "since": "2026-12-04 16:49"
+      },
+      {
         "n": 1813,
         "head": "POOL: on a phone the table tag's small line (the line, \"NEXT: ...\") sits behind the lamp",
         "lane": "arcade2",
@@ -3420,10 +3426,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1610,
-        "head": "A false \"friend left\" after a 10 s network stall cannot re-hold the seat"
-      },
       {
         "n": 1611,
         "head": "Shuffleboard and ping pong solo-house legs in seat-lock-check"
@@ -3749,5 +3751,5 @@
       "2026-12-04": 18
     }
   },
-  "changed": "2026-12-04T22:49:15.160Z"
+  "changed": "2026-12-04T23:00:21.858Z"
 }
