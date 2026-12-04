@@ -3417,6 +3417,12 @@
         "head": "POOL: on a phone the table tag's small line (the line, \"NEXT: ...\") sits behind the lamp",
         "lane": "arcade2",
         "since": "2026-12-04 15:53"
+      },
+      {
+        "n": 1814,
+        "head": "POOL: when the house beats a lone player at a busy table, the line does not move",
+        "lane": "arcade2",
+        "since": "2026-12-04 16:34"
       }
     ],
     "next": [
@@ -3587,10 +3593,6 @@
         "head": "POOL: prove 2v2 at table 2 and the end of rack 2 at both tables, on the server"
       },
       {
-        "n": 1814,
-        "head": "POOL: when the house beats a lone player at a busy table, the line does not move"
-      },
-      {
         "n": 1816,
         "head": "PING PONG: the older timing checks test a frozen copy of the page, not the page"
       },
@@ -3753,5 +3755,5 @@
       "2026-12-04": 17
     }
   },
-  "changed": "2026-12-04T22:29:14.860Z"
+  "changed": "2026-12-04T22:39:14.298Z"
 }
