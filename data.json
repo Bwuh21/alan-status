@@ -3363,13 +3363,6 @@
   "stack": {
     "building": [
       {
-        "n": 1765,
-        "head": "LAUNCH: GOT NEXT",
-        "detail": "one game per pool table, and a line to play the winner",
-        "lane": "arcade",
-        "since": "2026-12-04 01:39"
-      },
-      {
         "n": 1766,
         "head": "LAUNCH: TICKETS for a game of pool against a FRIEND",
         "detail": "a flat award, never a pot (Zack, keyboard, 2026-12-01) fable",
@@ -3626,6 +3619,14 @@
         "n": 1812,
         "head": "DARTS: two standing checks have been stale since the play menu",
         "detail": "darts-check and darts-teach-check fail at HEAD, so they prove nothing"
+      },
+      {
+        "n": 1813,
+        "head": "POOL: on a phone the table tag's small line (the line, \"NEXT: ...\") sits behind the lamp"
+      },
+      {
+        "n": 1814,
+        "head": "POOL: when the house beats a lone player at a busy table, the line does not move"
       }
     ],
     "waiting": [
@@ -3647,6 +3648,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1765,
+        "head": "LAUNCH: GOT NEXT",
+        "detail": "one game per pool table, and a line to play the winner",
+        "date": "2026-12-04"
+      },
       {
         "n": 1719,
         "head": "DARTS: \"Play a bot\" takes two taps when signed in, and the Rusty pick reads \"the leg pays 1 tickets\" with a button that says \"Pick above\" (f",
@@ -3709,14 +3716,9 @@
         "head": "DARTS: the room call still says \"is waiting at the oche\"",
         "detail": "say \"at the dart board\" (found by row 1707, 2026-11-30) fable region-lobby",
         "date": "2026-12-03"
-      },
-      {
-        "n": 1575,
-        "head": "PING PONG with a friend: when the friend drops mid-match, the host's card never says they left",
-        "date": "2026-12-03"
       }
     ],
-    "shippedTotal": 1273,
+    "shippedTotal": 1274,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3724,8 +3726,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 1
+      "2026-12-04": 2
     }
   },
-  "changed": "2026-12-04T08:29:14.521Z"
+  "changed": "2026-12-04T09:49:16.148Z"
 }
