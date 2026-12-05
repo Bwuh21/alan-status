@@ -3406,12 +3406,6 @@
         "since": "2026-12-04 14:24"
       },
       {
-        "n": 1609,
-        "head": "A player re-holding a table after a friend leaves can lose it to the line",
-        "lane": "arcade",
-        "since": "2026-12-04 16:24"
-      },
-      {
         "n": 1610,
         "head": "A false \"friend left\" after a 10 s network stall cannot re-hold the seat",
         "lane": "arcade",
@@ -3635,7 +3629,7 @@
         "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1291,
+    "shippedTotal": 1292,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3643,8 +3637,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 19
+      "2026-12-04": 20
     }
   },
-  "changed": "2026-12-05T02:19:13.785Z"
+  "changed": "2026-12-05T02:29:13.920Z"
 }
