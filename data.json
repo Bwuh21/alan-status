@@ -3427,6 +3427,74 @@
     ],
     "next": [
       {
+        "n": 1838,
+        "head": "SHUFFLEBOARD: the 2 and 3 zones are too large (Zack, keyboard, 2026-12-04) region-shuffle"
+      },
+      {
+        "n": 1839,
+        "head": "SHUFFLEBOARD: the puck glides ON TOP of the sand",
+        "detail": "a slide should not wipe the board bare (Zack, keyboard, 2026-12-04) region-shuffle"
+      },
+      {
+        "n": 1840,
+        "head": "SHUFFLEBOARD: both hands look wrong",
+        "detail": "one floats off to the side (Zack, keyboard, 2026-12-04) fable region-shuffle"
+      },
+      {
+        "n": 1841,
+        "head": "THE JOIN-GAME CARD is missing at SHUFFLEBOARD and AIR HOCKEY",
+        "detail": "he wants it on every table like these"
+      },
+      {
+        "n": 1842,
+        "head": "AIR HOCKEY: the bot did not work (Zack, keyboard, 2026-12-04) region-hockey"
+      },
+      {
+        "n": 1843,
+        "head": "AIR HOCKEY 2v2: the mallets do not move smoothly and he could not move his own (Zack, keyboard, 2026-12-04) region-hockey"
+      },
+      {
+        "n": 1844,
+        "head": "POOL: the mouse should default to LOOK, not GRAB"
+      },
+      {
+        "n": 1845,
+        "head": "POOL with a friend: a ball potted on the BREAK counts on the shooter's screen and not on the friend's"
+      },
+      {
+        "n": 1846,
+        "head": "POOL: let the player choose WHERE on the cue ball to hit",
+        "detail": "spin"
+      },
+      {
+        "n": 1847,
+        "head": "POOL: a way to just LOOK at the table"
+      },
+      {
+        "n": 1848,
+        "head": "POOL: the pockets are too big"
+      },
+      {
+        "n": 1849,
+        "head": "POOL: the real pool-ball sound"
+      },
+      {
+        "n": 1850,
+        "head": "LOBBY: pressing Control with W leaves the player walking forward, stuck (Zack, keyboard, 2026-12-04) region-lobby"
+      },
+      {
+        "n": 1851,
+        "head": "LOBBY: the mouse does not lock straight away every time you come into the lobby (Zack, keyboard, 2026-12-04) region-lobby"
+      },
+      {
+        "n": 1852,
+        "head": "SKINS: more Christmas skins, live well before 12-25"
+      },
+      {
+        "n": 1853,
+        "head": "SKINS: a THOR skin that only Bwuh and Thor own"
+      },
+      {
         "n": 1611,
         "head": "Shuffleboard and ping pong solo-house legs in seat-lock-check"
       },
@@ -3751,5 +3819,5 @@
       "2026-12-04": 18
     }
   },
-  "changed": "2026-12-04T23:00:21.858Z"
+  "changed": "2026-12-05T00:21:37.176Z"
 }
