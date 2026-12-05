@@ -3406,12 +3406,6 @@
         "since": "2026-12-04 14:24"
       },
       {
-        "n": 1610,
-        "head": "A false \"friend left\" after a 10 s network stall cannot re-hold the seat",
-        "lane": "arcade",
-        "since": "2026-12-04 16:49"
-      },
-      {
         "n": 1814,
         "head": "POOL: when the house beats a lone player at a busy table, the line does not move",
         "lane": "arcade2",
@@ -3629,7 +3623,7 @@
         "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1292,
+    "shippedTotal": 1293,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3637,8 +3631,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 20
+      "2026-12-04": 21
     }
   },
-  "changed": "2026-12-05T02:29:13.920Z"
+  "changed": "2026-12-05T04:54:14.086Z"
 }
