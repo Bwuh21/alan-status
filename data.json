@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-04T20:45:00.000Z",
+  "updated": "2026-12-05T02:20:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Pool on a phone: the table tag's small line (the line, NEXT: ...) sat behind the lamp (row 1813)",
+          "status": "done",
+          "note": "Live 2026-12-04, read back off the domain. A lamp rod or the brass bar crossed the tag from most standing spots. While you walk, each table's tag (who has next, and the line under it) now hangs a little in front of the…"
+        },
         {
           "text": "Playing with friends when the host has a slow phone: do friends see them stutter? (row 1573)",
           "status": "done",
@@ -3413,12 +3418,6 @@
         "since": "2026-12-04 16:49"
       },
       {
-        "n": 1813,
-        "head": "POOL: on a phone the table tag's small line (the line, \"NEXT: ...\") sits behind the lamp",
-        "lane": "arcade2",
-        "since": "2026-12-04 15:53"
-      },
-      {
         "n": 1814,
         "head": "POOL: when the house beats a lone player at a busy table, the line does not move",
         "lane": "arcade2",
@@ -3570,6 +3569,11 @@
     ],
     "shipped": [
       {
+        "n": 1813,
+        "head": "POOL: on a phone the table tag's small line (the line, \"NEXT: ...\") sits behind the lamp",
+        "date": "2026-12-04"
+      },
+      {
         "n": 1812,
         "head": "DARTS: two standing checks have been stale since the play menu",
         "detail": "darts-check and darts-teach-check fail at HEAD, so they prove nothing",
@@ -3629,15 +3633,9 @@
         "n": 1724,
         "head": "PING PONG on a phone: a wide ball, its closing rings and your own bat run off the side of the screen (found by row 1702, 2026-11-30) fable r",
         "date": "2026-12-04"
-      },
-      {
-        "n": 1723,
-        "head": "PING PONG: the house is too soft for a sharp timer",
-        "detail": "a swing within 30 ms wins 96 to 100 points in 100 at every gear (found by row 1702, 2026-11-30) fable region-lobby",
-        "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1290,
+    "shippedTotal": 1291,
     "shippedOn": {
       "2026-11-28": 11,
       "2026-11-29": 26,
@@ -3645,8 +3643,8 @@
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 18
+      "2026-12-04": 19
     }
   },
-  "changed": "2026-12-05T01:25:48.987Z"
+  "changed": "2026-12-05T02:19:13.785Z"
 }
