@@ -3495,142 +3495,21 @@
         "head": "SKINS: a THOR skin that only Bwuh and Thor own"
       },
       {
-        "n": 1611,
-        "head": "Shuffleboard and ping pong solo-house legs in seat-lock-check"
-      },
-      {
-        "n": 1616,
-        "head": "pong-party-check: \"the pink end's prompt offers an end too\" is red on the live site"
-      },
-      {
-        "n": 1618,
-        "head": "pong-see-check: \"the far half is 146 px (5%)\" reads 137 px on the tip without row 1194 too"
-      },
-      {
-        "n": 1625,
-        "head": "ship-game.sh cannot ship a new board cover: cover.webp has no copy in the game folder, so a cover-only change deploys only the raw picture"
-      },
-      {
-        "n": 1626,
-        "head": "BAR AIR HOCKEY with a friend: after row 1217 the whole goal delay is the ROAD",
-        "detail": "6 to 209 ms between two pages on one desk, and nobody knows whether that is PeerJS, the relay, or the far end's short frames"
-      },
-      {
-        "n": 1627,
-        "head": "pong-party-check is red at HEAD on three lines beyond row 1616's prompt line: a pink volley called the wrong way, under one hit a rally, and"
-      },
-      {
-        "n": 1630,
-        "head": "BAR TABLES AND LANES with a friend: when the HOST's tab dies mid-match, prove the guest gets exactly one plain message"
-      },
-      {
-        "n": 1631,
-        "head": "LOBBY after a party match: three.js \"Cannot read properties of undefined (reading 'isReady')\" in checkMaterialsReady on the player left behi"
-      },
-      {
-        "n": 1635,
-        "head": "BAR MINI-GAMES, unfocused window: hockey, foosball and ping pong may run slow on a computer window that is not in front, the same 12 fps bac"
-      },
-      {
-        "n": 1637,
-        "head": "in a party, the host's \"picture stopped\" card offers LOAD AGAIN, which reloads the page and ends the match for every friend"
-      },
-      {
-        "n": 1638,
-        "head": "the other party games that use the graphics guard: does a host who loses graphics still freeze the guest?"
-      },
-      {
-        "n": 1659,
-        "head": "Host leaves a room where everyone came in by the backup road: the room reopens under a NEW code, so the other friend is stranded"
-      },
-      {
-        "n": 1672,
-        "head": "Host handover check: the room takes ~90 s to notice the host left, so the second guest never re-sits inside the check"
+        "n": 1857,
+        "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks"
       },
       {
         "n": 1686,
-        "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start"
-      },
-      {
-        "n": 1691,
-        "head": "quick chat: \"Play a game?\" is cut to dots on a phone by 0.14 px"
-      },
-      {
-        "n": 1692,
-        "head": "toast-fit is red on both phones: 10 toast lines it has never measured, and the Discord and Party Planet lines are cut"
-      },
-      {
-        "n": 1693,
-        "head": "nine more checks sign up a real account on the live database every run"
-      },
-      {
-        "n": 1717,
-        "head": "Shuffleboard four-seat doubles: re-run the \"one stands up, the partner finishes\" proof on the 6.0 m table"
-      },
-      {
-        "n": 1738,
-        "head": "CHECKS: the air hockey friend check's 250 ms goal-timing bar sits on the noise line when the machine is busy"
-      },
-      {
-        "n": 1739,
-        "head": "Bar air hockey: the house still puts 31-33 of 322 corner pucks into its own net; the target is 28 or fewer"
-      },
-      {
-        "n": 1740,
-        "head": "CHECKS: the air hockey table check stops at \"E opens the table\" since row 1710's play menu"
-      },
-      {
-        "n": 1741,
-        "head": "CHECKS: the pool rules and rack checks are red at HEAD since the play menu"
+        "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start (found building "
       },
       {
         "n": 1742,
-        "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands"
-      },
-      {
-        "n": 1744,
-        "head": "CHAIN: a SHIPPED row was handed out a second time",
-        "detail": "row 1698, 2026-12-01 03:04"
-      },
-      {
-        "n": 1748,
-        "head": "verify/pong-check.mjs predates row 1709's play menu: its desk run fails 4 lines on HEAD"
-      },
-      {
-        "n": 1749,
-        "head": "ARCADE: a phone put away on the backup road (relay) is not covered by row 1526's seat hold"
-      },
-      {
-        "n": 1750,
-        "head": "ARCADE: the HOST putting their own phone away still ends the round for everyone"
-      },
-      {
-        "n": 1777,
-        "head": "VERIFY: row 1697's air hockey \"near-miss: no goal\" case is a coin flip",
-        "detail": "the house mallet can knock the glancing puck into its own goal"
-      },
-      {
-        "n": 1778,
-        "head": "TOOLS: land-worktree.mjs refuses the whole landing when the shared disk copy of arcade.html is behind HEAD, though its recipe says that case"
+        "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20"
       },
       {
         "n": 1779,
         "head": "ARCADE: BarPool desk overhead",
-        "detail": "the table sits under the LEAVE GAME button and the bottom tray covers part of the cloth (pre-existing, seen in row 1761 shots, 2026-12-02)"
-      },
-      {
-        "n": 1791,
-        "head": "ARCADE: pool 2v2 alone",
-        "detail": "one player with a bot partner against the house pair (left over from row 1762, 2026-12-02)"
-      },
-      {
-        "n": 1792,
-        "head": "CHECKS: pool-tie-check line A reads \"Room seats: 0 / 2\" (pre-existing, seen on row 1762, 2026-12-02)"
-      },
-      {
-        "n": 1793,
-        "head": "ARCADE: shuffleboard",
-        "detail": "let a player PICK the house level on the play menu (left over from row 1771, 2026-12-02)"
+        "detail": "the table sits under the LEAVE GAME button and the bottom tray covers part of the cloth (pre-existing, seen in row 1761 shots, 2026-12-02) promoted"
       },
       {
         "n": 1801,
@@ -3640,33 +3519,7 @@
       {
         "n": 1807,
         "head": "ARCADE: pool watcher",
-        "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02)"
-      },
-      {
-        "n": 1809,
-        "head": "POOL: team-pick-check has been stale since row 1709",
-        "detail": "it fails at HEAD as well, so it proves nothing about pool's team pick. Rewrite it for the card that shows only once a second player sits, and the host settings from row 1763"
-      },
-      {
-        "n": 1810,
-        "head": "SHIP TOOLING: the clone lock does not stop a second ship",
-        "detail": "on 2026-12-03 13:11 the pool row 1763 ship committed and pushed the deploy clone while arcade2 held the lock (taken ~13:05, arcade2's packed lobby already sitting in the clone's working tree)"
-      },
-      {
-        "n": 1811,
-        "head": "POOL: prove 2v2 at table 2 and the end of rack 2 at both tables, on the server"
-      },
-      {
-        "n": 1816,
-        "head": "PING PONG: the older timing checks test a frozen copy of the page, not the page"
-      },
-      {
-        "n": 1817,
-        "head": "PING PONG: prove with two pages that a friend game never gets a HOT smash, and re-measure whole matches"
-      },
-      {
-        "n": 1819,
-        "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-04)"
+        "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02) promoted"
       },
       {
         "n": 1820,
@@ -3681,36 +3534,12 @@
         "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570"
       },
       {
-        "n": 1823,
-        "head": "The room's relay: measure how many messages a second the host sends with a full room, against the relay's 200 a second limit"
-      },
-      {
         "n": 1824,
         "head": "PING PONG with a friend: the host replays a mistimed block its own way, so the two screens fly different balls region-lobby"
       },
       {
         "n": 1825,
         "head": "PING PONG: the waiting line still says Space or a tap plays the house, but only the card's Play a bot does region-lobby"
-      },
-      {
-        "n": 1826,
-        "head": "TOOLS: 84 checks in verify/ hard-code the shared vault path, so they measure whatever arcade.html is on the shared disk"
-      },
-      {
-        "n": 1827,
-        "head": "THE TOUR: \"Follow the red carpet\" sends a newcomer to the party games, where no door stands, so the door cards are never shown (found by row"
-      },
-      {
-        "n": 1829,
-        "head": "THE PLAY MENU: someone waiting at Party Planet's podium is not in \"Looking for a game\" (found by row 1730, 2026-12-04) fable region-lobby"
-      },
-      {
-        "n": 1830,
-        "head": "CHECKS: verify/_r1700/look.mjs reads \"tap: 0\" eight times because it measures the hidden sign-in button (found by row 1730, 2026-12-04) regi"
-      },
-      {
-        "n": 1831,
-        "head": "SHOVE OFF with a friend from the play menu: the two-browser check never sees a champion (found by row 1730, 2026-12-04) region-lobby"
       },
       {
         "n": 1833,
@@ -3819,5 +3648,5 @@
       "2026-12-04": 18
     }
   },
-  "changed": "2026-12-05T00:21:37.176Z"
+  "changed": "2026-12-05T01:25:48.987Z"
 }
