@@ -3529,6 +3529,10 @@
       {
         "n": 1834,
         "head": "THE PLAY MENU: after \"Sign in to wait for a player\" the account sheet stays up and has to be closed by hand (found by row 1735, 2026-12-04) "
+      },
+      {
+        "n": 1859,
+        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-06)"
       }
     ],
     "waiting": [
@@ -3628,5 +3632,5 @@
       "2026-12-04": 22
     }
   },
-  "changed": "2026-12-05T04:59:14.337Z"
+  "changed": "2026-12-06T11:19:14.969Z"
 }
