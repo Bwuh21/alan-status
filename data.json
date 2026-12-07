@@ -3416,10 +3416,22 @@
         "since": "2026-12-07 11:24"
       },
       {
+        "n": 1842,
+        "head": "AIR HOCKEY: the bot did not work (Zack, keyboard, 2026-12-04) region-hockey",
+        "lane": "arcade2",
+        "since": "2026-12-07 11:54"
+      },
+      {
         "n": 1844,
         "head": "POOL: the mouse should default to LOOK, not GRAB",
         "lane": "arcade",
         "since": "2026-12-07 10:14"
+      },
+      {
+        "n": 1845,
+        "head": "POOL with a friend: a ball potted on the BREAK counts on the shooter's screen and not on the friend's",
+        "lane": "arcade",
+        "since": "2026-12-07 11:54"
       },
       {
         "n": 1594,
@@ -3436,16 +3448,8 @@
     ],
     "next": [
       {
-        "n": 1842,
-        "head": "AIR HOCKEY: the bot did not work (Zack, keyboard, 2026-12-04) region-hockey"
-      },
-      {
         "n": 1843,
         "head": "AIR HOCKEY 2v2: the mallets do not move smoothly and he could not move his own (Zack, keyboard, 2026-12-04) region-hockey"
-      },
-      {
-        "n": 1845,
-        "head": "POOL with a friend: a ball potted on the BREAK counts on the shooter's screen and not on the friend's"
       },
       {
         "n": 1846,
@@ -3637,5 +3641,5 @@
       "2026-12-07": 3
     }
   },
-  "changed": "2026-12-07T17:54:13.560Z"
+  "changed": "2026-12-07T17:59:14.952Z"
 }
