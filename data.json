@@ -3433,6 +3433,13 @@
         "since": "2026-12-07 11:54"
       },
       {
+        "n": 1846,
+        "head": "POOL: let the player choose WHERE on the cue ball to hit",
+        "detail": "spin",
+        "lane": "arcade",
+        "since": "2026-12-07 12:34"
+      },
+      {
         "n": 1594,
         "head": "BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
         "lane": "arcade",
@@ -3449,11 +3456,6 @@
       {
         "n": 1843,
         "head": "AIR HOCKEY 2v2: the mallets do not move smoothly and he could not move his own (Zack, keyboard, 2026-12-04) region-hockey"
-      },
-      {
-        "n": 1846,
-        "head": "POOL: let the player choose WHERE on the cue ball to hit",
-        "detail": "spin"
       },
       {
         "n": 1847,
@@ -3640,5 +3642,5 @@
       "2026-12-07": 4
     }
   },
-  "changed": "2026-12-07T18:34:13.904Z"
+  "changed": "2026-12-07T18:39:19.425Z"
 }
