@@ -3442,6 +3442,12 @@
         "since": "2026-12-07 12:34"
       },
       {
+        "n": 1847,
+        "head": "POOL: a way to just LOOK at the table",
+        "lane": "arcade",
+        "since": "2026-12-07 17:21"
+      },
+      {
         "n": 1850,
         "head": "LOBBY: pressing Control with W leaves the player walking forward, stuck (Zack, keyboard, 2026-12-04) region-lobby",
         "lane": "arcade2",
@@ -3461,10 +3467,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1847,
-        "head": "POOL: a way to just LOOK at the table"
-      },
       {
         "n": 1851,
         "head": "LOBBY: the mouse does not lock straight away every time you come into the lobby (Zack, keyboard, 2026-12-04) region-lobby"
@@ -3637,5 +3639,5 @@
       "2026-12-07": 7
     }
   },
-  "changed": "2026-12-07T23:19:14.704Z"
+  "changed": "2026-12-07T23:24:15.762Z"
 }
