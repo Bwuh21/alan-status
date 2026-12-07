@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-05T02:20:00.000Z",
+  "updated": "2026-12-07T17:25:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Shuffleboard: the 3 and 2 zones were too big (row 1838)",
+          "status": "done",
+          "note": "Live 2026-12-07, read back off the domain. The 3 is now 13 cm and the 2 is 12 cm (both were 15). The painted 3, 2 and 1 sit inside their zones; the old numbers spilled over the lines and made the zones look bigger. The…"
+        },
         {
           "text": "Pool on a phone: the table tag's small line (the line, NEXT: ...) sat behind the lamp (row 1813)",
           "status": "done",
@@ -3394,12 +3399,6 @@
   "stack": {
     "building": [
       {
-        "n": 1838,
-        "head": "SHUFFLEBOARD: the 2 and 3 zones are too large (Zack, keyboard, 2026-12-04) region-shuffle",
-        "lane": "arcade2",
-        "since": "2026-12-07 10:09"
-      },
-      {
         "n": 1839,
         "head": "SHUFFLEBOARD: the puck glides ON TOP of the sand",
         "detail": "a slide should not wipe the board bare (Zack, keyboard, 2026-12-04) region-shuffle",
@@ -3563,6 +3562,11 @@
     ],
     "shipped": [
       {
+        "n": 1838,
+        "head": "SHUFFLEBOARD: the 2 and 3 zones are too large (Zack, keyboard, 2026-12-04) region-shuffle",
+        "date": "2026-12-07"
+      },
+      {
         "n": 1814,
         "head": "POOL: when the house beats a lone player at a busy table, the line does not move",
         "date": "2026-12-04"
@@ -3621,24 +3625,18 @@
         "n": 1726,
         "head": "PING PONG checks: six older checks still drive the old paddle-is-your-hand table (found by row 1702, 2026-11-30) fable region-lobby",
         "date": "2026-12-04"
-      },
-      {
-        "n": 1725,
-        "head": "PING PONG with a friend: the last jump",
-        "detail": "about 1 in 27 s on either screen when a correction is larger than 1.6 m (found by row 1702, 2026-11-30) fable region-lobby",
-        "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1294,
+    "shippedTotal": 1295,
     "shippedOn": {
-      "2026-11-28": 11,
       "2026-11-29": 26,
       "2026-11-30": 45,
       "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
-      "2026-12-04": 22
+      "2026-12-04": 22,
+      "2026-12-07": 1
     }
   },
-  "changed": "2026-12-07T16:24:15.985Z"
+  "changed": "2026-12-07T17:24:13.631Z"
 }
