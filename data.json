@@ -3480,12 +3480,56 @@
         "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks"
       },
       {
+        "n": 1613,
+        "head": "Toy Fury's first-five-check goes red on luck twice: a no-items race makes \"?\" read \"1 of 4\", and once the ITEM button was missing from the c"
+      },
+      {
+        "n": 1636,
+        "head": "TOY FURY island: the side walls, stand legs and booster within 6 m of the door may still shove you (the check only reads 3 m)"
+      },
+      {
         "n": 1686,
         "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start (found building "
       },
       {
+        "n": 1694,
+        "head": "Toy Fury party and out: is the REPAIR gantry seen in time? Both bays sit 9 m after the start, past a 170 / 148 degree turn"
+      },
+      {
+        "n": 1736,
+        "head": "TOY FURY: on every standard-width track the rivals still run in one file (found by row 1711, 2026-11-30) fable game-keyrace"
+      },
+      {
+        "n": 1737,
+        "head": "CHECKS: Toy Fury's zone-ride is red on Upstairs and the Grand Tour on the build BEFORE row 1711 too, and frame-profile cannot start a desk r"
+      },
+      {
         "n": 1742,
         "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20"
+      },
+      {
+        "n": 1753,
+        "head": "Toy Fury's first-minute check can no longer play its PARTY leg: a lone host now waits at \"Lining up\" for a second player"
+      },
+      {
+        "n": 1754,
+        "head": "Toy Fury: the lesson card is a tall empty box around one line of words, upright and sideways"
+      },
+      {
+        "n": 1757,
+        "head": "Toy Fury: a car that falls to the floor sits drawn into the floor or furniture before it is put back (left by arcade building row 1555, 2026"
+      },
+      {
+        "n": 1758,
+        "head": "Toy Fury: a car spun by an item just before Outside's pool jump falls in the water"
+      },
+      {
+        "n": 1759,
+        "head": "Toy Fury: draw the slipstream wake behind a FRIEND's car too (left over from row 1566, 2026-12-01)"
+      },
+      {
+        "n": 1774,
+        "head": "VERIFY: walk.mjs's phone house-home lane overshoots onto the toy house's front launch pad under load"
       },
       {
         "n": 1779,
@@ -3640,5 +3684,5 @@
       "2026-12-04": 22
     }
   },
-  "changed": "2026-12-07T11:14:14.635Z"
+  "changed": "2026-12-07T12:09:14.131Z"
 }
