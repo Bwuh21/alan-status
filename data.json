@@ -3406,6 +3406,13 @@
         "since": "2026-12-07 10:14"
       },
       {
+        "n": 1840,
+        "head": "SHUFFLEBOARD: both hands look wrong",
+        "detail": "one floats off to the side (Zack, keyboard, 2026-12-04) fable region-shuffle",
+        "lane": "arcade2",
+        "since": "2026-12-07 11:24"
+      },
+      {
         "n": 1841,
         "head": "THE JOIN-GAME CARD is missing at SHUFFLEBOARD and AIR HOCKEY",
         "detail": "he wants it on every table like these",
@@ -3432,11 +3439,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1840,
-        "head": "SHUFFLEBOARD: both hands look wrong",
-        "detail": "one floats off to the side (Zack, keyboard, 2026-12-04) fable region-shuffle"
-      },
       {
         "n": 1842,
         "head": "AIR HOCKEY: the bot did not work (Zack, keyboard, 2026-12-04) region-hockey"
@@ -3638,5 +3640,5 @@
       "2026-12-07": 1
     }
   },
-  "changed": "2026-12-07T17:24:13.631Z"
+  "changed": "2026-12-07T17:29:45.909Z"
 }
