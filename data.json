@@ -3394,6 +3394,19 @@
   "stack": {
     "building": [
       {
+        "n": 1838,
+        "head": "SHUFFLEBOARD: the 2 and 3 zones are too large (Zack, keyboard, 2026-12-04) region-shuffle",
+        "lane": "arcade2",
+        "since": "2026-12-07 10:09"
+      },
+      {
+        "n": 1841,
+        "head": "THE JOIN-GAME CARD is missing at SHUFFLEBOARD and AIR HOCKEY",
+        "detail": "he wants it on every table like these",
+        "lane": "arcade",
+        "since": "2026-12-07 10:09"
+      },
+      {
         "n": 1594,
         "head": "BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
         "lane": "arcade",
@@ -3408,10 +3421,6 @@
     ],
     "next": [
       {
-        "n": 1838,
-        "head": "SHUFFLEBOARD: the 2 and 3 zones are too large (Zack, keyboard, 2026-12-04) region-shuffle"
-      },
-      {
         "n": 1839,
         "head": "SHUFFLEBOARD: the puck glides ON TOP of the sand",
         "detail": "a slide should not wipe the board bare (Zack, keyboard, 2026-12-04) region-shuffle"
@@ -3420,11 +3429,6 @@
         "n": 1840,
         "head": "SHUFFLEBOARD: both hands look wrong",
         "detail": "one floats off to the side (Zack, keyboard, 2026-12-04) fable region-shuffle"
-      },
-      {
-        "n": 1841,
-        "head": "THE JOIN-GAME CARD is missing at SHUFFLEBOARD and AIR HOCKEY",
-        "detail": "he wants it on every table like these"
       },
       {
         "n": 1842,
@@ -3480,40 +3484,12 @@
         "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks"
       },
       {
-        "n": 1613,
-        "head": "Toy Fury's first-five-check goes red on luck twice: a no-items race makes \"?\" read \"1 of 4\", and once the ITEM button was missing from the c"
-      },
-      {
-        "n": 1636,
-        "head": "TOY FURY island: the side walls, stand legs and booster within 6 m of the door may still shove you (the check only reads 3 m)"
-      },
-      {
         "n": 1686,
         "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start (found building "
       },
       {
-        "n": 1694,
-        "head": "Toy Fury party and out: is the REPAIR gantry seen in time? Both bays sit 9 m after the start, past a 170 / 148 degree turn"
-      },
-      {
-        "n": 1736,
-        "head": "TOY FURY: on every standard-width track the rivals still run in one file (found by row 1711, 2026-11-30) fable game-keyrace"
-      },
-      {
-        "n": 1737,
-        "head": "CHECKS: Toy Fury's zone-ride is red on Upstairs and the Grand Tour on the build BEFORE row 1711 too, and frame-profile cannot start a desk r"
-      },
-      {
         "n": 1742,
         "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20"
-      },
-      {
-        "n": 1753,
-        "head": "Toy Fury's first-minute check can no longer play its PARTY leg: a lone host now waits at \"Lining up\" for a second player"
-      },
-      {
-        "n": 1862,
-        "head": "Toy Fury: FOUR SMALL FIXES IN ONE RUN"
       },
       {
         "n": 1774,
@@ -3672,5 +3648,5 @@
       "2026-12-04": 22
     }
   },
-  "changed": "2026-12-07T15:59:13.457Z"
+  "changed": "2026-12-07T16:14:13.511Z"
 }
