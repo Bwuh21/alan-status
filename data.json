@@ -3533,6 +3533,14 @@
       {
         "n": 1859,
         "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-06)"
+      },
+      {
+        "n": 1860,
+        "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
+      },
+      {
+        "n": 1861,
+        "head": "FogRally's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       }
     ],
     "waiting": [
@@ -3632,5 +3640,5 @@
       "2026-12-04": 22
     }
   },
-  "changed": "2026-12-06T11:19:14.969Z"
+  "changed": "2026-12-07T11:14:14.635Z"
 }
