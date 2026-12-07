@@ -3453,6 +3453,12 @@
         "since": "2026-12-07 17:04"
       },
       {
+        "n": 1851,
+        "head": "LOBBY: the mouse does not lock straight away every time you come into the lobby (Zack, keyboard, 2026-12-04) region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-07 17:45"
+      },
+      {
         "n": 1594,
         "head": "BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
         "lane": "arcade",
@@ -3466,10 +3472,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1851,
-        "head": "LOBBY: the mouse does not lock straight away every time you come into the lobby (Zack, keyboard, 2026-12-04) region-lobby"
-      },
       {
         "n": 1857,
         "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks"
@@ -3637,5 +3639,5 @@
       "2026-12-07": 8
     }
   },
-  "changed": "2026-12-07T23:44:21.659Z"
+  "changed": "2026-12-07T23:53:34.474Z"
 }
