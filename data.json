@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-07T19:08:00.000Z",
+  "updated": "2026-12-07T23:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Air hockey: the bot didn't work (row 1842)",
+          "status": "done",
+          "note": "Live 2026-12-07, read back off the domain. The house was playing all along, moving and scoring, but its mallet was drawn frozen on its own goal line, so the puck bounced off nothing you could see. A note written over…"
+        },
         {
           "text": "Shuffleboard: both hands looked wrong, one floated off to the side (row 1840)",
           "status": "done",
@@ -3419,12 +3424,6 @@
   "stack": {
     "building": [
       {
-        "n": 1842,
-        "head": "AIR HOCKEY: the bot did not work (Zack, keyboard, 2026-12-04) region-hockey",
-        "lane": "arcade2",
-        "since": "2026-12-07 11:54"
-      },
-      {
         "n": 1843,
         "head": "AIR HOCKEY 2v2: the mallets do not move smoothly and he could not move his own (Zack, keyboard, 2026-12-04) region-hockey",
         "lane": "arcade2",
@@ -3566,6 +3565,11 @@
         "date": "2026-12-07"
       },
       {
+        "n": 1842,
+        "head": "AIR HOCKEY: the bot did not work (Zack, keyboard, 2026-12-04) region-hockey",
+        "date": "2026-12-07"
+      },
+      {
         "n": 1841,
         "head": "THE JOIN-GAME CARD is missing at SHUFFLEBOARD and AIR HOCKEY",
         "detail": "he wants it on every table like these",
@@ -3620,15 +3624,9 @@
         "head": "LAUNCH: GOT NEXT",
         "detail": "one game per pool table, and a line to play the winner",
         "date": "2026-12-04"
-      },
-      {
-        "n": 1735,
-        "head": "THE PLAY MENU: a guest who taps \"Sign in to wait for a player\"",
-        "detail": "prove the whole walk with a REAL sign-in (found by row 1710, 2026-11-30) fable region-lobby",
-        "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1299,
+    "shippedTotal": 1300,
     "shippedOn": {
       "2026-11-29": 26,
       "2026-11-30": 45,
@@ -3636,8 +3634,8 @@
       "2026-12-02": 13,
       "2026-12-03": 11,
       "2026-12-04": 22,
-      "2026-12-07": 5
+      "2026-12-07": 6
     }
   },
-  "changed": "2026-12-07T22:21:58.350Z"
+  "changed": "2026-12-07T23:04:13.525Z"
 }
