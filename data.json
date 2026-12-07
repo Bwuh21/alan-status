@@ -3460,24 +3460,12 @@
         "head": "POOL: a way to just LOOK at the table"
       },
       {
-        "n": 1848,
-        "head": "POOL: the pockets are too big"
-      },
-      {
-        "n": 1849,
-        "head": "POOL: the real pool-ball sound"
-      },
-      {
         "n": 1850,
         "head": "LOBBY: pressing Control with W leaves the player walking forward, stuck (Zack, keyboard, 2026-12-04) region-lobby"
       },
       {
         "n": 1851,
         "head": "LOBBY: the mouse does not lock straight away every time you come into the lobby (Zack, keyboard, 2026-12-04) region-lobby"
-      },
-      {
-        "n": 1852,
-        "head": "SKINS: more Christmas skins, live well before 12-25"
       },
       {
         "n": 1853,
@@ -3652,5 +3640,5 @@
       "2026-12-04": 22
     }
   },
-  "changed": "2026-12-07T16:19:13.996Z"
+  "changed": "2026-12-07T16:24:15.985Z"
 }
