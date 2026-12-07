@@ -3425,6 +3425,12 @@
         "since": "2026-12-07 11:54"
       },
       {
+        "n": 1843,
+        "head": "AIR HOCKEY 2v2: the mallets do not move smoothly and he could not move his own (Zack, keyboard, 2026-12-04) region-hockey",
+        "lane": "arcade2",
+        "since": "2026-12-07 13:15"
+      },
+      {
         "n": 1845,
         "head": "POOL with a friend: a ball potted on the BREAK counts on the shooter's screen and not on the friend's",
         "lane": "arcade",
@@ -3451,10 +3457,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1843,
-        "head": "AIR HOCKEY 2v2: the mallets do not move smoothly and he could not move his own (Zack, keyboard, 2026-12-04) region-hockey"
-      },
       {
         "n": 1847,
         "head": "POOL: a way to just LOOK at the table"
@@ -3641,5 +3643,5 @@
       "2026-12-07": 5
     }
   },
-  "changed": "2026-12-07T19:09:20.775Z"
+  "changed": "2026-12-07T19:19:21.697Z"
 }
