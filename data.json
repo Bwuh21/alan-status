@@ -3443,6 +3443,12 @@
         "since": "2026-12-07 12:34"
       },
       {
+        "n": 1850,
+        "head": "LOBBY: pressing Control with W leaves the player walking forward, stuck (Zack, keyboard, 2026-12-04) region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-07 17:04"
+      },
+      {
         "n": 1594,
         "head": "BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
         "lane": "arcade",
@@ -3459,10 +3465,6 @@
       {
         "n": 1847,
         "head": "POOL: a way to just LOOK at the table"
-      },
-      {
-        "n": 1850,
-        "head": "LOBBY: pressing Control with W leaves the player walking forward, stuck (Zack, keyboard, 2026-12-04) region-lobby"
       },
       {
         "n": 1851,
@@ -3637,5 +3639,5 @@
       "2026-12-07": 6
     }
   },
-  "changed": "2026-12-07T23:04:13.525Z"
+  "changed": "2026-12-07T23:09:14.017Z"
 }
