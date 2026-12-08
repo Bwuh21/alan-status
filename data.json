@@ -3479,6 +3479,12 @@
   "stack": {
     "building": [
       {
+        "n": 1594,
+        "head": "promoted BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
+        "lane": "arcade",
+        "since": "2026-12-08 16:54"
+      },
+      {
         "n": 1822,
         "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570",
         "lane": "arcade",
@@ -3498,10 +3504,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1594,
-        "head": "promoted BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text"
-      },
       {
         "n": 1595,
         "head": "promoted pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen"
@@ -3656,5 +3658,5 @@
       "2026-12-08": 17
     }
   },
-  "changed": "2026-12-08T22:54:14.047Z"
+  "changed": "2026-12-08T22:59:13.965Z"
 }
