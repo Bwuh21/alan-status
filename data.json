@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-08T09:15:00.000Z",
+  "updated": "2026-12-08T15:45:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Bar hall: two friends at ping pong or shuffleboard, one got dropped to the house seconds in (row 1686)",
+          "status": "done",
+          "note": "Live 2026-12-08, read back off the domain. Every move between two friends passes through the room host's page. When that page was busy it passed the other player's moves on about 16 seconds late, and the…"
+        },
         {
           "text": "Pool: a way to just look at the table (row 1847)",
           "status": "done",
@@ -3476,12 +3481,6 @@
         "since": "2026-12-04 14:24"
       },
       {
-        "n": 1686,
-        "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start (found building ",
-        "lane": "arcade",
-        "since": "2026-12-07 20:59"
-      },
-      {
         "n": 1742,
         "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20",
         "lane": "arcade",
@@ -3635,12 +3634,12 @@
         "date": "2026-12-08"
       },
       {
-        "n": 1851,
-        "head": "LOBBY: the mouse does not lock straight away every time you come into the lobby (Zack, keyboard, 2026-12-04) region-lobby",
-        "date": "2026-12-07"
+        "n": 1686,
+        "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start (found building ",
+        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1319,
+    "shippedTotal": 1320,
     "shippedOn": {
       "2026-11-30": 45,
       "2026-12-01": 39,
@@ -3648,8 +3647,8 @@
       "2026-12-03": 11,
       "2026-12-04": 22,
       "2026-12-07": 14,
-      "2026-12-08": 11
+      "2026-12-08": 12
     }
   },
-  "changed": "2026-12-08T13:55:51.306Z"
+  "changed": "2026-12-08T15:29:13.523Z"
 }
