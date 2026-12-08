@@ -3497,6 +3497,12 @@
         "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570",
         "lane": "arcade",
         "since": "2026-12-08 15:29"
+      },
+      {
+        "n": 1887,
+        "head": "TOY FURY, THE FIGHT: ram, shove, and damage that slows you",
+        "lane": "arcade2",
+        "since": "2026-12-08 16:02"
       }
     ],
     "next": [
@@ -3640,5 +3646,5 @@
       "2026-12-08": 16
     }
   },
-  "changed": "2026-12-08T21:34:14.246Z"
+  "changed": "2026-12-08T22:03:07.242Z"
 }
