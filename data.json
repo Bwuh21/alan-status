@@ -3545,6 +3545,10 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
+      },
+      {
+        "n": 1891,
+        "head": "BAR ROOM: the pool table's teams screen on every bar table"
       }
     ],
     "waiting": [
@@ -3642,5 +3646,5 @@
       "2026-12-08": 16
     }
   },
-  "changed": "2026-12-08T22:09:14.162Z"
+  "changed": "2026-12-08T22:34:14.431Z"
 }
