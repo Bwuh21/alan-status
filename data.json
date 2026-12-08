@@ -3482,17 +3482,25 @@
         "since": "2026-12-07 20:59"
       },
       {
+        "n": 1742,
+        "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20",
+        "lane": "arcade",
+        "since": "2026-12-08 03:14"
+      },
+      {
         "n": 1833,
         "head": "THE PLAY MENU: a guest who sits while the page is still trying a lobby gets a bot with no card (found by row 1735, 2026-12-04) fable region-",
         "lane": "arcade2",
         "since": "2026-12-08 02:44"
+      },
+      {
+        "n": 1834,
+        "head": "THE PLAY MENU: after \"Sign in to wait for a player\" the account sheet stays up and has to be closed by hand (found by row 1735, 2026-12-04) ",
+        "lane": "arcade2",
+        "since": "2026-12-08 03:14"
       }
     ],
     "next": [
-      {
-        "n": 1742,
-        "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20"
-      },
       {
         "n": 1774,
         "head": "VERIFY: walk.mjs's phone house-home lane overshoots onto the toy house's front launch pad under load"
@@ -3515,10 +3523,6 @@
       {
         "n": 1822,
         "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570"
-      },
-      {
-        "n": 1834,
-        "head": "THE PLAY MENU: after \"Sign in to wait for a player\" the account sheet stays up and has to be closed by hand (found by row 1735, 2026-12-04) "
       },
       {
         "n": 1859,
@@ -3627,5 +3631,5 @@
       "2026-12-08": 9
     }
   },
-  "changed": "2026-12-08T09:14:13.615Z"
+  "changed": "2026-12-08T09:19:14.119Z"
 }
