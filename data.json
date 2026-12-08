@@ -3487,6 +3487,12 @@
         "head": "PING PONG: the waiting line still says Space or a tap plays the house, but only the card's Play a bot does region-lobby",
         "lane": "arcade2",
         "since": "2026-12-07 22:09"
+      },
+      {
+        "n": 1833,
+        "head": "THE PLAY MENU: a guest who sits while the page is still trying a lobby gets a bot with no card (found by row 1735, 2026-12-04) fable region-",
+        "lane": "arcade2",
+        "since": "2026-12-08 02:44"
       }
     ],
     "next": [
@@ -3516,10 +3522,6 @@
       {
         "n": 1822,
         "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570"
-      },
-      {
-        "n": 1833,
-        "head": "THE PLAY MENU: a guest who sits while the page is still trying a lobby gets a bot with no card (found by row 1735, 2026-12-04) fable region-"
       },
       {
         "n": 1834,
@@ -3633,5 +3635,5 @@
       "2026-12-08": 1
     }
   },
-  "changed": "2026-12-08T08:44:19.275Z"
+  "changed": "2026-12-08T08:50:33.592Z"
 }
