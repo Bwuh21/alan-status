@@ -3472,6 +3472,12 @@
         "since": "2026-12-04 14:24"
       },
       {
+        "n": 1686,
+        "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start (found building ",
+        "lane": "arcade",
+        "since": "2026-12-07 20:59"
+      },
+      {
         "n": 1821,
         "head": "PING PONG on a phone: raise the table's hanging lamp so the camera can sit higher and show a bigger far half",
         "lane": "arcade2",
@@ -3485,10 +3491,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1686,
-        "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start (found building "
-      },
       {
         "n": 1742,
         "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20"
@@ -3636,5 +3638,5 @@
       "2026-12-07": 13
     }
   },
-  "changed": "2026-12-08T02:59:14.032Z"
+  "changed": "2026-12-08T03:05:19.641Z"
 }
