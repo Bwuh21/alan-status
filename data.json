@@ -3485,13 +3485,15 @@
         "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20",
         "lane": "arcade",
         "since": "2026-12-08 03:14"
+      },
+      {
+        "n": 1774,
+        "head": "VERIFY: walk.mjs's phone house-home lane overshoots onto the toy house's front launch pad under load",
+        "lane": "arcade",
+        "since": "2026-12-08 09:29"
       }
     ],
     "next": [
-      {
-        "n": 1774,
-        "head": "VERIFY: walk.mjs's phone house-home lane overshoots onto the toy house's front launch pad under load"
-      },
       {
         "n": 1779,
         "head": "ARCADE: BarPool desk overhead",
@@ -3650,5 +3652,5 @@
       "2026-12-08": 12
     }
   },
-  "changed": "2026-12-08T15:29:13.523Z"
+  "changed": "2026-12-08T15:34:13.860Z"
 }
