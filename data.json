@@ -3492,6 +3492,12 @@
         "head": "THE PLAY MENU: after \"Sign in to wait for a player\" the account sheet stays up and has to be closed by hand (found by row 1735, 2026-12-04) ",
         "lane": "arcade2",
         "since": "2026-12-08 03:14"
+      },
+      {
+        "n": 1859,
+        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-06)",
+        "lane": "arcade2",
+        "since": "2026-12-08 04:59"
       }
     ],
     "next": [
@@ -3517,10 +3523,6 @@
       {
         "n": 1822,
         "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570"
-      },
-      {
-        "n": 1859,
-        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-06)"
       },
       {
         "n": 1860,
@@ -3625,5 +3627,5 @@
       "2026-12-08": 10
     }
   },
-  "changed": "2026-12-08T10:33:58.068Z"
+  "changed": "2026-12-08T11:04:14.548Z"
 }
