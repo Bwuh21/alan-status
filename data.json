@@ -3486,12 +3486,6 @@
         "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20",
         "lane": "arcade",
         "since": "2026-12-08 03:14"
-      },
-      {
-        "n": 1859,
-        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-06)",
-        "lane": "arcade2",
-        "since": "2026-12-08 04:59"
       }
     ],
     "next": [
@@ -3525,6 +3519,10 @@
       {
         "n": 1861,
         "head": "FogRally's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
+      },
+      {
+        "n": 1877,
+        "head": "Haunt's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
       }
     ],
     "waiting": [
@@ -3621,5 +3619,5 @@
       "2026-12-08": 11
     }
   },
-  "changed": "2026-12-08T11:09:26.025Z"
+  "changed": "2026-12-08T11:26:27.086Z"
 }
