@@ -3491,14 +3491,16 @@
         "detail": "ONLY STEP 4 IS LEFT: walk the live shop (follows row 1796)",
         "lane": "arcade",
         "since": "2026-12-08 10:44"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1807,
         "head": "ARCADE: pool watcher",
-        "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02) promoted"
-      },
+        "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02) promoted",
+        "lane": "arcade",
+        "since": "2026-12-08 15:14"
+      }
+    ],
+    "next": [
       {
         "n": 1822,
         "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570"
@@ -3642,5 +3644,5 @@
       "2026-12-08": 15
     }
   },
-  "changed": "2026-12-08T21:13:28.886Z"
+  "changed": "2026-12-08T21:19:13.680Z"
 }
