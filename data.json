@@ -3548,7 +3548,16 @@
       },
       {
         "n": 1891,
-        "head": "BAR ROOM: the pool table's teams screen on every bar table"
+        "head": "BAR ROOM: shuffleboard's teams screen on every bar table"
+      },
+      {
+        "n": 1893,
+        "head": "BAR ROOM: a dropped message must never leave two friends on different games",
+        "detail": "pool and darts first"
+      },
+      {
+        "n": 1892,
+        "head": "POOL CABINET: an 8 nobody called wins in any pocket, and a wrong-ball foul on the 8 is called a scratch"
       }
     ],
     "waiting": [
@@ -3646,5 +3655,5 @@
       "2026-12-08": 16
     }
   },
-  "changed": "2026-12-08T22:34:14.431Z"
+  "changed": "2026-12-08T22:39:14.423Z"
 }
