@@ -3477,6 +3477,12 @@
         "head": "PING PONG on a phone: raise the table's hanging lamp so the camera can sit higher and show a bigger far half",
         "lane": "arcade2",
         "since": "2026-12-07 19:49"
+      },
+      {
+        "n": 1824,
+        "head": "PING PONG with a friend: the host replays a mistimed block its own way, so the two screens fly different balls region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-07 20:49"
       }
     ],
     "next": [
@@ -3510,10 +3516,6 @@
       {
         "n": 1822,
         "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570"
-      },
-      {
-        "n": 1824,
-        "head": "PING PONG with a friend: the host replays a mistimed block its own way, so the two screens fly different balls region-lobby"
       },
       {
         "n": 1825,
@@ -3635,5 +3637,5 @@
       "2026-12-07": 12
     }
   },
-  "changed": "2026-12-08T02:49:13.828Z"
+  "changed": "2026-12-08T02:54:30.741Z"
 }
