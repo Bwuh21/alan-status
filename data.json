@@ -3539,6 +3539,10 @@
       {
         "n": 1881,
         "head": "LiarsDice's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
+      },
+      {
+        "n": 1882,
+        "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
       }
     ],
     "waiting": [
@@ -3635,5 +3639,5 @@
       "2026-12-08": 11
     }
   },
-  "changed": "2026-12-08T12:31:30.678Z"
+  "changed": "2026-12-08T12:44:31.119Z"
 }
