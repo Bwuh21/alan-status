@@ -3488,12 +3488,6 @@
         "since": "2026-12-08 03:14"
       },
       {
-        "n": 1834,
-        "head": "THE PLAY MENU: after \"Sign in to wait for a player\" the account sheet stays up and has to be closed by hand (found by row 1735, 2026-12-04) ",
-        "lane": "arcade2",
-        "since": "2026-12-08 03:14"
-      },
-      {
         "n": 1859,
         "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-06)",
         "lane": "arcade2",
@@ -3558,6 +3552,11 @@
         "date": "2026-12-08"
       },
       {
+        "n": 1834,
+        "head": "THE PLAY MENU: after \"Sign in to wait for a player\" the account sheet stays up and has to be closed by hand (found by row 1735, 2026-12-04) ",
+        "date": "2026-12-08"
+      },
+      {
         "n": 1833,
         "head": "THE PLAY MENU: a guest who sits while the page is still trying a lobby gets a bot with no card (found by row 1735, 2026-12-04) fable region-",
         "date": "2026-12-08"
@@ -3609,14 +3608,9 @@
         "n": 1851,
         "head": "LOBBY: the mouse does not lock straight away every time you come into the lobby (Zack, keyboard, 2026-12-04) region-lobby",
         "date": "2026-12-07"
-      },
-      {
-        "n": 1850,
-        "head": "LOBBY: pressing Control with W leaves the player walking forward, stuck (Zack, keyboard, 2026-12-04) region-lobby",
-        "date": "2026-12-07"
       }
     ],
-    "shippedTotal": 1318,
+    "shippedTotal": 1319,
     "shippedOn": {
       "2026-11-30": 45,
       "2026-12-01": 39,
@@ -3624,8 +3618,8 @@
       "2026-12-03": 11,
       "2026-12-04": 22,
       "2026-12-07": 14,
-      "2026-12-08": 10
+      "2026-12-08": 11
     }
   },
-  "changed": "2026-12-08T11:04:14.548Z"
+  "changed": "2026-12-08T11:09:26.025Z"
 }
