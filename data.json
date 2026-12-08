@@ -3456,6 +3456,12 @@
         "since": "2026-12-07 17:45"
       },
       {
+        "n": 1857,
+        "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks",
+        "lane": "arcade",
+        "since": "2026-12-07 19:14"
+      },
+      {
         "n": 1594,
         "head": "BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
         "lane": "arcade",
@@ -3475,10 +3481,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1857,
-        "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks"
-      },
       {
         "n": 1686,
         "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start (found building "
@@ -3638,5 +3640,5 @@
       "2026-12-07": 10
     }
   },
-  "changed": "2026-12-08T01:14:15.748Z"
+  "changed": "2026-12-08T01:19:15.509Z"
 }
