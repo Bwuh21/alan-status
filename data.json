@@ -3491,13 +3491,15 @@
         "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02) promoted",
         "lane": "arcade",
         "since": "2026-12-08 15:14"
+      },
+      {
+        "n": 1822,
+        "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570",
+        "lane": "arcade",
+        "since": "2026-12-08 15:29"
       }
     ],
     "next": [
-      {
-        "n": 1822,
-        "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570"
-      },
       {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
@@ -3638,5 +3640,5 @@
       "2026-12-08": 16
     }
   },
-  "changed": "2026-12-08T21:29:13.641Z"
+  "changed": "2026-12-08T21:34:14.246Z"
 }
