@@ -3523,6 +3523,10 @@
       {
         "n": 1877,
         "head": "Haunt's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
+      },
+      {
+        "n": 1878,
+        "head": "KnockOn's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
       }
     ],
     "waiting": [
@@ -3619,5 +3623,5 @@
       "2026-12-08": 11
     }
   },
-  "changed": "2026-12-08T11:26:27.086Z"
+  "changed": "2026-12-08T12:00:15.064Z"
 }
