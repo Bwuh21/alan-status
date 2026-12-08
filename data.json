@@ -3474,18 +3474,6 @@
   "stack": {
     "building": [
       {
-        "n": 1594,
-        "head": "BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
-        "lane": "arcade",
-        "since": "2026-12-04 14:14"
-      },
-      {
-        "n": 1595,
-        "head": "pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen",
-        "lane": "arcade",
-        "since": "2026-12-04 14:24"
-      },
-      {
         "n": 1807,
         "head": "ARCADE: pool watcher",
         "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02) promoted",
@@ -3506,6 +3494,14 @@
       }
     ],
     "next": [
+      {
+        "n": 1594,
+        "head": "promoted BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text"
+      },
+      {
+        "n": 1595,
+        "head": "promoted pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen"
+      },
       {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
@@ -3646,5 +3642,5 @@
       "2026-12-08": 16
     }
   },
-  "changed": "2026-12-08T22:03:07.242Z"
+  "changed": "2026-12-08T22:09:14.162Z"
 }
