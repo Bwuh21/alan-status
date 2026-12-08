@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:45:00.000Z",
+  "updated": "2026-12-08T16:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -145,6 +145,11 @@
           "text": "Launch: people watching can see you play, at every bar table and game in the room (Zack, 2026-11-30, row 1699)",
           "status": "done",
           "note": "Live 12-01. Watch now shows up at a table where someone is playing the house, not only two friends. Darts can be watched: the board, the chalk and the points left, about a second behind. So can someone bowling alone:…"
+        },
+        {
+          "text": "Watching darts: the watcher's board stayed empty while the scores changed (row 1742)",
+          "status": "done",
+          "note": "Live 12-08. Someone watching from the darts rail now sees each dart fly in and stick where the thrower's did, in the thrower's colour, and the three come down when the turn passes. Tested with three browsers (two…"
         },
         {
           "text": "Every game with a friend: when someone's tab dies mid-match, the one left behind was often told nothing (row 1225)",
@@ -3481,12 +3486,6 @@
         "since": "2026-12-04 14:24"
       },
       {
-        "n": 1742,
-        "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20",
-        "lane": "arcade",
-        "since": "2026-12-08 03:14"
-      },
-      {
         "n": 1774,
         "head": "VERIFY: walk.mjs's phone house-home lane overshoots onto the toy house's front launch pad under load",
         "lane": "arcade",
@@ -3620,6 +3619,11 @@
         "date": "2026-12-08"
       },
       {
+        "n": 1742,
+        "head": "Darts WATCH: the darts in flight are not cast; a watcher sees the board, the chalk and the thrower, but no dart lands (found by row 1699, 20",
+        "date": "2026-12-08"
+      },
+      {
         "n": 1741,
         "head": "CHECKS: the pool rules and rack checks are red at HEAD since the play menu",
         "date": "2026-12-08"
@@ -3634,14 +3638,9 @@
         "head": "under load, not loosened)",
         "detail": "CHECKS: the air hockey friend check's 250 ms goal-timing bar sits on the noise line when the machine is busy",
         "date": "2026-12-08"
-      },
-      {
-        "n": 1686,
-        "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start (found building ",
-        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1320,
+    "shippedTotal": 1321,
     "shippedOn": {
       "2026-11-30": 45,
       "2026-12-01": 39,
@@ -3649,8 +3648,8 @@
       "2026-12-03": 11,
       "2026-12-04": 22,
       "2026-12-07": 14,
-      "2026-12-08": 12
+      "2026-12-08": 13
     }
   },
-  "changed": "2026-12-08T15:34:13.860Z"
+  "changed": "2026-12-08T15:54:13.587Z"
 }
