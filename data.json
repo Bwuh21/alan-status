@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:45:00.000Z",
+  "updated": "2026-12-08T09:15:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -75,6 +75,11 @@
           "text": "Playing with friends when the host has a slow phone: do friends see them stutter? (row 1573)",
           "status": "done",
           "note": "Closed 2026-12-04 by measuring, nothing changed on the site. A host drawing only 10 frames a second still showed up smooth on the friend's screen: no freezes or jumps, on both connection types and over the real…"
+        },
+        {
+          "text": "Ping pong: the line under the table said Space or a tap plays the house, but neither does (row 1825)",
+          "status": "done",
+          "note": "Live 2026-12-08, read back off the domain. Waiting alone at the table, the line now says press Play a bot, the button on the card that really starts the house. It also only says your room was called when someone else is…"
         },
         {
           "text": "Ping pong with a friend: when your friend blocks a ball, both screens now fly the same ball (row 1824)",
@@ -3459,12 +3464,6 @@
   "stack": {
     "building": [
       {
-        "n": 1857,
-        "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks",
-        "lane": "arcade",
-        "since": "2026-12-07 19:14"
-      },
-      {
         "n": 1594,
         "head": "BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
         "lane": "arcade",
@@ -3481,12 +3480,6 @@
         "head": "Bar hall: in a guest-vs-guest ping pong or shuffleboard match, one guest drops out to the house within seconds of the start (found building ",
         "lane": "arcade",
         "since": "2026-12-07 20:59"
-      },
-      {
-        "n": 1825,
-        "head": "PING PONG: the waiting line still says Space or a tap plays the house, but only the card's Play a bot does region-lobby",
-        "lane": "arcade2",
-        "since": "2026-12-07 22:09"
       },
       {
         "n": 1833,
@@ -3560,8 +3553,51 @@
     ],
     "shipped": [
       {
+        "n": 1857,
+        "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks",
+        "date": "2026-12-08"
+      },
+      {
+        "n": 1825,
+        "head": "PING PONG: the waiting line still says Space or a tap plays the house, but only the card's Play a bot does region-lobby",
+        "date": "2026-12-08"
+      },
+      {
         "n": 1824,
         "head": "PING PONG with a friend: the host replays a mistimed block its own way, so the two screens fly different balls region-lobby",
+        "date": "2026-12-08"
+      },
+      {
+        "n": 1809,
+        "head": "POOL: team-pick-check has been stale since row 1709",
+        "detail": "it fails at HEAD as well, so it proves nothing about pool's team pick. Rewrite it for the card that shows only once a second player sits, and the host settings from row 1763",
+        "date": "2026-12-08"
+      },
+      {
+        "n": 1792,
+        "head": "CHECKS: pool-tie-check line A reads \"Room seats: 0 / 2\" (pre-existing, seen on row 1762, 2026-12-02)",
+        "date": "2026-12-08"
+      },
+      {
+        "n": 1777,
+        "head": "VERIFY: row 1697's air hockey \"near-miss: no goal\" case is a coin flip",
+        "detail": "the house mallet can knock the glancing puck into its own goal",
+        "date": "2026-12-08"
+      },
+      {
+        "n": 1741,
+        "head": "CHECKS: the pool rules and rack checks are red at HEAD since the play menu",
+        "date": "2026-12-08"
+      },
+      {
+        "n": 1740,
+        "head": "CHECKS: the air hockey table check stops at \"E opens the table\" since row 1710's play menu",
+        "date": "2026-12-08"
+      },
+      {
+        "n": 1738,
+        "head": "under load, not loosened)",
+        "detail": "CHECKS: the air hockey friend check's 250 ms goal-timing bar sits on the noise line when the machine is busy",
         "date": "2026-12-08"
       },
       {
@@ -3578,53 +3614,9 @@
         "n": 1847,
         "head": "POOL: a way to just LOOK at the table",
         "date": "2026-12-07"
-      },
-      {
-        "n": 1846,
-        "head": "POOL: let the player choose WHERE on the cue ball to hit",
-        "detail": "spin",
-        "date": "2026-12-07"
-      },
-      {
-        "n": 1845,
-        "head": "POOL with a friend: a ball potted on the BREAK counts on the shooter's screen and not on the friend's",
-        "date": "2026-12-07"
-      },
-      {
-        "n": 1844,
-        "head": "POOL: the mouse should default to LOOK, not GRAB",
-        "date": "2026-12-07"
-      },
-      {
-        "n": 1843,
-        "head": "AIR HOCKEY 2v2: the mallets do not move smoothly and he could not move his own (Zack, keyboard, 2026-12-04) region-hockey",
-        "date": "2026-12-07"
-      },
-      {
-        "n": 1842,
-        "head": "AIR HOCKEY: the bot did not work (Zack, keyboard, 2026-12-04) region-hockey",
-        "date": "2026-12-07"
-      },
-      {
-        "n": 1841,
-        "head": "THE JOIN-GAME CARD is missing at SHUFFLEBOARD and AIR HOCKEY",
-        "detail": "he wants it on every table like these",
-        "date": "2026-12-07"
-      },
-      {
-        "n": 1840,
-        "head": "SHUFFLEBOARD: both hands look wrong",
-        "detail": "one floats off to the side (Zack, keyboard, 2026-12-04) fable region-shuffle",
-        "date": "2026-12-07"
-      },
-      {
-        "n": 1839,
-        "head": "SHUFFLEBOARD: the puck glides ON TOP of the sand",
-        "detail": "a slide should not wipe the board bare (Zack, keyboard, 2026-12-04) region-shuffle",
-        "date": "2026-12-07"
       }
     ],
-    "shippedTotal": 1309,
+    "shippedTotal": 1317,
     "shippedOn": {
       "2026-11-30": 45,
       "2026-12-01": 39,
@@ -3632,8 +3624,8 @@
       "2026-12-03": 11,
       "2026-12-04": 22,
       "2026-12-07": 14,
-      "2026-12-08": 1
+      "2026-12-08": 9
     }
   },
-  "changed": "2026-12-08T08:50:33.592Z"
+  "changed": "2026-12-08T09:14:13.615Z"
 }
