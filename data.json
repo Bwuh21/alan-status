@@ -3491,6 +3491,12 @@
         "head": "TOY FURY, THE FIGHT: ram, shove, and damage that slows you",
         "lane": "arcade2",
         "since": "2026-12-08 16:02"
+      },
+      {
+        "n": 1892,
+        "head": "POOL CABINET: an 8 nobody called wins in any pocket, and a wrong-ball foul on the 8 is called a scratch",
+        "lane": "arcade2",
+        "since": "2026-12-08 16:39"
       }
     ],
     "next": [
@@ -3554,10 +3560,6 @@
         "n": 1893,
         "head": "BAR ROOM: a dropped message must never leave two friends on different games",
         "detail": "pool and darts first"
-      },
-      {
-        "n": 1892,
-        "head": "POOL CABINET: an 8 nobody called wins in any pocket, and a wrong-ball foul on the 8 is called a scratch"
       }
     ],
     "waiting": [
@@ -3655,5 +3657,5 @@
       "2026-12-08": 16
     }
   },
-  "changed": "2026-12-08T22:39:14.423Z"
+  "changed": "2026-12-08T22:44:14.470Z"
 }
