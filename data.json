@@ -3482,6 +3482,12 @@
         "head": "PING PONG with a friend: the host replays a mistimed block its own way, so the two screens fly different balls region-lobby",
         "lane": "arcade2",
         "since": "2026-12-07 20:49"
+      },
+      {
+        "n": 1825,
+        "head": "PING PONG: the waiting line still says Space or a tap plays the house, but only the card's Play a bot does region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-07 22:09"
       }
     ],
     "next": [
@@ -3511,10 +3517,6 @@
       {
         "n": 1822,
         "head": "POOL with a friend: the next-rack message is said once, like the shot was before row 1570"
-      },
-      {
-        "n": 1825,
-        "head": "PING PONG: the waiting line still says Space or a tap plays the house, but only the card's Play a bot does region-lobby"
       },
       {
         "n": 1833,
@@ -3632,5 +3634,5 @@
       "2026-12-07": 14
     }
   },
-  "changed": "2026-12-08T04:09:15.765Z"
+  "changed": "2026-12-08T04:15:51.700Z"
 }
