@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-08T02:00:00.000Z",
+  "updated": "2026-12-08T02:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Lobby: the mouse did not lock straight away every time you came into the room (row 1851)",
+          "status": "done",
+          "note": "Live 2026-12-07, read back off the domain. Sitting at a table, opening a game, the shop or a menu quietly turned off the lock, and only got it back if the mouse happened to be locked when you went in, so your next click…"
+        },
         {
           "text": "Pool: no spin option for where to hit the ball (row 1846)",
           "status": "done",
@@ -3450,12 +3455,6 @@
         "since": "2026-12-07 17:21"
       },
       {
-        "n": 1851,
-        "head": "LOBBY: the mouse does not lock straight away every time you come into the lobby (Zack, keyboard, 2026-12-04) region-lobby",
-        "lane": "arcade2",
-        "since": "2026-12-07 17:45"
-      },
-      {
         "n": 1857,
         "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks",
         "lane": "arcade",
@@ -3565,6 +3564,11 @@
     ],
     "shipped": [
       {
+        "n": 1851,
+        "head": "LOBBY: the mouse does not lock straight away every time you come into the lobby (Zack, keyboard, 2026-12-04) region-lobby",
+        "date": "2026-12-07"
+      },
+      {
         "n": 1850,
         "head": "LOBBY: pressing Control with W leaves the player walking forward, stuck (Zack, keyboard, 2026-12-04) region-lobby",
         "date": "2026-12-07"
@@ -3622,14 +3626,9 @@
         "n": 1814,
         "head": "POOL: when the house beats a lone player at a busy table, the line does not move",
         "date": "2026-12-04"
-      },
-      {
-        "n": 1813,
-        "head": "POOL: on a phone the table tag's small line (the line, \"NEXT: ...\") sits behind the lamp",
-        "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1304,
+    "shippedTotal": 1305,
     "shippedOn": {
       "2026-11-29": 26,
       "2026-11-30": 45,
@@ -3637,8 +3636,8 @@
       "2026-12-02": 13,
       "2026-12-03": 11,
       "2026-12-04": 22,
-      "2026-12-07": 10
+      "2026-12-07": 11
     }
   },
-  "changed": "2026-12-08T01:19:15.509Z"
+  "changed": "2026-12-08T01:49:13.359Z"
 }
