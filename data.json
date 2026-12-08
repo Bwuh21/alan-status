@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-08T01:30:00.000Z",
+  "updated": "2026-12-08T02:00:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Pool: no spin option for where to hit the ball (row 1846)",
+          "status": "done",
+          "note": "Live 2026-12-07, read back off the domain. A small white ball now sits at the left of the shot buttons; tap it and touch the big ball where the cue should hit (desk: W / S / Q / E, C centres). High rolls on after…"
+        },
         {
           "text": "Lobby: Control + W left the player walking forward on their own (row 1850)",
           "status": "done",
@@ -3439,13 +3444,6 @@
   "stack": {
     "building": [
       {
-        "n": 1846,
-        "head": "POOL: let the player choose WHERE on the cue ball to hit",
-        "detail": "spin",
-        "lane": "arcade",
-        "since": "2026-12-07 12:34"
-      },
-      {
         "n": 1847,
         "head": "POOL: a way to just LOOK at the table",
         "lane": "arcade",
@@ -3468,6 +3466,12 @@
         "head": "pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen",
         "lane": "arcade",
         "since": "2026-12-04 14:24"
+      },
+      {
+        "n": 1820,
+        "head": "PING PONG on a phone: the white ring starts so wide that its first instant still touches the screen edge on a sideline ball",
+        "lane": "arcade2",
+        "since": "2026-12-07 19:09"
       }
     ],
     "next": [
@@ -3501,10 +3505,6 @@
         "n": 1807,
         "head": "ARCADE: pool watcher",
         "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02) promoted"
-      },
-      {
-        "n": 1820,
-        "head": "PING PONG on a phone: the white ring starts so wide that its first instant still touches the screen edge on a sideline ball"
       },
       {
         "n": 1821,
@@ -3568,6 +3568,12 @@
         "date": "2026-12-07"
       },
       {
+        "n": 1846,
+        "head": "POOL: let the player choose WHERE on the cue ball to hit",
+        "detail": "spin",
+        "date": "2026-12-07"
+      },
+      {
         "n": 1845,
         "head": "POOL with a friend: a ball potted on the BREAK counts on the shooter's screen and not on the friend's",
         "date": "2026-12-07"
@@ -3619,15 +3625,9 @@
         "n": 1813,
         "head": "POOL: on a phone the table tag's small line (the line, \"NEXT: ...\") sits behind the lamp",
         "date": "2026-12-04"
-      },
-      {
-        "n": 1812,
-        "head": "DARTS: two standing checks have been stale since the play menu",
-        "detail": "darts-check and darts-teach-check fail at HEAD, so they prove nothing",
-        "date": "2026-12-04"
       }
     ],
-    "shippedTotal": 1303,
+    "shippedTotal": 1304,
     "shippedOn": {
       "2026-11-29": 26,
       "2026-11-30": 45,
@@ -3635,8 +3635,8 @@
       "2026-12-02": 13,
       "2026-12-03": 11,
       "2026-12-04": 22,
-      "2026-12-07": 9
+      "2026-12-07": 10
     }
   },
-  "changed": "2026-12-08T01:04:14.955Z"
+  "changed": "2026-12-08T01:14:15.748Z"
 }
