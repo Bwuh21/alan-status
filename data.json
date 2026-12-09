@@ -3512,15 +3512,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1900,
-        "head": "TOY FURY: a smaller, better-looking house",
-        "detail": "FOUR LONGER TRACKS, each one a place you remember (Zack 2026-12-08 night) (released by row 1888 when it ships)",
-        "lane": "arcade2",
-        "since": "2026-12-08 23:49"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3565,6 +3557,11 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
+      },
+      {
+        "n": 1889,
+        "head": "TOY FURY: fight or fix",
+        "detail": "a repair bay worth the stop on every live track (Zack 2026-12-08, the vision) (released by row 1900 when it ships)"
       }
     ],
     "waiting": [
@@ -3586,6 +3583,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1900,
+        "head": "residue parked below)",
+        "detail": "TOY FURY: a smaller, better-looking house -- FOUR LONGER TRACKS, each one a place you remember (Zack 2026-12-08 night) (released by row 1888 when it ships)",
+        "date": "2026-12-09"
+      },
       {
         "n": 1608,
         "head": "promoted The watcher's figure stays standing at the rail and can block the players' view",
@@ -3642,14 +3645,9 @@
         "n": 1833,
         "head": "THE PLAY MENU: a guest who sits while the page is still trying a lobby gets a bot with no card (found by row 1735, 2026-12-04) fable region-",
         "date": "2026-12-08"
-      },
-      {
-        "n": 1825,
-        "head": "PING PONG: the waiting line still says Space or a tap plays the house, but only the card's Play a bot does region-lobby",
-        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1336,
+    "shippedTotal": 1337,
     "shippedOn": {
       "2026-12-01": 39,
       "2026-12-02": 13,
@@ -3657,8 +3655,8 @@
       "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
-      "2026-12-09": 2
+      "2026-12-09": 3
     }
   },
-  "changed": "2026-12-09T07:39:14.411Z"
+  "changed": "2026-12-09T07:54:14.842Z"
 }
