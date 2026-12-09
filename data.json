@@ -3512,15 +3512,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1901,
-        "head": "TOY FURY: the loop that makes you press GO again",
-        "detail": "start, finish and what you take home (Zack 2026-12-08 night) (released by row 1890 when it ships)",
-        "lane": "arcade",
-        "since": "2026-12-09 03:44"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3565,6 +3557,10 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
+      },
+      {
+        "n": 1916,
+        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-09)"
       }
     ],
     "waiting": [
@@ -3586,6 +3582,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1901,
+        "head": "TOY FURY: the loop that makes you press GO again",
+        "detail": "start, finish and what you take home (Zack 2026-12-08 night) (released by row 1890 when it ships)",
+        "date": "2026-12-09"
+      },
       {
         "n": 1900,
         "head": "residue parked below)",
@@ -3645,14 +3647,9 @@
         "n": 1887,
         "head": "TOY FURY, THE FIGHT: ram, shove, and damage that slows you",
         "date": "2026-12-08"
-      },
-      {
-        "n": 1857,
-        "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks",
-        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1339,
+    "shippedTotal": 1340,
     "shippedOn": {
       "2026-12-01": 39,
       "2026-12-02": 13,
@@ -3660,8 +3657,8 @@
       "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
-      "2026-12-09": 5
+      "2026-12-09": 6
     }
   },
-  "changed": "2026-12-09T09:49:14.200Z"
+  "changed": "2026-12-09T11:24:15.639Z"
 }
