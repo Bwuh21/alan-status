@@ -3512,15 +3512,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1889,
-        "head": "TOY FURY: fight or fix",
-        "detail": "a repair bay worth the stop on every live track (Zack 2026-12-08, the vision) (released by row 1900 when it ships)",
-        "lane": "arcade",
-        "since": "2026-12-09 01:54"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3565,6 +3557,11 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
+      },
+      {
+        "n": 1890,
+        "head": "TOY FURY: one more go",
+        "detail": "a lap record on the HUD, a retry that skips the garage, and a three-race cup (Zack 2026-12-08, the vision) (released by row 1889 when it ships)"
       }
     ],
     "waiting": [
@@ -3590,6 +3587,12 @@
         "n": 1900,
         "head": "residue parked below)",
         "detail": "TOY FURY: a smaller, better-looking house -- FOUR LONGER TRACKS, each one a place you remember (Zack 2026-12-08 night) (released by row 1888 when it ships)",
+        "date": "2026-12-09"
+      },
+      {
+        "n": 1889,
+        "head": "TOY FURY: fight or fix",
+        "detail": "a repair bay worth the stop on every live track (Zack 2026-12-08, the vision) (released by row 1900 when it ships)",
         "date": "2026-12-09"
       },
       {
@@ -3643,14 +3646,9 @@
         "n": 1834,
         "head": "THE PLAY MENU: after \"Sign in to wait for a player\" the account sheet stays up and has to be closed by hand (found by row 1735, 2026-12-04) ",
         "date": "2026-12-08"
-      },
-      {
-        "n": 1833,
-        "head": "THE PLAY MENU: a guest who sits while the page is still trying a lobby gets a bot with no card (found by row 1735, 2026-12-04) fable region-",
-        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1337,
+    "shippedTotal": 1338,
     "shippedOn": {
       "2026-12-01": 39,
       "2026-12-02": 13,
@@ -3658,8 +3656,8 @@
       "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
-      "2026-12-09": 3
+      "2026-12-09": 4
     }
   },
-  "changed": "2026-12-09T07:59:14.025Z"
+  "changed": "2026-12-09T08:49:15.152Z"
 }
