@@ -3494,17 +3494,13 @@
   "stack": {
     "building": [
       {
-        "n": 1897,
-        "head": "restamp and pack the arcade: the room still loads the OLD CornerPocket file after a CornerPocket ship",
+        "n": 1595,
+        "head": "promoted pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen",
         "lane": "arcade",
-        "since": "2026-12-08 20:09"
+        "since": "2026-12-08 20:14"
       }
     ],
     "next": [
-      {
-        "n": 1595,
-        "head": "promoted pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen"
-      },
       {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
@@ -3653,5 +3649,5 @@
       "2026-12-08": 21
     }
   },
-  "changed": "2026-12-09T02:14:13.577Z"
+  "changed": "2026-12-09T02:19:13.570Z"
 }
