@@ -3512,7 +3512,20 @@
     }
   ],
   "stack": {
-    "building": [],
+    "building": [
+      {
+        "n": 1907,
+        "head": "TOY FURY sideways phone: the SLIPSTREAM bar is drawn across the middle of the road, over your own car (found by row 1888, 2026-12-08) promot",
+        "lane": "arcade",
+        "since": "2026-12-09 11:49"
+      },
+      {
+        "n": 1908,
+        "head": "TOY FURY with friends: a friend's zap can land before its drawn bolt reaches you (found by row 1888, 2026-12-08) promoted (flipped 2026-12-0",
+        "lane": "arcade2",
+        "since": "2026-12-09 11:49"
+      }
+    ],
     "next": [
       {
         "n": 1860,
@@ -3557,14 +3570,6 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
-      },
-      {
-        "n": 1907,
-        "head": "TOY FURY sideways phone: the SLIPSTREAM bar is drawn across the middle of the road, over your own car (found by row 1888, 2026-12-08) promot"
-      },
-      {
-        "n": 1908,
-        "head": "TOY FURY with friends: a friend's zap can land before its drawn bolt reaches you (found by row 1888, 2026-12-08) promoted (flipped 2026-12-0"
       },
       {
         "n": 1917,
@@ -3669,5 +3674,5 @@
       "2026-12-09": 7
     }
   },
-  "changed": "2026-12-09T17:49:14.111Z"
+  "changed": "2026-12-09T17:54:14.128Z"
 }
