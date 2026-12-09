@@ -3498,6 +3498,12 @@
         "head": "promoted pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen",
         "lane": "arcade",
         "since": "2026-12-08 20:14"
+      },
+      {
+        "n": 1891,
+        "head": "BAR ROOM: shuffleboard's teams screen on every bar table",
+        "lane": "arcade",
+        "since": "2026-12-08 20:19"
       }
     ],
     "next": [
@@ -3544,10 +3550,6 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
-      },
-      {
-        "n": 1891,
-        "head": "BAR ROOM: shuffleboard's teams screen on every bar table"
       },
       {
         "n": 1893,
@@ -3649,5 +3651,5 @@
       "2026-12-08": 21
     }
   },
-  "changed": "2026-12-09T02:19:13.570Z"
+  "changed": "2026-12-09T02:24:14.022Z"
 }
