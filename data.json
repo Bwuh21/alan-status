@@ -3499,6 +3499,18 @@
   "stack": {
     "building": [
       {
+        "n": 1606,
+        "head": "promoted Phone WATCH at pool: the near player's body can cover the cue ball",
+        "lane": "arcade",
+        "since": "2026-12-08 22:54"
+      },
+      {
+        "n": 1888,
+        "head": "TOY FURY: one aimed shot, and fewer toy-box items (Zack 2026-12-08, the vision) (released by row 1887 when it ships)",
+        "lane": "arcade2",
+        "since": "2026-12-08 22:54"
+      },
+      {
         "n": 1893,
         "head": "BAR ROOM: a dropped message must never leave two friends on different games",
         "detail": "pool and darts first",
@@ -3507,10 +3519,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1606,
-        "head": "promoted Phone WATCH at pool: the near player's body can cover the cue ball"
-      },
       {
         "n": 1608,
         "head": "promoted The watcher's figure stays standing at the rail and can block the players' view"
@@ -3558,10 +3566,6 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
-      },
-      {
-        "n": 1888,
-        "head": "TOY FURY: one aimed shot, and fewer toy-box items (Zack 2026-12-08, the vision) (released by row 1887 when it ships)"
       },
       {
         "n": 1899,
@@ -3662,5 +3666,5 @@
       "2026-12-08": 23
     }
   },
-  "changed": "2026-12-09T04:54:14.161Z"
+  "changed": "2026-12-09T04:59:13.770Z"
 }
