@@ -3512,7 +3512,15 @@
     }
   ],
   "stack": {
-    "building": [],
+    "building": [
+      {
+        "n": 1890,
+        "head": "TOY FURY: one more go",
+        "detail": "a lap record on the HUD, a retry that skips the garage, and a three-race cup (Zack 2026-12-08, the vision) (released by row 1889 when it ships)",
+        "lane": "arcade",
+        "since": "2026-12-09 02:49"
+      }
+    ],
     "next": [
       {
         "n": 1860,
@@ -3557,11 +3565,6 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
-      },
-      {
-        "n": 1890,
-        "head": "TOY FURY: one more go",
-        "detail": "a lap record on the HUD, a retry that skips the garage, and a three-race cup (Zack 2026-12-08, the vision) (released by row 1889 when it ships)"
       }
     ],
     "waiting": [
@@ -3659,5 +3662,5 @@
       "2026-12-09": 4
     }
   },
-  "changed": "2026-12-09T08:49:15.152Z"
+  "changed": "2026-12-09T08:54:15.025Z"
 }
