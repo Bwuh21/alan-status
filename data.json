@@ -3512,15 +3512,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1917,
-        "head": "TOY FURY on a laptop: the start card sits on top of your own car (found by row 1901, 2026-12-09) promoted (flipped 2026-12-09 by the morning",
-        "detail": "row 1901's report calls it 1916; header repaired + promoted by the 12-09 keyboard session)",
-        "lane": "arcade",
-        "since": "2026-12-09 11:54"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3587,6 +3579,12 @@
     ],
     "shipped": [
       {
+        "n": 1917,
+        "head": "TOY FURY on a laptop: the start card sits on top of your own car (found by row 1901, 2026-12-09) promoted (flipped 2026-12-09 by the morning",
+        "detail": "row 1901's report calls it 1916; header repaired + promoted by the 12-09 keyboard session)",
+        "date": "2026-12-09"
+      },
+      {
         "n": 1916,
         "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-09)",
         "date": "2026-12-09"
@@ -3646,14 +3644,9 @@
         "head": "BAR ROOM: a dropped message must never leave two friends on different games",
         "detail": "pool and darts first",
         "date": "2026-12-08"
-      },
-      {
-        "n": 1892,
-        "head": "POOL CABINET: an 8 nobody called wins in any pocket, and a wrong-ball foul on the 8 is called a scratch",
-        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1343,
+    "shippedTotal": 1344,
     "shippedOn": {
       "2026-12-01": 39,
       "2026-12-02": 13,
@@ -3661,8 +3654,8 @@
       "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
-      "2026-12-09": 9
+      "2026-12-09": 10
     }
   },
-  "changed": "2026-12-09T18:09:14.188Z"
+  "changed": "2026-12-09T18:19:14.117Z"
 }
