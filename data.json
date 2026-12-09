@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-08T23:45:00.000Z",
+  "updated": "2026-12-09T02:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Pool on a phone held sideways: calling the 8, two corner pockets sat under the panel (row 1594)",
+          "status": "done",
+          "note": "Live 2026-12-08, read back off the domain. The pockets were already cleared by the side-panel change (row 1497): all four corners tap clean and the 8 wins in each, checked again tonight. What was still wrong in that…"
+        },
         {
           "text": "Pool cabinet: an 8 nobody called won in any pocket, and a wrong-ball foul on the 8 was called a scratch (Zack 2026-12-08, row 1892)",
           "status": "done",
@@ -3487,14 +3492,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1594,
-        "head": "promoted BAR POOL phone held sideways: calling the 8, the two near corner pockets sit under the panel's text",
-        "lane": "arcade",
-        "since": "2026-12-08 16:54"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1897,
@@ -3641,7 +3639,7 @@
         "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1328,
+    "shippedTotal": 1329,
     "shippedOn": {
       "2026-11-30": 45,
       "2026-12-01": 39,
@@ -3649,8 +3647,8 @@
       "2026-12-03": 11,
       "2026-12-04": 22,
       "2026-12-07": 14,
-      "2026-12-08": 20
+      "2026-12-08": 21
     }
   },
-  "changed": "2026-12-09T01:34:13.731Z"
+  "changed": "2026-12-09T01:59:13.451Z"
 }
