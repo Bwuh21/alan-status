@@ -3508,6 +3508,14 @@
     ],
     "next": [
       {
+        "n": 1606,
+        "head": "promoted Phone WATCH at pool: the near player's body can cover the cue ball"
+      },
+      {
+        "n": 1608,
+        "head": "promoted The watcher's figure stays standing at the rail and can block the players' view"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -3550,6 +3558,14 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
+      },
+      {
+        "n": 1888,
+        "head": "TOY FURY: one aimed shot, and fewer toy-box items (Zack 2026-12-08, the vision) (released by row 1887 when it ships)"
+      },
+      {
+        "n": 1899,
+        "head": "promoted (Zack 2026-12-08 night: \"finsih all bar stuff that has been asked so far\") BAR SHUFFLEBOARD 2v2: foos-2v2-check is red on HEAD: rou"
       }
     ],
     "waiting": [
@@ -3646,5 +3662,5 @@
       "2026-12-08": 23
     }
   },
-  "changed": "2026-12-09T04:14:13.648Z"
+  "changed": "2026-12-09T04:54:14.161Z"
 }
