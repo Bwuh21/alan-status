@@ -3512,7 +3512,15 @@
     }
   ],
   "stack": {
-    "building": [],
+    "building": [
+      {
+        "n": 1889,
+        "head": "TOY FURY: fight or fix",
+        "detail": "a repair bay worth the stop on every live track (Zack 2026-12-08, the vision) (released by row 1900 when it ships)",
+        "lane": "arcade",
+        "since": "2026-12-09 01:54"
+      }
+    ],
     "next": [
       {
         "n": 1860,
@@ -3557,11 +3565,6 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
-      },
-      {
-        "n": 1889,
-        "head": "TOY FURY: fight or fix",
-        "detail": "a repair bay worth the stop on every live track (Zack 2026-12-08, the vision) (released by row 1900 when it ships)"
       }
     ],
     "waiting": [
@@ -3658,5 +3661,5 @@
       "2026-12-09": 3
     }
   },
-  "changed": "2026-12-09T07:54:14.842Z"
+  "changed": "2026-12-09T07:59:14.025Z"
 }
