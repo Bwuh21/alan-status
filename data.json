@@ -3505,12 +3505,6 @@
         "since": "2026-12-08 22:54"
       },
       {
-        "n": 1888,
-        "head": "TOY FURY: one aimed shot, and fewer toy-box items (Zack 2026-12-08, the vision) (released by row 1887 when it ships)",
-        "lane": "arcade2",
-        "since": "2026-12-08 22:54"
-      },
-      {
         "n": 1893,
         "head": "BAR ROOM: a dropped message must never leave two friends on different games",
         "detail": "pool and darts first",
@@ -3572,6 +3566,11 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
+      },
+      {
+        "n": 1900,
+        "head": "TOY FURY: a smaller, better-looking house",
+        "detail": "FOUR LONGER TRACKS, each one a place you remember (Zack 2026-12-08 night) (released by row 1888 when it ships)"
       }
     ],
     "waiting": [
@@ -3601,6 +3600,11 @@
       {
         "n": 1891,
         "head": "BAR ROOM: shuffleboard's teams screen on every bar table",
+        "date": "2026-12-08"
+      },
+      {
+        "n": 1888,
+        "head": "TOY FURY: one aimed shot, and fewer toy-box items (Zack 2026-12-08, the vision) (released by row 1887 when it ships)",
         "date": "2026-12-08"
       },
       {
@@ -3649,15 +3653,9 @@
         "head": "ARCADE: pool watcher",
         "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02) promoted",
         "date": "2026-12-08"
-      },
-      {
-        "n": 1801,
-        "head": "SKIN SHOP: the SQL IS APPLIED (keyboard session 2026-12-02 ~11:15: steps 1-3 done, combined test passed, read-back 6 | 0 | t | 79 | 79, MIGR",
-        "detail": "ONLY STEP 4 IS LEFT: walk the live shop (follows row 1796)",
-        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1331,
+    "shippedTotal": 1332,
     "shippedOn": {
       "2026-11-30": 45,
       "2026-12-01": 39,
@@ -3665,8 +3663,8 @@
       "2026-12-03": 11,
       "2026-12-04": 22,
       "2026-12-07": 14,
-      "2026-12-08": 23
+      "2026-12-08": 24
     }
   },
-  "changed": "2026-12-09T05:04:14.697Z"
+  "changed": "2026-12-09T05:49:13.799Z"
 }
