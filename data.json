@@ -3492,12 +3492,15 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1897,
-        "head": "restamp and pack the arcade: the room still loads the OLD CornerPocket file after a CornerPocket ship"
-      },
+        "head": "restamp and pack the arcade: the room still loads the OLD CornerPocket file after a CornerPocket ship",
+        "lane": "arcade",
+        "since": "2026-12-08 20:09"
+      }
+    ],
+    "next": [
       {
         "n": 1595,
         "head": "promoted pool-rack-check never presses ready: \"one friend match starts\" fails since the friends' join screen"
@@ -3650,5 +3653,5 @@
       "2026-12-08": 21
     }
   },
-  "changed": "2026-12-09T01:59:13.451Z"
+  "changed": "2026-12-09T02:14:13.577Z"
 }
