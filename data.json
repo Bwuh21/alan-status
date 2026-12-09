@@ -3512,15 +3512,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1890,
-        "head": "TOY FURY: one more go",
-        "detail": "a lap record on the HUD, a retry that skips the garage, and a three-race cup (Zack 2026-12-08, the vision) (released by row 1889 when it ships)",
-        "lane": "arcade",
-        "since": "2026-12-09 02:49"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3565,6 +3557,11 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
+      },
+      {
+        "n": 1901,
+        "head": "TOY FURY: the loop that makes you press GO again",
+        "detail": "start, finish and what you take home (Zack 2026-12-08 night) (released by row 1890 when it ships)"
       }
     ],
     "waiting": [
@@ -3590,6 +3587,12 @@
         "n": 1900,
         "head": "residue parked below)",
         "detail": "TOY FURY: a smaller, better-looking house -- FOUR LONGER TRACKS, each one a place you remember (Zack 2026-12-08 night) (released by row 1888 when it ships)",
+        "date": "2026-12-09"
+      },
+      {
+        "n": 1890,
+        "head": "TOY FURY: one more go",
+        "detail": "a lap record on the HUD, a retry that skips the garage, and a three-race cup (Zack 2026-12-08, the vision) (released by row 1889 when it ships)",
         "date": "2026-12-09"
       },
       {
@@ -3644,14 +3647,9 @@
         "n": 1857,
         "head": "CHECKS, ONE RUN FOR THE WEEK: the bar tables' red checks",
         "date": "2026-12-08"
-      },
-      {
-        "n": 1834,
-        "head": "THE PLAY MENU: after \"Sign in to wait for a player\" the account sheet stays up and has to be closed by hand (found by row 1735, 2026-12-04) ",
-        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1338,
+    "shippedTotal": 1339,
     "shippedOn": {
       "2026-12-01": 39,
       "2026-12-02": 13,
@@ -3659,8 +3657,8 @@
       "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
-      "2026-12-09": 4
+      "2026-12-09": 5
     }
   },
-  "changed": "2026-12-09T08:54:15.025Z"
+  "changed": "2026-12-09T09:44:14.227Z"
 }
