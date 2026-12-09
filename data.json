@@ -3514,18 +3514,6 @@
   "stack": {
     "building": [
       {
-        "n": 1907,
-        "head": "TOY FURY sideways phone: the SLIPSTREAM bar is drawn across the middle of the road, over your own car (found by row 1888, 2026-12-08) promot",
-        "lane": "arcade",
-        "since": "2026-12-09 11:49"
-      },
-      {
-        "n": 1908,
-        "head": "TOY FURY with friends: a friend's zap can land before its drawn bolt reaches you (found by row 1888, 2026-12-08) promoted (flipped 2026-12-0",
-        "lane": "arcade2",
-        "since": "2026-12-09 11:49"
-      },
-      {
         "n": 1917,
         "head": "TOY FURY on a laptop: the start card sits on top of your own car (found by row 1901, 2026-12-09) promoted (flipped 2026-12-09 by the morning",
         "detail": "row 1901's report calls it 1916; header repaired + promoted by the 12-09 keyboard session)",
@@ -3604,6 +3592,16 @@
         "date": "2026-12-09"
       },
       {
+        "n": 1908,
+        "head": "TOY FURY with friends: a friend's zap can land before its drawn bolt reaches you (found by row 1888, 2026-12-08) promoted (flipped 2026-12-0",
+        "date": "2026-12-09"
+      },
+      {
+        "n": 1907,
+        "head": "TOY FURY sideways phone: the SLIPSTREAM bar is drawn across the middle of the road, over your own car (found by row 1888, 2026-12-08) promot",
+        "date": "2026-12-09"
+      },
+      {
         "n": 1901,
         "head": "TOY FURY: the loop that makes you press GO again",
         "detail": "start, finish and what you take home (Zack 2026-12-08 night) (released by row 1890 when it ships)",
@@ -3653,19 +3651,9 @@
         "n": 1892,
         "head": "POOL CABINET: an 8 nobody called wins in any pocket, and a wrong-ball foul on the 8 is called a scratch",
         "date": "2026-12-08"
-      },
-      {
-        "n": 1891,
-        "head": "BAR ROOM: shuffleboard's teams screen on every bar table",
-        "date": "2026-12-08"
-      },
-      {
-        "n": 1888,
-        "head": "TOY FURY: one aimed shot, and fewer toy-box items (Zack 2026-12-08, the vision) (released by row 1887 when it ships)",
-        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1341,
+    "shippedTotal": 1343,
     "shippedOn": {
       "2026-12-01": 39,
       "2026-12-02": 13,
@@ -3673,8 +3661,8 @@
       "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
-      "2026-12-09": 7
+      "2026-12-09": 9
     }
   },
-  "changed": "2026-12-09T17:59:14.498Z"
+  "changed": "2026-12-09T18:09:14.188Z"
 }
