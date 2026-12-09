@@ -3512,14 +3512,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1916,
-        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-09)",
-        "lane": "arcade",
-        "since": "2026-12-09 05:24"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3586,6 +3579,11 @@
     ],
     "shipped": [
       {
+        "n": 1916,
+        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-09)",
+        "date": "2026-12-09"
+      },
+      {
         "n": 1901,
         "head": "TOY FURY: the loop that makes you press GO again",
         "detail": "start, finish and what you take home (Zack 2026-12-08 night) (released by row 1890 when it ships)",
@@ -3645,14 +3643,9 @@
         "n": 1888,
         "head": "TOY FURY: one aimed shot, and fewer toy-box items (Zack 2026-12-08, the vision) (released by row 1887 when it ships)",
         "date": "2026-12-08"
-      },
-      {
-        "n": 1887,
-        "head": "TOY FURY, THE FIGHT: ram, shove, and damage that slows you",
-        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1340,
+    "shippedTotal": 1341,
     "shippedOn": {
       "2026-12-01": 39,
       "2026-12-02": 13,
@@ -3660,8 +3653,8 @@
       "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
-      "2026-12-09": 6
+      "2026-12-09": 7
     }
   },
-  "changed": "2026-12-09T11:29:15.143Z"
+  "changed": "2026-12-09T11:44:14.679Z"
 }
