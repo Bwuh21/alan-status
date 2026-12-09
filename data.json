@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-09T04:20:00.000Z",
+  "updated": "2026-12-09T05:50:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Bar room: a dropped message must never leave two friends on different games (Zack 2026-12-08, row 1893)",
+          "status": "done",
+          "note": "Live 2026-12-08, read back off the domain. Darts: a throw lost on the way is sent again until the friend's screen has it, so both screens agree on the leg within about half a second (before: one screen could sit 60…"
+        },
         {
           "text": "The teams screen at every bar table, not just pool (Zack 2026-12-08, row 1891)",
           "status": "done",
@@ -3505,17 +3510,17 @@
         "since": "2026-12-08 22:54"
       },
       {
-        "n": 1893,
-        "head": "BAR ROOM: a dropped message must never leave two friends on different games",
-        "detail": "pool and darts first",
-        "lane": "arcade",
-        "since": "2026-12-08 21:09"
-      },
-      {
         "n": 1899,
         "head": "promoted (Zack 2026-12-08 night: \"finsih all bar stuff that has been asked so far\") BAR SHUFFLEBOARD 2v2: foos-2v2-check is red on HEAD: rou",
         "lane": "arcade2",
         "since": "2026-12-08 22:59"
+      },
+      {
+        "n": 1900,
+        "head": "TOY FURY: a smaller, better-looking house",
+        "detail": "FOUR LONGER TRACKS, each one a place you remember (Zack 2026-12-08 night) (released by row 1888 when it ships)",
+        "lane": "arcade2",
+        "since": "2026-12-08 23:49"
       }
     ],
     "next": [
@@ -3566,11 +3571,6 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
-      },
-      {
-        "n": 1900,
-        "head": "TOY FURY: a smaller, better-looking house",
-        "detail": "FOUR LONGER TRACKS, each one a place you remember (Zack 2026-12-08 night) (released by row 1888 when it ships)"
       }
     ],
     "waiting": [
@@ -3592,6 +3592,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1893,
+        "head": "BAR ROOM: a dropped message must never leave two friends on different games",
+        "detail": "pool and darts first",
+        "date": "2026-12-08"
+      },
       {
         "n": 1892,
         "head": "POOL CABINET: an 8 nobody called wins in any pocket, and a wrong-ball foul on the 8 is called a scratch",
@@ -3647,15 +3653,9 @@
         "head": "POOL: team-pick-check has been stale since row 1709",
         "detail": "it fails at HEAD as well, so it proves nothing about pool's team pick. Rewrite it for the card that shows only once a second player sits, and the host settings from row 1763",
         "date": "2026-12-08"
-      },
-      {
-        "n": 1807,
-        "head": "ARCADE: pool watcher",
-        "detail": "after the table's feed drops for over 2.5 s, balls already down stand back up on the watcher's table (pre-existing, found by row 1798, 2026-12-02) promoted",
-        "date": "2026-12-08"
       }
     ],
-    "shippedTotal": 1332,
+    "shippedTotal": 1333,
     "shippedOn": {
       "2026-11-30": 45,
       "2026-12-01": 39,
@@ -3663,8 +3663,8 @@
       "2026-12-03": 11,
       "2026-12-04": 22,
       "2026-12-07": 14,
-      "2026-12-08": 24
+      "2026-12-08": 25
     }
   },
-  "changed": "2026-12-09T05:49:13.799Z"
+  "changed": "2026-12-09T05:54:14.141Z"
 }
