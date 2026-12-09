@@ -3516,6 +3516,12 @@
         "detail": "pool and darts first",
         "lane": "arcade",
         "since": "2026-12-08 21:09"
+      },
+      {
+        "n": 1899,
+        "head": "promoted (Zack 2026-12-08 night: \"finsih all bar stuff that has been asked so far\") BAR SHUFFLEBOARD 2v2: foos-2v2-check is red on HEAD: rou",
+        "lane": "arcade2",
+        "since": "2026-12-08 22:59"
       }
     ],
     "next": [
@@ -3566,10 +3572,6 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
-      },
-      {
-        "n": 1899,
-        "head": "promoted (Zack 2026-12-08 night: \"finsih all bar stuff that has been asked so far\") BAR SHUFFLEBOARD 2v2: foos-2v2-check is red on HEAD: rou"
       }
     ],
     "waiting": [
@@ -3666,5 +3668,5 @@
       "2026-12-08": 23
     }
   },
-  "changed": "2026-12-09T04:59:13.770Z"
+  "changed": "2026-12-09T05:04:14.697Z"
 }
