@@ -3498,6 +3498,13 @@
         "head": "BAR ROOM: shuffleboard's teams screen on every bar table",
         "lane": "arcade",
         "since": "2026-12-08 20:19"
+      },
+      {
+        "n": 1893,
+        "head": "BAR ROOM: a dropped message must never leave two friends on different games",
+        "detail": "pool and darts first",
+        "lane": "arcade",
+        "since": "2026-12-08 21:09"
       }
     ],
     "next": [
@@ -3544,11 +3551,6 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
-      },
-      {
-        "n": 1893,
-        "head": "BAR ROOM: a dropped message must never leave two friends on different games",
-        "detail": "pool and darts first"
       }
     ],
     "waiting": [
@@ -3645,5 +3647,5 @@
       "2026-12-08": 22
     }
   },
-  "changed": "2026-12-09T03:09:13.545Z"
+  "changed": "2026-12-09T03:14:14.342Z"
 }
