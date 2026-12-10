@@ -3541,6 +3541,21 @@
     "building": [],
     "next": [
       {
+        "n": 1921,
+        "head": "TOY FURY: THE WHOLE HOUSE",
+        "detail": "one long lap through every room, both floors, down the stairs (Zack, keyboard, 2026-12-10) fable"
+      },
+      {
+        "n": 1922,
+        "head": "TOY FURY: THE FIGHT",
+        "detail": "a dart, a bubble and a spring on one energy bar; no item boxes (Zack, keyboard, 2026-12-10) fable"
+      },
+      {
+        "n": 1923,
+        "head": "TOY FURY: THE LOBBY IS A MENU",
+        "detail": "a live race on the picked map behind it, your party listed, RACE or QUEUE (Zack, keyboard, 2026-12-10) fable"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -3689,5 +3704,5 @@
       "2026-12-10": 2
     }
   },
-  "changed": "2026-12-10T13:04:13.794Z"
+  "changed": "2026-12-10T15:39:14.054Z"
 }
