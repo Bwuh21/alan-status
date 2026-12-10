@@ -3533,7 +3533,20 @@
     }
   ],
   "stack": {
-    "building": [],
+    "building": [
+      {
+        "n": 1906,
+        "head": "KeyRace verify/party-race.mjs: \"the guest alone through a box: the host grants it an item\" is red on HEAD before any change (host/guest hold",
+        "lane": "arcade",
+        "since": "2026-12-10 06:04"
+      },
+      {
+        "n": 1910,
+        "head": "TOY FURY: the last rail grazes and hazard overlaps after row 1900 (found by row 1900, 2026-12-09) promoted (flipped 2026-12-10 by the mornin",
+        "lane": "arcade2",
+        "since": "2026-12-10 06:04"
+      }
+    ],
     "next": [
       {
         "n": 1860,
@@ -3578,14 +3591,6 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
-      },
-      {
-        "n": 1906,
-        "head": "KeyRace verify/party-race.mjs: \"the guest alone through a box: the host grants it an item\" is red on HEAD before any change (host/guest hold"
-      },
-      {
-        "n": 1910,
-        "head": "TOY FURY: the last rail grazes and hazard overlaps after row 1900 (found by row 1900, 2026-12-09) promoted (flipped 2026-12-10 by the mornin"
       },
       {
         "n": 1918,
@@ -3692,5 +3697,5 @@
       "2026-12-09": 12
     }
   },
-  "changed": "2026-12-10T12:04:13.792Z"
+  "changed": "2026-12-10T12:09:13.733Z"
 }
