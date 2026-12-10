@@ -3512,12 +3512,21 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1862,
-        "head": "Toy Fury: FOUR SMALL FIXES IN ONE RUN (flipped 2026-12-09 by the nightly reflection: bar rows 1838-1857 shipped except 1848, which is keyboa"
+        "head": "Toy Fury: FOUR SMALL FIXES IN ONE RUN (flipped 2026-12-09 by the nightly reflection: bar rows 1838-1857 shipped except 1848, which is keyboa",
+        "lane": "arcade",
+        "since": "2026-12-09 20:04"
       },
+      {
+        "n": 1895,
+        "head": "TOY FURY: three loose ends from the fight (found by row 1887, 2026-12-08) promoted (flipped 2026-12-09 by the nightly reflection: Toy Fury w",
+        "lane": "arcade2",
+        "since": "2026-12-09 20:04"
+      }
+    ],
+    "next": [
       {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
@@ -3561,10 +3570,6 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
-      },
-      {
-        "n": 1895,
-        "head": "TOY FURY: three loose ends from the fight (found by row 1887, 2026-12-08) promoted (flipped 2026-12-09 by the nightly reflection: Toy Fury w"
       }
     ],
     "waiting": [
@@ -3665,5 +3670,5 @@
       "2026-12-09": 10
     }
   },
-  "changed": "2026-12-10T02:04:13.860Z"
+  "changed": "2026-12-10T02:09:13.859Z"
 }
