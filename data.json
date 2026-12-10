@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T02:50:00.000Z",
+  "updated": "2026-12-10T13:10:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -355,6 +355,11 @@
           "text": "Toy Fury: four small fixes in one run -- lesson card, fallen cars, pool-jump falls, a friend's slipstream (row 1862, was 1754/1757/1758/1759)",
           "status": "done",
           "note": "Done 12-09 (row 1862), live. The short lesson card was a tall empty box; it now fits its one line, upright and sideways. Cars sinking into the floor after a fall and cars spun into Outside's pool were both already fixed…"
+        },
+        {
+          "text": "Toy Fury: the last rail grazes, cars sitting in moving toys, and rivals rubbing through each other (row 1910)",
+          "status": "done",
+          "note": "Done 12-10 (row 1910), live. Over two races each on the Grand Tour, Upstairs, Outside and Open Road, rail clips went 26 -> 0, a car inside a moving toy 35 -> 0, and car-on-car 302 frames -> 3, none deeper than 12 mm…"
         },
         {
           "text": "Toy Fury: show a rival's slipstream, let you shake a tow, then give rivals a slipstream (row 1566)",
@@ -3533,14 +3538,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1910,
-        "head": "TOY FURY: the last rail grazes and hazard overlaps after row 1900 (found by row 1900, 2026-12-09) promoted (flipped 2026-12-10 by the mornin",
-        "lane": "arcade2",
-        "since": "2026-12-10 06:04"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3615,6 +3613,11 @@
     ],
     "shipped": [
       {
+        "n": 1910,
+        "head": "TOY FURY: the last rail grazes and hazard overlaps after row 1900 (found by row 1900, 2026-12-09) promoted (flipped 2026-12-10 by the mornin",
+        "date": "2026-12-10"
+      },
+      {
         "n": 1906,
         "head": "KeyRace verify/party-race.mjs: \"the guest alone through a box: the host grants it an item\" is red on HEAD before any change (host/guest hold",
         "date": "2026-12-10"
@@ -3673,14 +3676,9 @@
         "n": 1862,
         "head": "Toy Fury: FOUR SMALL FIXES IN ONE RUN (flipped 2026-12-09 by the nightly reflection: bar rows 1838-1857 shipped except 1848, which is keyboa",
         "date": "2026-12-09"
-      },
-      {
-        "n": 1608,
-        "head": "promoted The watcher's figure stays standing at the rail and can block the players' view",
-        "date": "2026-12-09"
       }
     ],
-    "shippedTotal": 1347,
+    "shippedTotal": 1348,
     "shippedOn": {
       "2026-12-02": 13,
       "2026-12-03": 11,
@@ -3688,8 +3686,8 @@
       "2026-12-07": 14,
       "2026-12-08": 26,
       "2026-12-09": 12,
-      "2026-12-10": 1
+      "2026-12-10": 2
     }
   },
-  "changed": "2026-12-10T12:19:14.918Z"
+  "changed": "2026-12-10T13:04:13.794Z"
 }
