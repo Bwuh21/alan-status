@@ -3535,12 +3535,6 @@
   "stack": {
     "building": [
       {
-        "n": 1906,
-        "head": "KeyRace verify/party-race.mjs: \"the guest alone through a box: the host grants it an item\" is red on HEAD before any change (host/guest hold",
-        "lane": "arcade",
-        "since": "2026-12-10 06:04"
-      },
-      {
         "n": 1910,
         "head": "TOY FURY: the last rail grazes and hazard overlaps after row 1900 (found by row 1900, 2026-12-09) promoted (flipped 2026-12-10 by the mornin",
         "lane": "arcade2",
@@ -3621,6 +3615,11 @@
     ],
     "shipped": [
       {
+        "n": 1906,
+        "head": "KeyRace verify/party-race.mjs: \"the guest alone through a box: the host grants it an item\" is red on HEAD before any change (host/guest hold",
+        "date": "2026-12-10"
+      },
+      {
         "n": 1917,
         "head": "TOY FURY on a laptop: the start card sits on top of your own car (found by row 1901, 2026-12-09) promoted (flipped 2026-12-09 by the morning",
         "detail": "row 1901's report calls it 1916; header repaired + promoted by the 12-09 keyboard session)",
@@ -3679,23 +3678,18 @@
         "n": 1608,
         "head": "promoted The watcher's figure stays standing at the rail and can block the players' view",
         "date": "2026-12-09"
-      },
-      {
-        "n": 1606,
-        "head": "promoted Phone WATCH at pool: the near player's body can cover the cue ball",
-        "date": "2026-12-09"
       }
     ],
-    "shippedTotal": 1346,
+    "shippedTotal": 1347,
     "shippedOn": {
-      "2026-12-01": 39,
       "2026-12-02": 13,
       "2026-12-03": 11,
       "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
-      "2026-12-09": 12
+      "2026-12-09": 12,
+      "2026-12-10": 1
     }
   },
-  "changed": "2026-12-10T12:09:13.733Z"
+  "changed": "2026-12-10T12:19:14.918Z"
 }
