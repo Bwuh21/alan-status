@@ -3519,6 +3519,17 @@
           "note": "Filed 2026-12-04 by the morning brief. probe-runs.log has no 17:45 line on 12-01, 12-02 or 12-03; every 17:45 from 11-23 to 11-30 ran. Task: S4U, WakeToRun, StartWhenAvailable, IgnoreNew, 10 min limit, LastResult 0. No…"
         }
       ]
+    },
+    {
+      "title": "When both builders run out of work, nothing tells anyone",
+      "status": "todo",
+      "subtasks": [
+        {
+          "text": "Make polish-chain treat \"no TODO rows left\" on every lane for 30+ min as a failure: page the conductor or the brief, not just a log line",
+          "status": "todo",
+          "note": "Filed 2026-12-10 by the morning brief. Two nights running in Toy Fury week: lanes empty 12-09 12:17 to ~20:10, then again from 20:45 to 06:0x on 12-10 (9.3 h). polish-chain.log printed it every 5 minutes and nothing…"
+        }
+      ]
     }
   ],
   "stack": {
@@ -3567,6 +3578,14 @@
       {
         "n": 1885,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-08)"
+      },
+      {
+        "n": 1906,
+        "head": "KeyRace verify/party-race.mjs: \"the guest alone through a box: the host grants it an item\" is red on HEAD before any change (host/guest hold"
+      },
+      {
+        "n": 1910,
+        "head": "TOY FURY: the last rail grazes and hazard overlaps after row 1900 (found by row 1900, 2026-12-09) promoted (flipped 2026-12-10 by the mornin"
       },
       {
         "n": 1918,
@@ -3673,5 +3692,5 @@
       "2026-12-09": 12
     }
   },
-  "changed": "2026-12-10T11:44:14.153Z"
+  "changed": "2026-12-10T12:04:13.792Z"
 }
