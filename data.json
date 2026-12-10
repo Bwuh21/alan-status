@@ -3541,6 +3541,11 @@
     "building": [],
     "next": [
       {
+        "n": 1922,
+        "head": "TOY FURY: THE FIGHT",
+        "detail": "a dart, a bubble and a spring on one energy bar; no item boxes (Zack, keyboard, 2026-12-10) fable"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -3690,5 +3695,5 @@
       "2026-12-10": 3
     }
   },
-  "changed": "2026-12-10T17:19:14.174Z"
+  "changed": "2026-12-10T18:59:13.388Z"
 }
