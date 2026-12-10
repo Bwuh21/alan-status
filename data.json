@@ -3538,15 +3538,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1922,
-        "head": "TOY FURY: THE FIGHT",
-        "detail": "a dart, a bubble and a spring on one energy bar; no item boxes (Zack, keyboard, 2026-12-10) fable",
-        "lane": "arcade",
-        "since": "2026-12-10 12:59"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3621,6 +3613,12 @@
     ],
     "shipped": [
       {
+        "n": 1922,
+        "head": "row 1928)",
+        "detail": "TOY FURY: THE FIGHT -- a dart, a bubble and a spring on one energy bar; no item boxes (Zack, keyboard, 2026-12-10) fable",
+        "date": "2026-12-10"
+      },
+      {
         "n": 1921,
         "head": "row 1927)",
         "detail": "TOY FURY: THE WHOLE HOUSE -- one long lap through every room, both floors, down the stairs (Zack, keyboard, 2026-12-10) fable",
@@ -3679,15 +3677,9 @@
         "head": "TOY FURY: one more go",
         "detail": "a lap record on the HUD, a retry that skips the garage, and a three-race cup (Zack 2026-12-08, the vision) (released by row 1889 when it ships)",
         "date": "2026-12-09"
-      },
-      {
-        "n": 1889,
-        "head": "TOY FURY: fight or fix",
-        "detail": "a repair bay worth the stop on every live track (Zack 2026-12-08, the vision) (released by row 1900 when it ships)",
-        "date": "2026-12-09"
       }
     ],
-    "shippedTotal": 1349,
+    "shippedTotal": 1350,
     "shippedOn": {
       "2026-12-02": 13,
       "2026-12-03": 11,
@@ -3695,8 +3687,8 @@
       "2026-12-07": 14,
       "2026-12-08": 26,
       "2026-12-09": 12,
-      "2026-12-10": 3
+      "2026-12-10": 4
     }
   },
-  "changed": "2026-12-10T19:04:13.329Z"
+  "changed": "2026-12-10T20:09:13.440Z"
 }
