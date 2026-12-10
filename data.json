@@ -3538,15 +3538,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1921,
-        "head": "TOY FURY: THE WHOLE HOUSE",
-        "detail": "one long lap through every room, both floors, down the stairs (Zack, keyboard, 2026-12-10) fable",
-        "lane": "arcade",
-        "since": "2026-12-10 09:39"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3621,6 +3613,12 @@
     ],
     "shipped": [
       {
+        "n": 1921,
+        "head": "row 1927)",
+        "detail": "TOY FURY: THE WHOLE HOUSE -- one long lap through every room, both floors, down the stairs (Zack, keyboard, 2026-12-10) fable",
+        "date": "2026-12-10"
+      },
+      {
         "n": 1910,
         "head": "TOY FURY: the last rail grazes and hazard overlaps after row 1900 (found by row 1900, 2026-12-09) promoted (flipped 2026-12-10 by the mornin",
         "date": "2026-12-10"
@@ -3679,14 +3677,9 @@
         "head": "TOY FURY: fight or fix",
         "detail": "a repair bay worth the stop on every live track (Zack 2026-12-08, the vision) (released by row 1900 when it ships)",
         "date": "2026-12-09"
-      },
-      {
-        "n": 1862,
-        "head": "Toy Fury: FOUR SMALL FIXES IN ONE RUN (flipped 2026-12-09 by the nightly reflection: bar rows 1838-1857 shipped except 1848, which is keyboa",
-        "date": "2026-12-09"
       }
     ],
-    "shippedTotal": 1348,
+    "shippedTotal": 1349,
     "shippedOn": {
       "2026-12-02": 13,
       "2026-12-03": 11,
@@ -3694,8 +3687,8 @@
       "2026-12-07": 14,
       "2026-12-08": 26,
       "2026-12-09": 12,
-      "2026-12-10": 2
+      "2026-12-10": 3
     }
   },
-  "changed": "2026-12-10T15:44:14.103Z"
+  "changed": "2026-12-10T17:19:14.174Z"
 }
