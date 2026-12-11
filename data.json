@@ -3541,6 +3541,11 @@
     "building": [],
     "next": [
       {
+        "n": 1923,
+        "head": "TOY FURY: THE LOBBY IS A MENU",
+        "detail": "a live race on the picked map behind it, your party listed, RACE or QUEUE (Zack, keyboard, 2026-12-10) fable"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -3690,5 +3695,5 @@
       "2026-12-10": 4
     }
   },
-  "changed": "2026-12-10T20:09:13.440Z"
+  "changed": "2026-12-11T02:09:14.211Z"
 }
