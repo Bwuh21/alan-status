@@ -3538,11 +3538,19 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1924,
-        "head": "ARCADE: pressing E at Toy Fury opens the game's menu, and the walk-in toy house comes off the floor"
+        "head": "ARCADE: pressing E at Toy Fury opens the game's menu, and the walk-in toy house comes off the floor",
+        "lane": "arcade",
+        "since": "2026-12-10 22:44"
+      }
+    ],
+    "next": [
+      {
+        "n": 1927,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: THE WHOLE HOUSE to DEFAULT",
+        "detail": "close the field up by lap 3, a second real short cut, and kerbs that are not race kerbs; then retire the four old tracks"
       },
       {
         "n": 1860,
@@ -3694,5 +3702,5 @@
       "2026-12-10": 5
     }
   },
-  "changed": "2026-12-11T04:44:14.212Z"
+  "changed": "2026-12-11T04:49:14.314Z"
 }
