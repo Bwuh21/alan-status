@@ -3546,12 +3546,6 @@
         "since": "2026-12-11 06:04"
       },
       {
-        "n": 1933,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
-        "lane": "arcade2",
-        "since": "2026-12-11 06:04"
-      },
-      {
         "n": 1934,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
         "lane": "arcade",
@@ -3637,6 +3631,11 @@
     ],
     "shipped": [
       {
+        "n": 1933,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
+        "date": "2026-12-11"
+      },
+      {
         "n": 1929,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the queue has no matcher ac",
         "date": "2026-12-11"
@@ -3696,14 +3695,9 @@
         "n": 1916,
         "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-09)",
         "date": "2026-12-09"
-      },
-      {
-        "n": 1908,
-        "head": "TOY FURY with friends: a friend's zap can land before its drawn bolt reaches you (found by row 1888, 2026-12-08) promoted (flipped 2026-12-0",
-        "date": "2026-12-09"
       }
     ],
-    "shippedTotal": 1355,
+    "shippedTotal": 1356,
     "shippedOn": {
       "2026-12-03": 11,
       "2026-12-04": 22,
@@ -3711,8 +3705,8 @@
       "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
-      "2026-12-11": 3
+      "2026-12-11": 4
     }
   },
-  "changed": "2026-12-11T12:14:13.439Z"
+  "changed": "2026-12-11T12:29:14.362Z"
 }
