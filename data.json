@@ -3543,13 +3543,16 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1925,
         "head": "TOY FURY: THE SCHOOL",
-        "detail": "the second map, a race round a school (Zack, keyboard, 2026-12-10; hold released on his word, phone 2026-12-11 10:56: \"Sure\" to \"Start the second Toy Fury map, the school, today?\") fable"
-      },
+        "detail": "the second map, a race round a school (Zack, keyboard, 2026-12-10; hold released on his word, phone 2026-12-11 10:56: \"Sure\" to \"Start the second Toy Fury map, the school, today?\") fable",
+        "lane": "arcade",
+        "since": "2026-12-11 10:59"
+      }
+    ],
+    "next": [
       {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
@@ -3701,5 +3704,5 @@
       "2026-12-11": 7
     }
   },
-  "changed": "2026-12-11T16:59:13.739Z"
+  "changed": "2026-12-11T17:04:13.746Z"
 }
