@@ -3538,16 +3538,21 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1932,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, "
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
+        "lane": "arcade",
+        "since": "2026-12-11 06:04"
       },
       {
         "n": 1933,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, "
-      },
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
+        "lane": "arcade2",
+        "since": "2026-12-11 06:04"
+      }
+    ],
+    "next": [
       {
         "n": 1934,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, "
@@ -3707,5 +3712,5 @@
       "2026-12-11": 3
     }
   },
-  "changed": "2026-12-11T12:04:13.687Z"
+  "changed": "2026-12-11T12:09:13.225Z"
 }
