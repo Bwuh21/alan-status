@@ -3541,6 +3541,23 @@
     "building": [],
     "next": [
       {
+        "n": 1932,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, "
+      },
+      {
+        "n": 1933,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, "
+      },
+      {
+        "n": 1934,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, "
+      },
+      {
+        "n": 1935,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
+        "detail": "two parties moving at once can overfill a race past 8, a party whose move fails loses its old room, and the TFQ beacons may show in other games' public room lists"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -3690,5 +3707,5 @@
       "2026-12-11": 3
     }
   },
-  "changed": "2026-12-11T07:24:13.738Z"
+  "changed": "2026-12-11T12:04:13.687Z"
 }
