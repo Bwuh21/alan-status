@@ -3545,13 +3545,15 @@
         "detail": "close the field up by lap 3, a second real short cut, and kerbs that are not race kerbs; then retire the four old tracks",
         "lane": "arcade",
         "since": "2026-12-10 22:49"
+      },
+      {
+        "n": 1929,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the queue has no matcher ac",
+        "lane": "arcade",
+        "since": "2026-12-10 23:39"
       }
     ],
     "next": [
-      {
-        "n": 1929,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the queue has no matcher ac"
-      },
       {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
@@ -3702,5 +3704,5 @@
       "2026-12-10": 6
     }
   },
-  "changed": "2026-12-11T05:39:13.282Z"
+  "changed": "2026-12-11T05:44:13.318Z"
 }
