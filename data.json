@@ -3545,12 +3545,6 @@
         "detail": "close the field up by lap 3, a second real short cut, and kerbs that are not race kerbs; then retire the four old tracks",
         "lane": "arcade",
         "since": "2026-12-10 22:49"
-      },
-      {
-        "n": 1924,
-        "head": "ARCADE: pressing E at Toy Fury opens the game's menu, and the walk-in toy house comes off the floor",
-        "lane": "arcade",
-        "since": "2026-12-10 22:44"
       }
     ],
     "next": [
@@ -3627,6 +3621,11 @@
     ],
     "shipped": [
       {
+        "n": 1924,
+        "head": "ARCADE: pressing E at Toy Fury opens the game's menu, and the walk-in toy house comes off the floor",
+        "date": "2026-12-10"
+      },
+      {
         "n": 1923,
         "head": "row 1929; no SQL written)",
         "detail": "TOY FURY: THE LOBBY IS A MENU -- a live race on the picked map behind it, your party listed, RACE or QUEUE (Zack, keyboard, 2026-12-10) fable",
@@ -3686,14 +3685,9 @@
         "head": "residue parked below)",
         "detail": "TOY FURY: a smaller, better-looking house -- FOUR LONGER TRACKS, each one a place you remember (Zack 2026-12-08 night) (released by row 1888 when it ships)",
         "date": "2026-12-09"
-      },
-      {
-        "n": 1895,
-        "head": "TOY FURY: three loose ends from the fight (found by row 1887, 2026-12-08) promoted (flipped 2026-12-09 by the nightly reflection: Toy Fury w",
-        "date": "2026-12-09"
       }
     ],
-    "shippedTotal": 1351,
+    "shippedTotal": 1352,
     "shippedOn": {
       "2026-12-02": 13,
       "2026-12-03": 11,
@@ -3701,8 +3695,8 @@
       "2026-12-07": 14,
       "2026-12-08": 26,
       "2026-12-09": 12,
-      "2026-12-10": 5
+      "2026-12-10": 6
     }
   },
-  "changed": "2026-12-11T04:54:14.203Z"
+  "changed": "2026-12-11T05:34:13.591Z"
 }
