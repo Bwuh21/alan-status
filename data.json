@@ -3541,6 +3541,10 @@
     "building": [],
     "next": [
       {
+        "n": 1924,
+        "head": "ARCADE: pressing E at Toy Fury opens the game's menu, and the walk-in toy house comes off the floor"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -3690,5 +3694,5 @@
       "2026-12-10": 5
     }
   },
-  "changed": "2026-12-11T03:14:14.082Z"
+  "changed": "2026-12-11T04:44:14.212Z"
 }
