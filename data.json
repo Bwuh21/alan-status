@@ -3546,6 +3546,11 @@
     "building": [],
     "next": [
       {
+        "n": 1925,
+        "head": "TOY FURY: THE SCHOOL",
+        "detail": "the second map, a race round a school (Zack, keyboard, 2026-12-10; hold released on his word, phone 2026-12-11 10:56: \"Sure\" to \"Start the second Toy Fury map, the school, today?\") fable"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -3696,5 +3701,5 @@
       "2026-12-11": 7
     }
   },
-  "changed": "2026-12-11T13:59:13.386Z"
+  "changed": "2026-12-11T16:59:13.739Z"
 }
