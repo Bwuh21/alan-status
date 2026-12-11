@@ -3538,21 +3538,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1928,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the fight never reaches the",
-        "detail": "they take 11% of the hits against a fair 19%",
-        "lane": "arcade2",
-        "since": "2026-12-11 00:33"
-      },
-      {
-        "n": 1929,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the queue has no matcher ac",
-        "lane": "arcade",
-        "since": "2026-12-10 23:39"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3627,6 +3613,17 @@
     ],
     "shipped": [
       {
+        "n": 1929,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the queue has no matcher ac",
+        "date": "2026-12-11"
+      },
+      {
+        "n": 1928,
+        "head": "after 1927 the finishing three take 18.4% over 100 races = fair share within noise, and cars RUNNING in the top three take 25%; skill-ladder",
+        "detail": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the fight never reaches the three cars in front -- they take 11% of the hits against a ",
+        "date": "2026-12-11"
+      },
+      {
         "n": 1927,
         "head": "row 1924 took the toy house off the floor; found rows 1933-1934)",
         "detail": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: THE WHOLE HOUSE to DEFAULT -- close the field up by lap 3, a second real short cut, and",
@@ -3680,20 +3677,9 @@
         "n": 1908,
         "head": "TOY FURY with friends: a friend's zap can land before its drawn bolt reaches you (found by row 1888, 2026-12-08) promoted (flipped 2026-12-0",
         "date": "2026-12-09"
-      },
-      {
-        "n": 1907,
-        "head": "TOY FURY sideways phone: the SLIPSTREAM bar is drawn across the middle of the road, over your own car (found by row 1888, 2026-12-08) promot",
-        "date": "2026-12-09"
-      },
-      {
-        "n": 1901,
-        "head": "TOY FURY: the loop that makes you press GO again",
-        "detail": "start, finish and what you take home (Zack 2026-12-08 night) (released by row 1890 when it ships)",
-        "date": "2026-12-09"
       }
     ],
-    "shippedTotal": 1353,
+    "shippedTotal": 1355,
     "shippedOn": {
       "2026-12-03": 11,
       "2026-12-04": 22,
@@ -3701,8 +3687,8 @@
       "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
-      "2026-12-11": 1
+      "2026-12-11": 3
     }
   },
-  "changed": "2026-12-11T06:34:14.097Z"
+  "changed": "2026-12-11T07:24:13.738Z"
 }
