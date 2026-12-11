@@ -3540,11 +3540,11 @@
   "stack": {
     "building": [
       {
-        "n": 1927,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: THE WHOLE HOUSE to DEFAULT",
-        "detail": "close the field up by lap 3, a second real short cut, and kerbs that are not race kerbs; then retire the four old tracks",
-        "lane": "arcade",
-        "since": "2026-12-10 22:49"
+        "n": 1928,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the fight never reaches the",
+        "detail": "they take 11% of the hits against a fair 19%",
+        "lane": "arcade2",
+        "since": "2026-12-11 00:33"
       },
       {
         "n": 1929,
@@ -3627,6 +3627,12 @@
     ],
     "shipped": [
       {
+        "n": 1927,
+        "head": "row 1924 took the toy house off the floor; found rows 1933-1934)",
+        "detail": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: THE WHOLE HOUSE to DEFAULT -- close the field up by lap 3, a second real short cut, and",
+        "date": "2026-12-11"
+      },
+      {
         "n": 1924,
         "head": "ARCADE: pressing E at Toy Fury opens the game's menu, and the walk-in toy house comes off the floor",
         "date": "2026-12-10"
@@ -3685,24 +3691,18 @@
         "head": "TOY FURY: the loop that makes you press GO again",
         "detail": "start, finish and what you take home (Zack 2026-12-08 night) (released by row 1890 when it ships)",
         "date": "2026-12-09"
-      },
-      {
-        "n": 1900,
-        "head": "residue parked below)",
-        "detail": "TOY FURY: a smaller, better-looking house -- FOUR LONGER TRACKS, each one a place you remember (Zack 2026-12-08 night) (released by row 1888 when it ships)",
-        "date": "2026-12-09"
       }
     ],
-    "shippedTotal": 1352,
+    "shippedTotal": 1353,
     "shippedOn": {
-      "2026-12-02": 13,
       "2026-12-03": 11,
       "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
       "2026-12-09": 12,
-      "2026-12-10": 6
+      "2026-12-10": 6,
+      "2026-12-11": 1
     }
   },
-  "changed": "2026-12-11T05:44:13.318Z"
+  "changed": "2026-12-11T06:34:14.097Z"
 }
