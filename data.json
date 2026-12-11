@@ -3540,12 +3540,6 @@
   "stack": {
     "building": [
       {
-        "n": 1932,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
-        "lane": "arcade",
-        "since": "2026-12-11 06:04"
-      },
-      {
         "n": 1934,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
         "lane": "arcade",
@@ -3636,6 +3630,12 @@
         "date": "2026-12-11"
       },
       {
+        "n": 1932,
+        "head": "row 1933's commit swept the uncommitted KeyRace hunks in",
+        "detail": "clone 0a53f32, deployment 8471106217 success, live bytes = HEAD; the join half was already row 1929's tfIn hook, now proved; found row 1936) -- promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on t",
+        "date": "2026-12-11"
+      },
+      {
         "n": 1929,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the queue has no matcher ac",
         "date": "2026-12-11"
@@ -3690,14 +3690,9 @@
         "head": "TOY FURY on a laptop: the start card sits on top of your own car (found by row 1901, 2026-12-09) promoted (flipped 2026-12-09 by the morning",
         "detail": "row 1901's report calls it 1916; header repaired + promoted by the 12-09 keyboard session)",
         "date": "2026-12-09"
-      },
-      {
-        "n": 1916,
-        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-09)",
-        "date": "2026-12-09"
       }
     ],
-    "shippedTotal": 1356,
+    "shippedTotal": 1357,
     "shippedOn": {
       "2026-12-03": 11,
       "2026-12-04": 22,
@@ -3705,8 +3700,8 @@
       "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
-      "2026-12-11": 4
+      "2026-12-11": 5
     }
   },
-  "changed": "2026-12-11T12:29:14.362Z"
+  "changed": "2026-12-11T12:59:13.372Z"
 }
