@@ -3543,15 +3543,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1925,
-        "head": "TOY FURY: THE SCHOOL",
-        "detail": "the second map, a race round a school (Zack, keyboard, 2026-12-10; hold released on his word, phone 2026-12-11 10:56: \"Sure\" to \"Start the second Toy Fury map, the school, today?\") fable",
-        "lane": "arcade",
-        "since": "2026-12-11 10:59"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3665,6 +3657,12 @@
         "date": "2026-12-11"
       },
       {
+        "n": 1925,
+        "head": "TOY FURY: THE SCHOOL",
+        "detail": "the second map, a race round a school (Zack, keyboard, 2026-12-10; hold released on his word, phone 2026-12-11 10:56: \"Sure\" to \"Start the second Toy Fury map, the school, today?\") fable",
+        "date": "2026-12-11"
+      },
+      {
         "n": 1924,
         "head": "ARCADE: pressing E at Toy Fury opens the game's menu, and the walk-in toy house comes off the floor",
         "date": "2026-12-10"
@@ -3686,14 +3684,9 @@
         "head": "row 1927)",
         "detail": "TOY FURY: THE WHOLE HOUSE -- one long lap through every room, both floors, down the stairs (Zack, keyboard, 2026-12-10) fable",
         "date": "2026-12-10"
-      },
-      {
-        "n": 1910,
-        "head": "TOY FURY: the last rail grazes and hazard overlaps after row 1900 (found by row 1900, 2026-12-09) promoted (flipped 2026-12-10 by the mornin",
-        "date": "2026-12-10"
       }
     ],
-    "shippedTotal": 1359,
+    "shippedTotal": 1360,
     "shippedOn": {
       "2026-12-03": 11,
       "2026-12-04": 22,
@@ -3701,8 +3694,8 @@
       "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
-      "2026-12-11": 7
+      "2026-12-11": 8
     }
   },
-  "changed": "2026-12-11T17:04:13.746Z"
+  "changed": "2026-12-11T17:49:13.818Z"
 }
