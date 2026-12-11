@@ -3543,15 +3543,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1935,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
-        "detail": "two parties moving at once can overfill a race past 8, a party whose move fails loses its old room, and the TFQ beacons may show in other games' public room lists",
-        "lane": "arcade",
-        "since": "2026-12-11 06:59"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3626,6 +3618,12 @@
     ],
     "shipped": [
       {
+        "n": 1935,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
+        "detail": "two parties moving at once can overfill a race past 8, a party whose move fails loses its old room, and the TFQ beacons may show in other games' public room lists",
+        "date": "2026-12-11"
+      },
+      {
         "n": 1934,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
         "date": "2026-12-11"
@@ -3685,14 +3683,9 @@
         "n": 1910,
         "head": "TOY FURY: the last rail grazes and hazard overlaps after row 1900 (found by row 1900, 2026-12-09) promoted (flipped 2026-12-10 by the mornin",
         "date": "2026-12-10"
-      },
-      {
-        "n": 1906,
-        "head": "KeyRace verify/party-race.mjs: \"the guest alone through a box: the host grants it an item\" is red on HEAD before any change (host/guest hold",
-        "date": "2026-12-10"
       }
     ],
-    "shippedTotal": 1358,
+    "shippedTotal": 1359,
     "shippedOn": {
       "2026-12-03": 11,
       "2026-12-04": 22,
@@ -3700,8 +3693,8 @@
       "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
-      "2026-12-11": 6
+      "2026-12-11": 7
     }
   },
-  "changed": "2026-12-11T13:19:13.471Z"
+  "changed": "2026-12-11T13:59:13.386Z"
 }
