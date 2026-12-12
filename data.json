@@ -3545,12 +3545,6 @@
   "stack": {
     "building": [
       {
-        "n": 1937,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
-        "lane": "arcade",
-        "since": "2026-12-11 20:04"
-      },
-      {
         "n": 1936,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
         "lane": "arcade",
@@ -3637,6 +3631,11 @@
     ],
     "shipped": [
       {
+        "n": 1937,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
+        "date": "2026-12-11"
+      },
+      {
         "n": 1935,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
         "detail": "two parties moving at once can overfill a race past 8, a party whose move fails loses its old room, and the TFQ beacons may show in other games' public room lists",
@@ -3697,15 +3696,9 @@
         "head": "row 1928)",
         "detail": "TOY FURY: THE FIGHT -- a dart, a bubble and a spring on one energy bar; no item boxes (Zack, keyboard, 2026-12-10) fable",
         "date": "2026-12-10"
-      },
-      {
-        "n": 1921,
-        "head": "row 1927)",
-        "detail": "TOY FURY: THE WHOLE HOUSE -- one long lap through every room, both floors, down the stairs (Zack, keyboard, 2026-12-10) fable",
-        "date": "2026-12-10"
       }
     ],
-    "shippedTotal": 1360,
+    "shippedTotal": 1361,
     "shippedOn": {
       "2026-12-03": 11,
       "2026-12-04": 22,
@@ -3713,8 +3706,8 @@
       "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
-      "2026-12-11": 8
+      "2026-12-11": 9
     }
   },
-  "changed": "2026-12-12T02:14:14.357Z"
+  "changed": "2026-12-12T02:19:13.769Z"
 }
