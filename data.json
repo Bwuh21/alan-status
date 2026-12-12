@@ -3543,14 +3543,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1936,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
-        "lane": "arcade",
-        "since": "2026-12-11 20:09"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3635,6 +3628,11 @@
         "date": "2026-12-11"
       },
       {
+        "n": 1936,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
+        "date": "2026-12-11"
+      },
+      {
         "n": 1935,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
         "detail": "two parties moving at once can overfill a race past 8, a party whose move fails loses its old room, and the TFQ beacons may show in other games' public room lists",
@@ -3683,15 +3681,9 @@
         "n": 1924,
         "head": "ARCADE: pressing E at Toy Fury opens the game's menu, and the walk-in toy house comes off the floor",
         "date": "2026-12-10"
-      },
-      {
-        "n": 1923,
-        "head": "row 1929; no SQL written)",
-        "detail": "TOY FURY: THE LOBBY IS A MENU -- a live race on the picked map behind it, your party listed, RACE or QUEUE (Zack, keyboard, 2026-12-10) fable",
-        "date": "2026-12-10"
       }
     ],
-    "shippedTotal": 1362,
+    "shippedTotal": 1363,
     "shippedOn": {
       "2026-12-03": 11,
       "2026-12-04": 22,
@@ -3699,8 +3691,8 @@
       "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
-      "2026-12-11": 10
+      "2026-12-11": 11
     }
   },
-  "changed": "2026-12-12T02:24:14.169Z"
+  "changed": "2026-12-12T02:34:14.097Z"
 }
