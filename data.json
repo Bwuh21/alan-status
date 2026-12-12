@@ -3548,15 +3548,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1943,
-        "head": "TOY FURY: THE WHOLE HOUSE",
-        "detail": "\"so much more crazy and just more detail throughout the map\" (Zack, phone, 2026-12-12) fable",
-        "lane": "arcade2",
-        "since": "2026-12-12 10:29"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3631,6 +3623,12 @@
     ],
     "shipped": [
       {
+        "n": 1943,
+        "head": "TOY FURY: THE WHOLE HOUSE",
+        "detail": "\"so much more crazy and just more detail throughout the map\" (Zack, phone, 2026-12-12) fable",
+        "date": "2026-12-12"
+      },
+      {
         "n": 1942,
         "head": "TOY FURY: THE GARAGE",
         "detail": "more effort on the car screen, and make it a main thing on the menu (Zack, phone, 2026-12-12) fable",
@@ -3689,15 +3687,9 @@
         "n": 1929,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the queue has no matcher ac",
         "date": "2026-12-11"
-      },
-      {
-        "n": 1928,
-        "head": "after 1927 the finishing three take 18.4% over 100 races = fair share within noise, and cars RUNNING in the top three take 25%; skill-ladder",
-        "detail": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the fight never reaches the three cars in front -- they take 11% of the hits against a ",
-        "date": "2026-12-11"
       }
     ],
-    "shippedTotal": 1366,
+    "shippedTotal": 1367,
     "shippedOn": {
       "2026-12-04": 22,
       "2026-12-07": 14,
@@ -3705,8 +3697,8 @@
       "2026-12-09": 12,
       "2026-12-10": 6,
       "2026-12-11": 11,
-      "2026-12-12": 3
+      "2026-12-12": 4
     }
   },
-  "changed": "2026-12-12T17:39:14.469Z"
+  "changed": "2026-12-12T17:44:14.176Z"
 }
