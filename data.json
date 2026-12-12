@@ -3546,6 +3546,18 @@
     "building": [],
     "next": [
       {
+        "n": 1937,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect"
+      },
+      {
+        "n": 1936,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect"
+      },
+      {
+        "n": 1938,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -3697,5 +3709,5 @@
       "2026-12-11": 8
     }
   },
-  "changed": "2026-12-11T17:49:13.818Z"
+  "changed": "2026-12-12T02:04:13.682Z"
 }
