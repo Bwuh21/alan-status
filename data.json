@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-11T13:40:00.000Z",
+  "updated": "2026-12-12T16:55:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Toy Fury: one game mode for now, the race (Zack 2026-12-12, row 1940)",
+          "status": "done",
+          "note": "Live 2026-12-12, read back off the domain. The menu offers one race: pick the map, then RACE, or QUEUE to race other players. The cup, the daily derby and the rule and difficulty chips are hidden behind one switch,…"
+        },
         {
           "text": "Bar games: a friend watching stood at your end of the table and blocked your view (row 1608)",
           "status": "done",
@@ -3545,13 +3550,6 @@
   "stack": {
     "building": [
       {
-        "n": 1940,
-        "head": "TOY FURY: ONE GAME MODE for now",
-        "detail": "the race, and nothing else to pick",
-        "lane": "arcade",
-        "since": "2026-12-12 10:24"
-      },
-      {
         "n": 1941,
         "head": "TOY FURY: THE CAR SOUNDS",
         "detail": "\"it sounds like scraping in my ear\" (Zack, phone, 2026-12-12) fable",
@@ -3647,6 +3645,12 @@
     ],
     "shipped": [
       {
+        "n": 1940,
+        "head": "TOY FURY: ONE GAME MODE for now",
+        "detail": "the race, and nothing else to pick",
+        "date": "2026-12-12"
+      },
+      {
         "n": 1938,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
         "date": "2026-12-11"
@@ -3705,23 +3709,18 @@
         "head": "TOY FURY: THE SCHOOL",
         "detail": "the second map, a race round a school (Zack, keyboard, 2026-12-10; hold released on his word, phone 2026-12-11 10:56: \"Sure\" to \"Start the second Toy Fury map, the school, today?\") fable",
         "date": "2026-12-11"
-      },
-      {
-        "n": 1924,
-        "head": "ARCADE: pressing E at Toy Fury opens the game's menu, and the walk-in toy house comes off the floor",
-        "date": "2026-12-10"
       }
     ],
-    "shippedTotal": 1363,
+    "shippedTotal": 1364,
     "shippedOn": {
-      "2026-12-03": 11,
       "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
-      "2026-12-11": 11
+      "2026-12-11": 11,
+      "2026-12-12": 1
     }
   },
-  "changed": "2026-12-12T16:34:14.743Z"
+  "changed": "2026-12-12T16:54:14.325Z"
 }
