@@ -3550,13 +3550,6 @@
   "stack": {
     "building": [
       {
-        "n": 1942,
-        "head": "TOY FURY: THE GARAGE",
-        "detail": "more effort on the car screen, and make it a main thing on the menu (Zack, phone, 2026-12-12) fable",
-        "lane": "arcade",
-        "since": "2026-12-12 10:29"
-      },
-      {
         "n": 1943,
         "head": "TOY FURY: THE WHOLE HOUSE",
         "detail": "\"so much more crazy and just more detail throughout the map\" (Zack, phone, 2026-12-12) fable",
@@ -3638,6 +3631,12 @@
     ],
     "shipped": [
       {
+        "n": 1942,
+        "head": "TOY FURY: THE GARAGE",
+        "detail": "more effort on the car screen, and make it a main thing on the menu (Zack, phone, 2026-12-12) fable",
+        "date": "2026-12-12"
+      },
+      {
         "n": 1941,
         "head": "TOY FURY: THE CAR SOUNDS",
         "detail": "\"it sounds like scraping in my ear\" (Zack, phone, 2026-12-12) fable",
@@ -3696,15 +3695,9 @@
         "head": "after 1927 the finishing three take 18.4% over 100 races = fair share within noise, and cars RUNNING in the top three take 25%; skill-ladder",
         "detail": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the fight never reaches the three cars in front -- they take 11% of the hits against a ",
         "date": "2026-12-11"
-      },
-      {
-        "n": 1927,
-        "head": "row 1924 took the toy house off the floor; found rows 1933-1934)",
-        "detail": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: THE WHOLE HOUSE to DEFAULT -- close the field up by lap 3, a second real short cut, and",
-        "date": "2026-12-11"
       }
     ],
-    "shippedTotal": 1365,
+    "shippedTotal": 1366,
     "shippedOn": {
       "2026-12-04": 22,
       "2026-12-07": 14,
@@ -3712,8 +3705,8 @@
       "2026-12-09": 12,
       "2026-12-10": 6,
       "2026-12-11": 11,
-      "2026-12-12": 2
+      "2026-12-12": 3
     }
   },
-  "changed": "2026-12-12T16:59:14.095Z"
+  "changed": "2026-12-12T17:39:14.469Z"
 }
