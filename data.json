@@ -3550,12 +3550,6 @@
   "stack": {
     "building": [
       {
-        "n": 1948,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-13 morning briefin",
-        "lane": "arcade",
-        "since": "2026-12-13 06:04"
-      },
-      {
         "n": 1949,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-13 morning briefin",
         "lane": "arcade2",
@@ -3636,6 +3630,11 @@
     ],
     "shipped": [
       {
+        "n": 1948,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-13 morning briefin",
+        "date": "2026-12-13"
+      },
+      {
         "n": 1947,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
         "date": "2026-12-12"
@@ -3694,24 +3693,18 @@
         "n": 1936,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
         "date": "2026-12-11"
-      },
-      {
-        "n": 1935,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
-        "detail": "two parties moving at once can overfill a race past 8, a party whose move fails loses its old room, and the TFQ beacons may show in other games' public room lists",
-        "date": "2026-12-11"
       }
     ],
-    "shippedTotal": 1371,
+    "shippedTotal": 1372,
     "shippedOn": {
-      "2026-12-04": 22,
       "2026-12-07": 14,
       "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
       "2026-12-11": 11,
-      "2026-12-12": 8
+      "2026-12-12": 8,
+      "2026-12-13": 1
     }
   },
-  "changed": "2026-12-13T12:09:13.926Z"
+  "changed": "2026-12-13T12:29:14.277Z"
 }
