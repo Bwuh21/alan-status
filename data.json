@@ -3548,14 +3548,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1946,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
-        "lane": "arcade",
-        "since": "2026-12-12 20:09"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3635,6 +3628,12 @@
         "date": "2026-12-12"
       },
       {
+        "n": 1946,
+        "head": "carried by row 1947's pack of the whole folder at 20:38",
+        "detail": "live b91bb291, deployment success 02:38Z, toyworld.mjs read off www.bwuhgames.com byte-for-byte = HEAD; stairs hop at 64.7 m filed as row 1949) -- promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it o",
+        "date": "2026-12-12"
+      },
+      {
         "n": 1945,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
         "date": "2026-12-12"
@@ -3688,14 +3687,9 @@
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
         "detail": "two parties moving at once can overfill a race past 8, a party whose move fails loses its old room, and the TFQ beacons may show in other games' public room lists",
         "date": "2026-12-11"
-      },
-      {
-        "n": 1934,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
-        "date": "2026-12-11"
       }
     ],
-    "shippedTotal": 1370,
+    "shippedTotal": 1371,
     "shippedOn": {
       "2026-12-04": 22,
       "2026-12-07": 14,
@@ -3703,8 +3697,8 @@
       "2026-12-09": 12,
       "2026-12-10": 6,
       "2026-12-11": 11,
-      "2026-12-12": 7
+      "2026-12-12": 8
     }
   },
-  "changed": "2026-12-13T02:44:14.203Z"
+  "changed": "2026-12-13T02:54:14.318Z"
 }
