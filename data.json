@@ -3550,12 +3550,6 @@
   "stack": {
     "building": [
       {
-        "n": 1944,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
-        "lane": "arcade",
-        "since": "2026-12-12 20:04"
-      },
-      {
         "n": 1946,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
         "lane": "arcade",
@@ -3647,6 +3641,11 @@
         "date": "2026-12-12"
       },
       {
+        "n": 1944,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
+        "date": "2026-12-12"
+      },
+      {
         "n": 1943,
         "head": "TOY FURY: THE WHOLE HOUSE",
         "detail": "\"so much more crazy and just more detail throughout the map\" (Zack, phone, 2026-12-12) fable",
@@ -3700,15 +3699,9 @@
         "n": 1933,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 morning brief, ",
         "date": "2026-12-11"
-      },
-      {
-        "n": 1932,
-        "head": "row 1933's commit swept the uncommitted KeyRace hunks in",
-        "detail": "clone 0a53f32, deployment 8471106217 success, live bytes = HEAD; the join half was already row 1929's tfIn hook, now proved; found row 1936) -- promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on t",
-        "date": "2026-12-11"
       }
     ],
-    "shippedTotal": 1368,
+    "shippedTotal": 1369,
     "shippedOn": {
       "2026-12-04": 22,
       "2026-12-07": 14,
@@ -3716,8 +3709,8 @@
       "2026-12-09": 12,
       "2026-12-10": 6,
       "2026-12-11": 11,
-      "2026-12-12": 5
+      "2026-12-12": 6
     }
   },
-  "changed": "2026-12-13T02:14:14.099Z"
+  "changed": "2026-12-13T02:19:14.313Z"
 }
