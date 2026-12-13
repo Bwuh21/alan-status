@@ -3548,14 +3548,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1949,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-13 morning briefin",
-        "lane": "arcade2",
-        "since": "2026-12-13 06:04"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -3630,6 +3623,11 @@
     ],
     "shipped": [
       {
+        "n": 1949,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-13 morning briefin",
+        "date": "2026-12-13"
+      },
+      {
         "n": 1948,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-13 morning briefin",
         "date": "2026-12-13"
@@ -3688,14 +3686,9 @@
         "n": 1937,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
         "date": "2026-12-11"
-      },
-      {
-        "n": 1936,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
-        "date": "2026-12-11"
       }
     ],
-    "shippedTotal": 1372,
+    "shippedTotal": 1373,
     "shippedOn": {
       "2026-12-07": 14,
       "2026-12-08": 26,
@@ -3703,8 +3696,8 @@
       "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
-      "2026-12-13": 1
+      "2026-12-13": 2
     }
   },
-  "changed": "2026-12-13T12:29:14.277Z"
+  "changed": "2026-12-13T12:34:14.066Z"
 }
