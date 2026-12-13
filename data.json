@@ -3556,10 +3556,16 @@
         "since": "2026-12-12 20:04"
       },
       {
-        "n": 1945,
+        "n": 1946,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
+        "lane": "arcade",
+        "since": "2026-12-12 20:09"
+      },
+      {
+        "n": 1947,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
         "lane": "arcade2",
-        "since": "2026-12-12 20:04"
+        "since": "2026-12-12 20:09"
       }
     ],
     "next": [
@@ -3614,14 +3620,6 @@
       {
         "n": 1919,
         "head": "StandStill's own check.mjs went red (nightly instrument sweep, 2026-12-10)"
-      },
-      {
-        "n": 1946,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect"
-      },
-      {
-        "n": 1947,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect"
       }
     ],
     "waiting": [
@@ -3643,6 +3641,11 @@
       }
     ],
     "shipped": [
+      {
+        "n": 1945,
+        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
+        "date": "2026-12-12"
+      },
       {
         "n": 1943,
         "head": "TOY FURY: THE WHOLE HOUSE",
@@ -3703,14 +3706,9 @@
         "head": "row 1933's commit swept the uncommitted KeyRace hunks in",
         "detail": "clone 0a53f32, deployment 8471106217 success, live bytes = HEAD; the join half was already row 1929's tfIn hook, now proved; found row 1936) -- promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on t",
         "date": "2026-12-11"
-      },
-      {
-        "n": 1929,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\") TOY FURY: the queue has no matcher ac",
-        "date": "2026-12-11"
       }
     ],
-    "shippedTotal": 1367,
+    "shippedTotal": 1368,
     "shippedOn": {
       "2026-12-04": 22,
       "2026-12-07": 14,
@@ -3718,8 +3716,8 @@
       "2026-12-09": 12,
       "2026-12-10": 6,
       "2026-12-11": 11,
-      "2026-12-12": 4
+      "2026-12-12": 5
     }
   },
-  "changed": "2026-12-13T02:09:14.077Z"
+  "changed": "2026-12-13T02:14:14.099Z"
 }
