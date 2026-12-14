@@ -3582,19 +3582,23 @@
         "detail": "Sky Spike with a friend: after a friend leaves, the bot in their seat still wears their name",
         "lane": "arcade",
         "since": "2026-12-14 08:44"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1511,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Hangtime: the team name is cut off on the scoreboard, and a party loss card says \"Run it back.\" over a BACK TO THE ARCADE button"
+        "detail": "Hangtime: the team name is cut off on the scoreboard, and a party loss card says \"Run it back.\" over a BACK TO THE ARCADE button",
+        "lane": "arcade",
+        "since": "2026-12-14 09:04"
       },
       {
         "n": 1516,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Skin Kick: after a friend leaves mid-match, the host's bot win counts toward the solo streak"
-      },
+        "detail": "Skin Kick: after a friend leaves mid-match, the host's bot win counts toward the solo streak",
+        "lane": "arcade2",
+        "since": "2026-12-14 09:04"
+      }
+    ],
+    "next": [
       {
         "n": 1523,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4015,5 +4019,5 @@
       "2026-12-14": 9
     }
   },
-  "changed": "2026-12-14T15:04:14.303Z"
+  "changed": "2026-12-14T15:09:20.243Z"
 }
