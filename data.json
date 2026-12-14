@@ -3629,6 +3629,13 @@
         "detail": "SKIN KICK: the held kick is the game's best decision and nobody is told it exists (Codex sports review, 2026-11-26)",
         "lane": "arcade2",
         "since": "2026-12-14 12:54"
+      },
+      {
+        "n": 1577,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "OUT OF THE SUN: one frame fault seen once in the party bell run, never caught again",
+        "lane": "arcade",
+        "since": "2026-12-14 14:05"
       }
     ],
     "next": [
@@ -3636,11 +3643,6 @@
         "n": 1576,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "two old Party Planet checks still read PARTY_ROUNDS / partyBag, which row 770 removed"
-      },
-      {
-        "n": 1577,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "OUT OF THE SUN: one frame fault seen once in the party bell run, never caught again"
       },
       {
         "n": 1579,
@@ -4004,5 +4006,5 @@
       "2026-12-14": 20
     }
   },
-  "changed": "2026-12-14T19:59:22.144Z"
+  "changed": "2026-12-14T20:09:18.391Z"
 }
