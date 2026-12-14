@@ -3644,14 +3644,16 @@
         "detail": "BROADSIDE BAY: the watching captain -- a sunk player should see every sinking land and get a smooth cut when the leader changes",
         "lane": "arcade",
         "since": "2026-12-14 15:15"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1580,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "LAST HEX: the ghost crack's loose ends -- a refused tap gives no answer, and no party test drives a guest whose own fall the host overrules"
-      },
+        "detail": "LAST HEX: the ghost crack's loose ends -- a refused tap gives no answer, and no party test drives a guest whose own fall the host overrules",
+        "lane": "arcade",
+        "since": "2026-12-14 15:55"
+      }
+    ],
+    "next": [
       {
         "n": 1581,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4004,5 +4006,5 @@
       "2026-12-14": 23
     }
   },
-  "changed": "2026-12-14T21:39:31.537Z"
+  "changed": "2026-12-14T21:59:20.754Z"
 }
