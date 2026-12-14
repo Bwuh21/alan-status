@@ -3555,13 +3555,6 @@
   "stack": {
     "building": [
       {
-        "n": 1662,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Hangtime: switch on the 1v1 / 2v2 chips, four seats and the two team columns (one row and one word in the lobby) fable",
-        "lane": "arcade",
-        "since": "2026-12-13 22:59"
-      },
-      {
         "n": 1688,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "Barn Burner: from 7-10 m a person's full-wind shot beats a SQUARE keeper about every time, on every rung",
@@ -3671,6 +3664,12 @@
         "date": "2026-12-13"
       },
       {
+        "n": 1662,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "Hangtime: switch on the 1v1 / 2v2 chips, four seats and the two team columns (one row and one word in the lobby) fable",
+        "date": "2026-12-13"
+      },
+      {
         "n": 1660,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "Skin Kick: switch on the 2v2 and 3v3 chips and the two real team columns (one row in the lobby's game list) fable",
@@ -3705,14 +3704,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "arcade: the Live Wire party blurb still describes the OLD rule",
         "date": "2026-12-13"
-      },
-      {
-        "n": 1947,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
-        "date": "2026-12-12"
       }
     ],
-    "shippedTotal": 1382,
+    "shippedTotal": 1383,
     "shippedOn": {
       "2026-12-07": 14,
       "2026-12-08": 26,
@@ -3720,8 +3714,8 @@
       "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
-      "2026-12-13": 11
+      "2026-12-13": 12
     }
   },
-  "changed": "2026-12-14T05:04:13.430Z"
+  "changed": "2026-12-14T05:34:13.667Z"
 }
