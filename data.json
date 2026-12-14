@@ -3582,14 +3582,16 @@
         "detail": "Barn Burner on a phone: a newcomer cannot tell which skater is theirs, and the left thumb has nothing drawn",
         "lane": "arcade",
         "since": "2026-12-14 07:54"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1496,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Barn Burner with a friend: the guest's screen flashes WAITING FOR THE HOST in the first minute"
-      },
+        "detail": "Barn Burner with a friend: the guest's screen flashes WAITING FOR THE HOST in the first minute",
+        "lane": "arcade2",
+        "since": "2026-12-14 08:39"
+      }
+    ],
+    "next": [
       {
         "n": 1507,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4025,5 +4027,5 @@
       "2026-12-14": 7
     }
   },
-  "changed": "2026-12-14T14:39:14.356Z"
+  "changed": "2026-12-14T14:44:14.762Z"
 }
