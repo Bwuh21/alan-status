@@ -3579,14 +3579,16 @@
         "detail": "house planes top a small party up to four (sports + party dive, 2026-12-13)",
         "lane": "arcade2",
         "since": "2026-12-14 07:09"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1969,
         "head": "BROADSIDE BAY party round: a stripped-down helm",
-        "detail": "steer and two fire buttons, the sail set for you (sports + party dive, 2026-12-13) fable"
-      },
+        "detail": "steer and two fire buttons, the sail set for you (sports + party dive, 2026-12-13) fable",
+        "lane": "arcade",
+        "since": "2026-12-14 07:14"
+      }
+    ],
+    "next": [
       {
         "n": 1494,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4037,5 +4039,5 @@
       "2026-12-14": 3
     }
   },
-  "changed": "2026-12-14T13:14:16.473Z"
+  "changed": "2026-12-14T13:19:17.784Z"
 }
