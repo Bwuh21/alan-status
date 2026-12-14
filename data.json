@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-14T08:05:00.000Z",
+  "updated": "2026-12-14T14:25:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Out of the Sun with friends: two friends got an empty sky -- house planes top a small party up to four (row 1968)",
+          "status": "done",
+          "note": "Live 2026-12-14, read back off the domain. In a party of two or three, the host now adds house planes until four are flying. They read HOUSE on the scoreboard, on the plane tags and on the end card. They hunt the people…"
+        },
         {
           "text": "Shove Off with friends: two friends got an empty rock -- house bots top a small party up to four (row 1967)",
           "status": "done",
@@ -3565,13 +3570,6 @@
   "stack": {
     "building": [
       {
-        "n": 1968,
-        "head": "OUT OF THE SUN with friends: two friends get an empty sky",
-        "detail": "house planes top a small party up to four (sports + party dive, 2026-12-13)",
-        "lane": "arcade2",
-        "since": "2026-12-14 07:09"
-      },
-      {
         "n": 1969,
         "head": "BROADSIDE BAY party round: a stripped-down helm",
         "detail": "steer and two fire buttons, the sail set for you (sports + party dive, 2026-12-13) fable",
@@ -3954,6 +3952,12 @@
     ],
     "shipped": [
       {
+        "n": 1968,
+        "head": "OUT OF THE SUN with friends: two friends get an empty sky",
+        "detail": "house planes top a small party up to four (sports + party dive, 2026-12-13)",
+        "date": "2026-12-14"
+      },
+      {
         "n": 1967,
         "head": "SHOVE OFF with friends: two friends get an empty rock",
         "detail": "house bots top a small party up to four (sports + party dive, 2026-12-13)",
@@ -4015,15 +4019,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "Barn Burner: from 7-10 m a person's full-wind shot beats a SQUARE keeper about every time, on every rung",
         "date": "2026-12-13"
-      },
-      {
-        "n": 1662,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Hangtime: switch on the 1v1 / 2v2 chips, four seats and the two team columns (one row and one word in the lobby) fable",
-        "date": "2026-12-13"
       }
     ],
-    "shippedTotal": 1389,
+    "shippedTotal": 1390,
     "shippedOn": {
       "2026-12-08": 26,
       "2026-12-09": 12,
@@ -4031,8 +4029,8 @@
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
-      "2026-12-14": 5
+      "2026-12-14": 6
     }
   },
-  "changed": "2026-12-14T13:59:16.846Z"
+  "changed": "2026-12-14T14:24:19.244Z"
 }
