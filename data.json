@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:01:00.000Z",
+  "updated": "2026-12-14T15:26:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -3577,13 +3577,6 @@
         "since": "2026-12-14 08:39"
       },
       {
-        "n": 1507,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Sky Spike with a friend: after a friend leaves, the bot in their seat still wears their name",
-        "lane": "arcade",
-        "since": "2026-12-14 08:44"
-      },
-      {
         "n": 1511,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Hangtime: the team name is cut off on the scoreboard, and a party loss card says \"Run it back.\" over a BACK TO THE ARCADE button",
@@ -3980,6 +3973,12 @@
         "date": "2026-12-14"
       },
       {
+        "n": 1507,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Sky Spike with a friend: after a friend leaves, the bot in their seat still wears their name",
+        "date": "2026-12-14"
+      },
+      {
         "n": 1495,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Barn Burner on a phone: a newcomer cannot tell which skater is theirs, and the left thumb has nothing drawn",
@@ -4000,15 +3999,9 @@
         "n": 1948,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-13 morning briefin",
         "date": "2026-12-13"
-      },
-      {
-        "n": 1856,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "PARTY GAMES: a smoother change from one game to the next (Zack, keyboard, 2026-12-04) fable",
-        "date": "2026-12-13"
       }
     ],
-    "shippedTotal": 1393,
+    "shippedTotal": 1394,
     "shippedOn": {
       "2026-12-08": 26,
       "2026-12-09": 12,
@@ -4016,8 +4009,8 @@
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
-      "2026-12-14": 9
+      "2026-12-14": 10
     }
   },
-  "changed": "2026-12-14T15:09:20.243Z"
+  "changed": "2026-12-14T15:24:19.689Z"
 }
