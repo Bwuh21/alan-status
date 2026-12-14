@@ -3594,6 +3594,13 @@
         "detail": "Riposte: no check covers the GUEST side of the 10 s silence rule, or a phone coming back from the background",
         "lane": "arcade",
         "since": "2026-12-14 10:25"
+      },
+      {
+        "n": 1528,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Back Nine on a sideways phone: the title card's bottom line is cut off, and the how-to card sits on top of the shot callout",
+        "lane": "arcade2",
+        "since": "2026-12-14 10:39"
       }
     ],
     "next": [
@@ -3601,11 +3608,6 @@
         "n": 1527,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "the portal's golf party check tests the retired turn-based golf and fails 6 of 6: rewrite it for party golf or retire it"
-      },
-      {
-        "n": 1528,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Back Nine on a sideways phone: the title card's bottom line is cut off, and the how-to card sits on top of the shot callout"
       },
       {
         "n": 1544,
@@ -4004,5 +4006,5 @@
       "2026-12-14": 13
     }
   },
-  "changed": "2026-12-14T16:39:15.311Z"
+  "changed": "2026-12-14T16:44:18.459Z"
 }
