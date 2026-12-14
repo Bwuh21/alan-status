@@ -3589,14 +3589,16 @@
         "detail": "Riposte: on a sideways phone the big \"ALLEZ\" call sits on top of the YOU / opponent name tags",
         "lane": "arcade2",
         "since": "2026-12-14 10:14"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1525,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Riposte: no check covers the GUEST side of the 10 s silence rule, or a phone coming back from the background"
-      },
+        "detail": "Riposte: no check covers the GUEST side of the 10 s silence rule, or a phone coming back from the background",
+        "lane": "arcade",
+        "since": "2026-12-14 10:25"
+      }
+    ],
+    "next": [
       {
         "n": 1527,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4004,5 +4006,5 @@
       "2026-12-14": 12
     }
   },
-  "changed": "2026-12-14T16:19:15.964Z"
+  "changed": "2026-12-14T16:29:27.664Z"
 }
