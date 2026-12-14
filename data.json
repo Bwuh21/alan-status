@@ -3632,6 +3632,13 @@
         "detail": "OUT OF THE SUN: one frame fault seen once in the party bell run, never caught again",
         "lane": "arcade",
         "since": "2026-12-14 14:05"
+      },
+      {
+        "n": 1579,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "BROADSIDE BAY: the watching captain -- a sunk player should see every sinking land and get a smooth cut when the leader changes",
+        "lane": "arcade",
+        "since": "2026-12-14 15:15"
       }
     ],
     "next": [
@@ -3639,11 +3646,6 @@
         "n": 1576,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "two old Party Planet checks still read PARTY_ROUNDS / partyBag, which row 770 removed"
-      },
-      {
-        "n": 1579,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "BROADSIDE BAY: the watching captain -- a sunk player should see every sinking land and get a smooth cut when the leader changes"
       },
       {
         "n": 1580,
@@ -4002,5 +4004,5 @@
       "2026-12-14": 22
     }
   },
-  "changed": "2026-12-14T21:09:18.532Z"
+  "changed": "2026-12-14T21:19:20.162Z"
 }
