@@ -3614,14 +3614,16 @@
         "detail": "BACK NINE: if a rival's planner fails the round can never go on, and the first swing does not teach itself (Codex sports review, 2026-11-26)",
         "lane": "arcade",
         "since": "2026-12-14 11:39"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1547,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "SKY SPIKE: say why a spike missed, and make tip-versus-spike a choice you can feel (Codex sports review, 2026-11-26)"
-      },
+        "detail": "SKY SPIKE: say why a spike missed, and make tip-versus-spike a choice you can feel (Codex sports review, 2026-11-26)",
+        "lane": "arcade",
+        "since": "2026-12-14 11:49"
+      }
+    ],
+    "next": [
       {
         "n": 1548,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4004,5 +4006,5 @@
       "2026-12-14": 17
     }
   },
-  "changed": "2026-12-14T17:49:16.443Z"
+  "changed": "2026-12-14T17:54:17.693Z"
 }
