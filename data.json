@@ -3589,14 +3589,16 @@
         "detail": "Skin Kick: after a friend leaves mid-match, the host's bot win counts toward the solo streak",
         "lane": "arcade2",
         "since": "2026-12-14 09:04"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1523,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Riposte: the host's desk view lost its graphics context with only two browsers open"
-      },
+        "detail": "Riposte: the host's desk view lost its graphics context with only two browsers open",
+        "lane": "arcade",
+        "since": "2026-12-14 09:29"
+      }
+    ],
+    "next": [
       {
         "n": 1524,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4012,5 +4014,5 @@
       "2026-12-14": 10
     }
   },
-  "changed": "2026-12-14T15:24:19.689Z"
+  "changed": "2026-12-14T15:34:19.084Z"
 }
