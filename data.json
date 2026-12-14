@@ -3609,14 +3609,16 @@
         "detail": "BARN BURNER: a full-charge shot from the slot may be the one answer -- make the finish a real choice of corner (Codex sports review, 2026-11-26)",
         "lane": "arcade2",
         "since": "2026-12-14 10:54"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1546,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "BACK NINE: if a rival's planner fails the round can never go on, and the first swing does not teach itself (Codex sports review, 2026-11-26)"
-      },
+        "detail": "BACK NINE: if a rival's planner fails the round can never go on, and the first swing does not teach itself (Codex sports review, 2026-11-26)",
+        "lane": "arcade",
+        "since": "2026-12-14 11:39"
+      }
+    ],
+    "next": [
       {
         "n": 1547,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4004,5 +4006,5 @@
       "2026-12-14": 16
     }
   },
-  "changed": "2026-12-14T17:39:16.289Z"
+  "changed": "2026-12-14T17:44:18.018Z"
 }
