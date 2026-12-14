@@ -3555,12 +3555,6 @@
   "stack": {
     "building": [
       {
-        "n": 1963,
-        "head": "SKY SPIKE with a friend: the guest's PLAY AGAIN does nothing and says nothing (sports + party dive, 2026-12-13)",
-        "lane": "arcade",
-        "since": "2026-12-14 06:14"
-      },
-      {
         "n": 1964,
         "head": "BARN BURNER with friends: PLAY AGAIN reloads the whole page",
         "detail": "rematch in place instead (sports + party dive, 2026-12-13)",
@@ -3968,6 +3962,11 @@
     ],
     "shipped": [
       {
+        "n": 1963,
+        "head": "SKY SPIKE with a friend: the guest's PLAY AGAIN does nothing and says nothing (sports + party dive, 2026-12-13)",
+        "date": "2026-12-14"
+      },
+      {
         "n": 1949,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-13 morning briefin",
         "date": "2026-12-13"
@@ -4030,24 +4029,18 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "arcade: the Splatflag party blurb still says capture the flag",
         "date": "2026-12-13"
-      },
-      {
-        "n": 1583,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "SPLATFLAG: clear out the flag-era leftovers after the freeze-tag rebuild",
-        "date": "2026-12-13"
       }
     ],
-    "shippedTotal": 1384,
+    "shippedTotal": 1385,
     "shippedOn": {
-      "2026-12-07": 14,
       "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
-      "2026-12-13": 13
+      "2026-12-13": 13,
+      "2026-12-14": 1
     }
   },
-  "changed": "2026-12-14T12:24:18.809Z"
+  "changed": "2026-12-14T12:34:18.594Z"
 }
