@@ -3560,13 +3560,6 @@
   "stack": {
     "building": [
       {
-        "n": 1966,
-        "head": "SECOND WIND: every match is on THE RING",
-        "detail": "pick the floor from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)",
-        "lane": "arcade2",
-        "since": "2026-12-14 06:19"
-      },
-      {
         "n": 1967,
         "head": "SHOVE OFF with friends: two friends get an empty rock",
         "detail": "house bots top a small party up to four (sports + party dive, 2026-12-13)",
@@ -3959,6 +3952,12 @@
     ],
     "shipped": [
       {
+        "n": 1966,
+        "head": "SECOND WIND: every match is on THE RING",
+        "detail": "pick the floor from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)",
+        "date": "2026-12-14"
+      },
+      {
         "n": 1965,
         "head": "SHOVE OFF: every match is the same",
         "detail": "pick a round twist from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)",
@@ -4020,15 +4019,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "Skin Kick: switch on the 2v2 and 3v3 chips and the two real team columns (one row in the lobby's game list) fable",
         "date": "2026-12-13"
-      },
-      {
-        "n": 1658,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable",
-        "date": "2026-12-13"
       }
     ],
-    "shippedTotal": 1387,
+    "shippedTotal": 1388,
     "shippedOn": {
       "2026-12-08": 26,
       "2026-12-09": 12,
@@ -4036,8 +4029,8 @@
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
-      "2026-12-14": 3
+      "2026-12-14": 4
     }
   },
-  "changed": "2026-12-14T13:19:17.784Z"
+  "changed": "2026-12-14T13:34:18.458Z"
 }
