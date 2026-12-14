@@ -3597,6 +3597,13 @@
         "detail": "Back Nine on a sideways phone: the title card's bottom line is cut off, and the how-to card sits on top of the shot callout",
         "lane": "arcade2",
         "since": "2026-12-14 10:39"
+      },
+      {
+        "n": 1544,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "BARN BURNER: a full-charge shot from the slot may be the one answer -- make the finish a real choice of corner (Codex sports review, 2026-11-26)",
+        "lane": "arcade2",
+        "since": "2026-12-14 10:54"
       }
     ],
     "next": [
@@ -3604,11 +3611,6 @@
         "n": 1527,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "the portal's golf party check tests the retired turn-based golf and fails 6 of 6: rewrite it for party golf or retire it"
-      },
-      {
-        "n": 1544,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "BARN BURNER: a full-charge shot from the slot may be the one answer -- make the finish a real choice of corner (Codex sports review, 2026-11-26)"
       },
       {
         "n": 1546,
@@ -4002,5 +4004,5 @@
       "2026-12-14": 15
     }
   },
-  "changed": "2026-12-14T16:54:15.160Z"
+  "changed": "2026-12-14T16:59:19.954Z"
 }
