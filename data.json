@@ -3548,18 +3548,23 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1854,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "BASKETBALL: there is no PLAY AGAIN button (Zack, keyboard, 2026-12-04) game-hangtime"
+        "detail": "BASKETBALL: there is no PLAY AGAIN button (Zack, keyboard, 2026-12-04) game-hangtime",
+        "lane": "arcade",
+        "since": "2026-12-13 20:04"
       },
       {
         "n": 1855,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "VOLLEYBALL: the aura dives with you and it looks goofy (Zack, keyboard, 2026-12-04) game-volleyball"
-      },
+        "detail": "VOLLEYBALL: the aura dives with you and it looks goofy (Zack, keyboard, 2026-12-04) game-volleyball",
+        "lane": "arcade2",
+        "since": "2026-12-13 20:04"
+      }
+    ],
+    "next": [
       {
         "n": 1856,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
@@ -3754,5 +3759,5 @@
       "2026-12-13": 2
     }
   },
-  "changed": "2026-12-14T02:04:14.228Z"
+  "changed": "2026-12-14T02:09:14.267Z"
 }
