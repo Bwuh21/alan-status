@@ -3553,17 +3553,22 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1963,
-        "head": "SKY SPIKE with a friend: the guest's PLAY AGAIN does nothing and says nothing (sports + party dive, 2026-12-13)"
+        "head": "SKY SPIKE with a friend: the guest's PLAY AGAIN does nothing and says nothing (sports + party dive, 2026-12-13)",
+        "lane": "arcade",
+        "since": "2026-12-14 06:14"
       },
       {
         "n": 1964,
         "head": "BARN BURNER with friends: PLAY AGAIN reloads the whole page",
-        "detail": "rematch in place instead (sports + party dive, 2026-12-13)"
-      },
+        "detail": "rematch in place instead (sports + party dive, 2026-12-13)",
+        "lane": "arcade2",
+        "since": "2026-12-14 06:14"
+      }
+    ],
+    "next": [
       {
         "n": 1965,
         "head": "SHOVE OFF: every match is the same",
@@ -4040,5 +4045,5 @@
       "2026-12-13": 13
     }
   },
-  "changed": "2026-12-14T12:14:17.558Z"
+  "changed": "2026-12-14T12:19:16.642Z"
 }
