@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-14T21:40:00.000Z",
+  "updated": "2026-12-14T21:41:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Out of the Sun: the one-off glitch at the end of a two-player round, hunted (row 1577)",
+          "status": "done",
+          "note": "Live 2026-12-14, read back off the domain. A glitch was seen once in November at the bell of a two-player round and never again. I ran that ending 20 times on fresh browsers: 20 clean. It was first seen while that…"
+        },
         {
           "text": "Out of the Sun with friends: two friends got an empty sky -- house planes top a small party up to four (row 1968)",
           "status": "done",
@@ -3627,11 +3632,11 @@
         "since": "2026-12-14 12:54"
       },
       {
-        "n": 1577,
+        "n": 1576,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "OUT OF THE SUN: one frame fault seen once in the party bell run, never caught again",
-        "lane": "arcade",
-        "since": "2026-12-14 14:05"
+        "detail": "two old Party Planet checks still read PARTY_ROUNDS / partyBag, which row 770 removed",
+        "lane": "arcade2",
+        "since": "2026-12-14 15:34"
       },
       {
         "n": 1579,
@@ -3642,11 +3647,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1576,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "two old Party Planet checks still read PARTY_ROUNDS / partyBag, which row 770 removed"
-      },
       {
         "n": 1580,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -3963,6 +3963,12 @@
         "date": "2026-12-14"
       },
       {
+        "n": 1577,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "OUT OF THE SUN: one frame fault seen once in the party bell run, never caught again",
+        "date": "2026-12-14"
+      },
+      {
         "n": 1548,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "HANGTIME: the defender never learns your favourite move (Codex sports review, 2026-11-26)",
@@ -3985,15 +3991,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "BARN BURNER: a full-charge shot from the slot may be the one answer -- make the finish a real choice of corner (Codex sports review, 2026-11-26)",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1528,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Back Nine on a sideways phone: the title card's bottom line is cut off, and the how-to card sits on top of the shot callout",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1406,
+    "shippedTotal": 1407,
     "shippedOn": {
       "2026-12-08": 26,
       "2026-12-09": 12,
@@ -4001,8 +4001,8 @@
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
-      "2026-12-14": 22
+      "2026-12-14": 23
     }
   },
-  "changed": "2026-12-14T21:19:20.162Z"
+  "changed": "2026-12-14T21:39:31.537Z"
 }
