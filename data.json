@@ -3566,19 +3566,23 @@
         "detail": "rematch in place instead (sports + party dive, 2026-12-13)",
         "lane": "arcade2",
         "since": "2026-12-14 06:14"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1965,
         "head": "SHOVE OFF: every match is the same",
-        "detail": "pick a round twist from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)"
+        "detail": "pick a round twist from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)",
+        "lane": "arcade",
+        "since": "2026-12-14 06:19"
       },
       {
         "n": 1966,
         "head": "SECOND WIND: every match is on THE RING",
-        "detail": "pick the floor from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)"
-      },
+        "detail": "pick the floor from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)",
+        "lane": "arcade2",
+        "since": "2026-12-14 06:19"
+      }
+    ],
+    "next": [
       {
         "n": 1967,
         "head": "SHOVE OFF with friends: two friends get an empty rock",
@@ -4045,5 +4049,5 @@
       "2026-12-13": 13
     }
   },
-  "changed": "2026-12-14T12:19:16.642Z"
+  "changed": "2026-12-14T12:24:18.809Z"
 }
