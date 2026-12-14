@@ -3617,19 +3617,23 @@
         "detail": "SKY SPIKE: say why a spike missed, and make tip-versus-spike a choice you can feel (Codex sports review, 2026-11-26)",
         "lane": "arcade",
         "since": "2026-12-14 11:49"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1548,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "HANGTIME: the defender never learns your favourite move (Codex sports review, 2026-11-26)"
+        "detail": "HANGTIME: the defender never learns your favourite move (Codex sports review, 2026-11-26)",
+        "lane": "arcade",
+        "since": "2026-12-14 12:54"
       },
       {
         "n": 1549,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "SKIN KICK: the held kick is the game's best decision and nobody is told it exists (Codex sports review, 2026-11-26)"
-      },
+        "detail": "SKIN KICK: the held kick is the game's best decision and nobody is told it exists (Codex sports review, 2026-11-26)",
+        "lane": "arcade2",
+        "since": "2026-12-14 12:54"
+      }
+    ],
+    "next": [
       {
         "n": 1576,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4002,5 +4006,5 @@
       "2026-12-14": 19
     }
   },
-  "changed": "2026-12-14T18:54:15.090Z"
+  "changed": "2026-12-14T18:59:16.953Z"
 }
