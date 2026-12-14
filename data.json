@@ -3557,28 +3557,32 @@
         "since": "2026-12-13 20:24"
       },
       {
+        "n": 1584,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "arcade: the Splatflag party blurb still says capture the flag",
+        "lane": "arcade",
+        "since": "2026-12-13 20:54"
+      },
+      {
         "n": 1660,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "Skin Kick: switch on the 2v2 and 3v3 chips and the two real team columns (one row in the lobby's game list) fable",
         "lane": "arcade2",
         "since": "2026-12-13 20:44"
-      }
-    ],
-    "next": [
-      {
-        "n": 1584,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "arcade: the Splatflag party blurb still says capture the flag"
-      },
-      {
-        "n": 1658,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable"
       },
       {
         "n": 1662,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Hangtime: switch on the 1v1 / 2v2 chips, four seats and the two team columns (one row and one word in the lobby) fable"
+        "detail": "Hangtime: switch on the 1v1 / 2v2 chips, four seats and the two team columns (one row and one word in the lobby) fable",
+        "lane": "arcade2",
+        "since": "2026-12-13 20:54"
+      }
+    ],
+    "next": [
+      {
+        "n": 1658,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable"
       },
       {
         "n": 1688,
@@ -3736,5 +3740,5 @@
       "2026-12-13": 7
     }
   },
-  "changed": "2026-12-14T02:54:13.190Z"
+  "changed": "2026-12-14T02:59:14.168Z"
 }
