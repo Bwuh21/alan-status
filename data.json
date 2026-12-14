@@ -3557,6 +3557,13 @@
         "since": "2026-12-13 20:09"
       },
       {
+        "n": 1582,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "arcade: the Live Wire party blurb still describes the OLD rule",
+        "lane": "arcade",
+        "since": "2026-12-13 20:24"
+      },
+      {
         "n": 1583,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "SPLATFLAG: clear out the flag-era leftovers after the freeze-tag rebuild",
@@ -3572,11 +3579,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1582,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "arcade: the Live Wire party blurb still describes the OLD rule"
-      },
       {
         "n": 1584,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
@@ -3753,5 +3755,5 @@
       "2026-12-13": 4
     }
   },
-  "changed": "2026-12-14T02:24:15.344Z"
+  "changed": "2026-12-14T02:29:14.321Z"
 }
