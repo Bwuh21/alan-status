@@ -3562,6 +3562,13 @@
         "since": "2026-12-13 21:09"
       },
       {
+        "n": 1660,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "Skin Kick: switch on the 2v2 and 3v3 chips and the two real team columns (one row in the lobby's game list) fable",
+        "lane": "arcade",
+        "since": "2026-12-13 21:24"
+      },
+      {
         "n": 1662,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "Hangtime: switch on the 1v1 / 2v2 chips, four seats and the two team columns (one row and one word in the lobby) fable",
@@ -3577,11 +3584,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1660,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Skin Kick: switch on the 2v2 and 3v3 chips and the two real team columns (one row in the lobby's game list) fable"
-      },
       {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
@@ -3734,5 +3736,5 @@
       "2026-12-13": 9
     }
   },
-  "changed": "2026-12-14T03:24:14.216Z"
+  "changed": "2026-12-14T03:29:14.650Z"
 }
