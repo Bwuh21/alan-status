@@ -3574,14 +3574,16 @@
         "detail": "pick the floor from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)",
         "lane": "arcade2",
         "since": "2026-12-14 06:19"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1967,
         "head": "SHOVE OFF with friends: two friends get an empty rock",
-        "detail": "house bots top a small party up to four (sports + party dive, 2026-12-13)"
-      },
+        "detail": "house bots top a small party up to four (sports + party dive, 2026-12-13)",
+        "lane": "arcade",
+        "since": "2026-12-14 06:35"
+      }
+    ],
+    "next": [
       {
         "n": 1968,
         "head": "OUT OF THE SUN with friends: two friends get an empty sky",
@@ -4042,5 +4044,5 @@
       "2026-12-14": 1
     }
   },
-  "changed": "2026-12-14T12:34:18.594Z"
+  "changed": "2026-12-14T12:39:19.113Z"
 }
