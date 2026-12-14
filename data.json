@@ -3557,28 +3557,25 @@
         "since": "2026-12-13 20:04"
       },
       {
-        "n": 1855,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "VOLLEYBALL: the aura dives with you and it looks goofy (Zack, keyboard, 2026-12-04) game-volleyball",
-        "lane": "arcade2",
-        "since": "2026-12-13 20:04"
-      }
-    ],
-    "next": [
-      {
         "n": 1856,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "PARTY GAMES: a smoother change from one game to the next (Zack, keyboard, 2026-12-04) fable"
-      },
-      {
-        "n": 1582,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "arcade: the Live Wire party blurb still describes the OLD rule"
+        "detail": "PARTY GAMES: a smoother change from one game to the next (Zack, keyboard, 2026-12-04) fable",
+        "lane": "arcade",
+        "since": "2026-12-13 20:09"
       },
       {
         "n": 1583,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "SPLATFLAG: clear out the flag-era leftovers after the freeze-tag rebuild"
+        "detail": "SPLATFLAG: clear out the flag-era leftovers after the freeze-tag rebuild",
+        "lane": "arcade2",
+        "since": "2026-12-13 20:09"
+      }
+    ],
+    "next": [
+      {
+        "n": 1582,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "arcade: the Live Wire party blurb still describes the OLD rule"
       },
       {
         "n": 1584,
@@ -3693,6 +3690,12 @@
         "date": "2026-12-13"
       },
       {
+        "n": 1855,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "VOLLEYBALL: the aura dives with you and it looks goofy (Zack, keyboard, 2026-12-04) game-volleyball",
+        "date": "2026-12-13"
+      },
+      {
         "n": 1947,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
         "date": "2026-12-12"
@@ -3741,14 +3744,9 @@
         "n": 1938,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
         "date": "2026-12-11"
-      },
-      {
-        "n": 1937,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
-        "date": "2026-12-11"
       }
     ],
-    "shippedTotal": 1373,
+    "shippedTotal": 1374,
     "shippedOn": {
       "2026-12-07": 14,
       "2026-12-08": 26,
@@ -3756,8 +3754,8 @@
       "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
-      "2026-12-13": 2
+      "2026-12-13": 3
     }
   },
-  "changed": "2026-12-14T02:09:14.267Z"
+  "changed": "2026-12-14T02:14:14.539Z"
 }
