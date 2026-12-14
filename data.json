@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-14T22:43:00.000Z",
+  "updated": "2026-12-14T22:58:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Broadside Bay: a sunk captain sees every sinking and a smooth cut to the new leader (row 1579)",
+          "status": "done",
+          "note": "Live 2026-12-14, read back off the domain. Once you sink in a party round, the camera follows the ship that sank you and says so (SANK YOU). Every sinking pops up on every screen with who sank whom. When a new ship…"
+        },
         {
           "text": "Out of the Sun: the one-off glitch at the end of a two-player round, hunted (row 1577)",
           "status": "done",
@@ -3637,13 +3642,6 @@
         "since": "2026-12-14 15:34"
       },
       {
-        "n": 1579,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "BROADSIDE BAY: the watching captain -- a sunk player should see every sinking land and get a smooth cut when the leader changes",
-        "lane": "arcade",
-        "since": "2026-12-14 15:15"
-      },
-      {
         "n": 1580,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "LAST HEX: the ghost crack's loose ends -- a refused tap gives no answer, and no party test drives a guest whose own fall the host overrules",
@@ -3963,6 +3961,12 @@
         "date": "2026-12-14"
       },
       {
+        "n": 1579,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "BROADSIDE BAY: the watching captain -- a sunk player should see every sinking land and get a smooth cut when the leader changes",
+        "date": "2026-12-14"
+      },
+      {
         "n": 1577,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "OUT OF THE SUN: one frame fault seen once in the party bell run, never caught again",
@@ -3985,15 +3989,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "SKY SPIKE: say why a spike missed, and make tip-versus-spike a choice you can feel (Codex sports review, 2026-11-26)",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1546,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "BACK NINE: if a rival's planner fails the round can never go on, and the first swing does not teach itself (Codex sports review, 2026-11-26)",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1408,
+    "shippedTotal": 1409,
     "shippedOn": {
       "2026-12-08": 26,
       "2026-12-09": 12,
@@ -4001,8 +3999,8 @@
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
-      "2026-12-14": 24
+      "2026-12-14": 25
     }
   },
-  "changed": "2026-12-14T22:44:23.379Z"
+  "changed": "2026-12-14T22:59:19.490Z"
 }
