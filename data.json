@@ -3550,13 +3550,6 @@
   "stack": {
     "building": [
       {
-        "n": 1854,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "BASKETBALL: there is no PLAY AGAIN button (Zack, keyboard, 2026-12-04) game-hangtime",
-        "lane": "arcade",
-        "since": "2026-12-13 20:04"
-      },
-      {
         "n": 1856,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "PARTY GAMES: a smoother change from one game to the next (Zack, keyboard, 2026-12-04) fable",
@@ -3569,6 +3562,13 @@
         "detail": "SPLATFLAG: clear out the flag-era leftovers after the freeze-tag rebuild",
         "lane": "arcade2",
         "since": "2026-12-13 20:09"
+      },
+      {
+        "n": 1585,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "SPLATFLAG: its picture still shows the flag game",
+        "lane": "arcade2",
+        "since": "2026-12-13 20:19"
       }
     ],
     "next": [
@@ -3581,11 +3581,6 @@
         "n": 1584,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "arcade: the Splatflag party blurb still says capture the flag"
-      },
-      {
-        "n": 1585,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "SPLATFLAG: its picture still shows the flag game"
       },
       {
         "n": 1658,
@@ -3696,6 +3691,12 @@
         "date": "2026-12-13"
       },
       {
+        "n": 1854,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "BASKETBALL: there is no PLAY AGAIN button (Zack, keyboard, 2026-12-04) game-hangtime",
+        "date": "2026-12-13"
+      },
+      {
         "n": 1947,
         "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
         "date": "2026-12-12"
@@ -3739,14 +3740,9 @@
         "head": "TOY FURY: ONE GAME MODE for now",
         "detail": "the race, and nothing else to pick",
         "date": "2026-12-12"
-      },
-      {
-        "n": 1938,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-11 nightly reflect",
-        "date": "2026-12-11"
       }
     ],
-    "shippedTotal": 1374,
+    "shippedTotal": 1375,
     "shippedOn": {
       "2026-12-07": 14,
       "2026-12-08": 26,
@@ -3754,8 +3750,8 @@
       "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
-      "2026-12-13": 3
+      "2026-12-13": 4
     }
   },
-  "changed": "2026-12-14T02:14:14.539Z"
+  "changed": "2026-12-14T02:24:15.344Z"
 }
