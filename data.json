@@ -3555,13 +3555,6 @@
   "stack": {
     "building": [
       {
-        "n": 1658,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable",
-        "lane": "arcade",
-        "since": "2026-12-13 21:09"
-      },
-      {
         "n": 1660,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "Skin Kick: switch on the 2v2 and 3v3 chips and the two real team columns (one row in the lobby's game list) fable",
@@ -3685,6 +3678,12 @@
         "date": "2026-12-13"
       },
       {
+        "n": 1658,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable",
+        "date": "2026-12-13"
+      },
+      {
         "n": 1585,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "SPLATFLAG: its picture still shows the flag game",
@@ -3718,14 +3717,9 @@
         "head": "carried by row 1947's pack of the whole folder at 20:38",
         "detail": "live b91bb291, deployment success 02:38Z, toyworld.mjs read off www.bwuhgames.com byte-for-byte = HEAD; stairs hop at 64.7 m filed as row 1949) -- promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it o",
         "date": "2026-12-12"
-      },
-      {
-        "n": 1945,
-        "head": "promoted (Zack, keyboard 2026-12-10 22:4x: \"keep it on the lanes and keep working towards the vision\"; released by the 12-12 nightly reflect",
-        "date": "2026-12-12"
       }
     ],
-    "shippedTotal": 1380,
+    "shippedTotal": 1381,
     "shippedOn": {
       "2026-12-07": 14,
       "2026-12-08": 26,
@@ -3733,8 +3727,8 @@
       "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
-      "2026-12-13": 9
+      "2026-12-13": 10
     }
   },
-  "changed": "2026-12-14T03:29:14.650Z"
+  "changed": "2026-12-14T03:44:20.828Z"
 }
