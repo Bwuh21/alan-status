@@ -3584,14 +3584,16 @@
         "detail": "Barn Burner with a friend: both people read \"PLAYER\" on the rink and on the end card",
         "lane": "arcade2",
         "since": "2026-12-14 07:39"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1495,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Barn Burner on a phone: a newcomer cannot tell which skater is theirs, and the left thumb has nothing drawn"
-      },
+        "detail": "Barn Burner on a phone: a newcomer cannot tell which skater is theirs, and the left thumb has nothing drawn",
+        "lane": "arcade",
+        "since": "2026-12-14 07:54"
+      }
+    ],
+    "next": [
       {
         "n": 1496,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4032,5 +4034,5 @@
       "2026-12-14": 5
     }
   },
-  "changed": "2026-12-14T13:54:15.822Z"
+  "changed": "2026-12-14T13:59:16.846Z"
 }
