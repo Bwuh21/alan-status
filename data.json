@@ -3555,13 +3555,6 @@
   "stack": {
     "building": [
       {
-        "n": 1662,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Hangtime: switch on the 1v1 / 2v2 chips, four seats and the two team columns (one row and one word in the lobby) fable",
-        "lane": "arcade2",
-        "since": "2026-12-13 20:54"
-      },
-      {
         "n": 1688,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "Barn Burner: from 7-10 m a person's full-wind shot beats a SQUARE keeper about every time, on every rung",
@@ -3570,6 +3563,11 @@
       }
     ],
     "next": [
+      {
+        "n": 1662,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "Hangtime: switch on the 1v1 / 2v2 chips, four seats and the two team columns (one row and one word in the lobby) fable"
+      },
       {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
@@ -3723,5 +3721,5 @@
       "2026-12-13": 11
     }
   },
-  "changed": "2026-12-14T04:14:13.896Z"
+  "changed": "2026-12-14T04:59:13.606Z"
 }
