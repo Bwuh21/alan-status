@@ -3562,11 +3562,11 @@
         "since": "2026-12-13 20:54"
       },
       {
-        "n": 1660,
+        "n": 1658,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Skin Kick: switch on the 2v2 and 3v3 chips and the two real team columns (one row in the lobby's game list) fable",
-        "lane": "arcade2",
-        "since": "2026-12-13 20:44"
+        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable",
+        "lane": "arcade",
+        "since": "2026-12-13 21:09"
       },
       {
         "n": 1662,
@@ -3578,9 +3578,9 @@
     ],
     "next": [
       {
-        "n": 1658,
+        "n": 1660,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable"
+        "detail": "Skin Kick: switch on the 2v2 and 3v3 chips and the two real team columns (one row in the lobby's game list) fable"
       },
       {
         "n": 1688,
@@ -3738,5 +3738,5 @@
       "2026-12-13": 8
     }
   },
-  "changed": "2026-12-14T03:09:13.908Z"
+  "changed": "2026-12-14T03:14:13.553Z"
 }
