@@ -3564,13 +3564,6 @@
         "since": "2026-12-13 20:24"
       },
       {
-        "n": 1585,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "SPLATFLAG: its picture still shows the flag game",
-        "lane": "arcade2",
-        "since": "2026-12-13 20:19"
-      },
-      {
         "n": 1658,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable",
@@ -3694,6 +3687,12 @@
         "date": "2026-12-13"
       },
       {
+        "n": 1585,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "SPLATFLAG: its picture still shows the flag game",
+        "date": "2026-12-13"
+      },
+      {
         "n": 1583,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "SPLATFLAG: clear out the flag-era leftovers after the freeze-tag rebuild",
@@ -3731,15 +3730,9 @@
         "head": "TOY FURY: THE GARAGE",
         "detail": "more effort on the car screen, and make it a main thing on the menu (Zack, phone, 2026-12-12) fable",
         "date": "2026-12-12"
-      },
-      {
-        "n": 1941,
-        "head": "TOY FURY: THE CAR SOUNDS",
-        "detail": "\"it sounds like scraping in my ear\" (Zack, phone, 2026-12-12) fable",
-        "date": "2026-12-12"
       }
     ],
-    "shippedTotal": 1376,
+    "shippedTotal": 1377,
     "shippedOn": {
       "2026-12-07": 14,
       "2026-12-08": 26,
@@ -3747,8 +3740,8 @@
       "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
-      "2026-12-13": 5
+      "2026-12-13": 6
     }
   },
-  "changed": "2026-12-14T02:39:14.528Z"
+  "changed": "2026-12-14T02:44:14.564Z"
 }
