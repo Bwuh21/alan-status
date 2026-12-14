@@ -3592,6 +3592,13 @@
         "since": "2026-12-14 10:25"
       },
       {
+        "n": 1527,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "the portal's golf party check tests the retired turn-based golf and fails 6 of 6: rewrite it for party golf or retire it",
+        "lane": "arcade",
+        "since": "2026-12-14 10:59"
+      },
+      {
         "n": 1528,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Back Nine on a sideways phone: the title card's bottom line is cut off, and the how-to card sits on top of the shot callout",
@@ -3607,11 +3614,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1527,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "the portal's golf party check tests the retired turn-based golf and fails 6 of 6: rewrite it for party golf or retire it"
-      },
       {
         "n": 1546,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4004,5 +4006,5 @@
       "2026-12-14": 15
     }
   },
-  "changed": "2026-12-14T16:59:19.954Z"
+  "changed": "2026-12-14T17:04:19.398Z"
 }
