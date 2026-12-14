@@ -3569,6 +3569,13 @@
         "detail": "SPLATFLAG: its picture still shows the flag game",
         "lane": "arcade2",
         "since": "2026-12-13 20:19"
+      },
+      {
+        "n": 1658,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable",
+        "lane": "arcade2",
+        "since": "2026-12-13 20:34"
       }
     ],
     "next": [
@@ -3576,11 +3583,6 @@
         "n": 1584,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "arcade: the Splatflag party blurb still says capture the flag"
-      },
-      {
-        "n": 1658,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable"
       },
       {
         "n": 1660,
@@ -3748,5 +3750,5 @@
       "2026-12-13": 5
     }
   },
-  "changed": "2026-12-14T02:34:14.307Z"
+  "changed": "2026-12-14T02:39:14.528Z"
 }
