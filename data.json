@@ -3550,25 +3550,11 @@
   "stack": {
     "building": [
       {
-        "n": 1856,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "PARTY GAMES: a smoother change from one game to the next (Zack, keyboard, 2026-12-04) fable",
-        "lane": "arcade",
-        "since": "2026-12-13 20:09"
-      },
-      {
         "n": 1582,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "arcade: the Live Wire party blurb still describes the OLD rule",
         "lane": "arcade",
         "since": "2026-12-13 20:24"
-      },
-      {
-        "n": 1658,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
-        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable",
-        "lane": "arcade2",
-        "since": "2026-12-13 20:34"
       },
       {
         "n": 1660,
@@ -3583,6 +3569,11 @@
         "n": 1584,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "arcade: the Splatflag party blurb still says capture the flag"
+      },
+      {
+        "n": 1658,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "Sky Spike: switch on the 3v3 chip (one word in the lobby's game list) fable"
       },
       {
         "n": 1662,
@@ -3677,6 +3668,12 @@
         "date": "2026-12-13"
       },
       {
+        "n": 1856,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
+        "detail": "PARTY GAMES: a smoother change from one game to the next (Zack, keyboard, 2026-12-04) fable",
+        "date": "2026-12-13"
+      },
+      {
         "n": 1855,
         "head": "promoted (sports + party week, Zack 12-03; flipped 12-13 ~20:30 by the nightly reflection, hours early, so idle lanes use the week's last ho",
         "detail": "VOLLEYBALL: the aura dives with you and it looks goofy (Zack, keyboard, 2026-12-04) game-volleyball",
@@ -3726,15 +3723,9 @@
         "head": "TOY FURY: THE WHOLE HOUSE",
         "detail": "\"so much more crazy and just more detail throughout the map\" (Zack, phone, 2026-12-12) fable",
         "date": "2026-12-12"
-      },
-      {
-        "n": 1942,
-        "head": "TOY FURY: THE GARAGE",
-        "detail": "more effort on the car screen, and make it a main thing on the menu (Zack, phone, 2026-12-12) fable",
-        "date": "2026-12-12"
       }
     ],
-    "shippedTotal": 1377,
+    "shippedTotal": 1378,
     "shippedOn": {
       "2026-12-07": 14,
       "2026-12-08": 26,
@@ -3742,8 +3733,8 @@
       "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
-      "2026-12-13": 6
+      "2026-12-13": 7
     }
   },
-  "changed": "2026-12-14T02:49:15.312Z"
+  "changed": "2026-12-14T02:54:13.190Z"
 }
