@@ -3556,6 +3556,305 @@
     "building": [],
     "next": [
       {
+        "n": 1963,
+        "head": "SKY SPIKE with a friend: the guest's PLAY AGAIN does nothing and says nothing (sports + party dive, 2026-12-13)"
+      },
+      {
+        "n": 1964,
+        "head": "BARN BURNER with friends: PLAY AGAIN reloads the whole page",
+        "detail": "rematch in place instead (sports + party dive, 2026-12-13)"
+      },
+      {
+        "n": 1965,
+        "head": "SHOVE OFF: every match is the same",
+        "detail": "pick a round twist from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)"
+      },
+      {
+        "n": 1966,
+        "head": "SECOND WIND: every match is on THE RING",
+        "detail": "pick the floor from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)"
+      },
+      {
+        "n": 1967,
+        "head": "SHOVE OFF with friends: two friends get an empty rock",
+        "detail": "house bots top a small party up to four (sports + party dive, 2026-12-13)"
+      },
+      {
+        "n": 1968,
+        "head": "OUT OF THE SUN with friends: two friends get an empty sky",
+        "detail": "house planes top a small party up to four (sports + party dive, 2026-12-13)"
+      },
+      {
+        "n": 1969,
+        "head": "BROADSIDE BAY party round: a stripped-down helm",
+        "detail": "steer and two fire buttons, the sail set for you (sports + party dive, 2026-12-13) fable"
+      },
+      {
+        "n": 1494,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Barn Burner with a friend: both people read \"PLAYER\" on the rink and on the end card"
+      },
+      {
+        "n": 1495,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Barn Burner on a phone: a newcomer cannot tell which skater is theirs, and the left thumb has nothing drawn"
+      },
+      {
+        "n": 1496,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Barn Burner with a friend: the guest's screen flashes WAITING FOR THE HOST in the first minute"
+      },
+      {
+        "n": 1507,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Sky Spike with a friend: after a friend leaves, the bot in their seat still wears their name"
+      },
+      {
+        "n": 1511,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Hangtime: the team name is cut off on the scoreboard, and a party loss card says \"Run it back.\" over a BACK TO THE ARCADE button"
+      },
+      {
+        "n": 1516,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Skin Kick: after a friend leaves mid-match, the host's bot win counts toward the solo streak"
+      },
+      {
+        "n": 1523,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Riposte: the host's desk view lost its graphics context with only two browsers open"
+      },
+      {
+        "n": 1524,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Riposte: on a sideways phone the big \"ALLEZ\" call sits on top of the YOU / opponent name tags"
+      },
+      {
+        "n": 1525,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Riposte: no check covers the GUEST side of the 10 s silence rule, or a phone coming back from the background"
+      },
+      {
+        "n": 1527,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "the portal's golf party check tests the retired turn-based golf and fails 6 of 6: rewrite it for party golf or retire it"
+      },
+      {
+        "n": 1528,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Back Nine on a sideways phone: the title card's bottom line is cut off, and the how-to card sits on top of the shot callout"
+      },
+      {
+        "n": 1544,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "BARN BURNER: a full-charge shot from the slot may be the one answer -- make the finish a real choice of corner (Codex sports review, 2026-11-26)"
+      },
+      {
+        "n": 1546,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "BACK NINE: if a rival's planner fails the round can never go on, and the first swing does not teach itself (Codex sports review, 2026-11-26)"
+      },
+      {
+        "n": 1547,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "SKY SPIKE: say why a spike missed, and make tip-versus-spike a choice you can feel (Codex sports review, 2026-11-26)"
+      },
+      {
+        "n": 1548,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "HANGTIME: the defender never learns your favourite move (Codex sports review, 2026-11-26)"
+      },
+      {
+        "n": 1549,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "SKIN KICK: the held kick is the game's best decision and nobody is told it exists (Codex sports review, 2026-11-26)"
+      },
+      {
+        "n": 1576,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "two old Party Planet checks still read PARTY_ROUNDS / partyBag, which row 770 removed"
+      },
+      {
+        "n": 1577,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "OUT OF THE SUN: one frame fault seen once in the party bell run, never caught again"
+      },
+      {
+        "n": 1579,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "BROADSIDE BAY: the watching captain -- a sunk player should see every sinking land and get a smooth cut when the leader changes"
+      },
+      {
+        "n": 1580,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "LAST HEX: the ghost crack's loose ends -- a refused tap gives no answer, and no party test drives a guest whose own fall the host overrules"
+      },
+      {
+        "n": 1581,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "LIVE WIRE loose ends after the want-the-bomb flip"
+      },
+      {
+        "n": 1586,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "arcade: the row 770 party test no longer presses READY"
+      },
+      {
+        "n": 1589,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "SecondWind on a phone: the stranger saw a half-cut round button and two unlabeled colored bars"
+      },
+      {
+        "n": 1590,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "SecondWind: when your partner goes down, draw a line from you to their beacon labeled \"YOUR PARTNER CAN BLINK HERE\" (Codex 2026-11-26 deep dive, not built by row 966)"
+      },
+      {
+        "n": 1591,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "SecondWind's party check fails one step: \"both friends down ends the round, and a new one starts with everyone up\""
+      },
+      {
+        "n": 1592,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Broadside Bay duel on a phone held sideways: the \"QUIT EARLY AND EVERY STAKE COMES BACK\" line runs under the how-to card"
+      },
+      {
+        "n": 1598,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Broadside Bay's rating-check fails two input steps on and off: \"the wheel answers a drag\" and \"the arrows walk the gold patch out\""
+      },
+      {
+        "n": 1628,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "BARN BURNER with a friend: on the guest's screen the OTHER skaters may saw at each snapshot during the pause after a goal"
+      },
+      {
+        "n": 1629,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (host 0.00)"
+      },
+      {
+        "n": 1632,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "TRAP DOORS on a phone: the round menu button sits on top of the first player's score card (the name reads \"BER\" for EMBER)"
+      },
+      {
+        "n": 1633,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "HANGTIME: the PASS button can say OPEN for a pass the passer's own guard will pick, and the bot's outlet pass has the same blind spot"
+      },
+      {
+        "n": 1639,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)"
+      },
+      {
+        "n": 1640,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and the host never measured his hand near the ball at all (minD 9)"
+      },
+      {
+        "n": 1652,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Splatflag's own party check: three captures never end the match on either screen"
+      },
+      {
+        "n": 1653,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Second Wind's own party check: both friends down no longer starts a new round"
+      },
+      {
+        "n": 1654,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Team picker: the guest's seat can drop during the 12 s not-ready wait, so their Ready never starts the bell"
+      },
+      {
+        "n": 1657,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Team picker: Splatflag and Second Wind in their own teams too"
+      },
+      {
+        "n": 1661,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Skin Kick: two old lobby-flow checks are red before and after the teams build"
+      },
+      {
+        "n": 1663,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Hangtime: 3v3 on the half court (PASS has to choose between two teammates first) fable"
+      },
+      {
+        "n": 1665,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Golf table: seat six (one line in the room; the game already takes six) fable"
+      },
+      {
+        "n": 1666,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Back Nine: the check the queue names tests a game that no longer exists"
+      },
+      {
+        "n": 1667,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Back Nine: six real screens, not six frames"
+      },
+      {
+        "n": 1670,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Skin Kick: measure a friend's body on the guest's screen in 2v2 and 3v3 (row 1427 measured 1v1 only)"
+      },
+      {
+        "n": 1671,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Team picker check: the HUD-colour step reads nothing on Ice Hockey, before row 1308 too"
+      },
+      {
+        "n": 1675,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable"
+      },
+      {
+        "n": 1685,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
+      },
+      {
+        "n": 1704,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "the six-player team screen SIDEWAYS, and 4v4 with eight real players"
+      },
+      {
+        "n": 1731,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "CHECKS: party-check.mjs is red inside Shove Off on the build BEFORE row 1709 too -- guests barely move, no champion (found by row 1709, 2026-11-30) fable region-lobby"
+      },
+      {
+        "n": 1746,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-01)"
+      },
+      {
+        "n": 1751,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Party launch harnesses tap the host button that lobby mode hid behind the Create tab: 10 of them cannot open a room"
+      },
+      {
+        "n": 1752,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Row 737's guest-toast check cannot start Volleyball: the toast never shows and no solo run is recorded, the same on the unchanged lobby"
+      },
+      {
+        "n": 1756,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Splatflag: tutorial-gate-check's \"real input finished move and shoot\" step fails"
+      },
+      {
+        "n": 1775,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "ARCADE: two launch pads on Party Planet have a game board's posts standing on their lit deck"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -3634,6 +3933,10 @@
       {
         "n": 1961,
         "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-12-14)"
+      },
+      {
+        "n": 1962,
+        "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-14)"
       }
     ],
     "waiting": [
@@ -3737,5 +4040,5 @@
       "2026-12-13": 13
     }
   },
-  "changed": "2026-12-14T11:49:17.366Z"
+  "changed": "2026-12-14T12:14:17.558Z"
 }
