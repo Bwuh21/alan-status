@@ -3652,24 +3652,28 @@
         "since": "2026-12-14 21:49"
       },
       {
+        "n": 1586,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "arcade: the row 770 party test no longer presses READY",
+        "lane": "arcade",
+        "since": "2026-12-14 21:54"
+      },
+      {
         "n": 1589,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "SecondWind on a phone: the stranger saw a half-cut round button and two unlabeled colored bars",
         "lane": "arcade2",
         "since": "2026-12-14 21:49"
-      }
-    ],
-    "next": [
-      {
-        "n": 1586,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "arcade: the row 770 party test no longer presses READY"
       },
       {
         "n": 1590,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "SecondWind: when your partner goes down, draw a line from you to their beacon labeled \"YOUR PARTNER CAN BLINK HERE\" (Codex 2026-11-26 deep dive, not built by row 966)"
-      },
+        "detail": "SecondWind: when your partner goes down, draw a line from you to their beacon labeled \"YOUR PARTNER CAN BLINK HERE\" (Codex 2026-11-26 deep dive, not built by row 966)",
+        "lane": "arcade2",
+        "since": "2026-12-14 21:54"
+      }
+    ],
+    "next": [
       {
         "n": 1591,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4002,5 +4006,5 @@
       "2026-12-14": 27
     }
   },
-  "changed": "2026-12-15T03:54:14.708Z"
+  "changed": "2026-12-15T03:59:17.570Z"
 }
