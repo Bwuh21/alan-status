@@ -3663,18 +3663,23 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1633,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "HANGTIME: the PASS button can say OPEN for a pass the passer's own guard will pick, and the bot's outlet pass has the same blind spot"
+        "detail": "HANGTIME: the PASS button can say OPEN for a pass the passer's own guard will pick, and the bot's outlet pass has the same blind spot",
+        "lane": "arcade",
+        "since": "2026-12-15 11:59"
       },
       {
         "n": 1639,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)"
-      },
+        "detail": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)",
+        "lane": "arcade2",
+        "since": "2026-12-15 11:59"
+      }
+    ],
+    "next": [
       {
         "n": 1640,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -3971,5 +3976,5 @@
       "2026-12-15": 1
     }
   },
-  "changed": "2026-12-15T11:04:16.050Z"
+  "changed": "2026-12-15T18:04:14.135Z"
 }
