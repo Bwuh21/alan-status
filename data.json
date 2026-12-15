@@ -3863,6 +3863,10 @@
       {
         "n": 1962,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-14)"
+      },
+      {
+        "n": 1985,
+        "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-15)"
       }
     ],
     "waiting": [
@@ -3967,5 +3971,5 @@
       "2026-12-15": 1
     }
   },
-  "changed": "2026-12-15T08:29:15.148Z"
+  "changed": "2026-12-15T11:04:16.050Z"
 }
