@@ -3676,6 +3676,41 @@
     "building": [],
     "next": [
       {
+        "n": 1989,
+        "head": "SKIN KICK for tickets: the match never tells the arcade who won, so the pot only moves if somebody taps BACK TO THE ARCADE (Zack, keyboard, "
+      },
+      {
+        "n": 1990,
+        "head": "HANGTIME with friends, four small ones: PLAY AGAIN after a friend left shows the wrong players, and three lines that are wrong against a fri"
+      },
+      {
+        "n": 1991,
+        "head": "BACK NINE with friends, four small ones: the final scoreboard closes itself, the catch-up clock hides its price, a slow phone never gets in,"
+      },
+      {
+        "n": 1665,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Golf table: seat six (one line in the room; the game already takes six) fable"
+      },
+      {
+        "n": 1992,
+        "head": "SKY SPIKE with friends, three small ones: a host who quits hands you a made-up result, a host who leaves at the title leaves you waiting for"
+      },
+      {
+        "n": 1993,
+        "head": "COMET CLASH on a phone, three small ones: CAUGHT is printed across the other team, the catch tip is faint and broken in two, and the end car"
+      },
+      {
+        "n": 1984,
+        "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, sixth in his order)",
+        "detail": "BARN BURNER with a friend: in ordinary play the OTHER skaters on the guest's screen jerk 5-9 times a skater-second on phone data and slower lines, against about 0.1 on the host"
+      },
+      {
+        "n": 1979,
+        "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, seventh in his order)",
+        "detail": "SKY SPIKE: a person's block still cannot stop a BOT's spike"
+      },
+      {
         "n": 1653,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Second Wind's own party check: both friends down no longer starts a new round"
@@ -3699,11 +3734,6 @@
         "n": 1663,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Hangtime: 3v3 on the half court (PASS has to choose between two teammates first) fable"
-      },
-      {
-        "n": 1665,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Golf table: seat six (one line in the room; the game already takes six) fable"
       },
       {
         "n": 1666,
@@ -3961,5 +3991,5 @@
       "2026-12-15": 5
     }
   },
-  "changed": "2026-12-15T21:59:13.861Z"
+  "changed": "2026-12-15T23:44:13.806Z"
 }
