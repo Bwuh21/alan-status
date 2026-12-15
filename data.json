@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T05:57:28.000Z",
+  "updated": "2026-12-15T08:35:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1680,6 +1680,11 @@
           "text": "Playing with a friend on a bad, choppy connection: the bomb jumped to them when their screen showed them a step short (row 1363)",
           "status": "done",
           "note": "Live 11-28. On a choppy connection, your friend's phone could be handed the bomb while their own screen still showed them more than a metre away. The game had two ways to decide a tag, and the older one judged your…"
+        },
+        {
+          "text": "Playing a friend on a slow line: the friend's figure kept creeping after they let go of the stick (row 1629)",
+          "status": "done",
+          "note": "Live 12-15. On the slowest two connections your figure kept sliding a few centimetres after you let go of the stick: 0.12-0.14 m/s on the old build. It now stops where you stopped: 0.00-0.02 m/s across six tests, with…"
         },
         {
           "text": "The PARTY sign over the cabinet still said the old rule, 'nobody wants it last' (row 1582)",
@@ -3658,15 +3663,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1629,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (host 0.00)",
-        "lane": "arcade",
-        "since": "2026-12-14 22:54"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1633,
@@ -3888,6 +3885,12 @@
     ],
     "shipped": [
       {
+        "n": 1629,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (host 0.00)",
+        "date": "2026-12-15"
+      },
+      {
         "n": 1969,
         "head": "BROADSIDE BAY party round: a stripped-down helm",
         "detail": "steer and two fire buttons, the sail set for you (sports + party dive, 2026-12-13) fable",
@@ -3951,24 +3954,18 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Broadside Bay duel on a phone held sideways: the \"QUIT EARLY AND EVERY STAKE COMES BACK\" line runs under the how-to card",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1591,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "SecondWind's party check fails one step: \"both friends down ends the round, and a new one starts with everyone up\"",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1420,
+    "shippedTotal": 1421,
     "shippedOn": {
-      "2026-12-08": 26,
       "2026-12-09": 12,
       "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
-      "2026-12-14": 36
+      "2026-12-14": 36,
+      "2026-12-15": 1
     }
   },
-  "changed": "2026-12-15T05:59:15.765Z"
+  "changed": "2026-12-15T08:29:15.148Z"
 }
