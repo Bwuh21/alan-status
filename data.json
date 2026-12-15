@@ -3670,13 +3670,6 @@
   "stack": {
     "building": [
       {
-        "n": 1639,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)",
-        "lane": "arcade2",
-        "since": "2026-12-15 11:59"
-      },
-      {
         "n": 1640,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and the host never measured his hand near the ball at all (minD 9)",
@@ -3896,6 +3889,12 @@
     ],
     "shipped": [
       {
+        "n": 1639,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)",
+        "date": "2026-12-15"
+      },
+      {
         "n": 1633,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "HANGTIME: the PASS button can say OPEN for a pass the passer's own guard will pick, and the bot's outlet pass has the same blind spot",
@@ -3959,15 +3958,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "BARN BURNER with a friend: on the guest's screen the OTHER skaters may saw at each snapshot during the pause after a goal",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1598,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Broadside Bay's rating-check fails two input steps on and off: \"the wheel answers a drag\" and \"the arrows walk the gold patch out\"",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1422,
+    "shippedTotal": 1423,
     "shippedOn": {
       "2026-12-09": 12,
       "2026-12-10": 6,
@@ -3975,8 +3968,8 @@
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
-      "2026-12-15": 2
+      "2026-12-15": 3
     }
   },
-  "changed": "2026-12-15T18:54:14.908Z"
+  "changed": "2026-12-15T20:54:13.789Z"
 }
