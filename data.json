@@ -3660,13 +3660,6 @@
   "stack": {
     "building": [
       {
-        "n": 1598,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Broadside Bay's rating-check fails two input steps on and off: \"the wheel answers a drag\" and \"the arrows walk the gold patch out\"",
-        "lane": "arcade2",
-        "since": "2026-12-14 22:29"
-      },
-      {
         "n": 1628,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "BARN BURNER with a friend: on the guest's screen the OTHER skaters may saw at each snapshot during the pause after a goal",
@@ -3950,6 +3943,12 @@
         "date": "2026-12-14"
       },
       {
+        "n": 1598,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Broadside Bay's rating-check fails two input steps on and off: \"the wheel answers a drag\" and \"the arrows walk the gold patch out\"",
+        "date": "2026-12-14"
+      },
+      {
         "n": 1592,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Broadside Bay duel on a phone held sideways: the \"QUIT EARLY AND EVERY STAKE COMES BACK\" line runs under the how-to card",
@@ -3972,15 +3971,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "SecondWind on a phone: the stranger saw a half-cut round button and two unlabeled colored bars",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1586,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "arcade: the row 770 party test no longer presses READY",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1417,
+    "shippedTotal": 1418,
     "shippedOn": {
       "2026-12-08": 26,
       "2026-12-09": 12,
@@ -3988,8 +3981,8 @@
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
-      "2026-12-14": 33
+      "2026-12-14": 34
     }
   },
-  "changed": "2026-12-15T05:04:19.194Z"
+  "changed": "2026-12-15T05:39:17.010Z"
 }
