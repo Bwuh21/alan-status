@@ -3675,13 +3675,6 @@
         "detail": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and the host never measured his hand near the ball at all (minD 9)",
         "lane": "arcade",
         "since": "2026-12-15 12:04"
-      },
-      {
-        "n": 1652,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Splatflag's own party check: three captures never end the match on either screen",
-        "lane": "arcade2",
-        "since": "2026-12-15 12:04"
       }
     ],
     "next": [
@@ -3889,6 +3882,12 @@
     ],
     "shipped": [
       {
+        "n": 1652,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Splatflag's own party check: three captures never end the match on either screen",
+        "date": "2026-12-15"
+      },
+      {
         "n": 1639,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)",
@@ -3952,15 +3951,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "TRAP DOORS on a phone: the round menu button sits on top of the first player's score card (the name reads \"BER\" for EMBER)",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1628,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "BARN BURNER with a friend: on the guest's screen the OTHER skaters may saw at each snapshot during the pause after a goal",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1423,
+    "shippedTotal": 1424,
     "shippedOn": {
       "2026-12-09": 12,
       "2026-12-10": 6,
@@ -3968,8 +3961,8 @@
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
-      "2026-12-15": 3
+      "2026-12-15": 4
     }
   },
-  "changed": "2026-12-15T20:54:13.789Z"
+  "changed": "2026-12-15T21:24:13.741Z"
 }
