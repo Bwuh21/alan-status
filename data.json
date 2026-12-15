@@ -3674,14 +3674,16 @@
         "detail": "Broadside Bay's rating-check fails two input steps on and off: \"the wheel answers a drag\" and \"the arrows walk the gold patch out\"",
         "lane": "arcade2",
         "since": "2026-12-14 22:29"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1628,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "BARN BURNER with a friend: on the guest's screen the OTHER skaters may saw at each snapshot during the pause after a goal"
-      },
+        "detail": "BARN BURNER with a friend: on the guest's screen the OTHER skaters may saw at each snapshot during the pause after a goal",
+        "lane": "arcade",
+        "since": "2026-12-14 22:44"
+      }
+    ],
+    "next": [
       {
         "n": 1629,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -3994,5 +3996,5 @@
       "2026-12-14": 31
     }
   },
-  "changed": "2026-12-15T04:44:17.468Z"
+  "changed": "2026-12-15T04:49:15.204Z"
 }
