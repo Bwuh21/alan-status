@@ -3667,19 +3667,23 @@
         "detail": "SecondWind's party check fails one step: \"both friends down ends the round, and a new one starts with everyone up\"",
         "lane": "arcade",
         "since": "2026-12-14 22:19"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1592,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Broadside Bay duel on a phone held sideways: the \"QUIT EARLY AND EVERY STAKE COMES BACK\" line runs under the how-to card"
+        "detail": "Broadside Bay duel on a phone held sideways: the \"QUIT EARLY AND EVERY STAKE COMES BACK\" line runs under the how-to card",
+        "lane": "arcade",
+        "since": "2026-12-14 22:29"
       },
       {
         "n": 1598,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Broadside Bay's rating-check fails two input steps on and off: \"the wheel answers a drag\" and \"the arrows walk the gold patch out\""
-      },
+        "detail": "Broadside Bay's rating-check fails two input steps on and off: \"the wheel answers a drag\" and \"the arrows walk the gold patch out\"",
+        "lane": "arcade2",
+        "since": "2026-12-14 22:29"
+      }
+    ],
+    "next": [
       {
         "n": 1628,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -3997,5 +4001,5 @@
       "2026-12-14": 30
     }
   },
-  "changed": "2026-12-15T04:29:14.820Z"
+  "changed": "2026-12-15T04:34:17.432Z"
 }
