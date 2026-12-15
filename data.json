@@ -3643,22 +3643,27 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1581,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "LIVE WIRE loose ends after the want-the-bomb flip"
-      },
-      {
-        "n": 1586,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "arcade: the row 770 party test no longer presses READY"
+        "detail": "LIVE WIRE loose ends after the want-the-bomb flip",
+        "lane": "arcade",
+        "since": "2026-12-14 21:49"
       },
       {
         "n": 1589,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "SecondWind on a phone: the stranger saw a half-cut round button and two unlabeled colored bars"
+        "detail": "SecondWind on a phone: the stranger saw a half-cut round button and two unlabeled colored bars",
+        "lane": "arcade2",
+        "since": "2026-12-14 21:49"
+      }
+    ],
+    "next": [
+      {
+        "n": 1586,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "arcade: the row 770 party test no longer presses READY"
       },
       {
         "n": 1590,
@@ -3997,5 +4002,5 @@
       "2026-12-14": 27
     }
   },
-  "changed": "2026-12-15T00:19:14.915Z"
+  "changed": "2026-12-15T03:54:14.708Z"
 }
