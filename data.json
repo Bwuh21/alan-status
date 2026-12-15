@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:45:00.000Z",
+  "updated": "2026-12-15T00:20:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1628,6 +1628,11 @@
           "text": "Tutorial said stand still even on the bottom layer; no edge marker; phone stick invisible (row 962)",
           "status": "done",
           "note": "Live 11-26. Tutorial step 4 now says never stand still on layer 4, the bottom. There the tile bar says BOTTOM: MOVE in red, and you get a call when you land on it. A gold glow marks where the floor ends on every layer.…"
+        },
+        {
+          "text": "Ghost crack loose ends: a refused tap gives no answer; a guest the host keeps standing stays stuck on YOU ARE OUT (row 1580)",
+          "status": "done",
+          "note": "Live 12-14. Once you're out, a tap that can't crack anything (a cracked tile, empty air, or still recharging) now gives a small grey ring and a dull click. Before, nothing happened. The 6-second recharge is untouched.…"
         }
       ]
     },
@@ -3638,15 +3643,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1580,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "LAST HEX: the ghost crack's loose ends -- a refused tap gives no answer, and no party test drives a guest whose own fall the host overrules",
-        "lane": "arcade",
-        "since": "2026-12-14 15:55"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1581,
@@ -3959,6 +3956,12 @@
         "date": "2026-12-14"
       },
       {
+        "n": 1580,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "LAST HEX: the ghost crack's loose ends -- a refused tap gives no answer, and no party test drives a guest whose own fall the host overrules",
+        "date": "2026-12-14"
+      },
+      {
         "n": 1579,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "BROADSIDE BAY: the watching captain -- a sunk player should see every sinking land and get a smooth cut when the leader changes",
@@ -3981,15 +3984,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "SKIN KICK: the held kick is the game's best decision and nobody is told it exists (Codex sports review, 2026-11-26)",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1548,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "HANGTIME: the defender never learns your favourite move (Codex sports review, 2026-11-26)",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1410,
+    "shippedTotal": 1411,
     "shippedOn": {
       "2026-12-08": 26,
       "2026-12-09": 12,
@@ -3997,8 +3994,8 @@
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
-      "2026-12-14": 26
+      "2026-12-14": 27
     }
   },
-  "changed": "2026-12-14T23:59:32.118Z"
+  "changed": "2026-12-15T00:19:14.915Z"
 }
