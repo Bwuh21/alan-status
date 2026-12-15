@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:52:00.000Z",
+  "updated": "2026-12-15T21:56:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1883,6 +1883,11 @@
           "text": "The PASS button said a pass was open when the man guarding you was about to steal it (row 1633)",
           "status": "done",
           "note": "Live 12-15. The button only checked the lane past your own defender, so it lit PASS for throws he picked straight off your hands. Now it follows the ball's real flight, including his reach, and only lights PASS once the…"
+        },
+        {
+          "text": "A friend on a slow connection saw himself block a dunk the game never counted (row 1640)",
+          "status": "done",
+          "note": "Live 12-15. On a slow line, a friend who jumped a beat late at your dunk could see his hand on the ball while the game still scored it. Now the dunk waits on the rim for his lag even when his jump hasn't reached the…"
         }
       ]
     },
@@ -3668,15 +3673,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1640,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and the host never measured his hand near the ball at all (minD 9)",
-        "lane": "arcade",
-        "since": "2026-12-15 12:04"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1653,
@@ -3888,6 +3885,12 @@
         "date": "2026-12-15"
       },
       {
+        "n": 1640,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and the host never measured his hand near the ball at all (minD 9)",
+        "date": "2026-12-15"
+      },
+      {
         "n": 1639,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)",
@@ -3945,15 +3948,9 @@
         "n": 1963,
         "head": "SKY SPIKE with a friend: the guest's PLAY AGAIN does nothing and says nothing (sports + party dive, 2026-12-13)",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1632,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "TRAP DOORS on a phone: the round menu button sits on top of the first player's score card (the name reads \"BER\" for EMBER)",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1424,
+    "shippedTotal": 1425,
     "shippedOn": {
       "2026-12-09": 12,
       "2026-12-10": 6,
@@ -3961,8 +3958,8 @@
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
-      "2026-12-15": 4
+      "2026-12-15": 5
     }
   },
-  "changed": "2026-12-15T21:24:13.741Z"
+  "changed": "2026-12-15T21:59:13.861Z"
 }
