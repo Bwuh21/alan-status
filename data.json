@@ -3650,13 +3650,6 @@
   "stack": {
     "building": [
       {
-        "n": 1586,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "arcade: the row 770 party test no longer presses READY",
-        "lane": "arcade",
-        "since": "2026-12-14 21:54"
-      },
-      {
         "n": 1589,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "SecondWind on a phone: the stranger saw a half-cut round button and two unlabeled colored bars",
@@ -3669,14 +3662,16 @@
         "detail": "SecondWind: when your partner goes down, draw a line from you to their beacon labeled \"YOUR PARTNER CAN BLINK HERE\" (Codex 2026-11-26 deep dive, not built by row 966)",
         "lane": "arcade2",
         "since": "2026-12-14 21:54"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1591,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "SecondWind's party check fails one step: \"both friends down ends the round, and a new one starts with everyone up\""
-      },
+        "detail": "SecondWind's party check fails one step: \"both friends down ends the round, and a new one starts with everyone up\"",
+        "lane": "arcade",
+        "since": "2026-12-14 22:19"
+      }
+    ],
+    "next": [
       {
         "n": 1592,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -3963,6 +3958,12 @@
         "date": "2026-12-14"
       },
       {
+        "n": 1586,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "arcade: the row 770 party test no longer presses READY",
+        "date": "2026-12-14"
+      },
+      {
         "n": 1581,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "LIVE WIRE loose ends after the want-the-bomb flip",
@@ -3985,15 +3986,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "OUT OF THE SUN: one frame fault seen once in the party bell run, never caught again",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1576,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "two old Party Planet checks still read PARTY_ROUNDS / partyBag, which row 770 removed",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1412,
+    "shippedTotal": 1413,
     "shippedOn": {
       "2026-12-08": 26,
       "2026-12-09": 12,
@@ -4001,8 +3996,8 @@
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
-      "2026-12-14": 28
+      "2026-12-14": 29
     }
   },
-  "changed": "2026-12-15T04:14:18.343Z"
+  "changed": "2026-12-15T04:24:15.598Z"
 }
