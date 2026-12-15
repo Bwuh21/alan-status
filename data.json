@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:35:00.000Z",
+  "updated": "2026-12-15T18:52:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1878,6 +1878,11 @@
           "text": "Launch check: Hangtime with a friend, and a friend who leaves",
           "status": "done",
           "note": "LIVE 11-26. READY with a friend. A desk and a phone, with the invite button really pressed: the friend opened the link, was asked to join, you both played 2v2 against two bots to the end, and both screens showed the…"
+        },
+        {
+          "text": "The PASS button said a pass was open when the man guarding you was about to steal it (row 1633)",
+          "status": "done",
+          "note": "Live 12-15. The button only checked the lane past your own defender, so it lit PASS for throws he picked straight off your hands. Now it follows the ball's real flight, including his reach, and only lights PASS once the…"
         }
       ]
     },
@@ -3665,13 +3670,6 @@
   "stack": {
     "building": [
       {
-        "n": 1633,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "HANGTIME: the PASS button can say OPEN for a pass the passer's own guard will pick, and the bot's outlet pass has the same blind spot",
-        "lane": "arcade",
-        "since": "2026-12-15 11:59"
-      },
-      {
         "n": 1639,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)",
@@ -3898,6 +3896,12 @@
     ],
     "shipped": [
       {
+        "n": 1633,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "HANGTIME: the PASS button can say OPEN for a pass the passer's own guard will pick, and the bot's outlet pass has the same blind spot",
+        "date": "2026-12-15"
+      },
+      {
         "n": 1629,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (host 0.00)",
@@ -3961,15 +3965,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Broadside Bay's rating-check fails two input steps on and off: \"the wheel answers a drag\" and \"the arrows walk the gold patch out\"",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1592,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Broadside Bay duel on a phone held sideways: the \"QUIT EARLY AND EVERY STAKE COMES BACK\" line runs under the how-to card",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1421,
+    "shippedTotal": 1422,
     "shippedOn": {
       "2026-12-09": 12,
       "2026-12-10": 6,
@@ -3977,8 +3975,8 @@
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
-      "2026-12-15": 1
+      "2026-12-15": 2
     }
   },
-  "changed": "2026-12-15T18:09:14.437Z"
+  "changed": "2026-12-15T18:54:14.908Z"
 }
