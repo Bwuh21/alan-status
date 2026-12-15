@@ -3677,19 +3677,23 @@
         "detail": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)",
         "lane": "arcade2",
         "since": "2026-12-15 11:59"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1640,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and the host never measured his hand near the ball at all (minD 9)"
+        "detail": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and the host never measured his hand near the ball at all (minD 9)",
+        "lane": "arcade",
+        "since": "2026-12-15 12:04"
       },
       {
         "n": 1652,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Splatflag's own party check: three captures never end the match on either screen"
-      },
+        "detail": "Splatflag's own party check: three captures never end the match on either screen",
+        "lane": "arcade2",
+        "since": "2026-12-15 12:04"
+      }
+    ],
+    "next": [
       {
         "n": 1653,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -3976,5 +3980,5 @@
       "2026-12-15": 1
     }
   },
-  "changed": "2026-12-15T18:04:14.135Z"
+  "changed": "2026-12-15T18:09:14.437Z"
 }
