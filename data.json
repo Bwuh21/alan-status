@@ -3679,14 +3679,16 @@
         "detail": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (host 0.00)",
         "lane": "arcade",
         "since": "2026-12-14 22:54"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1632,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "TRAP DOORS on a phone: the round menu button sits on top of the first player's score card (the name reads \"BER\" for EMBER)"
-      },
+        "detail": "TRAP DOORS on a phone: the round menu button sits on top of the first player's score card (the name reads \"BER\" for EMBER)",
+        "lane": "arcade2",
+        "since": "2026-12-14 22:59"
+      }
+    ],
+    "next": [
       {
         "n": 1633,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -3989,5 +3991,5 @@
       "2026-12-14": 33
     }
   },
-  "changed": "2026-12-15T04:59:17.332Z"
+  "changed": "2026-12-15T05:04:19.194Z"
 }
