@@ -3672,14 +3672,16 @@
         "detail": "BARN BURNER with a friend: on the guest's screen the OTHER skaters may saw at each snapshot during the pause after a goal",
         "lane": "arcade",
         "since": "2026-12-14 22:44"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1629,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (host 0.00)"
-      },
+        "detail": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (host 0.00)",
+        "lane": "arcade",
+        "since": "2026-12-14 22:54"
+      }
+    ],
+    "next": [
       {
         "n": 1632,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -3987,5 +3989,5 @@
       "2026-12-14": 33
     }
   },
-  "changed": "2026-12-15T04:54:14.992Z"
+  "changed": "2026-12-15T04:59:17.332Z"
 }
