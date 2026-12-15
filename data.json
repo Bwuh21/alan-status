@@ -3662,13 +3662,6 @@
         "since": "2026-12-14 21:54"
       },
       {
-        "n": 1591,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "SecondWind's party check fails one step: \"both friends down ends the round, and a new one starts with everyone up\"",
-        "lane": "arcade",
-        "since": "2026-12-14 22:19"
-      },
-      {
         "n": 1592,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Broadside Bay duel on a phone held sideways: the \"QUIT EARLY AND EVERY STAKE COMES BACK\" line runs under the how-to card",
@@ -3960,6 +3953,12 @@
         "date": "2026-12-14"
       },
       {
+        "n": 1591,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "SecondWind's party check fails one step: \"both friends down ends the round, and a new one starts with everyone up\"",
+        "date": "2026-12-14"
+      },
+      {
         "n": 1589,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "SecondWind on a phone: the stranger saw a half-cut round button and two unlabeled colored bars",
@@ -3982,15 +3981,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "LAST HEX: the ghost crack's loose ends -- a refused tap gives no answer, and no party test drives a guest whose own fall the host overrules",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1579,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "BROADSIDE BAY: the watching captain -- a sunk player should see every sinking land and get a smooth cut when the leader changes",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1414,
+    "shippedTotal": 1415,
     "shippedOn": {
       "2026-12-08": 26,
       "2026-12-09": 12,
@@ -3998,8 +3991,8 @@
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
-      "2026-12-14": 30
+      "2026-12-14": 31
     }
   },
-  "changed": "2026-12-15T04:34:17.432Z"
+  "changed": "2026-12-15T04:44:17.468Z"
 }
