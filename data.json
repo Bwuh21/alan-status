@@ -3701,7 +3701,8 @@
       },
       {
         "n": 2004,
-        "head": "BAR AIR HOCKEY with a friend on phones: is it smooth, measured on a slow line, and fix the worst of it"
+        "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
+        "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable"
       },
       {
         "n": 2005,
@@ -3710,6 +3711,11 @@
       {
         "n": 2006,
         "head": "EVERY GAME WITH FRIENDS: one measured table of how smooth each is on a phone line, worst first, so the next rows are his goal and not a gues"
+      },
+      {
+        "n": 2007,
+        "head": "BAR DARTS: a reworking",
+        "detail": "\"it has alot of potential but just needs more work\": find what holds it back and fix the worst of it (Zack, phone, 2026-12-16) fable"
       },
       {
         "n": 2002,
@@ -4006,5 +4012,5 @@
       "2026-12-15": 11
     }
   },
-  "changed": "2026-12-16T07:54:13.274Z"
+  "changed": "2026-12-16T07:59:13.455Z"
 }
