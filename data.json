@@ -3704,6 +3704,12 @@
         "head": "EVERY GAME WITH FRIENDS: one measured table of how smooth each is on a phone line, worst first, so the next rows are his goal and not a gues",
         "lane": "arcade",
         "since": "2026-12-16 04:04"
+      },
+      {
+        "n": 2002,
+        "head": "SKIN KICK for tickets, the part row 1989 left open: a friend whose game loads after the host has kicked off never tells the arcade who won, ",
+        "lane": "arcade",
+        "since": "2026-12-16 05:29"
       }
     ],
     "next": [
@@ -3716,10 +3722,6 @@
         "n": 2007,
         "head": "BAR DARTS: a reworking",
         "detail": "\"it has alot of potential but just needs more work\": find what holds it back and fix the worst of it (Zack, phone, 2026-12-16) fable"
-      },
-      {
-        "n": 2002,
-        "head": "SKIN KICK for tickets, the part row 1989 left open: a friend whose game loads after the host has kicked off never tells the arcade who won, "
       },
       {
         "n": 1984,
@@ -4018,5 +4020,5 @@
       "2026-12-16": 2
     }
   },
-  "changed": "2026-12-16T11:29:15.197Z"
+  "changed": "2026-12-16T11:34:14.445Z"
 }
