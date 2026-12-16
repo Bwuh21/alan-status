@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:40:00.000Z",
+  "updated": "2026-12-16T02:41:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1898,6 +1898,11 @@
           "text": "Sky Spike with friends, three small ones: a host who quits handed you a made-up result, a host who left at the title left you waiting for good, and beating a friend was saved as your best against the bots (row 1992)",
           "status": "done",
           "note": "Live 12-15. If the host closes the tab mid-match, your screen now says THE HOST LEFT with the score as it stood, no win or lose, no jingle, and nothing is saved or sent. If they leave before PLAY or between matches, the…"
+        },
+        {
+          "text": "Comet Clash on a phone, three small ones: CAUGHT was printed across the other team, the catch tip was faint and broken in two, and the end card stated a rule wrong (row 1993)",
+          "status": "done",
+          "note": "Live 12-15. The CAUGHT / STAR COMET banner now looks for a spot where nobody stands: the strip between the two teams first, and if a player is there it slides along the court or gets a little smaller instead of sitting…"
         }
       ]
     },
@@ -3696,12 +3701,6 @@
         "detail": "Golf table: seat six (one line in the room; the game already takes six) fable",
         "lane": "arcade",
         "since": "2026-12-15 19:54"
-      },
-      {
-        "n": 1993,
-        "head": "COMET CLASH on a phone, three small ones: CAUGHT is printed across the other team, the catch tip is faint and broken in two, and the end car",
-        "lane": "arcade2",
-        "since": "2026-12-15 19:59"
       }
     ],
     "next": [
@@ -3922,6 +3921,11 @@
     ],
     "shipped": [
       {
+        "n": 1993,
+        "head": "COMET CLASH on a phone, three small ones: CAUGHT is printed across the other team, the catch tip is faint and broken in two, and the end car",
+        "date": "2026-12-15"
+      },
+      {
         "n": 1992,
         "head": "SKY SPIKE with friends, three small ones: a host who quits hands you a made-up result, a host who leaves at the title leaves you waiting for",
         "date": "2026-12-15"
@@ -3983,15 +3987,9 @@
         "head": "SHOVE OFF with friends: two friends get an empty rock",
         "detail": "house bots top a small party up to four (sports + party dive, 2026-12-13)",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1966,
-        "head": "SECOND WIND: every match is on THE RING",
-        "detail": "pick the floor from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1428,
+    "shippedTotal": 1429,
     "shippedOn": {
       "2026-12-09": 12,
       "2026-12-10": 6,
@@ -3999,8 +3997,8 @@
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
-      "2026-12-15": 8
+      "2026-12-15": 9
     }
   },
-  "changed": "2026-12-16T02:19:14.312Z"
+  "changed": "2026-12-16T02:34:14.448Z"
 }
