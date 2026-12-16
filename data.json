@@ -3700,12 +3700,6 @@
   "stack": {
     "building": [
       {
-        "n": 2005,
-        "head": "A FRIEND'S JOYSTICK GOT STUCK on his phone mid-game: find how a stick can stay held with no finger on it, in the room and in every game he p",
-        "lane": "arcade",
-        "since": "2026-12-16 02:04"
-      },
-      {
         "n": 2006,
         "head": "EVERY GAME WITH FRIENDS: one measured table of how smooth each is on a phone line, worst first, so the next rows are his goal and not a gues",
         "lane": "arcade",
@@ -3922,6 +3916,10 @@
       {
         "n": 2010,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-16)"
+      },
+      {
+        "n": 2011,
+        "head": "LastCall's own check.mjs went red (nightly instrument sweep, 2026-12-16)"
       }
     ],
     "waiting": [
@@ -3943,6 +3941,11 @@
       }
     ],
     "shipped": [
+      {
+        "n": 2005,
+        "head": "A FRIEND'S JOYSTICK GOT STUCK on his phone mid-game: find how a stick can stay held with no finger on it, in the room and in every game he p",
+        "date": "2026-12-16"
+      },
       {
         "n": 2003,
         "head": "BACK NINE with a friend on a phone: it was not smooth and the connection gave trouble, in a real 27-minute session (Zack, phone, 2026-12-16)",
@@ -4002,15 +4005,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "HANGTIME: the PASS button can say OPEN for a pass the passer's own guard will pick, and the bot's outlet pass has the same blind spot",
         "date": "2026-12-15"
-      },
-      {
-        "n": 1629,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (host 0.00)",
-        "date": "2026-12-15"
       }
     ],
-    "shippedTotal": 1432,
+    "shippedTotal": 1433,
     "shippedOn": {
       "2026-12-10": 6,
       "2026-12-11": 11,
@@ -4018,8 +4015,8 @@
       "2026-12-13": 13,
       "2026-12-14": 36,
       "2026-12-15": 11,
-      "2026-12-16": 1
+      "2026-12-16": 2
     }
   },
-  "changed": "2026-12-16T11:14:14.165Z"
+  "changed": "2026-12-16T11:29:15.197Z"
 }
