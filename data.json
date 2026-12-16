@@ -3696,6 +3696,22 @@
     "building": [],
     "next": [
       {
+        "n": 2003,
+        "head": "BACK NINE with a friend on a phone: it was not smooth and the connection gave trouble, in a real 27-minute session (Zack, phone, 2026-12-16)"
+      },
+      {
+        "n": 2004,
+        "head": "BAR AIR HOCKEY with a friend on phones: is it smooth, measured on a slow line, and fix the worst of it"
+      },
+      {
+        "n": 2005,
+        "head": "A FRIEND'S JOYSTICK GOT STUCK on his phone mid-game: find how a stick can stay held with no finger on it, in the room and in every game he p"
+      },
+      {
+        "n": 2006,
+        "head": "EVERY GAME WITH FRIENDS: one measured table of how smooth each is on a phone line, worst first, so the next rows are his goal and not a gues"
+      },
+      {
         "n": 2002,
         "head": "SKIN KICK for tickets, the part row 1989 left open: a friend whose game loads after the host has kicked off never tells the arcade who won, "
       },
@@ -3990,5 +4006,5 @@
       "2026-12-15": 11
     }
   },
-  "changed": "2026-12-16T03:29:13.850Z"
+  "changed": "2026-12-16T07:54:13.274Z"
 }
