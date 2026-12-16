@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:10:00.000Z",
+  "updated": "2026-12-16T15:20:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -280,6 +280,11 @@
           "text": "Party Planet: Blend In is back, 2 to 4 players, bots fill the empty seats (row 850)",
           "status": "done",
           "note": "Live 11-27. Blend In used to be a two-friends-only table, so it was off the island. Now it seats 2 to 4 and the house fills any empty seat with a bot, so it is back on the party wheel and its board is hung again. Proved…"
+        },
+        {
+          "text": "Blend In with a friend: on the friend's phone everyone twitched as they walked (row 2012)",
+          "status": "done",
+          "note": "Live 12-16. On a phone line the friend's screen was 8 times rougher than the host's; now the same (1.0x and 1.1x in two runs). Everyone walks smoothly on both screens. The others are drawn a moment behind to stay…"
         },
         {
           "text": "Second Wind: a stranger went 0-3 and never saw what killed them (row 966)",
@@ -3700,13 +3705,6 @@
   "stack": {
     "building": [
       {
-        "n": 2012,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "BLENDIN with a friend on a phone line: the guest sees the others move 13 times rougher than the host does",
-        "lane": "arcade",
-        "since": "2026-12-16 07:44"
-      },
-      {
         "n": 2013,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "COMET CLASH with a friend on a phone line: the guest is 5.4 times rougher than the host",
@@ -3970,6 +3968,12 @@
     ],
     "shipped": [
       {
+        "n": 2012,
+        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
+        "detail": "BLENDIN with a friend on a phone line: the guest sees the others move 13 times rougher than the host does",
+        "date": "2026-12-16"
+      },
+      {
         "n": 2006,
         "head": "EVERY GAME WITH FRIENDS: one measured table of how smooth each is on a phone line, worst first, so the next rows are his goal and not a gues",
         "date": "2026-12-16"
@@ -4025,15 +4029,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Splatflag's own party check: three captures never end the match on either screen",
         "date": "2026-12-15"
-      },
-      {
-        "n": 1640,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and the host never measured his hand near the ball at all (minD 9)",
-        "date": "2026-12-15"
       }
     ],
-    "shippedTotal": 1435,
+    "shippedTotal": 1436,
     "shippedOn": {
       "2026-12-10": 6,
       "2026-12-11": 11,
@@ -4041,8 +4039,8 @@
       "2026-12-13": 13,
       "2026-12-14": 36,
       "2026-12-15": 11,
-      "2026-12-16": 4
+      "2026-12-16": 5
     }
   },
-  "changed": "2026-12-16T14:44:19.205Z"
+  "changed": "2026-12-16T15:19:14.068Z"
 }
