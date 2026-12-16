@@ -3700,6 +3700,13 @@
   "stack": {
     "building": [
       {
+        "n": 2012,
+        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
+        "detail": "BLENDIN with a friend on a phone line: the guest sees the others move 13 times rougher than the host does",
+        "lane": "arcade",
+        "since": "2026-12-16 07:44"
+      },
+      {
         "n": 2002,
         "head": "SKIN KICK for tickets, the part row 1989 left open: a friend whose game loads after the host has kicked off never tells the arcade who won, ",
         "lane": "arcade",
@@ -3711,11 +3718,6 @@
         "n": 2004,
         "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
         "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable"
-      },
-      {
-        "n": 2012,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "BLENDIN with a friend on a phone line: the guest sees the others move 13 times rougher than the host does"
       },
       {
         "n": 2013,
@@ -4043,5 +4045,5 @@
       "2026-12-16": 3
     }
   },
-  "changed": "2026-12-16T13:39:13.909Z"
+  "changed": "2026-12-16T13:49:14.572Z"
 }
