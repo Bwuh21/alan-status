@@ -3673,16 +3673,21 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1989,
-        "head": "SKIN KICK for tickets: the match never tells the arcade who won, so the pot only moves if somebody taps BACK TO THE ARCADE (Zack, keyboard, "
+        "head": "SKIN KICK for tickets: the match never tells the arcade who won, so the pot only moves if somebody taps BACK TO THE ARCADE (Zack, keyboard, ",
+        "lane": "arcade",
+        "since": "2026-12-15 19:09"
       },
       {
         "n": 1990,
-        "head": "HANGTIME with friends, four small ones: PLAY AGAIN after a friend left shows the wrong players, and three lines that are wrong against a fri"
-      },
+        "head": "HANGTIME with friends, four small ones: PLAY AGAIN after a friend left shows the wrong players, and three lines that are wrong against a fri",
+        "lane": "arcade2",
+        "since": "2026-12-15 19:09"
+      }
+    ],
+    "next": [
       {
         "n": 1991,
         "head": "BACK NINE with friends, four small ones: the final scoreboard closes itself, the catch-up clock hides its price, a slow phone never gets in,"
@@ -3991,5 +3996,5 @@
       "2026-12-15": 5
     }
   },
-  "changed": "2026-12-15T23:44:13.806Z"
+  "changed": "2026-12-16T01:14:13.673Z"
 }
