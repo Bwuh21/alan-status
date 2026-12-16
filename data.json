@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:05:00.000Z",
+  "updated": "2026-12-16T02:40:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1893,6 +1893,11 @@
           "text": "Hangtime with friends, four small ones: PLAY AGAIN after a friend left showed the wrong players, and three lines that were wrong against a friend (row 1990)",
           "status": "done",
           "note": "Live 12-15. In a 2v2 with two friends, if one closed the tab and the host pressed PLAY AGAIN, the other friend's screen still showed the leaver and no bot, and the host's screen had quietly put you and the host on the…"
+        },
+        {
+          "text": "Sky Spike with friends, three small ones: a host who quits handed you a made-up result, a host who left at the title left you waiting for good, and beating a friend was saved as your best against the bots (row 1992)",
+          "status": "done",
+          "note": "Live 12-15. If the host closes the tab mid-match, your screen now says THE HOST LEFT with the score as it stood, no win or lose, no jingle, and nothing is saved or sent. If they leave before PLAY or between matches, the…"
         }
       ]
     },
@@ -3693,12 +3698,6 @@
         "since": "2026-12-15 19:54"
       },
       {
-        "n": 1992,
-        "head": "SKY SPIKE with friends, three small ones: a host who quits hands you a made-up result, a host who leaves at the title leaves you waiting for",
-        "lane": "arcade2",
-        "since": "2026-12-15 19:14"
-      },
-      {
         "n": 1993,
         "head": "COMET CLASH on a phone, three small ones: CAUGHT is printed across the other team, the catch tip is faint and broken in two, and the end car",
         "lane": "arcade2",
@@ -3923,6 +3922,11 @@
     ],
     "shipped": [
       {
+        "n": 1992,
+        "head": "SKY SPIKE with friends, three small ones: a host who quits hands you a made-up result, a host who leaves at the title leaves you waiting for",
+        "date": "2026-12-15"
+      },
+      {
         "n": 1990,
         "head": "HANGTIME with friends, four small ones: PLAY AGAIN after a friend left shows the wrong players, and three lines that are wrong against a fri",
         "date": "2026-12-15"
@@ -3985,15 +3989,9 @@
         "head": "SECOND WIND: every match is on THE RING",
         "detail": "pick the floor from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1965,
-        "head": "SHOVE OFF: every match is the same",
-        "detail": "pick a round twist from the match seed, then retake the game's picture (sports + party dive, 2026-12-13)",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1427,
+    "shippedTotal": 1428,
     "shippedOn": {
       "2026-12-09": 12,
       "2026-12-10": 6,
@@ -4001,8 +3999,8 @@
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
-      "2026-12-15": 7
+      "2026-12-15": 8
     }
   },
-  "changed": "2026-12-16T02:04:14.786Z"
+  "changed": "2026-12-16T02:14:14.137Z"
 }
