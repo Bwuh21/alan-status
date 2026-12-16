@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:20:00.000Z",
+  "updated": "2026-12-16T16:20:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -285,6 +285,11 @@
           "text": "Blend In with a friend: on the friend's phone everyone twitched as they walked (row 2012)",
           "status": "done",
           "note": "Live 12-16. On a phone line the friend's screen was 8 times rougher than the host's; now the same (1.0x and 1.1x in two runs). Everyone walks smoothly on both screens. The others are drawn a moment behind to stay…"
+        },
+        {
+          "text": "Comet Clash with a friend: on the friend's phone the other players and loose comets stepped and jerked (row 2013)",
+          "status": "done",
+          "note": "Live 12-16. On a phone line the friend's screen was 5 times rougher than the host's; now under 2 times (1.8x and 1.9x in two runs). The other players and a comet rolling loose now glide to where the host has them right…"
         },
         {
           "text": "Second Wind: a stranger went 0-3 and never saw what killed them (row 966)",
@@ -3703,15 +3708,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 2013,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "COMET CLASH with a friend on a phone line: the guest is 5.4 times rougher than the host",
-        "lane": "arcade",
-        "since": "2026-12-16 08:39"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 2004,
@@ -3968,6 +3965,12 @@
     ],
     "shipped": [
       {
+        "n": 2013,
+        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
+        "detail": "COMET CLASH with a friend on a phone line: the guest is 5.4 times rougher than the host",
+        "date": "2026-12-16"
+      },
+      {
         "n": 2012,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "BLENDIN with a friend on a phone line: the guest sees the others move 13 times rougher than the host does",
@@ -4023,15 +4026,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Golf table: seat six (one line in the room; the game already takes six) fable",
         "date": "2026-12-15"
-      },
-      {
-        "n": 1652,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Splatflag's own party check: three captures never end the match on either screen",
-        "date": "2026-12-15"
       }
     ],
-    "shippedTotal": 1436,
+    "shippedTotal": 1437,
     "shippedOn": {
       "2026-12-10": 6,
       "2026-12-11": 11,
@@ -4039,8 +4036,8 @@
       "2026-12-13": 13,
       "2026-12-14": 36,
       "2026-12-15": 11,
-      "2026-12-16": 5
+      "2026-12-16": 6
     }
   },
-  "changed": "2026-12-16T15:19:14.068Z"
+  "changed": "2026-12-16T16:19:14.102Z"
 }
