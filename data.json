@@ -3705,6 +3705,13 @@
         "detail": "BLENDIN with a friend on a phone line: the guest sees the others move 13 times rougher than the host does",
         "lane": "arcade",
         "since": "2026-12-16 07:44"
+      },
+      {
+        "n": 2013,
+        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
+        "detail": "COMET CLASH with a friend on a phone line: the guest is 5.4 times rougher than the host",
+        "lane": "arcade",
+        "since": "2026-12-16 08:39"
       }
     ],
     "next": [
@@ -3712,11 +3719,6 @@
         "n": 2004,
         "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
         "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable"
-      },
-      {
-        "n": 2013,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "COMET CLASH with a friend on a phone line: the guest is 5.4 times rougher than the host"
       },
       {
         "n": 2014,
@@ -4042,5 +4044,5 @@
       "2026-12-16": 4
     }
   },
-  "changed": "2026-12-16T14:39:14.121Z"
+  "changed": "2026-12-16T14:44:19.205Z"
 }
