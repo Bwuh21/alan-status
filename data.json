@@ -3693,12 +3693,15 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 2003,
-        "head": "BACK NINE with a friend on a phone: it was not smooth and the connection gave trouble, in a real 27-minute session (Zack, phone, 2026-12-16)"
-      },
+        "head": "BACK NINE with a friend on a phone: it was not smooth and the connection gave trouble, in a real 27-minute session (Zack, phone, 2026-12-16)",
+        "lane": "arcade",
+        "since": "2026-12-16 01:59"
+      }
+    ],
+    "next": [
       {
         "n": 2004,
         "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
@@ -4012,5 +4015,5 @@
       "2026-12-15": 11
     }
   },
-  "changed": "2026-12-16T07:59:13.455Z"
+  "changed": "2026-12-16T08:04:13.335Z"
 }
