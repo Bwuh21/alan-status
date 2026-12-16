@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:51:41.000Z",
+  "updated": "2026-12-16T10:10:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -2085,6 +2085,11 @@
       "status": "doing",
       "subtasks": [
         {
+          "text": "\"Buggy and laggy playing with friends\" (12-16)",
+          "status": "done",
+          "note": "A friend's ball hopped about 47 times a minute; now it flies smoothly, on a slow line too. A dropped line says who is reconnecting with a countdown, and a 10 second drop heals by itself. Nothing made easier. Still open:…"
+        },
+        {
           "text": "Freezes when you are about to reach the final green",
           "status": "done",
           "note": "Touching the green ran the rest of the field to its finish in one frame — up to 106 seconds of dead page, worst on the long holes. Spread across frames now: worst stall 0.12 s. Live."
@@ -3695,12 +3700,6 @@
   "stack": {
     "building": [
       {
-        "n": 2003,
-        "head": "BACK NINE with a friend on a phone: it was not smooth and the connection gave trouble, in a real 27-minute session (Zack, phone, 2026-12-16)",
-        "lane": "arcade",
-        "since": "2026-12-16 01:59"
-      },
-      {
         "n": 2005,
         "head": "A FRIEND'S JOYSTICK GOT STUCK on his phone mid-game: find how a stick can stay held with no finger on it, in the room and in every game he p",
         "lane": "arcade",
@@ -3939,6 +3938,11 @@
     ],
     "shipped": [
       {
+        "n": 2003,
+        "head": "BACK NINE with a friend on a phone: it was not smooth and the connection gave trouble, in a real 27-minute session (Zack, phone, 2026-12-16)",
+        "date": "2026-12-16"
+      },
+      {
         "n": 1993,
         "head": "COMET CLASH on a phone, three small ones: CAUGHT is printed across the other team, the catch tip is faint and broken in two, and the end car",
         "date": "2026-12-15"
@@ -3998,24 +4002,18 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "LIVE WIRE with a friend on the backup line: after the guest lets go of the stick, their figure keeps gliding 0.04-0.13 m/s for a moment (host 0.00)",
         "date": "2026-12-15"
-      },
-      {
-        "n": 1969,
-        "head": "BROADSIDE BAY party round: a stripped-down helm",
-        "detail": "steer and two fire buttons, the sail set for you (sports + party dive, 2026-12-13) fable",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1431,
+    "shippedTotal": 1432,
     "shippedOn": {
-      "2026-12-09": 12,
       "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
-      "2026-12-15": 11
+      "2026-12-15": 11,
+      "2026-12-16": 1
     }
   },
-  "changed": "2026-12-16T08:09:14.473Z"
+  "changed": "2026-12-16T10:04:13.681Z"
 }
