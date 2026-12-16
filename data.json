@@ -3675,12 +3675,6 @@
   "stack": {
     "building": [
       {
-        "n": 1989,
-        "head": "SKIN KICK for tickets: the match never tells the arcade who won, so the pot only moves if somebody taps BACK TO THE ARCADE (Zack, keyboard, ",
-        "lane": "arcade",
-        "since": "2026-12-15 19:09"
-      },
-      {
         "n": 1990,
         "head": "HANGTIME with friends, four small ones: PLAY AGAIN after a friend left shows the wrong players, and three lines that are wrong against a fri",
         "lane": "arcade2",
@@ -3918,6 +3912,11 @@
     ],
     "shipped": [
       {
+        "n": 1989,
+        "head": "SKIN KICK for tickets: the match never tells the arcade who won, so the pot only moves if somebody taps BACK TO THE ARCADE (Zack, keyboard, ",
+        "date": "2026-12-15"
+      },
+      {
         "n": 1652,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Splatflag's own party check: three captures never end the match on either screen",
@@ -3982,14 +3981,9 @@
         "head": "BARN BURNER with friends: PLAY AGAIN reloads the whole page",
         "detail": "rematch in place instead (sports + party dive, 2026-12-13)",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1963,
-        "head": "SKY SPIKE with a friend: the guest's PLAY AGAIN does nothing and says nothing (sports + party dive, 2026-12-13)",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1425,
+    "shippedTotal": 1426,
     "shippedOn": {
       "2026-12-09": 12,
       "2026-12-10": 6,
@@ -3997,8 +3991,8 @@
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
-      "2026-12-15": 5
+      "2026-12-15": 6
     }
   },
-  "changed": "2026-12-16T01:19:14.367Z"
+  "changed": "2026-12-16T01:54:14.505Z"
 }
