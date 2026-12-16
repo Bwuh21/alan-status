@@ -3704,6 +3704,12 @@
         "head": "A FRIEND'S JOYSTICK GOT STUCK on his phone mid-game: find how a stick can stay held with no finger on it, in the room and in every game he p",
         "lane": "arcade",
         "since": "2026-12-16 02:04"
+      },
+      {
+        "n": 2006,
+        "head": "EVERY GAME WITH FRIENDS: one measured table of how smooth each is on a phone line, worst first, so the next rows are his goal and not a gues",
+        "lane": "arcade",
+        "since": "2026-12-16 04:04"
       }
     ],
     "next": [
@@ -3711,10 +3717,6 @@
         "n": 2004,
         "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
         "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable"
-      },
-      {
-        "n": 2006,
-        "head": "EVERY GAME WITH FRIENDS: one measured table of how smooth each is on a phone line, worst first, so the next rows are his goal and not a gues"
       },
       {
         "n": 2007,
@@ -4015,5 +4017,5 @@
       "2026-12-16": 1
     }
   },
-  "changed": "2026-12-16T10:04:13.681Z"
+  "changed": "2026-12-16T10:09:14.074Z"
 }
