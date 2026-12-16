@@ -3693,15 +3693,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1665,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Golf table: seat six (one line in the room; the game already takes six) fable",
-        "lane": "arcade",
-        "since": "2026-12-15 19:54"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 2002,
@@ -3945,6 +3937,12 @@
         "date": "2026-12-15"
       },
       {
+        "n": 1665,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Golf table: seat six (one line in the room; the game already takes six) fable",
+        "date": "2026-12-15"
+      },
+      {
         "n": 1652,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Splatflag's own party check: three captures never end the match on either screen",
@@ -3979,15 +3977,9 @@
         "head": "BROADSIDE BAY party round: a stripped-down helm",
         "detail": "steer and two fire buttons, the sail set for you (sports + party dive, 2026-12-13) fable",
         "date": "2026-12-14"
-      },
-      {
-        "n": 1968,
-        "head": "OUT OF THE SUN with friends: two friends get an empty sky",
-        "detail": "house planes top a small party up to four (sports + party dive, 2026-12-13)",
-        "date": "2026-12-14"
       }
     ],
-    "shippedTotal": 1430,
+    "shippedTotal": 1431,
     "shippedOn": {
       "2026-12-09": 12,
       "2026-12-10": 6,
@@ -3995,8 +3987,8 @@
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
-      "2026-12-15": 10
+      "2026-12-15": 11
     }
   },
-  "changed": "2026-12-16T02:54:14.088Z"
+  "changed": "2026-12-16T03:29:13.850Z"
 }
