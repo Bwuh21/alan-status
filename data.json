@@ -3706,6 +3706,10 @@
     ],
     "next": [
       {
+        "n": 2002,
+        "head": "SKIN KICK for tickets, the part row 1989 left open: a friend whose game loads after the host has kicked off never tells the arcade who won, "
+      },
+      {
         "n": 1984,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, sixth in his order)",
         "detail": "BARN BURNER with a friend: in ordinary play the OTHER skaters on the guest's screen jerk 5-9 times a skater-second on phone data and slower lines, against about 0.1 on the host"
@@ -3714,10 +3718,6 @@
         "n": 1979,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, seventh in his order)",
         "detail": "SKY SPIKE: a person's block still cannot stop a BOT's spike"
-      },
-      {
-        "n": 1994,
-        "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh"
       },
       {
         "n": 1995,
@@ -4002,5 +4002,5 @@
       "2026-12-15": 8
     }
   },
-  "changed": "2026-12-16T02:14:14.137Z"
+  "changed": "2026-12-16T02:19:14.312Z"
 }
