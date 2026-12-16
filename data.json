@@ -3697,13 +3697,15 @@
         "head": "SKY SPIKE with friends, three small ones: a host who quits hands you a made-up result, a host who leaves at the title leaves you waiting for",
         "lane": "arcade2",
         "since": "2026-12-15 19:14"
+      },
+      {
+        "n": 1993,
+        "head": "COMET CLASH on a phone, three small ones: CAUGHT is printed across the other team, the catch tip is faint and broken in two, and the end car",
+        "lane": "arcade2",
+        "since": "2026-12-15 19:59"
       }
     ],
     "next": [
-      {
-        "n": 1993,
-        "head": "COMET CLASH on a phone, three small ones: CAUGHT is printed across the other team, the catch tip is faint and broken in two, and the end car"
-      },
       {
         "n": 1984,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, sixth in his order)",
@@ -3717,6 +3719,10 @@
       {
         "n": 1994,
         "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh"
+      },
+      {
+        "n": 1995,
+        "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a "
       },
       {
         "n": 1653,
@@ -3998,5 +4004,5 @@
       "2026-12-15": 7
     }
   },
-  "changed": "2026-12-16T01:59:14.016Z"
+  "changed": "2026-12-16T02:04:14.786Z"
 }
