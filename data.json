@@ -3705,12 +3705,6 @@
         "detail": "BLENDIN with a friend on a phone line: the guest sees the others move 13 times rougher than the host does",
         "lane": "arcade",
         "since": "2026-12-16 07:44"
-      },
-      {
-        "n": 2002,
-        "head": "SKIN KICK for tickets, the part row 1989 left open: a friend whose game loads after the host has kicked off never tells the arcade who won, ",
-        "lane": "arcade",
-        "since": "2026-12-16 05:29"
       }
     ],
     "next": [
@@ -3758,6 +3752,10 @@
         "n": 1979,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, seventh in his order)",
         "detail": "SKY SPIKE: a person's block still cannot stop a BOT's spike"
+      },
+      {
+        "n": 1994,
+        "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh"
       },
       {
         "n": 1995,
@@ -3985,6 +3983,11 @@
         "date": "2026-12-16"
       },
       {
+        "n": 2002,
+        "head": "SKIN KICK for tickets, the part row 1989 left open: a friend whose game loads after the host has kicked off never tells the arcade who won, ",
+        "date": "2026-12-16"
+      },
+      {
         "n": 1993,
         "head": "COMET CLASH on a phone, three small ones: CAUGHT is printed across the other team, the catch tip is faint and broken in two, and the end car",
         "date": "2026-12-15"
@@ -4026,15 +4029,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "HANGTIME: on the backup line, a defender who jumps late (0.3-0.4 s) at the host's dunk sometimes sees a block the host never counted, and the host never measured his hand near the ball at all (minD 9)",
         "date": "2026-12-15"
-      },
-      {
-        "n": 1639,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "HANGTIME: a guest dunker's own body may jump about 0.3 m at TAKEOFF on the phone road (tick/seq wobble on the jump, not the slam)",
-        "date": "2026-12-15"
       }
     ],
-    "shippedTotal": 1434,
+    "shippedTotal": 1435,
     "shippedOn": {
       "2026-12-10": 6,
       "2026-12-11": 11,
@@ -4042,8 +4039,8 @@
       "2026-12-13": 13,
       "2026-12-14": 36,
       "2026-12-15": 11,
-      "2026-12-16": 3
+      "2026-12-16": 4
     }
   },
-  "changed": "2026-12-16T13:49:14.572Z"
+  "changed": "2026-12-16T14:39:14.121Z"
 }
