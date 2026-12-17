@@ -3722,19 +3722,23 @@
         "detail": "LIVEWIRE with a friend on a phone line: the guest is 4.4 times rougher than the host",
         "lane": "arcade",
         "since": "2026-12-17 02:09"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2015,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "SECOND WIND with a friend on a phone line: the guest is 4.4 times rougher than the host"
+        "detail": "SECOND WIND with a friend on a phone line: the guest is 4.4 times rougher than the host",
+        "lane": "arcade",
+        "since": "2026-12-17 02:14"
       },
       {
         "n": 2016,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "TRAPDOORS with a friend on a phone line: the guest is 2.6 times rougher than the host"
-      },
+        "detail": "TRAPDOORS with a friend on a phone line: the guest is 2.6 times rougher than the host",
+        "lane": "arcade2",
+        "since": "2026-12-17 02:14"
+      }
+    ],
+    "next": [
       {
         "n": 2017,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
@@ -4054,5 +4058,5 @@
       "2026-12-16": 6
     }
   },
-  "changed": "2026-12-17T08:14:14.459Z"
+  "changed": "2026-12-17T08:19:17.782Z"
 }
