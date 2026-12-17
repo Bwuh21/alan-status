@@ -3761,6 +3761,11 @@
     ],
     "next": [
       {
+        "n": 2023,
+        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\")",
+        "detail": "BACK NINE: three new holes, as a fourth stretch on the title card fable"
+      },
+      {
         "n": 1653,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Second Wind's own party check: both friends down no longer starts a new round"
@@ -4109,5 +4114,5 @@
       "2026-12-17": 11
     }
   },
-  "changed": "2026-12-17T21:59:14.336Z"
+  "changed": "2026-12-17T22:04:16.398Z"
 }
