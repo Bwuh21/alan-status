@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:20:00.000Z",
+  "updated": "2026-12-17T09:45:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1705,6 +1705,11 @@
           "text": "Loose ends after the bomb flip: old leftovers, a flaky camera test, the long stuck moment on the new map (row 1581)",
           "status": "done",
           "note": "Live 12-14. On an upright phone, a fight along the fence could slide you or the bomb off the side of the screen (12 of 60 test moments). Now it is 0 of 60, and the computer screen is unchanged. The camera test was flaky…"
+        },
+        {
+          "text": "Playing a friend on a phone line: the other players shivered on the friend's screen, 4.4 times rougher than on the host's (row 2014)",
+          "status": "done",
+          "note": "Live 12-17. Your friend's phone now plays the others back smoothly between real updates from the host, a fraction of a second behind, instead of chasing the newest one. On a phone line the friend's view now measures…"
         }
       ]
     },
@@ -3717,13 +3722,6 @@
         "since": "2026-12-17 02:09"
       },
       {
-        "n": 2014,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "LIVEWIRE with a friend on a phone line: the guest is 4.4 times rougher than the host",
-        "lane": "arcade",
-        "since": "2026-12-17 02:09"
-      },
-      {
         "n": 2015,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "SECOND WIND with a friend on a phone line: the guest is 4.4 times rougher than the host",
@@ -3984,6 +3982,12 @@
     ],
     "shipped": [
       {
+        "n": 2014,
+        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
+        "detail": "LIVEWIRE with a friend on a phone line: the guest is 4.4 times rougher than the host",
+        "date": "2026-12-17"
+      },
+      {
         "n": 2013,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "COMET CLASH with a friend on a phone line: the guest is 5.4 times rougher than the host",
@@ -4039,24 +4043,18 @@
         "n": 1989,
         "head": "SKIN KICK for tickets: the match never tells the arcade who won, so the pot only moves if somebody taps BACK TO THE ARCADE (Zack, keyboard, ",
         "date": "2026-12-15"
-      },
-      {
-        "n": 1665,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Golf table: seat six (one line in the room; the game already takes six) fable",
-        "date": "2026-12-15"
       }
     ],
-    "shippedTotal": 1437,
+    "shippedTotal": 1438,
     "shippedOn": {
-      "2026-12-10": 6,
       "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
       "2026-12-15": 11,
-      "2026-12-16": 6
+      "2026-12-16": 6,
+      "2026-12-17": 1
     }
   },
-  "changed": "2026-12-17T08:19:17.782Z"
+  "changed": "2026-12-17T09:49:17.453Z"
 }
