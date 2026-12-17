@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:05:00.000Z",
+  "updated": "2026-12-17T23:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1933,6 +1933,11 @@
           "text": "Comet Clash on a phone, three small ones: CAUGHT was printed across the other team, the catch tip was faint and broken in two, and the end card stated a rule wrong (row 1993)",
           "status": "done",
           "note": "Live 12-15. The CAUGHT / STAR COMET banner now looks for a spot where nobody stands: the strip between the two teams first, and if a player is there it slides along the court or gets a little smaller instead of sitting…"
+        },
+        {
+          "text": "Hangtime, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a jump tap that restarts the room (row 1995)",
+          "status": "done",
+          "note": "Live 12-17. Inside the arcade the title no longer shows PLAY A FRIEND; you find friends at the cabinet. The game's own page outside the arcade keeps the button, and a room-code match there still connects and tips off. A…"
         }
       ]
     },
@@ -3740,12 +3745,6 @@
   "stack": {
     "building": [
       {
-        "n": 1995,
-        "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a ",
-        "lane": "arcade2",
-        "since": "2026-12-17 15:35"
-      },
-      {
         "n": 1996,
         "head": "BARN BURNER with a friend: after a rematch, a host whose page reloads leaves the friend on WAITING FOR THE HOST for good",
         "lane": "arcade2",
@@ -4079,6 +4078,11 @@
         "date": "2026-12-17"
       },
       {
+        "n": 1995,
+        "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a ",
+        "date": "2026-12-17"
+      },
+      {
         "n": 1994,
         "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh",
         "date": "2026-12-17"
@@ -4088,15 +4092,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, sixth in his order)",
         "detail": "BARN BURNER with a friend: in ordinary play the OTHER skaters on the guest's screen jerk 5-9 times a skater-second on phone data and slower lines, against about 0.1 on the host",
         "date": "2026-12-17"
-      },
-      {
-        "n": 2013,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "COMET CLASH with a friend on a phone line: the guest is 5.4 times rougher than the host",
-        "date": "2026-12-16"
       }
     ],
-    "shippedTotal": 1448,
+    "shippedTotal": 1449,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4104,8 +4102,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 11
+      "2026-12-17": 12
     }
   },
-  "changed": "2026-12-17T22:24:15.391Z"
+  "changed": "2026-12-17T23:04:14.306Z"
 }
