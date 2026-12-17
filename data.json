@@ -3730,19 +3730,23 @@
         "detail": "THE ROOM with friends: a guest who reloads is locked out of his own match, and a 10 second line break ends a bar-table match with no word",
         "lane": "arcade",
         "since": "2026-12-17 03:56"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2007,
         "head": "BAR DARTS: a reworking",
-        "detail": "\"it has alot of potential but just needs more work\": find what holds it back and fix the worst of it (Zack, phone, 2026-12-16) fable"
+        "detail": "\"it has alot of potential but just needs more work\": find what holds it back and fix the worst of it (Zack, phone, 2026-12-16) fable",
+        "lane": "arcade2",
+        "since": "2026-12-17 05:30"
       },
       {
         "n": 2008,
         "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
-        "detail": "BACK NINE with friends: what row 2003 found and did not fix -- a line down 30 seconds splits the room for good, and five smaller ones"
-      },
+        "detail": "BACK NINE with friends: what row 2003 found and did not fix -- a line down 30 seconds splits the room for good, and five smaller ones",
+        "lane": "arcade",
+        "since": "2026-12-17 05:30"
+      }
+    ],
+    "next": [
       {
         "n": 2025,
         "head": "promoted (Zack, keyboard, 2026-12-16: \"think and build 3 new party games something fun with friends ... redesign the island for party games ",
@@ -3967,6 +3971,10 @@
       {
         "n": 2033,
         "head": "Dodgeball's own check.mjs went red (nightly instrument sweep, 2026-12-17)"
+      },
+      {
+        "n": 2034,
+        "head": "GnomeWatch's own dev/check.mjs went red (nightly instrument sweep, 2026-12-17)"
       }
     ],
     "waiting": [
@@ -4066,5 +4074,5 @@
       "2026-12-17": 4
     }
   },
-  "changed": "2026-12-17T11:29:23.686Z"
+  "changed": "2026-12-17T11:34:23.389Z"
 }
