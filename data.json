@@ -3769,6 +3769,13 @@
         "detail": "Skin Kick: two old lobby-flow checks are red before and after the teams build",
         "lane": "arcade2",
         "since": "2026-12-17 17:19"
+      },
+      {
+        "n": 1663,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Hangtime: 3v3 on the half court (PASS has to choose between two teammates first) fable",
+        "lane": "arcade2",
+        "since": "2026-12-17 17:24"
       }
     ],
     "next": [
@@ -3776,11 +3783,6 @@
         "n": 1657,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Team picker: Splatflag and Second Wind in their own teams too"
-      },
-      {
-        "n": 1663,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Hangtime: 3v3 on the half court (PASS has to choose between two teammates first) fable"
       },
       {
         "n": 1666,
@@ -4104,5 +4106,5 @@
       "2026-12-17": 14
     }
   },
-  "changed": "2026-12-17T23:24:14.451Z"
+  "changed": "2026-12-17T23:29:15.440Z"
 }
