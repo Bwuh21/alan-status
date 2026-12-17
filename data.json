@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:45:00.000Z",
+  "updated": "2026-12-17T10:50:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -290,6 +290,11 @@
           "text": "Comet Clash with a friend: on the friend's phone the other players and loose comets stepped and jerked (row 2013)",
           "status": "done",
           "note": "Live 12-16. On a phone line the friend's screen was 5 times rougher than the host's; now under 2 times (1.8x and 1.9x in two runs). The other players and a comet rolling loose now glide to where the host has them right…"
+        },
+        {
+          "text": "Second Wind with a friend: on the friend's phone the other robots stepped and their own robot got tugged back (row 2015)",
+          "status": "done",
+          "note": "Live 12-17. On a phone line the friend's screen now measures as smooth as the host's (0.8 times on average, and the roughest single thing 1.04 times; it was 1.5 tonight and 4.4 when first found). The other robots glide…"
         },
         {
           "text": "Second Wind: a stranger went 0-3 and never saw what killed them (row 966)",
@@ -3715,13 +3720,6 @@
   "stack": {
     "building": [
       {
-        "n": 2015,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "SECOND WIND with a friend on a phone line: the guest is 4.4 times rougher than the host",
-        "lane": "arcade",
-        "since": "2026-12-17 02:14"
-      },
-      {
         "n": 2016,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "TRAPDOORS with a friend on a phone line: the guest is 2.6 times rougher than the host",
@@ -3977,6 +3975,12 @@
     ],
     "shipped": [
       {
+        "n": 2015,
+        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
+        "detail": "SECOND WIND with a friend on a phone line: the guest is 4.4 times rougher than the host",
+        "date": "2026-12-17"
+      },
+      {
         "n": 2014,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "LIVEWIRE with a friend on a phone line: the guest is 4.4 times rougher than the host",
@@ -4034,14 +4038,9 @@
         "n": 1991,
         "head": "BACK NINE with friends, four small ones: the final scoreboard closes itself, the catch-up clock hides its price, a slow phone never gets in,",
         "date": "2026-12-15"
-      },
-      {
-        "n": 1990,
-        "head": "HANGTIME with friends, four small ones: PLAY AGAIN after a friend left shows the wrong players, and three lines that are wrong against a fri",
-        "date": "2026-12-15"
       }
     ],
-    "shippedTotal": 1439,
+    "shippedTotal": 1440,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4049,8 +4048,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 2
+      "2026-12-17": 3
     }
   },
-  "changed": "2026-12-17T10:39:17.343Z"
+  "changed": "2026-12-17T10:49:14.940Z"
 }
