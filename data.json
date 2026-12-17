@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:50:00.000Z",
+  "updated": "2026-12-17T11:20:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -690,6 +690,11 @@
           "text": "TrapDoors: a results card sticks, camera crops part of the board",
           "status": "done",
           "note": "Live 10-17. The sticking card does not happen any more -- I pressed both the start card and the end card once each, on a desk, a phone and a phone on its side, and all six cleared first press. The camera one was real…"
+        },
+        {
+          "text": "TrapDoors with a friend on a phone line: the others hopped between tiles on the friend's screen, 2.6 times rougher than on the host's (row 2016)",
+          "status": "done",
+          "note": "Live 12-17. Your friend's phone now plays the board back smoothly between real updates from the host, about a tenth of a second behind, instead of chasing the newest one. On a phone line the friend's view now measures…"
         },
         {
           "text": "Undercroft: camera may clip through walls, tutorial text may block the action",
@@ -3720,13 +3725,6 @@
   "stack": {
     "building": [
       {
-        "n": 2016,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "TRAPDOORS with a friend on a phone line: the guest is 2.6 times rougher than the host",
-        "lane": "arcade2",
-        "since": "2026-12-17 02:14"
-      },
-      {
         "n": 2017,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "THE ROOM with friends: a guest who reloads is locked out of his own match, and a 10 second line break ends a bar-table match with no word",
@@ -3975,6 +3973,12 @@
     ],
     "shipped": [
       {
+        "n": 2016,
+        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
+        "detail": "TRAPDOORS with a friend on a phone line: the guest is 2.6 times rougher than the host",
+        "date": "2026-12-17"
+      },
+      {
         "n": 2015,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "SECOND WIND with a friend on a phone line: the guest is 4.4 times rougher than the host",
@@ -4033,14 +4037,9 @@
         "n": 1992,
         "head": "SKY SPIKE with friends, three small ones: a host who quits hands you a made-up result, a host who leaves at the title leaves you waiting for",
         "date": "2026-12-15"
-      },
-      {
-        "n": 1991,
-        "head": "BACK NINE with friends, four small ones: the final scoreboard closes itself, the catch-up clock hides its price, a slow phone never gets in,",
-        "date": "2026-12-15"
       }
     ],
-    "shippedTotal": 1440,
+    "shippedTotal": 1441,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4048,8 +4047,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 3
+      "2026-12-17": 4
     }
   },
-  "changed": "2026-12-17T10:49:14.940Z"
+  "changed": "2026-12-17T10:59:14.779Z"
 }
