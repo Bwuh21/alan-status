@@ -3740,13 +3740,6 @@
   "stack": {
     "building": [
       {
-        "n": 1979,
-        "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, seventh in his order)",
-        "detail": "SKY SPIKE: a person's block still cannot stop a BOT's spike",
-        "lane": "arcade",
-        "since": "2026-12-17 13:59"
-      },
-      {
         "n": 1995,
         "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a ",
         "lane": "arcade2",
@@ -4114,5 +4107,5 @@
       "2026-12-17": 11
     }
   },
-  "changed": "2026-12-17T22:04:16.398Z"
+  "changed": "2026-12-17T22:24:15.391Z"
 }
