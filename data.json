@@ -3708,18 +3708,23 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 2004,
         "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
-        "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable"
+        "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable",
+        "lane": "arcade2",
+        "since": "2026-12-17 02:09"
       },
       {
         "n": 2014,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "LIVEWIRE with a friend on a phone line: the guest is 4.4 times rougher than the host"
-      },
+        "detail": "LIVEWIRE with a friend on a phone line: the guest is 4.4 times rougher than the host",
+        "lane": "arcade",
+        "since": "2026-12-17 02:09"
+      }
+    ],
+    "next": [
       {
         "n": 2015,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
@@ -4049,5 +4054,5 @@
       "2026-12-16": 6
     }
   },
-  "changed": "2026-12-17T00:59:13.941Z"
+  "changed": "2026-12-17T08:14:14.459Z"
 }
