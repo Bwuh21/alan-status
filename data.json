@@ -3715,13 +3715,6 @@
   "stack": {
     "building": [
       {
-        "n": 2004,
-        "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
-        "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable",
-        "lane": "arcade2",
-        "since": "2026-12-17 02:09"
-      },
-      {
         "n": 2015,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "SECOND WIND with a friend on a phone line: the guest is 4.4 times rougher than the host",
@@ -3990,6 +3983,12 @@
         "date": "2026-12-17"
       },
       {
+        "n": 2004,
+        "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
+        "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable",
+        "date": "2026-12-17"
+      },
+      {
         "n": 2013,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "COMET CLASH with a friend on a phone line: the guest is 5.4 times rougher than the host",
@@ -4040,14 +4039,9 @@
         "n": 1990,
         "head": "HANGTIME with friends, four small ones: PLAY AGAIN after a friend left shows the wrong players, and three lines that are wrong against a fri",
         "date": "2026-12-15"
-      },
-      {
-        "n": 1989,
-        "head": "SKIN KICK for tickets: the match never tells the arcade who won, so the pot only moves if somebody taps BACK TO THE ARCADE (Zack, keyboard, ",
-        "date": "2026-12-15"
       }
     ],
-    "shippedTotal": 1438,
+    "shippedTotal": 1439,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4055,8 +4049,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 1
+      "2026-12-17": 2
     }
   },
-  "changed": "2026-12-17T09:59:21.861Z"
+  "changed": "2026-12-17T10:39:17.343Z"
 }
