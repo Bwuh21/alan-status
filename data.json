@@ -3748,18 +3748,23 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 2023,
         "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\")",
-        "detail": "BACK NINE: three new holes, as a fourth stretch on the title card fable"
+        "detail": "BACK NINE: three new holes, as a fourth stretch on the title card fable",
+        "lane": "arcade",
+        "since": "2026-12-17 17:15"
       },
       {
         "n": 1653,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Second Wind's own party check: both friends down no longer starts a new round"
-      },
+        "detail": "Second Wind's own party check: both friends down no longer starts a new round",
+        "lane": "arcade2",
+        "since": "2026-12-17 17:15"
+      }
+    ],
+    "next": [
       {
         "n": 1654,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4102,5 +4107,5 @@
       "2026-12-17": 13
     }
   },
-  "changed": "2026-12-17T23:14:14.412Z"
+  "changed": "2026-12-17T23:19:14.424Z"
 }
