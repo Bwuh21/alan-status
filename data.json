@@ -3757,28 +3757,25 @@
         "since": "2026-12-17 17:15"
       },
       {
-        "n": 1653,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Second Wind's own party check: both friends down no longer starts a new round",
-        "lane": "arcade2",
-        "since": "2026-12-17 17:15"
-      }
-    ],
-    "next": [
-      {
         "n": 1654,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Team picker: the guest's seat can drop during the 12 s not-ready wait, so their Ready never starts the bell"
-      },
-      {
-        "n": 1657,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Team picker: Splatflag and Second Wind in their own teams too"
+        "detail": "Team picker: the guest's seat can drop during the 12 s not-ready wait, so their Ready never starts the bell",
+        "lane": "arcade",
+        "since": "2026-12-17 17:19"
       },
       {
         "n": 1661,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Skin Kick: two old lobby-flow checks are red before and after the teams build"
+        "detail": "Skin Kick: two old lobby-flow checks are red before and after the teams build",
+        "lane": "arcade2",
+        "since": "2026-12-17 17:19"
+      }
+    ],
+    "next": [
+      {
+        "n": 1657,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Team picker: Splatflag and Second Wind in their own teams too"
       },
       {
         "n": 1663,
@@ -4096,7 +4093,7 @@
         "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1450,
+    "shippedTotal": 1451,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4104,8 +4101,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 13
+      "2026-12-17": 14
     }
   },
-  "changed": "2026-12-17T23:19:14.424Z"
+  "changed": "2026-12-17T23:24:14.451Z"
 }
