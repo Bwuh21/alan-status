@@ -3730,13 +3730,6 @@
   "stack": {
     "building": [
       {
-        "n": 2008,
-        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
-        "detail": "BACK NINE with friends: what row 2003 found and did not fix -- a line down 30 seconds splits the room for good, and five smaller ones",
-        "lane": "arcade",
-        "since": "2026-12-17 05:30"
-      },
-      {
         "n": 2025,
         "head": "promoted (Zack, keyboard, 2026-12-16: \"think and build 3 new party games something fun with friends ... redesign the island for party games ",
         "detail": "PINATA RIOT, WRONG DOOR, STOMP: the crowd pass nobody ran fable",
@@ -3745,6 +3738,11 @@
       }
     ],
     "next": [
+      {
+        "n": 1999,
+        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
+        "detail": "BACK NINE: one course and the same wind on every hole every visit, so a regular has seen it all in two sessions"
+      },
       {
         "n": 1984,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, sixth in his order)",
@@ -4054,6 +4052,12 @@
         "date": "2026-12-17"
       },
       {
+        "n": 2008,
+        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
+        "detail": "BACK NINE with friends: what row 2003 found and did not fix -- a line down 30 seconds splits the room for good, and five smaller ones",
+        "date": "2026-12-17"
+      },
+      {
         "n": 2007,
         "head": "BAR DARTS: a reworking",
         "detail": "\"it has alot of potential but just needs more work\": find what holds it back and fix the worst of it (Zack, phone, 2026-12-16) fable",
@@ -4091,14 +4095,9 @@
         "n": 2003,
         "head": "BACK NINE with a friend on a phone: it was not smooth and the connection gave trouble, in a real 27-minute session (Zack, phone, 2026-12-16)",
         "date": "2026-12-16"
-      },
-      {
-        "n": 2002,
-        "head": "SKIN KICK for tickets, the part row 1989 left open: a friend whose game loads after the host has kicked off never tells the arcade who won, ",
-        "date": "2026-12-16"
       }
     ],
-    "shippedTotal": 1443,
+    "shippedTotal": 1444,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4106,8 +4105,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 6
+      "2026-12-17": 7
     }
   },
-  "changed": "2026-12-17T16:29:16.435Z"
+  "changed": "2026-12-17T16:34:17.771Z"
 }
