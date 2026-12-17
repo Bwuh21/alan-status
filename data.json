@@ -3737,13 +3737,6 @@
         "since": "2026-12-17 13:55"
       },
       {
-        "n": 1984,
-        "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, sixth in his order)",
-        "detail": "BARN BURNER with a friend: in ordinary play the OTHER skaters on the guest's screen jerk 5-9 times a skater-second on phone data and slower lines, against about 0.1 on the host",
-        "lane": "arcade2",
-        "since": "2026-12-17 13:55"
-      },
-      {
         "n": 1979,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, seventh in his order)",
         "detail": "SKY SPIKE: a person's block still cannot stop a BOT's spike",
@@ -4077,6 +4070,12 @@
         "date": "2026-12-17"
       },
       {
+        "n": 1984,
+        "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, sixth in his order)",
+        "detail": "BARN BURNER with a friend: in ordinary play the OTHER skaters on the guest's screen jerk 5-9 times a skater-second on phone data and slower lines, against about 0.1 on the host",
+        "date": "2026-12-17"
+      },
+      {
         "n": 2013,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "COMET CLASH with a friend on a phone line: the guest is 5.4 times rougher than the host",
@@ -4092,14 +4091,9 @@
         "n": 2006,
         "head": "EVERY GAME WITH FRIENDS: one measured table of how smooth each is on a phone line, worst first, so the next rows are his goal and not a gues",
         "date": "2026-12-16"
-      },
-      {
-        "n": 2005,
-        "head": "A FRIEND'S JOYSTICK GOT STUCK on his phone mid-game: find how a stick can stay held with no finger on it, in the room and in every game he p",
-        "date": "2026-12-16"
       }
     ],
-    "shippedTotal": 1445,
+    "shippedTotal": 1446,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4107,8 +4101,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 8
+      "2026-12-17": 9
     }
   },
-  "changed": "2026-12-17T20:04:15.095Z"
+  "changed": "2026-12-17T20:59:14.618Z"
 }
