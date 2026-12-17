@@ -3756,6 +3756,10 @@
         "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a "
       },
       {
+        "n": 1996,
+        "head": "BARN BURNER with a friend: after a rematch, a host whose page reloads leaves the friend on WAITING FOR THE HOST for good"
+      },
+      {
         "n": 1653,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Second Wind's own party check: both friends down no longer starts a new round"
@@ -4104,5 +4108,5 @@
       "2026-12-17": 9
     }
   },
-  "changed": "2026-12-17T20:59:14.618Z"
+  "changed": "2026-12-17T21:04:20.123Z"
 }
