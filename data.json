@@ -3725,13 +3725,6 @@
   "stack": {
     "building": [
       {
-        "n": 2017,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "THE ROOM with friends: a guest who reloads is locked out of his own match, and a 10 second line break ends a bar-table match with no word",
-        "lane": "arcade",
-        "since": "2026-12-17 03:56"
-      },
-      {
         "n": 2008,
         "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
         "detail": "BACK NINE with friends: what row 2003 found and did not fix -- a line down 30 seconds splits the room for good, and five smaller ones",
@@ -4032,6 +4025,12 @@
     ],
     "shipped": [
       {
+        "n": 2017,
+        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
+        "detail": "THE ROOM with friends: a guest who reloads is locked out of his own match, and a 10 second line break ends a bar-table match with no word",
+        "date": "2026-12-17"
+      },
+      {
         "n": 2016,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "TRAPDOORS with a friend on a phone line: the guest is 2.6 times rougher than the host",
@@ -4092,14 +4091,9 @@
         "n": 2002,
         "head": "SKIN KICK for tickets, the part row 1989 left open: a friend whose game loads after the host has kicked off never tells the arcade who won, ",
         "date": "2026-12-16"
-      },
-      {
-        "n": 1993,
-        "head": "COMET CLASH on a phone, three small ones: CAUGHT is printed across the other team, the catch tip is faint and broken in two, and the end car",
-        "date": "2026-12-15"
       }
     ],
-    "shippedTotal": 1442,
+    "shippedTotal": 1443,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4107,8 +4101,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 5
+      "2026-12-17": 6
     }
   },
-  "changed": "2026-12-17T14:29:14.950Z"
+  "changed": "2026-12-17T14:59:15.779Z"
 }
