@@ -3734,14 +3734,16 @@
         "detail": "TRAPDOORS with a friend on a phone line: the guest is 2.6 times rougher than the host",
         "lane": "arcade2",
         "since": "2026-12-17 02:14"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2017,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "THE ROOM with friends: a guest who reloads is locked out of his own match, and a 10 second line break ends a bar-table match with no word"
-      },
+        "detail": "THE ROOM with friends: a guest who reloads is locked out of his own match, and a 10 second line break ends a bar-table match with no word",
+        "lane": "arcade",
+        "since": "2026-12-17 03:56"
+      }
+    ],
+    "next": [
       {
         "n": 2007,
         "head": "BAR DARTS: a reworking",
@@ -4056,5 +4058,5 @@
       "2026-12-17": 1
     }
   },
-  "changed": "2026-12-17T09:49:17.453Z"
+  "changed": "2026-12-17T09:59:21.861Z"
 }
