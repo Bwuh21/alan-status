@@ -3732,13 +3732,6 @@
         "since": "2026-12-17 03:56"
       },
       {
-        "n": 2007,
-        "head": "BAR DARTS: a reworking",
-        "detail": "\"it has alot of potential but just needs more work\": find what holds it back and fix the worst of it (Zack, phone, 2026-12-16) fable",
-        "lane": "arcade2",
-        "since": "2026-12-17 05:30"
-      },
-      {
         "n": 2008,
         "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
         "detail": "BACK NINE with friends: what row 2003 found and did not fix -- a line down 30 seconds splits the room for good, and five smaller ones",
@@ -4057,6 +4050,12 @@
         "date": "2026-12-17"
       },
       {
+        "n": 2007,
+        "head": "BAR DARTS: a reworking",
+        "detail": "\"it has alot of potential but just needs more work\": find what holds it back and fix the worst of it (Zack, phone, 2026-12-16) fable",
+        "date": "2026-12-17"
+      },
+      {
         "n": 2004,
         "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
         "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable",
@@ -4098,14 +4097,9 @@
         "n": 1993,
         "head": "COMET CLASH on a phone, three small ones: CAUGHT is printed across the other team, the catch tip is faint and broken in two, and the end car",
         "date": "2026-12-15"
-      },
-      {
-        "n": 1992,
-        "head": "SKY SPIKE with friends, three small ones: a host who quits hands you a made-up result, a host who leaves at the title leaves you waiting for",
-        "date": "2026-12-15"
       }
     ],
-    "shippedTotal": 1441,
+    "shippedTotal": 1442,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4113,8 +4107,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 4
+      "2026-12-17": 5
     }
   },
-  "changed": "2026-12-17T13:32:07.367Z"
+  "changed": "2026-12-17T14:29:14.950Z"
 }
