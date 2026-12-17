@@ -3744,14 +3744,16 @@
         "detail": "BACK NINE with friends: what row 2003 found and did not fix -- a line down 30 seconds splits the room for good, and five smaller ones",
         "lane": "arcade",
         "since": "2026-12-17 05:30"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2025,
         "head": "promoted (Zack, keyboard, 2026-12-16: \"think and build 3 new party games something fun with friends ... redesign the island for party games ",
-        "detail": "PINATA RIOT, WRONG DOOR, STOMP: the crowd pass nobody ran fable"
-      },
+        "detail": "PINATA RIOT, WRONG DOOR, STOMP: the crowd pass nobody ran fable",
+        "lane": "arcade2",
+        "since": "2026-12-17 05:35"
+      }
+    ],
+    "next": [
       {
         "n": 1984,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, sixth in his order)",
@@ -4074,5 +4076,5 @@
       "2026-12-17": 4
     }
   },
-  "changed": "2026-12-17T11:34:23.389Z"
+  "changed": "2026-12-17T11:39:19.332Z"
 }
