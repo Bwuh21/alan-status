@@ -4013,6 +4013,10 @@
       {
         "n": 2043,
         "head": "Stomp's own dev/check.mjs went red (nightly instrument sweep, 2026-12-17)"
+      },
+      {
+        "n": 2044,
+        "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-17)"
       }
     ],
     "waiting": [
@@ -4112,5 +4116,5 @@
       "2026-12-17": 4
     }
   },
-  "changed": "2026-12-17T13:19:17.668Z"
+  "changed": "2026-12-17T13:32:07.367Z"
 }
