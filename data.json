@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:55:00.000Z",
+  "updated": "2026-12-17T22:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -2213,6 +2213,11 @@
           "text": "Back Nine: a rival's broken planner could freeze the round; first swings now say what the swipe did; every card shows your best (row 1546)",
           "status": "done",
           "note": "Live 2026-12-14. If a bot's shot planner crashes or goes silent for 15 seconds, the bot now takes a plain shot at the pin and the round goes on (before, the round got stuck and NEXT HOLE never lit). On each of your…"
+        },
+        {
+          "text": "Back Nine: a new course every day -- the pins and wind move on every hole, the same for everyone (row 1999)",
+          "status": "done",
+          "note": "Live 2026-12-17. Each hole has five pin spots, each with its own wind, and the date picks one. Any two days differ on at least 6 of the 9 holes; next-door days differ on 8. Everyone plays the same course that day, and…"
         }
       ]
     },
@@ -3735,13 +3740,6 @@
   "stack": {
     "building": [
       {
-        "n": 1999,
-        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
-        "detail": "BACK NINE: one course and the same wind on every hole every visit, so a regular has seen it all in two sessions",
-        "lane": "arcade",
-        "since": "2026-12-17 13:55"
-      },
-      {
         "n": 1979,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, seventh in his order)",
         "detail": "SKY SPIKE: a person's block still cannot stop a BOT's spike",
@@ -3753,13 +3751,15 @@
         "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a ",
         "lane": "arcade2",
         "since": "2026-12-17 15:35"
+      },
+      {
+        "n": 1996,
+        "head": "BARN BURNER with a friend: after a rematch, a host whose page reloads leaves the friend on WAITING FOR THE HOST for good",
+        "lane": "arcade2",
+        "since": "2026-12-17 15:54"
       }
     ],
     "next": [
-      {
-        "n": 1996,
-        "head": "BARN BURNER with a friend: after a rematch, a host whose page reloads leaves the friend on WAITING FOR THE HOST for good"
-      },
       {
         "n": 1653,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4075,6 +4075,12 @@
         "date": "2026-12-17"
       },
       {
+        "n": 1999,
+        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
+        "detail": "BACK NINE: one course and the same wind on every hole every visit, so a regular has seen it all in two sessions",
+        "date": "2026-12-17"
+      },
+      {
         "n": 1994,
         "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh",
         "date": "2026-12-17"
@@ -4090,15 +4096,9 @@
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "COMET CLASH with a friend on a phone line: the guest is 5.4 times rougher than the host",
         "date": "2026-12-16"
-      },
-      {
-        "n": 2012,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "BLENDIN with a friend on a phone line: the guest sees the others move 13 times rougher than the host does",
-        "date": "2026-12-16"
       }
     ],
-    "shippedTotal": 1447,
+    "shippedTotal": 1448,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4106,8 +4106,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 10
+      "2026-12-17": 11
     }
   },
-  "changed": "2026-12-17T21:54:15.434Z"
+  "changed": "2026-12-17T21:59:14.336Z"
 }
