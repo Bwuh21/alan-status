@@ -3742,18 +3742,22 @@
         "detail": "BARN BURNER with a friend: in ordinary play the OTHER skaters on the guest's screen jerk 5-9 times a skater-second on phone data and slower lines, against about 0.1 on the host",
         "lane": "arcade2",
         "since": "2026-12-17 13:55"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1979,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, seventh in his order)",
-        "detail": "SKY SPIKE: a person's block still cannot stop a BOT's spike"
+        "detail": "SKY SPIKE: a person's block still cannot stop a BOT's spike",
+        "lane": "arcade",
+        "since": "2026-12-17 13:59"
       },
       {
         "n": 1994,
-        "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh"
-      },
+        "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh",
+        "lane": "arcade2",
+        "since": "2026-12-17 13:59"
+      }
+    ],
+    "next": [
       {
         "n": 1995,
         "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a "
@@ -4106,5 +4110,5 @@
       "2026-12-17": 8
     }
   },
-  "changed": "2026-12-17T19:59:14.289Z"
+  "changed": "2026-12-17T20:04:15.095Z"
 }
