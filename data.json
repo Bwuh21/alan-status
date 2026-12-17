@@ -3977,6 +3977,10 @@
       {
         "n": 2034,
         "head": "GnomeWatch's own dev/check.mjs went red (nightly instrument sweep, 2026-12-17)"
+      },
+      {
+        "n": 2035,
+        "head": "IceHockey's own dev/check.mjs went red (nightly instrument sweep, 2026-12-17)"
       }
     ],
     "waiting": [
@@ -4076,5 +4080,5 @@
       "2026-12-17": 4
     }
   },
-  "changed": "2026-12-17T11:39:19.332Z"
+  "changed": "2026-12-17T11:44:19.709Z"
 }
