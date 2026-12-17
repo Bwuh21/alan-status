@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:30:00.000Z",
+  "updated": "2026-12-17T21:55:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -2060,6 +2060,11 @@
           "text": "Riposte: nothing checked that a guest is freed when the host goes quiet, or that a phone back from the background keeps its friend (row 1525)",
           "status": "done",
           "note": "Live 12-14 (no game change was needed). Two new checks. If the host goes silent mid-bout, the guest sees THE HOST LEFT and plays on against a bot after 10 seconds. A phone hidden for 15 seconds comes back still with its…"
+        },
+        {
+          "text": "Skin Kick with friends: a friend's screamer never counted, a friend's trick never fooled a bot, and only the host was told someone left (row 1994)",
+          "status": "done",
+          "note": "Live 12-17. A friend's full wind-up now says SCREAMER on every screen and counts under BIG SHOTS on every end card; the host's own still counts once. A friend's fake now fools a bot right in front of them (grey ring,…"
         }
       ]
     },
@@ -3744,12 +3749,6 @@
         "since": "2026-12-17 13:59"
       },
       {
-        "n": 1994,
-        "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh",
-        "lane": "arcade2",
-        "since": "2026-12-17 13:59"
-      },
-      {
         "n": 1995,
         "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a ",
         "lane": "arcade2",
@@ -4076,6 +4075,11 @@
         "date": "2026-12-17"
       },
       {
+        "n": 1994,
+        "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh",
+        "date": "2026-12-17"
+      },
+      {
         "n": 1984,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, sixth in his order)",
         "detail": "BARN BURNER with a friend: in ordinary play the OTHER skaters on the guest's screen jerk 5-9 times a skater-second on phone data and slower lines, against about 0.1 on the host",
@@ -4092,14 +4096,9 @@
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "BLENDIN with a friend on a phone line: the guest sees the others move 13 times rougher than the host does",
         "date": "2026-12-16"
-      },
-      {
-        "n": 2006,
-        "head": "EVERY GAME WITH FRIENDS: one measured table of how smooth each is on a phone line, worst first, so the next rows are his goal and not a gues",
-        "date": "2026-12-16"
       }
     ],
-    "shippedTotal": 1446,
+    "shippedTotal": 1447,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4107,8 +4106,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 9
+      "2026-12-17": 10
     }
   },
-  "changed": "2026-12-17T21:39:18.798Z"
+  "changed": "2026-12-17T21:54:15.434Z"
 }
