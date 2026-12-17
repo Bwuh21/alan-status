@@ -3748,13 +3748,15 @@
         "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh",
         "lane": "arcade2",
         "since": "2026-12-17 13:59"
+      },
+      {
+        "n": 1995,
+        "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a ",
+        "lane": "arcade2",
+        "since": "2026-12-17 15:35"
       }
     ],
     "next": [
-      {
-        "n": 1995,
-        "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a "
-      },
       {
         "n": 1996,
         "head": "BARN BURNER with a friend: after a rematch, a host whose page reloads leaves the friend on WAITING FOR THE HOST for good"
@@ -4108,5 +4110,5 @@
       "2026-12-17": 9
     }
   },
-  "changed": "2026-12-17T21:04:20.123Z"
+  "changed": "2026-12-17T21:39:18.798Z"
 }
