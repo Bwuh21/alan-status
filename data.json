@@ -3728,18 +3728,23 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1999,
         "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
-        "detail": "BACK NINE: one course and the same wind on every hole every visit, so a regular has seen it all in two sessions"
+        "detail": "BACK NINE: one course and the same wind on every hole every visit, so a regular has seen it all in two sessions",
+        "lane": "arcade",
+        "since": "2026-12-17 13:55"
       },
       {
         "n": 1984,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, sixth in his order)",
-        "detail": "BARN BURNER with a friend: in ordinary play the OTHER skaters on the guest's screen jerk 5-9 times a skater-second on phone data and slower lines, against about 0.1 on the host"
-      },
+        "detail": "BARN BURNER with a friend: in ordinary play the OTHER skaters on the guest's screen jerk 5-9 times a skater-second on phone data and slower lines, against about 0.1 on the host",
+        "lane": "arcade2",
+        "since": "2026-12-17 13:55"
+      }
+    ],
+    "next": [
       {
         "n": 1979,
         "head": "promoted (Zack, keyboard, 2026-12-15: sports audit, seventh in his order)",
@@ -4101,5 +4106,5 @@
       "2026-12-17": 8
     }
   },
-  "changed": "2026-12-17T16:44:14.993Z"
+  "changed": "2026-12-17T19:59:14.289Z"
 }
