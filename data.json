@@ -3764,13 +3764,6 @@
         "since": "2026-12-18 00:04"
       },
       {
-        "n": 1666,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Back Nine: the check the queue names tests a game that no longer exists",
-        "lane": "arcade2",
-        "since": "2026-12-18 00:00"
-      },
-      {
         "n": 1667,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Back Nine: six real screens, not six frames",
@@ -4011,6 +4004,12 @@
     ],
     "shipped": [
       {
+        "n": 1666,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Back Nine: the check the queue names tests a game that no longer exists",
+        "date": "2026-12-18"
+      },
+      {
         "n": 2025,
         "head": "promoted (Zack, keyboard, 2026-12-16: \"think and build 3 new party games something fun with friends ... redesign the island for party games ",
         "detail": "PINATA RIOT, WRONG DOOR, STOMP: the crowd pass nobody ran fable",
@@ -4074,23 +4073,18 @@
         "n": 1996,
         "head": "BARN BURNER with a friend: after a rematch, a host whose page reloads leaves the friend on WAITING FOR THE HOST for good",
         "date": "2026-12-17"
-      },
-      {
-        "n": 1995,
-        "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a ",
-        "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1456,
+    "shippedTotal": 1457,
     "shippedOn": {
-      "2026-12-11": 11,
       "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 19
+      "2026-12-17": 19,
+      "2026-12-18": 1
     }
   },
-  "changed": "2026-12-18T06:09:15.899Z"
+  "changed": "2026-12-18T07:19:15.789Z"
 }
