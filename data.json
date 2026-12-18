@@ -3769,14 +3769,16 @@
         "detail": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable",
         "lane": "arcade",
         "since": "2026-12-18 02:45"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1685,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-30)"
-      },
+        "detail": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-30)",
+        "lane": "arcade",
+        "since": "2026-12-18 03:04"
+      }
+    ],
+    "next": [
       {
         "n": 1704,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4072,5 +4074,5 @@
       "2026-12-18": 4
     }
   },
-  "changed": "2026-12-18T09:04:15.552Z"
+  "changed": "2026-12-18T09:09:15.471Z"
 }
