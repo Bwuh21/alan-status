@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:20:00.000Z",
+  "updated": "2026-12-18T08:40:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -3750,13 +3750,6 @@
   "stack": {
     "building": [
       {
-        "n": 1657,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Team picker: Splatflag and Second Wind in their own teams too",
-        "lane": "arcade",
-        "since": "2026-12-18 00:04"
-      },
-      {
         "n": 1667,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Back Nine: six real screens, not six frames",
@@ -4013,6 +4006,12 @@
         "date": "2026-12-18"
       },
       {
+        "n": 1657,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Team picker: Splatflag and Second Wind in their own teams too",
+        "date": "2026-12-18"
+      },
+      {
         "n": 2025,
         "head": "promoted (Zack, keyboard, 2026-12-16: \"think and build 3 new party games something fun with friends ... redesign the island for party games ",
         "detail": "PINATA RIOT, WRONG DOOR, STOMP: the crowd pass nobody ran fable",
@@ -4065,15 +4064,9 @@
         "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
         "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable",
         "date": "2026-12-17"
-      },
-      {
-        "n": 1999,
-        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
-        "detail": "BACK NINE: one course and the same wind on every hole every visit, so a regular has seen it all in two sessions",
-        "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1458,
+    "shippedTotal": 1459,
     "shippedOn": {
       "2026-12-12": 8,
       "2026-12-13": 13,
@@ -4081,8 +4074,8 @@
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
-      "2026-12-18": 2
+      "2026-12-18": 3
     }
   },
-  "changed": "2026-12-18T07:49:18.219Z"
+  "changed": "2026-12-18T08:44:14.480Z"
 }
