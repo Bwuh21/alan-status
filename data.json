@@ -3936,6 +3936,10 @@
       {
         "n": 2044,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-17)"
+      },
+      {
+        "n": 2059,
+        "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-18)"
       }
     ],
     "waiting": [
@@ -4039,5 +4043,5 @@
       "2026-12-18": 12
     }
   },
-  "changed": "2026-12-18T10:54:19.131Z"
+  "changed": "2026-12-18T11:24:19.555Z"
 }
