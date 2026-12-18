@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:40:00.000Z",
+  "updated": "2026-12-18T09:40:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1423,6 +1423,11 @@
           "text": "Team picker: fast taps on a slow link no longer flash the wrong team",
           "status": "done",
           "note": "Live 11-30 (row 1308). On a slow connection, tapping one team, the other, then back again could flash the middle team for a moment after you'd already moved, and pressing READY right after a team change could throw your…"
+        },
+        {
+          "text": "Team picker on a sideways phone, and READY in reach with eight or ten players (row 1704)",
+          "status": "done",
+          "note": "Live 2026-12-18 (row 1704). On a phone held sideways the team screen used to wrap each team onto two rows with a scroll, and the HOST tag sat on top of the host's name. Now each team is one clean row across a wider box…"
         },
         {
           "text": "Six more games fill a sideways phone (DoubleOut, HordeNight, LaneDay, Pinball, TopplePull, WreckingBall)",
@@ -3757,13 +3762,6 @@
         "since": "2026-12-18 01:25"
       },
       {
-        "n": 1704,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "the six-player team screen SIDEWAYS, and 4v4 with eight real players",
-        "lane": "arcade",
-        "since": "2026-12-18 03:29"
-      },
-      {
         "n": 1731,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "CHECKS: party-check.mjs is red inside Shove Off on the build BEFORE row 1709 too -- guests barely move, no champion (found by row 1709, 2026-11-30) fable region-lobby",
@@ -3982,6 +3980,12 @@
         "date": "2026-12-18"
       },
       {
+        "n": 1704,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "the six-player team screen SIDEWAYS, and 4v4 with eight real players",
+        "date": "2026-12-18"
+      },
+      {
         "n": 1685,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-30)",
@@ -4040,15 +4044,9 @@
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "TRAPDOORS with a friend on a phone line: the guest is 2.6 times rougher than the host",
         "date": "2026-12-17"
-      },
-      {
-        "n": 2015,
-        "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
-        "detail": "SECOND WIND with a friend on a phone line: the guest is 4.4 times rougher than the host",
-        "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1463,
+    "shippedTotal": 1464,
     "shippedOn": {
       "2026-12-12": 8,
       "2026-12-13": 13,
@@ -4056,8 +4054,8 @@
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
-      "2026-12-18": 7
+      "2026-12-18": 8
     }
   },
-  "changed": "2026-12-18T09:39:17.176Z"
+  "changed": "2026-12-18T10:14:15.174Z"
 }
