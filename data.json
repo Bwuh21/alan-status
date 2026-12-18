@@ -3767,14 +3767,16 @@
         "detail": "Party launch harnesses tap the host button that lobby mode hid behind the Create tab: 10 of them cannot open a room",
         "lane": "arcade",
         "since": "2026-12-18 04:15"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1752,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Row 737's guest-toast check cannot start Volleyball: the toast never shows and no solo run is recorded, the same on the unchanged lobby"
-      },
+        "detail": "Row 737's guest-toast check cannot start Volleyball: the toast never shows and no solo run is recorded, the same on the unchanged lobby",
+        "lane": "arcade",
+        "since": "2026-12-18 04:44"
+      }
+    ],
+    "next": [
       {
         "n": 1756,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4035,5 +4037,5 @@
       "2026-12-18": 12
     }
   },
-  "changed": "2026-12-18T10:44:15.110Z"
+  "changed": "2026-12-18T10:49:18.320Z"
 }
