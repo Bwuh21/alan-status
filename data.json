@@ -3760,13 +3760,6 @@
   "stack": {
     "building": [
       {
-        "n": 1756,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Splatflag: tutorial-gate-check's \"real input finished move and shoot\" step fails",
-        "lane": "arcade2",
-        "since": "2026-12-18 04:51"
-      },
-      {
         "n": 2059,
         "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-18)",
         "lane": "arcade2",
@@ -3969,6 +3962,12 @@
         "date": "2026-12-18"
       },
       {
+        "n": 1756,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Splatflag: tutorial-gate-check's \"real input finished move and shoot\" step fails",
+        "date": "2026-12-18"
+      },
+      {
         "n": 1752,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Row 737's guest-toast check cannot start Volleyball: the toast never shows and no solo run is recorded, the same on the unchanged lobby",
@@ -4009,15 +4008,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable",
         "date": "2026-12-18"
-      },
-      {
-        "n": 1671,
-        "head": "row 1654's per-page wait already turned the HUD step green; canary via GAME_SRC goes red with a real colour)",
-        "detail": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing) -- Team picker check: the HUD-colour step reads nothing on Ice Hockey, before row 1308 too",
-        "date": "2026-12-18"
       }
     ],
-    "shippedTotal": 1472,
+    "shippedTotal": 1473,
     "shippedOn": {
       "2026-12-12": 8,
       "2026-12-13": 13,
@@ -4025,8 +4018,8 @@
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
-      "2026-12-18": 16
+      "2026-12-18": 17
     }
   },
-  "changed": "2026-12-18T12:49:16.645Z"
+  "changed": "2026-12-18T13:39:15.011Z"
 }
