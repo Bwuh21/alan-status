@@ -3755,13 +3755,6 @@
   "stack": {
     "building": [
       {
-        "n": 1670,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Skin Kick: measure a friend's body on the guest's screen in 2v2 and 3v3 (row 1427 measured 1v1 only)",
-        "lane": "arcade2",
-        "since": "2026-12-18 01:25"
-      },
-      {
         "n": 1731,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "CHECKS: party-check.mjs is red inside Shove Off on the build BEFORE row 1709 too -- guests barely move, no champion (found by row 1709, 2026-11-30) fable region-lobby",
@@ -4007,6 +4000,12 @@
         "date": "2026-12-18"
       },
       {
+        "n": 1670,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Skin Kick: measure a friend's body on the guest's screen in 2v2 and 3v3 (row 1427 measured 1v1 only)",
+        "date": "2026-12-18"
+      },
+      {
         "n": 1667,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Back Nine: six real screens, not six frames",
@@ -4023,15 +4022,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Team picker: Splatflag and Second Wind in their own teams too",
         "date": "2026-12-18"
-      },
-      {
-        "n": 2025,
-        "head": "promoted (Zack, keyboard, 2026-12-16: \"think and build 3 new party games something fun with friends ... redesign the island for party games ",
-        "detail": "PINATA RIOT, WRONG DOOR, STOMP: the crowd pass nobody ran fable",
-        "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1467,
+    "shippedTotal": 1468,
     "shippedOn": {
       "2026-12-12": 8,
       "2026-12-13": 13,
@@ -4039,8 +4032,8 @@
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
-      "2026-12-18": 11
+      "2026-12-18": 12
     }
   },
-  "changed": "2026-12-18T10:39:15.642Z"
+  "changed": "2026-12-18T10:44:15.110Z"
 }
