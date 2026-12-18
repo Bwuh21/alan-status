@@ -3764,13 +3764,6 @@
         "since": "2026-12-18 01:25"
       },
       {
-        "n": 1671,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Team picker check: the HUD-colour step reads nothing on Ice Hockey, before row 1308 too",
-        "lane": "arcade",
-        "since": "2026-12-18 01:44"
-      },
-      {
         "n": 1675,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable",
@@ -4002,6 +3995,12 @@
         "date": "2026-12-18"
       },
       {
+        "n": 1671,
+        "head": "row 1654's per-page wait already turned the HUD step green; canary via GAME_SRC goes red with a real colour)",
+        "detail": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing) -- Team picker check: the HUD-colour step reads nothing on Ice Hockey, before row 1308 too",
+        "date": "2026-12-18"
+      },
+      {
         "n": 1666,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Back Nine: the check the queue names tests a game that no longer exists",
@@ -4060,15 +4059,9 @@
         "head": "BAR DARTS: a reworking",
         "detail": "\"it has alot of potential but just needs more work\": find what holds it back and fix the worst of it (Zack, phone, 2026-12-16) fable",
         "date": "2026-12-17"
-      },
-      {
-        "n": 2004,
-        "head": "BAR AIR HOCKEY with a friend on phones: both mallets lagged and glitched in a real match",
-        "detail": "measure it on a slow line and fix BOTH (Zack, phone, 2026-12-16) fable",
-        "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1459,
+    "shippedTotal": 1460,
     "shippedOn": {
       "2026-12-12": 8,
       "2026-12-13": 13,
@@ -4076,8 +4069,8 @@
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
-      "2026-12-18": 3
+      "2026-12-18": 4
     }
   },
-  "changed": "2026-12-18T08:49:17.655Z"
+  "changed": "2026-12-18T09:04:15.552Z"
 }
