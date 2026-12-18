@@ -3923,6 +3923,10 @@
       {
         "n": 2044,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-17)"
+      },
+      {
+        "n": 2061,
+        "head": "PinataRiot's own dev/check.mjs went red (nightly instrument sweep, 2026-12-18)"
       }
     ],
     "waiting": [
@@ -4026,5 +4030,5 @@
       "2026-12-18": 15
     }
   },
-  "changed": "2026-12-18T12:09:16.384Z"
+  "changed": "2026-12-18T12:34:17.819Z"
 }
