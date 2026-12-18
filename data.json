@@ -3774,14 +3774,16 @@
         "detail": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-01)",
         "lane": "arcade",
         "since": "2026-12-18 03:34"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1751,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Party launch harnesses tap the host button that lobby mode hid behind the Create tab: 10 of them cannot open a room"
-      },
+        "detail": "Party launch harnesses tap the host button that lobby mode hid behind the Create tab: 10 of them cannot open a room",
+        "lane": "arcade",
+        "since": "2026-12-18 04:15"
+      }
+    ],
+    "next": [
       {
         "n": 1752,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4057,5 +4059,5 @@
       "2026-12-18": 8
     }
   },
-  "changed": "2026-12-18T10:14:15.174Z"
+  "changed": "2026-12-18T10:19:16.039Z"
 }
