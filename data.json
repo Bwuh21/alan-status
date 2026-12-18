@@ -3755,13 +3755,6 @@
         "detail": "Team picker: the guest's seat can drop during the 12 s not-ready wait, so their Ready never starts the bell",
         "lane": "arcade",
         "since": "2026-12-17 17:19"
-      },
-      {
-        "n": 1663,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Hangtime: 3v3 on the half court (PASS has to choose between two teammates first) fable",
-        "lane": "arcade2",
-        "since": "2026-12-17 17:24"
       }
     ],
     "next": [
@@ -4087,7 +4080,7 @@
         "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1453,
+    "shippedTotal": 1454,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4095,8 +4088,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 16
+      "2026-12-17": 17
     }
   },
-  "changed": "2026-12-18T01:49:15.975Z"
+  "changed": "2026-12-18T01:54:16.860Z"
 }
