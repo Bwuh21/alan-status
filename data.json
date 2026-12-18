@@ -3769,14 +3769,16 @@
         "detail": "Skin Kick: measure a friend's body on the guest's screen in 2v2 and 3v3 (row 1427 measured 1v1 only)",
         "lane": "arcade2",
         "since": "2026-12-18 01:25"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1671,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Team picker check: the HUD-colour step reads nothing on Ice Hockey, before row 1308 too"
-      },
+        "detail": "Team picker check: the HUD-colour step reads nothing on Ice Hockey, before row 1308 too",
+        "lane": "arcade",
+        "since": "2026-12-18 01:44"
+      }
+    ],
+    "next": [
       {
         "n": 1675,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4082,5 +4084,5 @@
       "2026-12-18": 2
     }
   },
-  "changed": "2026-12-18T07:29:16.954Z"
+  "changed": "2026-12-18T07:49:18.219Z"
 }
