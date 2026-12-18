@@ -3767,6 +3767,12 @@
         "detail": "ARCADE: two launch pads on Party Planet have a game board's posts standing on their lit deck",
         "lane": "arcade",
         "since": "2026-12-18 05:50"
+      },
+      {
+        "n": 2059,
+        "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-18)",
+        "lane": "arcade2",
+        "since": "2026-12-18 06:04"
       }
     ],
     "next": [
@@ -3917,10 +3923,6 @@
       {
         "n": 2044,
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-17)"
-      },
-      {
-        "n": 2059,
-        "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-18)"
       }
     ],
     "waiting": [
@@ -4024,5 +4026,5 @@
       "2026-12-18": 15
     }
   },
-  "changed": "2026-12-18T12:04:17.449Z"
+  "changed": "2026-12-18T12:09:16.384Z"
 }
