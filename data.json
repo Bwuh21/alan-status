@@ -3769,14 +3769,16 @@
         "detail": "Team picker check: the HUD-colour step reads nothing on Ice Hockey, before row 1308 too",
         "lane": "arcade",
         "since": "2026-12-18 01:44"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1675,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable"
-      },
+        "detail": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable",
+        "lane": "arcade",
+        "since": "2026-12-18 02:45"
+      }
+    ],
+    "next": [
       {
         "n": 1685,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4077,5 +4079,5 @@
       "2026-12-18": 3
     }
   },
-  "changed": "2026-12-18T08:44:14.480Z"
+  "changed": "2026-12-18T08:49:17.655Z"
 }
