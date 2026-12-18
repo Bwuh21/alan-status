@@ -3750,13 +3750,6 @@
   "stack": {
     "building": [
       {
-        "n": 1667,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Back Nine: six real screens, not six frames",
-        "lane": "arcade2",
-        "since": "2026-12-18 00:04"
-      },
-      {
         "n": 1670,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Skin Kick: measure a friend's body on the guest's screen in 2v2 and 3v3 (row 1427 measured 1v1 only)",
@@ -4003,6 +3996,12 @@
         "date": "2026-12-18"
       },
       {
+        "n": 1667,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Back Nine: six real screens, not six frames",
+        "date": "2026-12-18"
+      },
+      {
         "n": 1666,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Back Nine: the check the queue names tests a game that no longer exists",
@@ -4055,15 +4054,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
         "detail": "BACK NINE with friends: what row 2003 found and did not fix -- a line down 30 seconds splits the room for good, and five smaller ones",
         "date": "2026-12-17"
-      },
-      {
-        "n": 2007,
-        "head": "BAR DARTS: a reworking",
-        "detail": "\"it has alot of potential but just needs more work\": find what holds it back and fix the worst of it (Zack, phone, 2026-12-16) fable",
-        "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1460,
+    "shippedTotal": 1461,
     "shippedOn": {
       "2026-12-12": 8,
       "2026-12-13": 13,
@@ -4071,8 +4064,8 @@
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
-      "2026-12-18": 4
+      "2026-12-18": 5
     }
   },
-  "changed": "2026-12-18T09:09:15.471Z"
+  "changed": "2026-12-18T09:24:14.957Z"
 }
