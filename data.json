@@ -3750,13 +3750,6 @@
   "stack": {
     "building": [
       {
-        "n": 2023,
-        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\")",
-        "detail": "BACK NINE: three new holes, as a fourth stretch on the title card fable",
-        "lane": "arcade",
-        "since": "2026-12-17 17:15"
-      },
-      {
         "n": 1654,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Team picker: the guest's seat can drop during the 12 s not-ready wait, so their Ready never starts the bell",
@@ -4025,6 +4018,12 @@
         "date": "2026-12-17"
       },
       {
+        "n": 2023,
+        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\")",
+        "detail": "BACK NINE: three new holes, as a fourth stretch on the title card fable",
+        "date": "2026-12-17"
+      },
+      {
         "n": 2017,
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "THE ROOM with friends: a guest who reloads is locked out of his own match, and a 10 second line break ends a bar-table match with no word",
@@ -4081,14 +4080,9 @@
         "n": 1995,
         "head": "HANGTIME, three small ones: the old room-code button inside the arcade, a coaching card that says shoot to a player without the ball, and a ",
         "date": "2026-12-17"
-      },
-      {
-        "n": 1994,
-        "head": "SKIN KICK with friends, three small ones: a friend's big shot is never a SCREAMER, a friend's trick never fools a bot, and nobody is told wh",
-        "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1452,
+    "shippedTotal": 1453,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4096,8 +4090,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 15
+      "2026-12-17": 16
     }
   },
-  "changed": "2026-12-18T00:24:15.405Z"
+  "changed": "2026-12-18T01:44:16.342Z"
 }
