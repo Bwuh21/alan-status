@@ -3757,24 +3757,28 @@
         "since": "2026-12-18 00:00"
       },
       {
+        "n": 1657,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Team picker: Splatflag and Second Wind in their own teams too",
+        "lane": "arcade",
+        "since": "2026-12-18 00:04"
+      },
+      {
         "n": 1666,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Back Nine: the check the queue names tests a game that no longer exists",
         "lane": "arcade2",
         "since": "2026-12-18 00:00"
-      }
-    ],
-    "next": [
-      {
-        "n": 1657,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Team picker: Splatflag and Second Wind in their own teams too"
       },
       {
         "n": 1667,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Back Nine: six real screens, not six frames"
-      },
+        "detail": "Back Nine: six real screens, not six frames",
+        "lane": "arcade2",
+        "since": "2026-12-18 00:04"
+      }
+    ],
+    "next": [
       {
         "n": 1670,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4088,5 +4092,5 @@
       "2026-12-17": 19
     }
   },
-  "changed": "2026-12-18T06:04:14.096Z"
+  "changed": "2026-12-18T06:09:15.899Z"
 }
