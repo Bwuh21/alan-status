@@ -3757,18 +3757,18 @@
         "since": "2026-12-18 01:25"
       },
       {
-        "n": 1675,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable",
-        "lane": "arcade",
-        "since": "2026-12-18 02:45"
-      },
-      {
         "n": 1685,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-30)",
         "lane": "arcade",
         "since": "2026-12-18 03:04"
+      },
+      {
+        "n": 1731,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "CHECKS: party-check.mjs is red inside Shove Off on the build BEFORE row 1709 too -- guests barely move, no champion (found by row 1709, 2026-11-30) fable region-lobby",
+        "lane": "arcade2",
+        "since": "2026-12-18 03:24"
       }
     ],
     "next": [
@@ -3776,11 +3776,6 @@
         "n": 1704,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "the six-player team screen SIDEWAYS, and 4v4 with eight real players"
-      },
-      {
-        "n": 1731,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "CHECKS: party-check.mjs is red inside Shove Off on the build BEFORE row 1709 too -- guests barely move, no champion (found by row 1709, 2026-11-30) fable region-lobby"
       },
       {
         "n": 1746,
@@ -3990,6 +3985,12 @@
         "date": "2026-12-18"
       },
       {
+        "n": 1675,
+        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
+        "detail": "Hangtime: does the aura stay upright when the body lays out or tumbles? Photograph it first fable",
+        "date": "2026-12-18"
+      },
+      {
         "n": 1671,
         "head": "row 1654's per-page wait already turned the HUD step green; canary via GAME_SRC goes red with a real colour)",
         "detail": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing) -- Team picker check: the HUD-colour step reads nothing on Ice Hockey, before row 1308 too",
@@ -4048,15 +4049,9 @@
         "head": "promoted (Zack, phone, 2026-12-16: friends smooth)",
         "detail": "LIVEWIRE with a friend on a phone line: the guest is 4.4 times rougher than the host",
         "date": "2026-12-17"
-      },
-      {
-        "n": 2008,
-        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\", on the golf dive)",
-        "detail": "BACK NINE with friends: what row 2003 found and did not fix -- a line down 30 seconds splits the room for good, and five smaller ones",
-        "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1461,
+    "shippedTotal": 1462,
     "shippedOn": {
       "2026-12-12": 8,
       "2026-12-13": 13,
@@ -4064,8 +4059,8 @@
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
-      "2026-12-18": 5
+      "2026-12-18": 6
     }
   },
-  "changed": "2026-12-18T09:24:14.957Z"
+  "changed": "2026-12-18T09:29:15.285Z"
 }
