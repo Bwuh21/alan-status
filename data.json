@@ -3774,14 +3774,16 @@
         "detail": "Row 737's guest-toast check cannot start Volleyball: the toast never shows and no solo run is recorded, the same on the unchanged lobby",
         "lane": "arcade",
         "since": "2026-12-18 04:44"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1756,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Splatflag: tutorial-gate-check's \"real input finished move and shoot\" step fails"
-      },
+        "detail": "Splatflag: tutorial-gate-check's \"real input finished move and shoot\" step fails",
+        "lane": "arcade2",
+        "since": "2026-12-18 04:51"
+      }
+    ],
+    "next": [
       {
         "n": 1775,
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
@@ -4037,5 +4039,5 @@
       "2026-12-18": 12
     }
   },
-  "changed": "2026-12-18T10:49:18.320Z"
+  "changed": "2026-12-18T10:54:19.131Z"
 }
