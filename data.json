@@ -3748,15 +3748,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1654,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "Team picker: the guest's seat can drop during the 12 s not-ready wait, so their Ready never starts the bell",
-        "lane": "arcade",
-        "since": "2026-12-17 17:19"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 2024,
@@ -4080,7 +4072,7 @@
         "date": "2026-12-17"
       }
     ],
-    "shippedTotal": 1454,
+    "shippedTotal": 1455,
     "shippedOn": {
       "2026-12-11": 11,
       "2026-12-12": 8,
@@ -4088,8 +4080,8 @@
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
-      "2026-12-17": 17
+      "2026-12-17": 18
     }
   },
-  "changed": "2026-12-18T01:54:16.860Z"
+  "changed": "2026-12-18T03:04:16.927Z"
 }
