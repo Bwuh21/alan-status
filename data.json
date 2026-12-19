@@ -3775,12 +3775,6 @@
   "stack": {
     "building": [
       {
-        "n": 2062,
-        "head": "promoted TRAP DOORS with a friend: most matches never end on the friend's screen, stuck on the last round with no winner",
-        "lane": "arcade",
-        "since": "2026-12-18 22:35"
-      },
-      {
         "n": 2064,
         "head": "promoted HANGTIME with friends: a leading pair can pass forever to run out the game, and after a rematch a friend's screen goes silent",
         "lane": "arcade",
@@ -3972,6 +3966,11 @@
         "date": "2026-12-19"
       },
       {
+        "n": 2062,
+        "head": "promoted TRAP DOORS with a friend: most matches never end on the friend's screen, stuck on the last round with no winner",
+        "date": "2026-12-19"
+      },
+      {
         "n": 2063,
         "head": "promoted SKY SPIKE with friends: a friend who tosses a serve and leaves freezes the match for everyone; and every teammate is told the ball ",
         "date": "2026-12-18"
@@ -4026,15 +4025,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-01)",
         "date": "2026-12-18"
-      },
-      {
-        "n": 1731,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "CHECKS: party-check.mjs is red inside Shove Off on the build BEFORE row 1709 too -- guests barely move, no champion (found by row 1709, 2026-11-30) fable region-lobby",
-        "date": "2026-12-18"
       }
     ],
-    "shippedTotal": 1476,
+    "shippedTotal": 1477,
     "shippedOn": {
       "2026-12-13": 13,
       "2026-12-14": 36,
@@ -4042,8 +4035,8 @@
       "2026-12-16": 6,
       "2026-12-17": 19,
       "2026-12-18": 19,
-      "2026-12-19": 1
+      "2026-12-19": 2
     }
   },
-  "changed": "2026-12-19T06:14:14.238Z"
+  "changed": "2026-12-19T06:19:15.624Z"
 }
