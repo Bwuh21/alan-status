@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:45:00.000Z",
+  "updated": "2026-12-19T07:00:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -45,6 +45,11 @@
           "text": "Shove Off: every match was the same -- a twist from the match seed, and the pictures retaken (row 1965)",
           "status": "done",
           "note": "Live 2026-12-14, read back off the domain. Every match now bends one rule: low gravity, slick rock, heavy hitters, or the rock crumbling from the start. The twists had been there since launch but only kicked in from…"
+        },
+        {
+          "text": "Shove Off: after AGAIN the hits went silent -- sounds, sparks, shake and callouts back on every rematch (row 2066)",
+          "status": "done",
+          "note": "Live 2026-12-19, GitHub says the deploy succeeded. On your own, every match after the first showed 0 of its 14 hits: no thump, no spark, no shake. Now all three matches in a row show 14 of 14. With a friend it was…"
         },
         {
           "text": "Toy Fury: one game mode for now, the race (Zack 2026-12-12, row 1940)",
@@ -3779,12 +3784,6 @@
         "head": "promoted HANGTIME with friends: a leading pair can pass forever to run out the game, and after a rematch a friend's screen goes silent",
         "lane": "arcade",
         "since": "2026-12-18 22:39"
-      },
-      {
-        "n": 2066,
-        "head": "promoted SHOVE OFF: after a rematch the hit sounds, sparks, shake and callouts are dead",
-        "lane": "arcade2",
-        "since": "2026-12-18 23:15"
       }
     ],
     "next": [
@@ -3961,6 +3960,11 @@
     ],
     "shipped": [
       {
+        "n": 2066,
+        "head": "promoted SHOVE OFF: after a rematch the hit sounds, sparks, shake and callouts are dead",
+        "date": "2026-12-19"
+      },
+      {
         "n": 2065,
         "head": "promoted SKIN KICK with friends: a friend can be knocked down only once, shoves land for a friend but miss for the host, and a rematch can l",
         "date": "2026-12-19"
@@ -4019,15 +4023,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "Party launch harnesses tap the host button that lobby mode hid behind the Create tab: 10 of them cannot open a room",
         "date": "2026-12-18"
-      },
-      {
-        "n": 1746,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-01)",
-        "date": "2026-12-18"
       }
     ],
-    "shippedTotal": 1477,
+    "shippedTotal": 1478,
     "shippedOn": {
       "2026-12-13": 13,
       "2026-12-14": 36,
@@ -4035,8 +4033,8 @@
       "2026-12-16": 6,
       "2026-12-17": 19,
       "2026-12-18": 19,
-      "2026-12-19": 2
+      "2026-12-19": 3
     }
   },
-  "changed": "2026-12-19T06:19:15.624Z"
+  "changed": "2026-12-19T06:49:15.563Z"
 }
