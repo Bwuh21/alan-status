@@ -3943,6 +3943,10 @@
       {
         "n": 2074,
         "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-12-19)"
+      },
+      {
+        "n": 2076,
+        "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
       }
     ],
     "waiting": [
@@ -4040,5 +4044,5 @@
       "2026-12-19": 4
     }
   },
-  "changed": "2026-12-19T12:14:15.159Z"
+  "changed": "2026-12-19T12:49:16.332Z"
 }
