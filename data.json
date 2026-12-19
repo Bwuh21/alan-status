@@ -3931,6 +3931,10 @@
       {
         "n": 2061,
         "head": "PinataRiot's own dev/check.mjs went red (nightly instrument sweep, 2026-12-18)"
+      },
+      {
+        "n": 2074,
+        "head": "LiveWire's own check.mjs went red (nightly instrument sweep, 2026-12-19)"
       }
     ],
     "waiting": [
@@ -4028,5 +4032,5 @@
       "2026-12-19": 4
     }
   },
-  "changed": "2026-12-19T08:19:15.163Z"
+  "changed": "2026-12-19T11:54:16.489Z"
 }
