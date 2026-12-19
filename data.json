@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:45:00.000Z",
+  "updated": "2026-12-19T05:15:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1940,6 +1940,11 @@
           "note": "Live 12-15. If the host closes the tab mid-match, your screen now says THE HOST LEFT with the score as it stood, no win or lose, no jingle, and nothing is saved or sent. If they leave before PLAY or between matches, the…"
         },
         {
+          "text": "Sky Spike with friends: a friend leaving mid-serve froze the match, every teammate was told the ball was theirs, the pass word said EARLY when you were late, and a friend's aim ring pointed the wrong way mid-jump (row 2063)",
+          "status": "done",
+          "note": "Live 12-18. If a friend leaves while tossing a serve, a bot now finishes the toss and the match plays on. Before the fix the score stuck at 0-0. Leaving at the toss, mid-rally and on match point was tried 5 times each…"
+        },
+        {
           "text": "Comet Clash on a phone, three small ones: CAUGHT was printed across the other team, the catch tip was faint and broken in two, and the end card stated a rule wrong (row 1993)",
           "status": "done",
           "note": "Live 12-15. The CAUGHT / STAR COMET banner now looks for a spot where nobody stands: the strip between the two teams first, and if a player is there it slides along the court or gets a little smaller instead of sitting…"
@@ -3766,12 +3771,6 @@
         "since": "2026-12-18 22:35"
       },
       {
-        "n": 2063,
-        "head": "promoted SKY SPIKE with friends: a friend who tosses a serve and leaves freezes the match for everyone; and every teammate is told the ball ",
-        "lane": "arcade2",
-        "since": "2026-12-18 22:35"
-      },
-      {
         "n": 2064,
         "head": "promoted HANGTIME with friends: a leading pair can pass forever to run out the game, and after a rematch a friend's screen goes silent",
         "lane": "arcade",
@@ -3962,6 +3961,11 @@
     ],
     "shipped": [
       {
+        "n": 2063,
+        "head": "promoted SKY SPIKE with friends: a friend who tosses a serve and leaves freezes the match for everyone; and every teammate is told the ball ",
+        "date": "2026-12-18"
+      },
+      {
         "n": 2059,
         "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-18)",
         "date": "2026-12-18"
@@ -4023,15 +4027,9 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "the six-player team screen SIDEWAYS, and 4v4 with eight real players",
         "date": "2026-12-18"
-      },
-      {
-        "n": 1685,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-11-30)",
-        "date": "2026-12-18"
       }
     ],
-    "shippedTotal": 1474,
+    "shippedTotal": 1475,
     "shippedOn": {
       "2026-12-12": 8,
       "2026-12-13": 13,
@@ -4039,8 +4037,8 @@
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
-      "2026-12-18": 18
+      "2026-12-18": 19
     }
   },
-  "changed": "2026-12-19T04:44:16.042Z"
+  "changed": "2026-12-19T05:09:16.242Z"
 }
