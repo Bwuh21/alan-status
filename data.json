@@ -3761,6 +3761,26 @@
     "building": [],
     "next": [
       {
+        "n": 2062,
+        "head": "promoted TRAP DOORS with a friend: most matches never end on the friend's screen, stuck on the last round with no winner"
+      },
+      {
+        "n": 2063,
+        "head": "promoted SKY SPIKE with friends: a friend who tosses a serve and leaves freezes the match for everyone; and every teammate is told the ball "
+      },
+      {
+        "n": 2064,
+        "head": "promoted HANGTIME with friends: a leading pair can pass forever to run out the game, and after a rematch a friend's screen goes silent"
+      },
+      {
+        "n": 2065,
+        "head": "promoted SKIN KICK with friends: a friend can be knocked down only once, shoves land for a friend but miss for the host, and a rematch can l"
+      },
+      {
+        "n": 2066,
+        "head": "promoted SHOVE OFF: after a rematch the hit sounds, sparks, shake and callouts are dead"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -4013,5 +4033,5 @@
       "2026-12-18": 18
     }
   },
-  "changed": "2026-12-18T13:59:14.810Z"
+  "changed": "2026-12-19T04:34:14.466Z"
 }
