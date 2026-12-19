@@ -3770,17 +3770,21 @@
         "head": "promoted SKY SPIKE with friends: a friend who tosses a serve and leaves freezes the match for everyone; and every teammate is told the ball ",
         "lane": "arcade2",
         "since": "2026-12-18 22:35"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2064,
-        "head": "promoted HANGTIME with friends: a leading pair can pass forever to run out the game, and after a rematch a friend's screen goes silent"
+        "head": "promoted HANGTIME with friends: a leading pair can pass forever to run out the game, and after a rematch a friend's screen goes silent",
+        "lane": "arcade",
+        "since": "2026-12-18 22:39"
       },
       {
         "n": 2065,
-        "head": "promoted SKIN KICK with friends: a friend can be knocked down only once, shoves land for a friend but miss for the host, and a rematch can l"
-      },
+        "head": "promoted SKIN KICK with friends: a friend can be knocked down only once, shoves land for a friend but miss for the host, and a rematch can l",
+        "lane": "arcade2",
+        "since": "2026-12-18 22:39"
+      }
+    ],
+    "next": [
       {
         "n": 2066,
         "head": "promoted SHOVE OFF: after a rematch the hit sounds, sparks, shake and callouts are dead"
@@ -4038,5 +4042,5 @@
       "2026-12-18": 18
     }
   },
-  "changed": "2026-12-19T04:39:14.101Z"
+  "changed": "2026-12-19T04:44:16.042Z"
 }
