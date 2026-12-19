@@ -3781,13 +3781,15 @@
         "head": "promoted SKIN KICK with friends: a friend can be knocked down only once, shoves land for a friend but miss for the host, and a rematch can l",
         "lane": "arcade2",
         "since": "2026-12-18 22:39"
+      },
+      {
+        "n": 2066,
+        "head": "promoted SHOVE OFF: after a rematch the hit sounds, sparks, shake and callouts are dead",
+        "lane": "arcade2",
+        "since": "2026-12-18 23:15"
       }
     ],
     "next": [
-      {
-        "n": 2066,
-        "head": "promoted SHOVE OFF: after a rematch the hit sounds, sparks, shake and callouts are dead"
-      },
       {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
@@ -4040,5 +4042,5 @@
       "2026-12-18": 19
     }
   },
-  "changed": "2026-12-19T05:09:16.242Z"
+  "changed": "2026-12-19T05:19:15.937Z"
 }
