@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:15:00.000Z",
+  "updated": "2026-12-19T06:45:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -700,6 +700,11 @@
           "text": "TrapDoors with a friend on a phone line: the others hopped between tiles on the friend's screen, 2.6 times rougher than on the host's (row 2016)",
           "status": "done",
           "note": "Live 12-17. Your friend's phone now plays the board back smoothly between real updates from the host, about a tenth of a second behind, instead of chasing the newest one. On a phone line the friend's view now measures…"
+        },
+        {
+          "text": "TrapDoors with a friend: most matches never ended on the friend's screen (row 2062)",
+          "status": "done",
+          "note": "Live 12-18. Before: 0 of 4 matches ended on the friend's screen. Now 10 of 10 end on both screens with the same winner and scores, even with a 3-second line break at the final moment. Also fixed: friends no longer…"
         },
         {
           "text": "Undercroft: camera may clip through walls, tutorial text may block the action",
@@ -2090,6 +2095,11 @@
           "text": "Skin Kick with friends: a friend's screamer never counted, a friend's trick never fooled a bot, and only the host was told someone left (row 1994)",
           "status": "done",
           "note": "Live 12-17. A friend's full wind-up now says SCREAMER on every screen and counts under BIG SHOTS on every end card; the host's own still counts once. A friend's fake now fools a bot right in front of them (grey ring,…"
+        },
+        {
+          "text": "Skin Kick with friends: a friend could be knocked down only once, shoves landed for a friend but missed for the host, and a rematch could leave a friend behind the old result card (row 2065)",
+          "status": "done",
+          "note": "Live 12-19. A friend can now be knocked down again in the same point, seen on both screens. Every shove follows one rule, so the same shove from the same spot lands for the host, a friend and a bot (before, the host's…"
         }
       ]
     },
@@ -3777,12 +3787,6 @@
         "since": "2026-12-18 22:39"
       },
       {
-        "n": 2065,
-        "head": "promoted SKIN KICK with friends: a friend can be knocked down only once, shoves land for a friend but miss for the host, and a rematch can l",
-        "lane": "arcade2",
-        "since": "2026-12-18 22:39"
-      },
-      {
         "n": 2066,
         "head": "promoted SHOVE OFF: after a rematch the hit sounds, sparks, shake and callouts are dead",
         "lane": "arcade2",
@@ -3963,6 +3967,11 @@
     ],
     "shipped": [
       {
+        "n": 2065,
+        "head": "promoted SKIN KICK with friends: a friend can be knocked down only once, shoves land for a friend but miss for the host, and a rematch can l",
+        "date": "2026-12-19"
+      },
+      {
         "n": 2063,
         "head": "promoted SKY SPIKE with friends: a friend who tosses a serve and leaves freezes the match for everyone; and every teammate is told the ball ",
         "date": "2026-12-18"
@@ -4023,24 +4032,18 @@
         "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
         "detail": "CHECKS: party-check.mjs is red inside Shove Off on the build BEFORE row 1709 too -- guests barely move, no champion (found by row 1709, 2026-11-30) fable region-lobby",
         "date": "2026-12-18"
-      },
-      {
-        "n": 1704,
-        "head": "promoted (sports + party week, Zack 12-03; flipped 2026-12-14 by the morning briefing)",
-        "detail": "the six-player team screen SIDEWAYS, and 4v4 with eight real players",
-        "date": "2026-12-18"
       }
     ],
-    "shippedTotal": 1475,
+    "shippedTotal": 1476,
     "shippedOn": {
-      "2026-12-12": 8,
       "2026-12-13": 13,
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
-      "2026-12-18": 19
+      "2026-12-18": 19,
+      "2026-12-19": 1
     }
   },
-  "changed": "2026-12-19T05:19:15.937Z"
+  "changed": "2026-12-19T06:14:14.238Z"
 }
