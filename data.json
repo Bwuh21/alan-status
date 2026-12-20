@@ -3816,14 +3816,16 @@
         "head": "promoted COMET CLASH: you pick a far rival, centre the stick and throw, and the throw goes to the nearest rival instead",
         "lane": "arcade2",
         "since": "2026-12-19 21:29"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2085,
         "head": "promoted BARN BURNER: hold SHOOT waiting for a teammate's pass, they keep the puck, you let go",
-        "detail": "and you lunge, \"MISSED\", stunned"
-      },
+        "detail": "and you lunge, \"MISSED\", stunned",
+        "lane": "arcade2",
+        "since": "2026-12-19 22:00"
+      }
+    ],
+    "next": [
       {
         "n": 2086,
         "head": "promoted TURF POP with friends: a player who left with the most points tops the results table with no \"left\" label, above the real winner"
@@ -4082,5 +4084,5 @@
       "2026-12-19": 9
     }
   },
-  "changed": "2026-12-20T03:54:16.901Z"
+  "changed": "2026-12-20T04:04:16.631Z"
 }
