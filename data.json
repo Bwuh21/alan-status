@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-20T04:08:00.000Z",
+  "updated": "2026-12-20T05:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Stomp with friends: a host leaving after the bell, a slow host phone, and a friend whose phone locks (row 2082)",
+          "status": "done",
+          "note": "Live 2026-12-19, read back off the domain. Tested on two screens, before and after. A host who left right after the bell turned the friend's win into HOST LEFT; now everyone sees the real winner. A host phone at 15…"
+        },
         {
           "text": "Broadside Bay with friends: when the host leaves, every friend gets an end card (row 2080)",
           "status": "done",
@@ -315,6 +320,11 @@
           "text": "Sky Spike with friends: after PLAY AGAIN, a friend who served first tossed the ball without pressing anything (row 2083)",
           "status": "done",
           "note": "Live 12-19. The host's game remembered the friend's button presses from the last match, and the new match read them as fresh presses, so a friend who served first tossed and jumped on the first frame. On two screens it…"
+        },
+        {
+          "text": "Comet Clash: you picked a far rival, let go of the stick and threw, and the comet went to the nearest rival instead (row 2084)",
+          "status": "done",
+          "note": "Live 12-19. Pressing throw quietly swapped your pick for the nearest rival. Now the comet goes to the one you picked, the one the floor mark is on, whether you hold the stick on him or let go. With no pick, or if your…"
         },
         {
           "text": "Second Wind: a stranger went 0-3 and never saw what killed them (row 966)",
@@ -3805,18 +3815,6 @@
   "stack": {
     "building": [
       {
-        "n": 2082,
-        "head": "promoted STOMP with friends: a host who leaves in the 1.2 s after the bell turns the friend's win into \"HOST LEFT\"; a slow host phone plays ",
-        "lane": "arcade",
-        "since": "2026-12-19 20:49"
-      },
-      {
-        "n": 2084,
-        "head": "promoted COMET CLASH: you pick a far rival, centre the stick and throw, and the throw goes to the nearest rival instead",
-        "lane": "arcade2",
-        "since": "2026-12-19 21:29"
-      },
-      {
         "n": 2085,
         "head": "promoted BARN BURNER: hold SHOOT waiting for a teammate's pass, they keep the puck, you let go",
         "detail": "and you lunge, \"MISSED\", stunned",
@@ -4012,9 +4010,19 @@
     ],
     "shipped": [
       {
+        "n": 2084,
+        "head": "promoted COMET CLASH: you pick a far rival, centre the stick and throw, and the throw goes to the nearest rival instead",
+        "date": "2026-12-19"
+      },
+      {
         "n": 2083,
         "head": "promoted SKY SPIKE with friends: a rematch can start with a phantom press for the friend",
         "detail": "an instant toss or fault if their seat serves first",
+        "date": "2026-12-19"
+      },
+      {
+        "n": 2082,
+        "head": "promoted STOMP with friends: a host who leaves in the 1.2 s after the bell turns the friend's win into \"HOST LEFT\"; a slow host phone plays ",
         "date": "2026-12-19"
       },
       {
@@ -4062,19 +4070,9 @@
         "n": 2062,
         "head": "promoted TRAP DOORS with a friend: most matches never end on the friend's screen, stuck on the last round with no winner",
         "date": "2026-12-19"
-      },
-      {
-        "n": 2063,
-        "head": "promoted SKY SPIKE with friends: a friend who tosses a serve and leaves freezes the match for everyone; and every teammate is told the ball ",
-        "date": "2026-12-18"
-      },
-      {
-        "n": 2059,
-        "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-18)",
-        "date": "2026-12-18"
       }
     ],
-    "shippedTotal": 1485,
+    "shippedTotal": 1487,
     "shippedOn": {
       "2026-12-13": 13,
       "2026-12-14": 36,
@@ -4082,8 +4080,8 @@
       "2026-12-16": 6,
       "2026-12-17": 19,
       "2026-12-18": 19,
-      "2026-12-19": 10
+      "2026-12-19": 12
     }
   },
-  "changed": "2026-12-20T04:14:17.926Z"
+  "changed": "2026-12-20T04:39:14.904Z"
 }
