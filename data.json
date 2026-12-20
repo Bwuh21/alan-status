@@ -3806,13 +3806,15 @@
         "head": "promoted SECOND WIND with friends: in a party match the host's opponents, people included, start match 1 turned around and frozen for 2.2 s",
         "lane": "arcade2",
         "since": "2026-12-19 20:24"
+      },
+      {
+        "n": 2082,
+        "head": "promoted STOMP with friends: a host who leaves in the 1.2 s after the bell turns the friend's win into \"HOST LEFT\"; a slow host phone plays ",
+        "lane": "arcade",
+        "since": "2026-12-19 20:49"
       }
     ],
     "next": [
-      {
-        "n": 2082,
-        "head": "promoted STOMP with friends: a host who leaves in the 1.2 s after the bell turns the friend's win into \"HOST LEFT\"; a slow host phone plays "
-      },
       {
         "n": 2083,
         "head": "promoted SKY SPIKE with friends: a rematch can start with a phantom press for the friend",
@@ -4086,5 +4088,5 @@
       "2026-12-19": 6
     }
   },
-  "changed": "2026-12-20T02:49:17.013Z"
+  "changed": "2026-12-20T02:54:16.315Z"
 }
