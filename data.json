@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:30:00.000Z",
+  "updated": "2026-12-20T03:55:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -305,6 +305,11 @@
           "text": "Second Wind with friends: the other side started match 1 turned around and frozen for 2.2 seconds (row 2081)",
           "status": "done",
           "note": "Live 12-19. The first-round head start (the other team stands still with their backs to you) is a lesson for playing alone, and it was running with friends too: a friend on the other side started backwards and could not…"
+        },
+        {
+          "text": "Sky Spike with friends: after PLAY AGAIN, a friend who served first tossed the ball without pressing anything (row 2083)",
+          "status": "done",
+          "note": "Live 12-19. The host's game remembered the friend's button presses from the last match, and the new match read them as fresh presses, so a friend who served first tossed and jumped on the first frame. On two screens it…"
         },
         {
           "text": "Second Wind: a stranger went 0-3 and never saw what killed them (row 966)",
@@ -3807,13 +3812,6 @@
         "since": "2026-12-19 20:49"
       },
       {
-        "n": 2083,
-        "head": "promoted SKY SPIKE with friends: a rematch can start with a phantom press for the friend",
-        "detail": "an instant toss or fault if their seat serves first",
-        "lane": "arcade2",
-        "since": "2026-12-19 21:10"
-      },
-      {
         "n": 2084,
         "head": "promoted COMET CLASH: you pick a far rival, centre the stick and throw, and the throw goes to the nearest rival instead",
         "lane": "arcade2",
@@ -4011,6 +4009,12 @@
     ],
     "shipped": [
       {
+        "n": 2083,
+        "head": "promoted SKY SPIKE with friends: a rematch can start with a phantom press for the friend",
+        "detail": "an instant toss or fault if their seat serves first",
+        "date": "2026-12-19"
+      },
+      {
         "n": 2081,
         "head": "promoted SECOND WIND with friends: in a party match the host's opponents, people included, start match 1 turned around and frozen for 2.2 s",
         "date": "2026-12-19"
@@ -4065,15 +4069,9 @@
         "n": 2030,
         "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-17)",
         "date": "2026-12-18"
-      },
-      {
-        "n": 2024,
-        "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\")",
-        "detail": "BACK NINE: a SAMPLE swing on a link where the pull-back sets the ceiling, for him to feel against the live one fable",
-        "date": "2026-12-18"
       }
     ],
-    "shippedTotal": 1483,
+    "shippedTotal": 1484,
     "shippedOn": {
       "2026-12-13": 13,
       "2026-12-14": 36,
@@ -4081,8 +4079,8 @@
       "2026-12-16": 6,
       "2026-12-17": 19,
       "2026-12-18": 19,
-      "2026-12-19": 8
+      "2026-12-19": 9
     }
   },
-  "changed": "2026-12-20T03:34:17.331Z"
+  "changed": "2026-12-20T03:54:16.901Z"
 }
