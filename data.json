@@ -3822,13 +3822,15 @@
         "detail": "and you lunge, \"MISSED\", stunned",
         "lane": "arcade2",
         "since": "2026-12-19 22:00"
+      },
+      {
+        "n": 2086,
+        "head": "promoted TURF POP with friends: a player who left with the most points tops the results table with no \"left\" label, above the real winner",
+        "lane": "arcade",
+        "since": "2026-12-19 22:09"
       }
     ],
     "next": [
-      {
-        "n": 2086,
-        "head": "promoted TURF POP with friends: a player who left with the most points tops the results table with no \"left\" label, above the real winner"
-      },
       {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
@@ -4083,5 +4085,5 @@
       "2026-12-19": 10
     }
   },
-  "changed": "2026-12-20T04:09:15.833Z"
+  "changed": "2026-12-20T04:14:17.926Z"
 }
