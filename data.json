@@ -3806,14 +3806,16 @@
         "head": "promoted STOMP with friends: a host who leaves in the 1.2 s after the bell turns the friend's win into \"HOST LEFT\"; a slow host phone plays ",
         "lane": "arcade",
         "since": "2026-12-19 20:49"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2083,
         "head": "promoted SKY SPIKE with friends: a rematch can start with a phantom press for the friend",
-        "detail": "an instant toss or fault if their seat serves first"
-      },
+        "detail": "an instant toss or fault if their seat serves first",
+        "lane": "arcade2",
+        "since": "2026-12-19 21:10"
+      }
+    ],
+    "next": [
       {
         "n": 2084,
         "head": "promoted COMET CLASH: you pick a far rival, centre the stick and throw, and the throw goes to the nearest rival instead"
@@ -4081,5 +4083,5 @@
       "2026-12-19": 7
     }
   },
-  "changed": "2026-12-20T03:04:14.781Z"
+  "changed": "2026-12-20T03:14:15.609Z"
 }
