@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-20T03:55:00.000Z",
+  "updated": "2026-12-20T04:08:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Broadside Bay with friends: when the host leaves, every friend gets an end card (row 2080)",
+          "status": "done",
+          "note": "Live 2026-12-19, read back off the domain. Before: when the host walked out mid-round, friends sat on a clock stopped at 0:00 with no bell and no card, for good. Now every friend gets THE HOST HAS LEFT with the…"
+        },
         {
           "text": "Second Wind: when your partner goes down, a line points you to their beacon (row 1590)",
           "status": "done",
@@ -3800,12 +3805,6 @@
   "stack": {
     "building": [
       {
-        "n": 2080,
-        "head": "promoted BROADSIDE BAY with friends: when the host leaves, the friends' clock stops at 0:00 with no bell and no result card",
-        "lane": "arcade",
-        "since": "2026-12-19 20:24"
-      },
-      {
         "n": 2082,
         "head": "promoted STOMP with friends: a host who leaves in the 1.2 s after the bell turns the friend's win into \"HOST LEFT\"; a slow host phone plays ",
         "lane": "arcade",
@@ -4022,6 +4021,11 @@
         "date": "2026-12-19"
       },
       {
+        "n": 2080,
+        "head": "promoted BROADSIDE BAY with friends: when the host leaves, the friends' clock stops at 0:00 with no bell and no result card",
+        "date": "2026-12-19"
+      },
+      {
         "n": 2079,
         "head": "promoted LAST CALL with friends: in a rematch the friend's first idle packet fires a shove they never pressed",
         "date": "2026-12-19"
@@ -4066,14 +4070,9 @@
         "n": 2059,
         "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-18)",
         "date": "2026-12-18"
-      },
-      {
-        "n": 2030,
-        "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-17)",
-        "date": "2026-12-18"
       }
     ],
-    "shippedTotal": 1484,
+    "shippedTotal": 1485,
     "shippedOn": {
       "2026-12-13": 13,
       "2026-12-14": 36,
@@ -4081,8 +4080,8 @@
       "2026-12-16": 6,
       "2026-12-17": 19,
       "2026-12-18": 19,
-      "2026-12-19": 9
+      "2026-12-19": 10
     }
   },
-  "changed": "2026-12-20T04:04:16.631Z"
+  "changed": "2026-12-20T04:09:15.833Z"
 }
