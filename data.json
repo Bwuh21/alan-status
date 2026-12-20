@@ -3795,17 +3795,21 @@
         "head": "promoted LAST CALL with friends: in a rematch the friend's first idle packet fires a shove they never pressed",
         "lane": "arcade2",
         "since": "2026-12-19 20:20"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2080,
-        "head": "promoted BROADSIDE BAY with friends: when the host leaves, the friends' clock stops at 0:00 with no bell and no result card"
+        "head": "promoted BROADSIDE BAY with friends: when the host leaves, the friends' clock stops at 0:00 with no bell and no result card",
+        "lane": "arcade",
+        "since": "2026-12-19 20:24"
       },
       {
         "n": 2081,
-        "head": "promoted SECOND WIND with friends: in a party match the host's opponents, people included, start match 1 turned around and frozen for 2.2 s"
-      },
+        "head": "promoted SECOND WIND with friends: in a party match the host's opponents, people included, start match 1 turned around and frozen for 2.2 s",
+        "lane": "arcade2",
+        "since": "2026-12-19 20:24"
+      }
+    ],
+    "next": [
       {
         "n": 2082,
         "head": "promoted STOMP with friends: a host who leaves in the 1.2 s after the bell turns the friend's win into \"HOST LEFT\"; a slow host phone plays "
@@ -4084,5 +4088,5 @@
       "2026-12-19": 5
     }
   },
-  "changed": "2026-12-20T02:24:14.380Z"
+  "changed": "2026-12-20T02:29:27.607Z"
 }
