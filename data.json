@@ -3783,16 +3783,21 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 2078,
-        "head": "promoted LIVE WIRE with friends: a friend whose phone loads late sits on the title screen the whole round, and a tie at the clock names diff"
+        "head": "promoted LIVE WIRE with friends: a friend whose phone loads late sits on the title screen the whole round, and a tie at the clock names diff",
+        "lane": "arcade",
+        "since": "2026-12-19 20:20"
       },
       {
         "n": 2079,
-        "head": "promoted LAST CALL with friends: in a rematch the friend's first idle packet fires a shove they never pressed"
-      },
+        "head": "promoted LAST CALL with friends: in a rematch the friend's first idle packet fires a shove they never pressed",
+        "lane": "arcade2",
+        "since": "2026-12-19 20:20"
+      }
+    ],
+    "next": [
       {
         "n": 2080,
         "head": "promoted BROADSIDE BAY with friends: when the host leaves, the friends' clock stops at 0:00 with no bell and no result card"
@@ -4079,5 +4084,5 @@
       "2026-12-19": 5
     }
   },
-  "changed": "2026-12-20T02:19:14.827Z"
+  "changed": "2026-12-20T02:24:14.380Z"
 }
