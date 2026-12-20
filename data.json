@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:50:00.000Z",
+  "updated": "2026-12-20T03:30:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -300,6 +300,11 @@
           "text": "Second Wind with a friend: on the friend's phone the other robots stepped and their own robot got tugged back (row 2015)",
           "status": "done",
           "note": "Live 12-17. On a phone line the friend's screen now measures as smooth as the host's (0.8 times on average, and the roughest single thing 1.04 times; it was 1.5 tonight and 4.4 when first found). The other robots glide…"
+        },
+        {
+          "text": "Second Wind with friends: the other side started match 1 turned around and frozen for 2.2 seconds (row 2081)",
+          "status": "done",
+          "note": "Live 12-19. The first-round head start (the other team stands still with their backs to you) is a lesson for playing alone, and it was running with friends too: a friend on the other side started backwards and could not…"
         },
         {
           "text": "Second Wind: a stranger went 0-3 and never saw what killed them (row 966)",
@@ -3796,12 +3801,6 @@
         "since": "2026-12-19 20:24"
       },
       {
-        "n": 2081,
-        "head": "promoted SECOND WIND with friends: in a party match the host's opponents, people included, start match 1 turned around and frozen for 2.2 s",
-        "lane": "arcade2",
-        "since": "2026-12-19 20:24"
-      },
-      {
         "n": 2082,
         "head": "promoted STOMP with friends: a host who leaves in the 1.2 s after the bell turns the friend's win into \"HOST LEFT\"; a slow host phone plays ",
         "lane": "arcade",
@@ -4010,6 +4009,11 @@
     ],
     "shipped": [
       {
+        "n": 2081,
+        "head": "promoted SECOND WIND with friends: in a party match the host's opponents, people included, start match 1 turned around and frozen for 2.2 s",
+        "date": "2026-12-19"
+      },
+      {
         "n": 2079,
         "head": "promoted LAST CALL with friends: in a rematch the friend's first idle packet fires a shove they never pressed",
         "date": "2026-12-19"
@@ -4065,14 +4069,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-16: \"go for it\")",
         "detail": "BACK NINE: a SAMPLE swing on a link where the pull-back sets the ceiling, for him to feel against the live one fable",
         "date": "2026-12-18"
-      },
-      {
-        "n": 1985,
-        "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-15)",
-        "date": "2026-12-18"
       }
     ],
-    "shippedTotal": 1482,
+    "shippedTotal": 1483,
     "shippedOn": {
       "2026-12-13": 13,
       "2026-12-14": 36,
@@ -4080,8 +4079,8 @@
       "2026-12-16": 6,
       "2026-12-17": 19,
       "2026-12-18": 19,
-      "2026-12-19": 7
+      "2026-12-19": 8
     }
   },
-  "changed": "2026-12-20T03:14:15.609Z"
+  "changed": "2026-12-20T03:24:17.446Z"
 }
