@@ -3840,6 +3840,13 @@
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: catching a rail from BELOW still lifts the true height up to ~0.3 m in one step",
         "lane": "arcade",
         "since": "2026-12-21 12:04"
+      },
+      {
+        "n": 1874,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- verify/skate-airkeys-check.mjs is red on HEAD before any change: a late W or S onto a rail bails (\"finish the fl",
+        "lane": "arcade",
+        "since": "2026-12-21 12:09"
       }
     ],
     "next": [
@@ -3850,11 +3857,6 @@
       {
         "n": 1861,
         "head": "FogRally's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
-      },
-      {
-        "n": 1874,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- verify/skate-airkeys-check.mjs is red on HEAD before any change: a late W or S onto a rail bails (\"finish the fl"
       },
       {
         "n": 1877,
@@ -4125,5 +4127,5 @@
       "2026-12-21": 10
     }
   },
-  "changed": "2026-12-21T18:09:14.104Z"
+  "changed": "2026-12-21T18:14:31.492Z"
 }
