@@ -3829,14 +3829,16 @@
         "head": "promoted SKATE: the last landing counts when the session clock hits zero",
         "lane": "arcade",
         "since": "2026-12-21 06:14"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2090,
         "head": "promoted SKATE: put the lesson on the street",
-        "detail": "one next goal for the HUD and the goal list, and a turn a beginner can make"
-      },
+        "detail": "one next goal for the HUD and the goal list, and a turn a beginner can make",
+        "lane": "arcade",
+        "since": "2026-12-21 06:19"
+      }
+    ],
+    "next": [
       {
         "n": 1552,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
@@ -4107,5 +4109,5 @@
       "2026-12-19": 14
     }
   },
-  "changed": "2026-12-21T12:19:15.676Z"
+  "changed": "2026-12-21T12:24:15.907Z"
 }
