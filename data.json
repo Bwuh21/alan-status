@@ -3842,6 +3842,13 @@
         "since": "2026-12-21 11:24"
       },
       {
+        "n": 1620,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- skate-fuzz --plant=1 reads \"planted 8, caught 6: PLANT MISSED\" on HEAD too",
+        "lane": "arcade",
+        "since": "2026-12-21 11:49"
+      },
+      {
         "n": 1677,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30) -- body-probe's o",
@@ -3850,11 +3857,6 @@
       }
     ],
     "next": [
-      {
-        "n": 1620,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- skate-fuzz --plant=1 reads \"planted 8, caught 6: PLANT MISSED\" on HEAD too"
-      },
       {
         "n": 1621,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
@@ -4140,5 +4142,5 @@
       "2026-12-21": 7
     }
   },
-  "changed": "2026-12-21T17:49:15.802Z"
+  "changed": "2026-12-21T17:54:15.695Z"
 }
