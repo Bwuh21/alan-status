@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-21T20:50:00.000Z",
+  "updated": "2026-12-21T21:20:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Pinata Riot with friends: a host whose phone locks for 10 s no longer leaves everyone stuck on HOST LEFT (row 2094)",
+          "status": "done",
+          "note": "Live 2026-12-21. Before: friends stayed on HOST LEFT with frozen scores and were walked back to the arcade, even after the host came back. Now the card comes down the moment the host is heard again, and the round…"
+        },
         {
           "text": "Stomp with friends: a host leaving after the bell, a slow host phone, and a friend whose phone locks (row 2082)",
           "status": "done",
@@ -3855,13 +3860,6 @@
   "stack": {
     "building": [
       {
-        "n": 2094,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
-        "lane": "arcade",
-        "since": "2026-12-21 14:14"
-      },
-      {
         "n": 2095,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "STOMP with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
@@ -4101,6 +4099,12 @@
     ],
     "shipped": [
       {
+        "n": 2094,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2092,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 ",
@@ -4164,15 +4168,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
         "detail": "skate-landscape-hud: gate the tutorial at EVERY step, not step 1 as a note (seen by row 1486, 2026-11-26)",
         "date": "2026-12-21"
-      },
-      {
-        "n": 1552,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
-        "detail": "skate-check: the phone ollie leg fails a clean ollie under load (seen by row 1486, 2026-11-26)",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1504,
+    "shippedTotal": 1505,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4180,8 +4178,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 15
+      "2026-12-21": 16
     }
   },
-  "changed": "2026-12-21T20:34:15.662Z"
+  "changed": "2026-12-21T20:44:14.448Z"
 }
