@@ -3833,22 +3833,27 @@
     }
   ],
   "stack": {
-    "building": [],
-    "next": [
+    "building": [
       {
         "n": 1207,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the manual and coffin checks are red on the untouched page, because their start spots end the trick in un"
-      },
-      {
-        "n": 1208,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the W check (5 FAIL) and the end card's RUN IT BACK leg (FR-9) are red on the untouched page"
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the manual and coffin checks are red on the untouched page, because their start spots end the trick in un",
+        "lane": "arcade",
+        "since": "2026-12-21 11:19"
       },
       {
         "n": 1440,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Checks: skate-leave-sound-check fails its own canary -- its tap never sees a live skate loop, on HEAD as well as"
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Checks: skate-leave-sound-check fails its own canary -- its tap never sees a live skate loop, on HEAD as well as",
+        "lane": "arcade2",
+        "since": "2026-12-21 11:19"
+      }
+    ],
+    "next": [
+      {
+        "n": 1208,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the W check (5 FAIL) and the end card's RUN IT BACK leg (FR-9) are red on the untouched page"
       },
       {
         "n": 1620,
@@ -4143,5 +4148,5 @@
       "2026-12-21": 5
     }
   },
-  "changed": "2026-12-21T17:19:14.061Z"
+  "changed": "2026-12-21T17:24:14.112Z"
 }
