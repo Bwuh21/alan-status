@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:40:00.000Z",
+  "updated": "2026-12-21T19:20:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -270,6 +270,11 @@
           "text": "Skate: catching a rail from below jerked the skater up to 30 cm in one step (row 1621)",
           "status": "done",
           "note": "Live 12-21. Mostly the bowl edge: it grabbed a board still up to 29 cm under the lip on its way up. Now a rail grabs you only from 15 cm below, 10 cm if you are still rising. In 40 minutes of robot skating the jumps…"
+        },
+        {
+          "text": "Skate: pressing forward or back a beat late onto a rail slammed you instead of grinding (row 1874)",
+          "status": "done",
+          "note": "Live 12-21. Since the 11-27 rail change the board meets the rail a hair later, which pushed a late press into a window where the flip it started could not finish. Now forward or back still held as you land on the rail…"
         },
         {
           "text": "Skate on a phone: the rider's own boots hid the board while it flipped (row 1206)",
@@ -3840,13 +3845,6 @@
   "stack": {
     "building": [
       {
-        "n": 1874,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- verify/skate-airkeys-check.mjs is red on HEAD before any change: a late W or S onto a rail bails (\"finish the fl",
-        "lane": "arcade",
-        "since": "2026-12-21 12:09"
-      },
-      {
         "n": 2077,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: two checks red on HEAD and on the row 2075 build alike",
@@ -4101,6 +4099,12 @@
         "date": "2026-12-21"
       },
       {
+        "n": 1874,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- verify/skate-airkeys-check.mjs is red on HEAD before any change: a late W or S onto a rail bails (\"finish the fl",
+        "date": "2026-12-21"
+      },
+      {
         "n": 1677,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30) -- body-probe's o",
@@ -4153,14 +4157,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the manual and coffin checks are red on the untouched page, because their start spots end the trick in un",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2086,
-        "head": "promoted TURF POP with friends: a player who left with the most points tops the results table with no \"left\" label, above the real winner",
-        "date": "2026-12-19"
       }
     ],
-    "shippedTotal": 1500,
+    "shippedTotal": 1501,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4168,8 +4167,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 11
+      "2026-12-21": 12
     }
   },
-  "changed": "2026-12-21T18:49:14.346Z"
+  "changed": "2026-12-21T19:09:14.759Z"
 }
