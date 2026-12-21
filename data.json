@@ -3855,6 +3855,13 @@
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 ",
         "lane": "arcade",
         "since": "2026-12-21 13:39"
+      },
+      {
+        "n": 2094,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
+        "lane": "arcade",
+        "since": "2026-12-21 14:14"
       }
     ],
     "next": [
@@ -4019,11 +4026,6 @@
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
       },
       {
-        "n": 2094,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)"
-      },
-      {
         "n": 2095,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "STOMP with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)"
@@ -4181,5 +4183,5 @@
       "2026-12-21": 14
     }
   },
-  "changed": "2026-12-21T20:14:14.312Z"
+  "changed": "2026-12-21T20:19:14.443Z"
 }
