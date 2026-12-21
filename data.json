@@ -3835,14 +3835,16 @@
         "detail": "one next goal for the HUD and the goal list, and a turn a beginner can make",
         "lane": "arcade",
         "since": "2026-12-21 06:19"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1552,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
-        "detail": "skate-check: the phone ollie leg fails a clean ollie under load (seen by row 1486, 2026-11-26)"
-      },
+        "detail": "skate-check: the phone ollie leg fails a clean ollie under load (seen by row 1486, 2026-11-26)",
+        "lane": "arcade",
+        "since": "2026-12-21 06:59"
+      }
+    ],
+    "next": [
       {
         "n": 1553,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
@@ -4108,5 +4110,5 @@
       "2026-12-21": 1
     }
   },
-  "changed": "2026-12-21T12:59:14.688Z"
+  "changed": "2026-12-21T13:04:14.585Z"
 }
