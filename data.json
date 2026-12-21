@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:26:00.000Z",
+  "updated": "2026-12-21T13:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1292,6 +1292,11 @@
           "text": "Codex's skate review: the same trick over and over no longer farms points, and a bus stop bench after the Main St planter (your \"go for the fix\", 2026-12-18, row 2075)",
           "status": "done",
           "note": "Live 2026-12-19. Ten kickflips in a row used to bank 13,000; now about 1,000, because only a NEW kind of trick raises the multiplier and a repeat's perfect landing gives no speed. Four different flips still score…"
+        },
+        {
+          "text": "Codex's skate review: the last landing counts when the session clock hits 0:00 (your \"go for the fix\", 2026-12-18, row 2089)",
+          "status": "done",
+          "note": "Live 2026-12-21. A kickflip popped with 0.3 s left used to be thrown away at 0:00; now it lands and banks (250, once). A grind running at zero finishes and banks. Idle at zero ends the session at once. The line gets the…"
         },
         {
           "text": "Later: grow the park once tricks and basics are in",
@@ -3825,12 +3830,6 @@
   "stack": {
     "building": [
       {
-        "n": 2089,
-        "head": "promoted SKATE: the last landing counts when the session clock hits zero",
-        "lane": "arcade",
-        "since": "2026-12-21 06:14"
-      },
-      {
         "n": 2090,
         "head": "promoted SKATE: put the lesson on the street",
         "detail": "one next goal for the HUD and the goal list, and a turn a beginner can make",
@@ -4035,6 +4034,11 @@
     ],
     "shipped": [
       {
+        "n": 2089,
+        "head": "promoted SKATE: the last landing counts when the session clock hits zero",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2086,
         "head": "promoted TURF POP with friends: a player who left with the most points tops the results table with no \"left\" label, above the real winner",
         "date": "2026-12-19"
@@ -4091,23 +4095,18 @@
         "n": 2066,
         "head": "promoted SHOVE OFF: after a rematch the hit sounds, sparks, shake and callouts are dead",
         "date": "2026-12-19"
-      },
-      {
-        "n": 2065,
-        "head": "promoted SKIN KICK with friends: a friend can be knocked down only once, shoves land for a friend but miss for the host, and a rematch can l",
-        "date": "2026-12-19"
       }
     ],
-    "shippedTotal": 1489,
+    "shippedTotal": 1490,
     "shippedOn": {
-      "2026-12-13": 13,
       "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
       "2026-12-18": 19,
-      "2026-12-19": 14
+      "2026-12-19": 14,
+      "2026-12-21": 1
     }
   },
-  "changed": "2026-12-21T12:24:15.907Z"
+  "changed": "2026-12-21T12:59:14.688Z"
 }
