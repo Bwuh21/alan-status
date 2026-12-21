@@ -3835,13 +3835,6 @@
   "stack": {
     "building": [
       {
-        "n": 1208,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the W check (5 FAIL) and the end card's RUN IT BACK leg (FR-9) are red on the untouched page",
-        "lane": "arcade",
-        "since": "2026-12-21 11:24"
-      },
-      {
         "n": 1620,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- skate-fuzz --plant=1 reads \"planted 8, caught 6: PLANT MISSED\" on HEAD too",
@@ -4097,6 +4090,12 @@
         "date": "2026-12-21"
       },
       {
+        "n": 1208,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the W check (5 FAIL) and the end card's RUN IT BACK leg (FR-9) are red on the untouched page",
+        "date": "2026-12-21"
+      },
+      {
         "n": 1207,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the manual and coffin checks are red on the untouched page, because their start spots end the trick in un",
@@ -4117,15 +4116,9 @@
         "n": 2084,
         "head": "promoted COMET CLASH: you pick a far rival, centre the stick and throw, and the throw goes to the nearest rival instead",
         "date": "2026-12-19"
-      },
-      {
-        "n": 2083,
-        "head": "promoted SKY SPIKE with friends: a rematch can start with a phantom press for the friend",
-        "detail": "an instant toss or fault if their seat serves first",
-        "date": "2026-12-19"
       }
     ],
-    "shippedTotal": 1497,
+    "shippedTotal": 1498,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4133,8 +4126,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 8
+      "2026-12-21": 9
     }
   },
-  "changed": "2026-12-21T17:59:14.629Z"
+  "changed": "2026-12-21T18:04:14.091Z"
 }
