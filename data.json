@@ -3845,13 +3845,6 @@
   "stack": {
     "building": [
       {
-        "n": 2077,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: two checks red on HEAD and on the row 2075 build alike",
-        "lane": "arcade",
-        "since": "2026-12-21 12:39"
-      },
-      {
         "n": 2091,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: skate-pro-check counts and skate-shared-check's join clock red on HEAD and on the row 2090 build alike",
@@ -4101,6 +4094,12 @@
         "date": "2026-12-21"
       },
       {
+        "n": 2077,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: two checks red on HEAD and on the row 2075 build alike",
+        "date": "2026-12-21"
+      },
+      {
         "n": 1874,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- verify/skate-airkeys-check.mjs is red on HEAD before any change: a late W or S onto a rail bails (\"finish the fl",
@@ -4153,15 +4152,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the W check (5 FAIL) and the end card's RUN IT BACK leg (FR-9) are red on the untouched page",
         "date": "2026-12-21"
-      },
-      {
-        "n": 1207,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the manual and coffin checks are red on the untouched page, because their start spots end the trick in un",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1501,
+    "shippedTotal": 1502,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4169,8 +4162,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 12
+      "2026-12-21": 13
     }
   },
-  "changed": "2026-12-21T19:19:16.257Z"
+  "changed": "2026-12-21T19:39:14.236Z"
 }
