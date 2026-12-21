@@ -3849,13 +3849,6 @@
         "since": "2026-12-21 11:24"
       },
       {
-        "n": 1440,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Checks: skate-leave-sound-check fails its own canary -- its tap never sees a live skate loop, on HEAD as well as",
-        "lane": "arcade2",
-        "since": "2026-12-21 11:19"
-      },
-      {
         "n": 1677,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30) -- body-probe's o",
@@ -4104,6 +4097,12 @@
         "date": "2026-12-21"
       },
       {
+        "n": 1440,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Checks: skate-leave-sound-check fails its own canary -- its tap never sees a live skate loop, on HEAD as well as",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2086,
         "head": "promoted TURF POP with friends: a player who left with the most points tops the results table with no \"left\" label, above the real winner",
         "date": "2026-12-19"
@@ -4134,14 +4133,9 @@
         "n": 2081,
         "head": "promoted SECOND WIND with friends: in a party match the host's opponents, people included, start match 1 turned around and frozen for 2.2 s",
         "date": "2026-12-19"
-      },
-      {
-        "n": 2080,
-        "head": "promoted BROADSIDE BAY with friends: when the host leaves, the friends' clock stops at 0:00 with no bell and no result card",
-        "date": "2026-12-19"
       }
     ],
-    "shippedTotal": 1494,
+    "shippedTotal": 1495,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4149,8 +4143,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 5
+      "2026-12-21": 6
     }
   },
-  "changed": "2026-12-21T17:29:16.144Z"
+  "changed": "2026-12-21T17:44:14.122Z"
 }
