@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:15:00.000Z",
+  "updated": "2026-12-21T20:50:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1317,6 +1317,11 @@
           "text": "Skate with a friend: the joiner runs on the starter's clock (row 2091)",
           "status": "done",
           "note": "Live 2026-12-21. A friend who joined your session could run up to 2 s off your clock for the whole 2:00, so one of you ended early. The joiner now lines up on your first whole-second tick; on two deliberately slow test…"
+        },
+        {
+          "text": "Skate sideways: the Trick Book pill no longer tucks under the tutorial's step box (row 2092)",
+          "status": "done",
+          "note": "Live 2026-12-21. On a phone held sideways during the tutorial, a new-trick note (\"first ollie\") widened the Trick Book pill so its corner slid under the step box. The pill now sits just below the step box while the…"
         },
         {
           "text": "Later: grow the park once tricks and basics are in",
@@ -3850,13 +3855,6 @@
   "stack": {
     "building": [
       {
-        "n": 2092,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 ",
-        "lane": "arcade",
-        "since": "2026-12-21 13:39"
-      },
-      {
         "n": 2094,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
@@ -4101,6 +4099,12 @@
     ],
     "shipped": [
       {
+        "n": 2092,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 ",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2091,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: skate-pro-check counts and skate-shared-check's join clock red on HEAD and on the row 2090 build alike",
@@ -4164,15 +4168,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
         "detail": "skate-check: the phone ollie leg fails a clean ollie under load (seen by row 1486, 2026-11-26)",
         "date": "2026-12-21"
-      },
-      {
-        "n": 1440,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Checks: skate-leave-sound-check fails its own canary -- its tap never sees a live skate loop, on HEAD as well as",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1503,
+    "shippedTotal": 1504,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4180,8 +4178,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 14
+      "2026-12-21": 15
     }
   },
-  "changed": "2026-12-21T20:19:14.443Z"
+  "changed": "2026-12-21T20:29:14.390Z"
 }
