@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-21T21:50:00.000Z",
+  "updated": "2026-12-21T22:40:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Toy Fury with friends: a friend who joins mid-race makes the next race, MENU during the garage load, and a frozen host letting guests go early (row 2098)",
+          "status": "done",
+          "note": "Live 2026-12-21. Three fixes. A friend who joins while you race now waits at the menu and is in the next race. Before, they were dropped and could never get in. Tapping MENU while the garage loads now leaves a working…"
+        },
         {
           "text": "Back Nine with friends: a phone that locks on the last hole no longer makes two screens name two winners (row 2097)",
           "status": "done",
@@ -3875,13 +3880,6 @@
   "stack": {
     "building": [
       {
-        "n": 2098,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "TOY FURY with friends, three: a friend who arrives mid-race is left out of the next one, MENU during the garage load freezes the menu, and a frozen host lets guests go before GO (second reviewer, 2026",
-        "lane": "arcade",
-        "since": "2026-12-21 15:09"
-      },
-      {
         "n": 2099,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "HANGTIME with friends: a host who presses PLAY AGAIN at once makes a lagging friend skip the result, so a match for tickets waits out its timer (second reviewer, 2026-12-21, checked against the code)",
@@ -4101,6 +4099,12 @@
     ],
     "shipped": [
       {
+        "n": 2098,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "TOY FURY with friends, three: a friend who arrives mid-race is left out of the next one, MENU during the garage load freezes the menu, and a frozen host lets guests go before GO (second reviewer, 2026",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2097,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "BACK NINE with friends: two screens can name two different winners when a phone locks on the last hole (second reviewer, 2026-12-21, checked against the code)",
@@ -4164,15 +4168,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30) -- body-probe's o",
         "date": "2026-12-21"
-      },
-      {
-        "n": 1621,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: catching a rail from BELOW still lifts the true height up to ~0.3 m in one step",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1508,
+    "shippedTotal": 1509,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4180,8 +4178,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 19
+      "2026-12-21": 20
     }
   },
-  "changed": "2026-12-21T21:54:14.610Z"
+  "changed": "2026-12-21T22:34:14.448Z"
 }
