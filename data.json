@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:20:00.000Z",
+  "updated": "2026-12-21T20:15:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -1312,6 +1312,11 @@
           "text": "Codex's skate review: one next goal on the HUD and the GOALS list, and a turn a beginner can make (your \"go for the fix\", 2026-12-18, row 2090)",
           "status": "done",
           "note": "Live 2026-12-21. The help line and the GOALS list now name the same goal on every frame (two-minute rides on desk and phone: 0 frames apart). Before, the line showed a goal on under 1 frame in 6. After the three…"
+        },
+        {
+          "text": "Skate with a friend: the joiner runs on the starter's clock (row 2091)",
+          "status": "done",
+          "note": "Live 2026-12-21. A friend who joined your session could run up to 2 s off your clock for the whole 2:00, so one of you ended early. The joiner now lines up on your first whole-second tick; on two deliberately slow test…"
         },
         {
           "text": "Later: grow the park once tricks and basics are in",
@@ -3845,13 +3850,6 @@
   "stack": {
     "building": [
       {
-        "n": 2091,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: skate-pro-check counts and skate-shared-check's join clock red on HEAD and on the row 2090 build alike",
-        "lane": "arcade",
-        "since": "2026-12-21 13:14"
-      },
-      {
         "n": 2092,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 ",
@@ -4022,47 +4020,63 @@
       },
       {
         "n": 2094,
-        "head": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (se"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)"
       },
       {
         "n": 2095,
-        "head": "STOMP with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second r"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "STOMP with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)"
       },
       {
         "n": 2096,
-        "head": "WRONG DOOR with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (sec"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "WRONG DOOR with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)"
       },
       {
         "n": 2097,
-        "head": "BACK NINE with friends: two screens can name two different winners when a phone locks on the last hole (second reviewer, 2026-12-21, checked"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "BACK NINE with friends: two screens can name two different winners when a phone locks on the last hole (second reviewer, 2026-12-21, checked against the code)"
       },
       {
         "n": 2098,
-        "head": "TOY FURY with friends, three: a friend who arrives mid-race is left out of the next one, MENU during the garage load freezes the menu, and a"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "TOY FURY with friends, three: a friend who arrives mid-race is left out of the next one, MENU during the garage load freezes the menu, and a frozen host lets guests go before GO (second reviewer, 2026"
       },
       {
         "n": 2099,
-        "head": "HANGTIME with friends: a host who presses PLAY AGAIN at once makes a lagging friend skip the result, so a match for tickets waits out its ti"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "HANGTIME with friends: a host who presses PLAY AGAIN at once makes a lagging friend skip the result, so a match for tickets waits out its timer (second reviewer, 2026-12-21, checked against the code)"
       },
       {
         "n": 2100,
-        "head": "BAR POOL and DARTS with three or four: a friend who reloads can end up out of step for the rest of the rack (second reviewer, 2026-12-21, ch"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "BAR POOL and DARTS with three or four: a friend who reloads can end up out of step for the rest of the rack (second reviewer, 2026-12-21, checked against the committed arcade.html)"
       },
       {
         "n": 2101,
-        "head": "BAR AIR HOCKEY with a friend: a last-instant save is scored on, because the host judges the puck against where the friend's mallet was 0.1 t"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "BAR AIR HOCKEY with a friend: a last-instant save is scored on, because the host judges the puck against where the friend's mallet was 0.1 to 0.2 s ago (second reviewer, 2026-12-21, checked against th"
       },
       {
         "n": 2102,
-        "head": "TOY FURY cross-room queue: when one friend's join fails, the party splits and nothing brings them back together (second reviewer, 2026-12-21"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "TOY FURY cross-room queue: when one friend's join fails, the party splits and nothing brings them back together (second reviewer, 2026-12-21, checked against the committed arcade.html)"
       },
       {
         "n": 2103,
-        "head": "TRAP DOORS with a friend: a host who leaves in the half second after winning takes the result with him (second reviewer, 2026-12-21, checked"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "TRAP DOORS with a friend: a host who leaves in the half second after winning takes the result with him (second reviewer, 2026-12-21, checked against the code)"
       },
       {
         "n": 2104,
-        "head": "LIVE WIRE with a friend: a quick flick the other way on a laggy line shoves the friend's figure the wrong way for a moment (second reviewer,"
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "LIVE WIRE with a friend: a quick flick the other way on a laggy line shoves the friend's figure the wrong way for a moment (second reviewer, 2026-12-21, checked against the code)"
+      },
+      {
+        "n": 2105,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it and make sure network mulipla",
+        "detail": "EVERY GAME WITH FRIENDS, SECOND RUN: run the 12-16 friends table again on today's code, add the four cases it cannot see, and make it the release gate fable"
       }
     ],
     "waiting": [
@@ -4084,6 +4098,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 2091,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: skate-pro-check counts and skate-shared-check's join clock red on HEAD and on the row 2090 build alike",
+        "date": "2026-12-21"
+      },
       {
         "n": 2090,
         "head": "promoted SKATE: put the lesson on the street",
@@ -4148,15 +4168,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Checks: skate-leave-sound-check fails its own canary -- its tap never sees a live skate loop, on HEAD as well as",
         "date": "2026-12-21"
-      },
-      {
-        "n": 1208,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the W check (5 FAIL) and the end card's RUN IT BACK leg (FR-9) are red on the untouched page",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1502,
+    "shippedTotal": 1503,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4164,8 +4178,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 13
+      "2026-12-21": 14
     }
   },
-  "changed": "2026-12-21T19:44:15.373Z"
+  "changed": "2026-12-21T20:14:14.312Z"
 }
