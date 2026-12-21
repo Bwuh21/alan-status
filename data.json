@@ -3826,6 +3826,30 @@
     "building": [],
     "next": [
       {
+        "n": 2089,
+        "head": "promoted SKATE: the last landing counts when the session clock hits zero"
+      },
+      {
+        "n": 2090,
+        "head": "promoted SKATE: put the lesson on the street",
+        "detail": "one next goal for the HUD and the goal list, and a turn a beginner can make"
+      },
+      {
+        "n": 1552,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
+        "detail": "skate-check: the phone ollie leg fails a clean ollie under load (seen by row 1486, 2026-11-26)"
+      },
+      {
+        "n": 1553,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
+        "detail": "skate-landscape-hud: gate the tutorial at EVERY step, not step 1 as a note (seen by row 1486, 2026-11-26)"
+      },
+      {
+        "n": 1568,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
+        "detail": "CHECK: Slab City's sideways-HUD check reads the step banner the moment a delayed \"NEW BOARD\" pop lands on it (left over from row 1486, 2026-11-26)"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -4080,5 +4104,5 @@
       "2026-12-19": 14
     }
   },
-  "changed": "2026-12-20T04:59:15.590Z"
+  "changed": "2026-12-21T12:14:15.919Z"
 }
