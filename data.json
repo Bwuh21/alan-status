@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-21T22:40:00.000Z",
+  "updated": "2026-12-21T23:05:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Hangtime with friends: a host who presses PLAY AGAIN at once no longer makes a lagging friend skip the result, so a match for tickets settles straight away (row 2099)",
+          "status": "done",
+          "note": "Live 2026-12-21. If your friend's phone stutters as the match ends and you hit PLAY AGAIN fast, their screen went straight into the rematch and never reported who won. A match for tickets then sat until the arcade's…"
+        },
         {
           "text": "Toy Fury with friends: a friend who joins mid-race makes the next race, MENU during the garage load, and a frozen host letting guests go early (row 2098)",
           "status": "done",
@@ -3880,13 +3885,6 @@
   "stack": {
     "building": [
       {
-        "n": 2099,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "HANGTIME with friends: a host who presses PLAY AGAIN at once makes a lagging friend skip the result, so a match for tickets waits out its timer (second reviewer, 2026-12-21, checked against the code)",
-        "lane": "arcade",
-        "since": "2026-12-21 15:49"
-      },
-      {
         "n": 2100,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "BAR POOL and DARTS with three or four: a friend who reloads can end up out of step for the rest of the rack (second reviewer, 2026-12-21, checked against the committed arcade.html)",
@@ -4101,6 +4099,12 @@
     ],
     "shipped": [
       {
+        "n": 2099,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "HANGTIME with friends: a host who presses PLAY AGAIN at once makes a lagging friend skip the result, so a match for tickets waits out its timer (second reviewer, 2026-12-21, checked against the code)",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2098,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "TOY FURY with friends, three: a friend who arrives mid-race is left out of the next one, MENU during the garage load freezes the menu, and a frozen host lets guests go before GO (second reviewer, 2026",
@@ -4164,15 +4168,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- verify/skate-airkeys-check.mjs is red on HEAD before any change: a late W or S onto a rail bails (\"finish the fl",
         "date": "2026-12-21"
-      },
-      {
-        "n": 1677,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30) -- body-probe's o",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1509,
+    "shippedTotal": 1510,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4180,8 +4178,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 20
+      "2026-12-21": 21
     }
   },
-  "changed": "2026-12-21T22:39:16.529Z"
+  "changed": "2026-12-21T22:59:14.576Z"
 }
