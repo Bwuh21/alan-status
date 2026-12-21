@@ -7,6 +7,11 @@
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
         {
+          "text": "Stomp with friends: a host whose phone locks for 10 s no longer leaves everyone stuck on HOST LEFT (row 2095)",
+          "status": "done",
+          "note": "Live 2026-12-21. Same fault as Pinata Riot: friends stayed on HOST LEFT and were walked back to the arcade even after the host came back. Now the card comes down when the host is heard again, THE HOST IS BACK flashes,…"
+        },
+        {
           "text": "Pinata Riot with friends: a host whose phone locks for 10 s no longer leaves everyone stuck on HOST LEFT (row 2094)",
           "status": "done",
           "note": "Live 2026-12-21. Before: friends stayed on HOST LEFT with frozen scores and were walked back to the arcade, even after the host came back. Now the card comes down the moment the host is heard again, and the round…"
@@ -3860,13 +3865,6 @@
   "stack": {
     "building": [
       {
-        "n": 2095,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "STOMP with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
-        "lane": "arcade",
-        "since": "2026-12-21 14:29"
-      },
-      {
         "n": 2096,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "WRONG DOOR with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
@@ -4101,6 +4099,12 @@
     ],
     "shipped": [
       {
+        "n": 2095,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "STOMP with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2094,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
@@ -4164,15 +4168,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
         "detail": "CHECK: Slab City's sideways-HUD check reads the step banner the moment a delayed \"NEW BOARD\" pop lands on it (left over from row 1486, 2026-11-26)",
         "date": "2026-12-21"
-      },
-      {
-        "n": 1553,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
-        "detail": "skate-landscape-hud: gate the tutorial at EVERY step, not step 1 as a note (seen by row 1486, 2026-11-26)",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1505,
+    "shippedTotal": 1506,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4180,8 +4178,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 16
+      "2026-12-21": 17
     }
   },
-  "changed": "2026-12-21T20:49:15.220Z"
+  "changed": "2026-12-21T20:54:14.350Z"
 }
