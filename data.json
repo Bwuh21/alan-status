@@ -3850,6 +3850,13 @@
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: skate-pro-check counts and skate-shared-check's join clock red on HEAD and on the row 2090 build alike",
         "lane": "arcade",
         "since": "2026-12-21 13:14"
+      },
+      {
+        "n": 2092,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 ",
+        "lane": "arcade",
+        "since": "2026-12-21 13:39"
       }
     ],
     "next": [
@@ -4014,11 +4021,6 @@
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
       },
       {
-        "n": 2092,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 "
-      },
-      {
         "n": 2094,
         "head": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (se"
       },
@@ -4165,5 +4167,5 @@
       "2026-12-21": 13
     }
   },
-  "changed": "2026-12-21T19:39:14.236Z"
+  "changed": "2026-12-21T19:44:15.373Z"
 }
