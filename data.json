@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:40:00.000Z",
+  "updated": "2026-12-21T18:40:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -265,6 +265,11 @@
           "text": "Skate: dropping onto a rail snapped the board down in one frame (row 1209)",
           "status": "done",
           "note": "Live 11-27. Falling onto a rail from above, the board used to grab it from as much as 30 cm up and jump straight down onto it. Now it only catches once the wheels are within 10 cm of the rail, so you visibly land on it.…"
+        },
+        {
+          "text": "Skate: catching a rail from below jerked the skater up to 30 cm in one step (row 1621)",
+          "status": "done",
+          "note": "Live 12-21. Mostly the bowl edge: it grabbed a board still up to 29 cm under the lip on its way up. Now a rail grabs you only from 15 cm below, 10 cm if you are still rising. In 40 minutes of robot skating the jumps…"
         },
         {
           "text": "Skate on a phone: the rider's own boots hid the board while it flipped (row 1206)",
@@ -3835,13 +3840,6 @@
   "stack": {
     "building": [
       {
-        "n": 1621,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: catching a rail from BELOW still lifts the true height up to ~0.3 m in one step",
-        "lane": "arcade",
-        "since": "2026-12-21 12:04"
-      },
-      {
         "n": 1874,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- verify/skate-airkeys-check.mjs is red on HEAD before any change: a late W or S onto a rail bails (\"finish the fl",
@@ -4063,6 +4061,12 @@
         "date": "2026-12-21"
       },
       {
+        "n": 1621,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: catching a rail from BELOW still lifts the true height up to ~0.3 m in one step",
+        "date": "2026-12-21"
+      },
+      {
         "n": 1620,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- skate-fuzz --plant=1 reads \"planted 8, caught 6: PLANT MISSED\" on HEAD too",
@@ -4108,15 +4112,9 @@
         "n": 2086,
         "head": "promoted TURF POP with friends: a player who left with the most points tops the results table with no \"left\" label, above the real winner",
         "date": "2026-12-19"
-      },
-      {
-        "n": 2085,
-        "head": "promoted BARN BURNER: hold SHOOT waiting for a teammate's pass, they keep the puck, you let go",
-        "detail": "and you lunge, \"MISSED\", stunned",
-        "date": "2026-12-19"
       }
     ],
-    "shippedTotal": 1499,
+    "shippedTotal": 1500,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4124,8 +4122,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 10
+      "2026-12-21": 11
     }
   },
-  "changed": "2026-12-21T18:14:31.492Z"
+  "changed": "2026-12-21T18:39:14.193Z"
 }
