@@ -3870,6 +3870,13 @@
         "detail": "WRONG DOOR with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
         "lane": "arcade",
         "since": "2026-12-21 14:44"
+      },
+      {
+        "n": 2097,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "BACK NINE with friends: two screens can name two different winners when a phone locks on the last hole (second reviewer, 2026-12-21, checked against the code)",
+        "lane": "arcade",
+        "since": "2026-12-21 14:54"
       }
     ],
     "next": [
@@ -4034,11 +4041,6 @@
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
       },
       {
-        "n": 2097,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "BACK NINE with friends: two screens can name two different winners when a phone locks on the last hole (second reviewer, 2026-12-21, checked against the code)"
-      },
-      {
         "n": 2098,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "TOY FURY with friends, three: a friend who arrives mid-race is left out of the next one, MENU during the garage load freezes the menu, and a frozen host lets guests go before GO (second reviewer, 2026"
@@ -4181,5 +4183,5 @@
       "2026-12-21": 17
     }
   },
-  "changed": "2026-12-21T20:54:14.350Z"
+  "changed": "2026-12-21T20:59:15.426Z"
 }
