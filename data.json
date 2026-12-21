@@ -3842,19 +3842,28 @@
         "since": "2026-12-21 11:19"
       },
       {
+        "n": 1208,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the W check (5 FAIL) and the end card's RUN IT BACK leg (FR-9) are red on the untouched page",
+        "lane": "arcade",
+        "since": "2026-12-21 11:24"
+      },
+      {
         "n": 1440,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Checks: skate-leave-sound-check fails its own canary -- its tap never sees a live skate loop, on HEAD as well as",
         "lane": "arcade2",
         "since": "2026-12-21 11:19"
+      },
+      {
+        "n": 1677,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30) -- body-probe's o",
+        "lane": "arcade2",
+        "since": "2026-12-21 11:24"
       }
     ],
     "next": [
-      {
-        "n": 1208,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the W check (5 FAIL) and the end card's RUN IT BACK leg (FR-9) are red on the untouched page"
-      },
       {
         "n": 1620,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
@@ -3864,11 +3873,6 @@
         "n": 1621,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: catching a rail from BELOW still lifts the true height up to ~0.3 m in one step"
-      },
-      {
-        "n": 1677,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30) -- body-probe's o"
       },
       {
         "n": 1860,
@@ -4148,5 +4152,5 @@
       "2026-12-21": 5
     }
   },
-  "changed": "2026-12-21T17:24:14.112Z"
+  "changed": "2026-12-21T17:29:16.144Z"
 }
