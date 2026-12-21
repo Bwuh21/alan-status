@@ -3833,15 +3833,7 @@
     }
   ],
   "stack": {
-    "building": [
-      {
-        "n": 1568,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
-        "detail": "CHECK: Slab City's sideways-HUD check reads the step banner the moment a delayed \"NEW BOARD\" pop lands on it (left over from row 1486, 2026-11-26)",
-        "lane": "arcade",
-        "since": "2026-12-21 09:29"
-      }
-    ],
+    "building": [],
     "next": [
       {
         "n": 1860,
@@ -4035,6 +4027,12 @@
         "date": "2026-12-21"
       },
       {
+        "n": 1568,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
+        "detail": "CHECK: Slab City's sideways-HUD check reads the step banner the moment a delayed \"NEW BOARD\" pop lands on it (left over from row 1486, 2026-11-26)",
+        "date": "2026-12-21"
+      },
+      {
         "n": 1553,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
         "detail": "skate-landscape-hud: gate the tutorial at EVERY step, not step 1 as a note (seen by row 1486, 2026-11-26)",
@@ -4082,14 +4080,9 @@
         "n": 2080,
         "head": "promoted BROADSIDE BAY with friends: when the host leaves, the friends' clock stops at 0:00 with no bell and no result card",
         "date": "2026-12-19"
-      },
-      {
-        "n": 2079,
-        "head": "promoted LAST CALL with friends: in a rematch the friend's first idle packet fires a shove they never pressed",
-        "date": "2026-12-19"
       }
     ],
-    "shippedTotal": 1493,
+    "shippedTotal": 1494,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4097,8 +4090,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 4
+      "2026-12-21": 5
     }
   },
-  "changed": "2026-12-21T15:54:13.887Z"
+  "changed": "2026-12-21T16:04:14.566Z"
 }
