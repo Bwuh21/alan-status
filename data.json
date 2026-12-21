@@ -4024,6 +4024,50 @@
         "n": 2092,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 "
+      },
+      {
+        "n": 2094,
+        "head": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (se"
+      },
+      {
+        "n": 2095,
+        "head": "STOMP with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second r"
+      },
+      {
+        "n": 2096,
+        "head": "WRONG DOOR with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (sec"
+      },
+      {
+        "n": 2097,
+        "head": "BACK NINE with friends: two screens can name two different winners when a phone locks on the last hole (second reviewer, 2026-12-21, checked"
+      },
+      {
+        "n": 2098,
+        "head": "TOY FURY with friends, three: a friend who arrives mid-race is left out of the next one, MENU during the garage load freezes the menu, and a"
+      },
+      {
+        "n": 2099,
+        "head": "HANGTIME with friends: a host who presses PLAY AGAIN at once makes a lagging friend skip the result, so a match for tickets waits out its ti"
+      },
+      {
+        "n": 2100,
+        "head": "BAR POOL and DARTS with three or four: a friend who reloads can end up out of step for the rest of the rack (second reviewer, 2026-12-21, ch"
+      },
+      {
+        "n": 2101,
+        "head": "BAR AIR HOCKEY with a friend: a last-instant save is scored on, because the host judges the puck against where the friend's mallet was 0.1 t"
+      },
+      {
+        "n": 2102,
+        "head": "TOY FURY cross-room queue: when one friend's join fails, the party splits and nothing brings them back together (second reviewer, 2026-12-21"
+      },
+      {
+        "n": 2103,
+        "head": "TRAP DOORS with a friend: a host who leaves in the half second after winning takes the result with him (second reviewer, 2026-12-21, checked"
+      },
+      {
+        "n": 2104,
+        "head": "LIVE WIRE with a friend: a quick flick the other way on a laggy line shoves the friend's figure the wrong way for a moment (second reviewer,"
       }
     ],
     "waiting": [
@@ -4127,5 +4171,5 @@
       "2026-12-21": 11
     }
   },
-  "changed": "2026-12-21T18:44:27.344Z"
+  "changed": "2026-12-21T18:49:14.346Z"
 }
