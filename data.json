@@ -3836,12 +3836,47 @@
     "building": [],
     "next": [
       {
+        "n": 1207,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the manual and coffin checks are red on the untouched page, because their start spots end the trick in un"
+      },
+      {
+        "n": 1208,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: the W check (5 FAIL) and the end card's RUN IT BACK leg (FR-9) are red on the untouched page"
+      },
+      {
+        "n": 1440,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Checks: skate-leave-sound-check fails its own canary -- its tap never sees a live skate loop, on HEAD as well as"
+      },
+      {
+        "n": 1620,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- skate-fuzz --plant=1 reads \"planted 8, caught 6: PLANT MISSED\" on HEAD too"
+      },
+      {
+        "n": 1621,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: catching a rail from BELOW still lifts the true height up to ~0.3 m in one step"
+      },
+      {
+        "n": 1677,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Slab City: a late kickflip at 60 Hz lands mid-turn with the board twisting 35 degrees (max 30) -- body-probe's o"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
       {
         "n": 1861,
         "head": "FogRally's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
+      },
+      {
+        "n": 1874,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- verify/skate-airkeys-check.mjs is red on HEAD before any change: a late W or S onto a rail bails (\"finish the fl"
       },
       {
         "n": 1877,
@@ -3994,6 +4029,21 @@
       {
         "n": 2076,
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
+      },
+      {
+        "n": 2077,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: two checks red on HEAD and on the row 2075 build alike"
+      },
+      {
+        "n": 2091,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: skate-pro-check counts and skate-shared-check's join clock red on HEAD and on the row 2090 build alike"
+      },
+      {
+        "n": 2092,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
+        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 "
       }
     ],
     "waiting": [
@@ -4093,5 +4143,5 @@
       "2026-12-21": 5
     }
   },
-  "changed": "2026-12-21T16:04:14.566Z"
+  "changed": "2026-12-21T17:19:14.061Z"
 }
