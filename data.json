@@ -3840,14 +3840,16 @@
         "detail": "skate-check: the phone ollie leg fails a clean ollie under load (seen by row 1486, 2026-11-26)",
         "lane": "arcade",
         "since": "2026-12-21 06:59"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 1553,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
-        "detail": "skate-landscape-hud: gate the tutorial at EVERY step, not step 1 as a note (seen by row 1486, 2026-11-26)"
-      },
+        "detail": "skate-landscape-hud: gate the tutorial at EVERY step, not step 1 as a note (seen by row 1486, 2026-11-26)",
+        "lane": "arcade",
+        "since": "2026-12-21 08:34"
+      }
+    ],
+    "next": [
       {
         "n": 1568,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
@@ -4109,5 +4111,5 @@
       "2026-12-21": 2
     }
   },
-  "changed": "2026-12-21T14:29:16.027Z"
+  "changed": "2026-12-21T14:39:16.537Z"
 }
