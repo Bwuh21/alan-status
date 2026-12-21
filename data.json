@@ -3835,13 +3835,6 @@
   "stack": {
     "building": [
       {
-        "n": 1552,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
-        "detail": "skate-check: the phone ollie leg fails a clean ollie under load (seen by row 1486, 2026-11-26)",
-        "lane": "arcade",
-        "since": "2026-12-21 06:59"
-      },
-      {
         "n": 1553,
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
         "detail": "skate-landscape-hud: gate the tutorial at EVERY step, not step 1 as a note (seen by row 1486, 2026-11-26)",
@@ -4047,6 +4040,12 @@
         "date": "2026-12-21"
       },
       {
+        "n": 1552,
+        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped by the 12-21 morning briefing)",
+        "detail": "skate-check: the phone ollie leg fails a clean ollie under load (seen by row 1486, 2026-11-26)",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2086,
         "head": "promoted TURF POP with friends: a player who left with the most points tops the results table with no \"left\" label, above the real winner",
         "date": "2026-12-19"
@@ -4092,15 +4091,9 @@
         "n": 2078,
         "head": "promoted LIVE WIRE with friends: a friend whose phone loads late sits on the title screen the whole round, and a tie at the clock names diff",
         "date": "2026-12-19"
-      },
-      {
-        "n": 2075,
-        "head": "promoted SKATE: ship the two fixes already BUILT on 12-18",
-        "detail": "a repeated trick no longer farms speed and score, and a bus-stop bench past the east planter makes a real gap",
-        "date": "2026-12-19"
       }
     ],
-    "shippedTotal": 1491,
+    "shippedTotal": 1492,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4108,8 +4101,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 2
+      "2026-12-21": 3
     }
   },
-  "changed": "2026-12-21T14:39:16.537Z"
+  "changed": "2026-12-21T15:29:14.208Z"
 }
