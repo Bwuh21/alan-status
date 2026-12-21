@@ -3880,6 +3880,13 @@
         "detail": "TOY FURY with friends, three: a friend who arrives mid-race is left out of the next one, MENU during the garage load freezes the menu, and a frozen host lets guests go before GO (second reviewer, 2026",
         "lane": "arcade",
         "since": "2026-12-21 15:09"
+      },
+      {
+        "n": 2099,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "HANGTIME with friends: a host who presses PLAY AGAIN at once makes a lagging friend skip the result, so a match for tickets waits out its timer (second reviewer, 2026-12-21, checked against the code)",
+        "lane": "arcade",
+        "since": "2026-12-21 15:49"
       }
     ],
     "next": [
@@ -4044,11 +4051,6 @@
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
       },
       {
-        "n": 2099,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "HANGTIME with friends: a host who presses PLAY AGAIN at once makes a lagging friend skip the result, so a match for tickets waits out its timer (second reviewer, 2026-12-21, checked against the code)"
-      },
-      {
         "n": 2100,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "BAR POOL and DARTS with three or four: a friend who reloads can end up out of step for the rest of the rack (second reviewer, 2026-12-21, checked against the committed arcade.html)"
@@ -4181,5 +4183,5 @@
       "2026-12-21": 19
     }
   },
-  "changed": "2026-12-21T21:49:14.878Z"
+  "changed": "2026-12-21T21:54:14.610Z"
 }
