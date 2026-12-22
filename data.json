@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-22T19:10:00.000Z",
+  "updated": "2026-12-22T19:25:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Riposte with a friend: a friend whose signal drops for 10 seconds mid-duel is waited for, not dropped (row 2140)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: 10 seconds of silence ended the duel on both screens; the host went solo and the friend sat on WAITING FOR THE HOST at 0-0 for good. Now both screens hold the duel and say so, nobody scores on a…"
+        },
         {
           "text": "Turf Pop with friends: the host's phone locking for a moment no longer throws the friend out of the match (row 2139)",
           "status": "done",
@@ -3921,10 +3926,10 @@
         "since": "2026-12-22 12:49"
       },
       {
-        "n": 2310,
+        "n": 2303,
         "head": "Security fix",
-        "lane": "server",
-        "since": "2026-12-22 12:54"
+        "lane": "arcade",
+        "since": "2026-12-22 13:14"
       },
       {
         "n": 1529,
@@ -3932,13 +3937,6 @@
         "detail": "Sideways: a guest who joins but never sends a single packet leaves the host on WAITING",
         "lane": "server",
         "since": "2026-12-22 12:43"
-      },
-      {
-        "n": 2140,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "RIPOSTE with a friend: after a 10 second break on the friend's line he is stuck on \"WAITING FOR THE HOST…\" at 0 – 0 while the host's screen is at 2 – 3 (red on 12-16 too) (friends table second run, ro",
-        "lane": "arcade2",
-        "since": "2026-12-22 11:09"
       },
       {
         "n": 2141,
@@ -3957,7 +3955,7 @@
     ],
     "next": [
       {
-        "n": 2303,
+        "n": 2310,
         "head": "Security fix"
       },
       {
@@ -4693,6 +4691,12 @@
     ],
     "shipped": [
       {
+        "n": 2140,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "RIPOSTE with a friend: after a 10 second break on the friend's line he is stuck on \"WAITING FOR THE HOST…\" at 0 – 0 while the host's screen is at 2 – 3 (red on 12-16 too) (friends table second run, ro",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2139,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "TURF POP with friends: the host's phone locks for 11 seconds and the friend's game ends the match and puts him out; the host plays on alone (both tries) (friends table second run, row 2105, 2026-12-22",
@@ -4755,15 +4759,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "BAR AIR HOCKEY with a friend: a last-instant save is scored on, because the host judges the puck against where the friend's mallet was 0.1 to 0.2 s ago (second reviewer, 2026-12-21, checked against th",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2100,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "BAR POOL and DARTS with three or four: a friend who reloads can end up out of step for the rest of the rack (second reviewer, 2026-12-21, checked against the committed arcade.html)",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1522,
+    "shippedTotal": 1523,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4771,8 +4769,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 7
+      "2026-12-22": 8
     }
   },
-  "changed": "2026-12-22T19:09:16.026Z"
+  "changed": "2026-12-22T19:19:15.472Z"
 }
