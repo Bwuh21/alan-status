@@ -4137,6 +4137,10 @@
       {
         "n": 2135,
         "head": "PinataRiot's own dev/check.mjs went red (nightly instrument sweep, 2026-12-22)"
+      },
+      {
+        "n": 2136,
+        "head": "RicochetTanks's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
       }
     ],
     "waiting": [
@@ -4241,5 +4245,5 @@
       "2026-12-22": 2
     }
   },
-  "changed": "2026-12-22T13:59:26.421Z"
+  "changed": "2026-12-22T14:04:34.888Z"
 }
