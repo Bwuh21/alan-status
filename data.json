@@ -4081,6 +4081,10 @@
       {
         "n": 2116,
         "head": "TOY FURY: tapping Follow after a failed room move gets cancelled and drops the player back in the old room, apart from the party (second rev"
+      },
+      {
+        "n": 2120,
+        "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
       }
     ],
     "waiting": [
@@ -4186,5 +4190,5 @@
       "2026-12-21": 26
     }
   },
-  "changed": "2026-12-22T05:34:19.958Z"
+  "changed": "2026-12-22T11:09:28.460Z"
 }
