@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-22T18:40:00.000Z",
+  "updated": "2026-12-22T19:10:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Turf Pop with friends: the host's phone locking for a moment no longer throws the friend out of the match (row 2139)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: the host's phone locked for 11 seconds and the friend's game ended the match and sent him back to the room. Now the friend sees HOST IS AWAY; when the host is back the card drops, THE HOST IS…"
+        },
         {
           "text": "Snow Bowl with friends: the host's phone locking for a moment no longer throws the friend out of the match (row 2138)",
           "status": "done",
@@ -3929,13 +3934,6 @@
         "since": "2026-12-22 12:43"
       },
       {
-        "n": 2139,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "TURF POP with friends: the host's phone locks for 11 seconds and the friend's game ends the match and puts him out; the host plays on alone (both tries) (friends table second run, row 2105, 2026-12-22",
-        "lane": "arcade",
-        "since": "2026-12-22 10:44"
-      },
-      {
         "n": 2140,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "RIPOSTE with a friend: after a 10 second break on the friend's line he is stuck on \"WAITING FOR THE HOST…\" at 0 – 0 while the host's screen is at 2 – 3 (red on 12-16 too) (friends table second run, ro",
@@ -4695,6 +4693,12 @@
     ],
     "shipped": [
       {
+        "n": 2139,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "TURF POP with friends: the host's phone locks for 11 seconds and the friend's game ends the match and puts him out; the host plays on alone (both tries) (friends table second run, row 2105, 2026-12-22",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2138,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "SNOW BOWL with friends: the host's phone locks for 11 seconds and the friend's game ends the match and puts him out; the host plays on alone (both tries) (friends table second run, row 2105, 2026-12-2",
@@ -4757,15 +4761,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "BAR POOL and DARTS with three or four: a friend who reloads can end up out of step for the rest of the rack (second reviewer, 2026-12-21, checked against the committed arcade.html)",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2099,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "HANGTIME with friends: a host who presses PLAY AGAIN at once makes a lagging friend skip the result, so a match for tickets waits out its timer (second reviewer, 2026-12-21, checked against the code)",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1521,
+    "shippedTotal": 1522,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4773,8 +4771,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 6
+      "2026-12-22": 7
     }
   },
-  "changed": "2026-12-22T18:59:15.451Z"
+  "changed": "2026-12-22T19:09:16.026Z"
 }
