@@ -3890,6 +3890,13 @@
         "detail": "BAR AIR HOCKEY with a friend: a last-instant save is scored on, because the host judges the puck against where the friend's mallet was 0.1 to 0.2 s ago (second reviewer, 2026-12-21, checked against th",
         "lane": "arcade",
         "since": "2026-12-21 16:59"
+      },
+      {
+        "n": 2102,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "TOY FURY cross-room queue: when one friend's join fails, the party splits and nothing brings them back together (second reviewer, 2026-12-21, checked against the committed arcade.html)",
+        "lane": "arcade",
+        "since": "2026-12-21 18:14"
       }
     ],
     "next": [
@@ -4054,11 +4061,6 @@
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
       },
       {
-        "n": 2102,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "TOY FURY cross-room queue: when one friend's join fails, the party splits and nothing brings them back together (second reviewer, 2026-12-21, checked against the committed arcade.html)"
-      },
-      {
         "n": 2103,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "TRAP DOORS with a friend: a host who leaves in the half second after winning takes the result with him (second reviewer, 2026-12-21, checked against the code)"
@@ -4176,5 +4178,5 @@
       "2026-12-21": 22
     }
   },
-  "changed": "2026-12-22T00:14:14.680Z"
+  "changed": "2026-12-22T00:19:14.642Z"
 }
