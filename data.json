@@ -3954,6 +3954,399 @@
     ],
     "next": [
       {
+        "n": 2295,
+        "head": "Security fix"
+      },
+      {
+        "n": 2303,
+        "head": "Security fix"
+      },
+      {
+        "n": 2310,
+        "head": "Security fix"
+      },
+      {
+        "n": 2317,
+        "head": "Security fix"
+      },
+      {
+        "n": 2296,
+        "head": "Security fix"
+      },
+      {
+        "n": 2304,
+        "head": "Security fix"
+      },
+      {
+        "n": 2311,
+        "head": "Security fix"
+      },
+      {
+        "n": 2318,
+        "head": "Security fix"
+      },
+      {
+        "n": 2297,
+        "head": "Security fix"
+      },
+      {
+        "n": 2305,
+        "head": "Security fix"
+      },
+      {
+        "n": 2312,
+        "head": "Security fix"
+      },
+      {
+        "n": 2319,
+        "head": "Security fix"
+      },
+      {
+        "n": 2298,
+        "head": "Security fix"
+      },
+      {
+        "n": 2306,
+        "head": "Security fix"
+      },
+      {
+        "n": 2313,
+        "head": "Security fix"
+      },
+      {
+        "n": 2320,
+        "head": "Security fix"
+      },
+      {
+        "n": 2299,
+        "head": "Security fix"
+      },
+      {
+        "n": 2307,
+        "head": "Security fix"
+      },
+      {
+        "n": 2314,
+        "head": "Security fix"
+      },
+      {
+        "n": 2321,
+        "head": "Security fix"
+      },
+      {
+        "n": 2300,
+        "head": "Security fix"
+      },
+      {
+        "n": 2315,
+        "head": "Security fix"
+      },
+      {
+        "n": 2322,
+        "head": "Security fix"
+      },
+      {
+        "n": 2285,
+        "head": "Security fix"
+      },
+      {
+        "n": 2286,
+        "head": "Security fix"
+      },
+      {
+        "n": 2287,
+        "head": "Security fix"
+      },
+      {
+        "n": 2289,
+        "head": "Security fix"
+      },
+      {
+        "n": 2264,
+        "head": "Security fix"
+      },
+      {
+        "n": 2271,
+        "head": "Security fix"
+      },
+      {
+        "n": 2278,
+        "head": "Security fix"
+      },
+      {
+        "n": 2265,
+        "head": "Security fix"
+      },
+      {
+        "n": 2272,
+        "head": "Security fix"
+      },
+      {
+        "n": 2279,
+        "head": "Security fix"
+      },
+      {
+        "n": 2266,
+        "head": "Security fix"
+      },
+      {
+        "n": 2273,
+        "head": "Security fix"
+      },
+      {
+        "n": 2280,
+        "head": "Security fix"
+      },
+      {
+        "n": 2267,
+        "head": "Security fix"
+      },
+      {
+        "n": 2274,
+        "head": "Security fix"
+      },
+      {
+        "n": 2281,
+        "head": "Security fix"
+      },
+      {
+        "n": 2268,
+        "head": "Security fix"
+      },
+      {
+        "n": 2275,
+        "head": "Security fix"
+      },
+      {
+        "n": 2282,
+        "head": "Security fix"
+      },
+      {
+        "n": 2269,
+        "head": "Security fix"
+      },
+      {
+        "n": 2276,
+        "head": "Security fix"
+      },
+      {
+        "n": 2283,
+        "head": "Security fix"
+      },
+      {
+        "n": 2049,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "THE RELOAD COLUMN for the other cabinets: a returning friend may land on the game's own title, and the friends count calls it \"back in\""
+      },
+      {
+        "n": 2249,
+        "head": "Security fix"
+      },
+      {
+        "n": 2257,
+        "head": "Security fix"
+      },
+      {
+        "n": 2250,
+        "head": "Security fix"
+      },
+      {
+        "n": 2258,
+        "head": "Security fix"
+      },
+      {
+        "n": 2251,
+        "head": "Security fix"
+      },
+      {
+        "n": 2259,
+        "head": "Security fix"
+      },
+      {
+        "n": 2252,
+        "head": "Security fix"
+      },
+      {
+        "n": 2260,
+        "head": "Security fix"
+      },
+      {
+        "n": 2253,
+        "head": "Security fix"
+      },
+      {
+        "n": 2261,
+        "head": "Security fix"
+      },
+      {
+        "n": 2254,
+        "head": "Security fix"
+      },
+      {
+        "n": 2225,
+        "head": "Security fix"
+      },
+      {
+        "n": 2226,
+        "head": "Security fix"
+      },
+      {
+        "n": 2227,
+        "head": "Security fix"
+      },
+      {
+        "n": 2229,
+        "head": "Security fix"
+      },
+      {
+        "n": 2233,
+        "head": "Security fix"
+      },
+      {
+        "n": 2232,
+        "head": "Security fix"
+      },
+      {
+        "n": 2238,
+        "head": "Security fix"
+      },
+      {
+        "n": 2228,
+        "head": "Security fix"
+      },
+      {
+        "n": 2230,
+        "head": "Security fix"
+      },
+      {
+        "n": 2241,
+        "head": "Security fix"
+      },
+      {
+        "n": 2246,
+        "head": "Security fix"
+      },
+      {
+        "n": 2239,
+        "head": "Security fix"
+      },
+      {
+        "n": 2234,
+        "head": "Security fix"
+      },
+      {
+        "n": 2231,
+        "head": "Security fix"
+      },
+      {
+        "n": 2247,
+        "head": "Security fix"
+      },
+      {
+        "n": 2235,
+        "head": "Security fix"
+      },
+      {
+        "n": 2243,
+        "head": "Security fix"
+      },
+      {
+        "n": 2236,
+        "head": "Security fix"
+      },
+      {
+        "n": 2244,
+        "head": "Security fix"
+      },
+      {
+        "n": 2195,
+        "head": "Security fix"
+      },
+      {
+        "n": 2202,
+        "head": "Security fix"
+      },
+      {
+        "n": 2210,
+        "head": "Security fix"
+      },
+      {
+        "n": 2217,
+        "head": "Security fix"
+      },
+      {
+        "n": 2196,
+        "head": "Security fix"
+      },
+      {
+        "n": 2203,
+        "head": "Security fix"
+      },
+      {
+        "n": 2211,
+        "head": "Security fix"
+      },
+      {
+        "n": 2218,
+        "head": "Security fix"
+      },
+      {
+        "n": 2197,
+        "head": "Security fix"
+      },
+      {
+        "n": 2204,
+        "head": "Security fix"
+      },
+      {
+        "n": 2212,
+        "head": "Security fix"
+      },
+      {
+        "n": 2219,
+        "head": "Security fix"
+      },
+      {
+        "n": 2198,
+        "head": "Security fix"
+      },
+      {
+        "n": 2205,
+        "head": "Security fix"
+      },
+      {
+        "n": 2213,
+        "head": "Security fix"
+      },
+      {
+        "n": 2220,
+        "head": "Security fix"
+      },
+      {
+        "n": 2199,
+        "head": "Security fix"
+      },
+      {
+        "n": 2206,
+        "head": "Security fix"
+      },
+      {
+        "n": 2214,
+        "head": "Security fix"
+      },
+      {
+        "n": 2221,
+        "head": "Security fix"
+      },
+      {
+        "n": 2207,
+        "head": "Security fix"
+      },
+      {
+        "n": 2222,
+        "head": "Security fix"
+      },
+      {
         "n": 2170,
         "head": "Security fix"
       },
@@ -4177,11 +4570,6 @@
         "detail": "BAR DARTS after a long quiet: the house keeps throwing for a friend who came back, and Rusty plays a different game on each page"
       },
       {
-        "n": 2049,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "THE RELOAD COLUMN for the other cabinets: a returning friend may land on the game's own title, and the friends count calls it \"back in\""
-      },
-      {
         "n": 2053,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "HANGTIME'S TABLE CHIP: the lobby still offers four seats, so the three-against-three that shipped today cannot be reached by anyone"
@@ -4386,5 +4774,5 @@
       "2026-12-22": 6
     }
   },
-  "changed": "2026-12-22T18:44:19.407Z"
+  "changed": "2026-12-22T18:49:22.410Z"
 }
