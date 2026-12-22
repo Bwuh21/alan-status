@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-22T03:56:00.000Z",
+  "updated": "2026-12-22T05:35:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Live Wire with friends: a quick flick the other way on a laggy line no longer shoves the friend's figure the wrong way; a rematch entered without the start word begins with clean numbers (row 2104)",
+          "status": "done",
+          "note": "Live 2026-12-21. When the friend flicked the stick and let go inside one blink of the host's clock, the host ran the gap at the old speed, so the friend's figure slid back about 20 cm the wrong way. A friend who missed…"
+        },
         {
           "text": "Trap Doors with friends: a host who closes the game right as they win no longer takes the result with them (row 2103)",
           "status": "done",
@@ -3895,13 +3900,6 @@
   "stack": {
     "building": [
       {
-        "n": 2104,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "LIVE WIRE with a friend: a quick flick the other way on a laggy line shoves the friend's figure the wrong way for a moment (second reviewer, 2026-12-21, checked against the code)",
-        "lane": "arcade",
-        "since": "2026-12-21 21:09"
-      },
-      {
         "n": 2105,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it and make sure network mulipla",
         "detail": "EVERY GAME WITH FRIENDS, SECOND RUN: run the 12-16 friends table again on today's code, add the four cases it cannot see, and make it the release gate fable",
@@ -4103,6 +4101,12 @@
     ],
     "shipped": [
       {
+        "n": 2104,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "LIVE WIRE with a friend: a quick flick the other way on a laggy line shoves the friend's figure the wrong way for a moment (second reviewer, 2026-12-21, checked against the code)",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2103,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "TRAP DOORS with a friend: a host who leaves in the half second after winning takes the result with him (second reviewer, 2026-12-21, checked against the code)",
@@ -4167,15 +4171,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 ",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2091,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: skate-pro-check counts and skate-shared-check's join clock red on HEAD and on the row 2090 build alike",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1514,
+    "shippedTotal": 1515,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4183,8 +4181,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 25
+      "2026-12-21": 26
     }
   },
-  "changed": "2026-12-22T04:24:28.093Z"
+  "changed": "2026-12-22T05:29:20.126Z"
 }
