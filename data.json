@@ -4135,6 +4135,10 @@
       {
         "n": 2133,
         "head": "LastHex's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+      },
+      {
+        "n": 2134,
+        "head": "LiarsDice's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
       }
     ],
     "waiting": [
@@ -4239,5 +4243,5 @@
       "2026-12-22": 1
     }
   },
-  "changed": "2026-12-22T13:34:28.936Z"
+  "changed": "2026-12-22T13:39:35.032Z"
 }
