@@ -3885,13 +3885,6 @@
   "stack": {
     "building": [
       {
-        "n": 2100,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "BAR POOL and DARTS with three or four: a friend who reloads can end up out of step for the rest of the rack (second reviewer, 2026-12-21, checked against the committed arcade.html)",
-        "lane": "arcade",
-        "since": "2026-12-21 16:34"
-      },
-      {
         "n": 2101,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "BAR AIR HOCKEY with a friend: a last-instant save is scored on, because the host judges the puck against where the friend's mallet was 0.1 to 0.2 s ago (second reviewer, 2026-12-21, checked against th",
@@ -4101,6 +4094,12 @@
     ],
     "shipped": [
       {
+        "n": 2100,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "BAR POOL and DARTS with three or four: a friend who reloads can end up out of step for the rest of the rack (second reviewer, 2026-12-21, checked against the committed arcade.html)",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2099,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "HANGTIME with friends: a host who presses PLAY AGAIN at once makes a lagging friend skip the result, so a match for tickets waits out its timer (second reviewer, 2026-12-21, checked against the code)",
@@ -4164,15 +4163,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: two checks red on HEAD and on the row 2075 build alike",
         "date": "2026-12-21"
-      },
-      {
-        "n": 1874,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- verify/skate-airkeys-check.mjs is red on HEAD before any change: a late W or S onto a rail bails (\"finish the fl",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1510,
+    "shippedTotal": 1511,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4180,8 +4173,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 21
+      "2026-12-21": 22
     }
   },
-  "changed": "2026-12-21T23:04:19.693Z"
+  "changed": "2026-12-22T00:14:14.680Z"
 }
