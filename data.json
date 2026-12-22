@@ -3916,16 +3916,15 @@
         "since": "2026-12-22 12:49"
       },
       {
+        "n": 2310,
+        "head": "Security fix",
+        "lane": "server",
+        "since": "2026-12-22 12:54"
+      },
+      {
         "n": 1529,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "Sideways: a guest who joins but never sends a single packet leaves the host on WAITING",
-        "lane": "server",
-        "since": "2026-12-22 12:43"
-      },
-      {
-        "n": 2057,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SPLATFLAG with bots off and three friends: one of the pair is moved to the other team",
         "lane": "server",
         "since": "2026-12-22 12:43"
       },
@@ -3961,10 +3960,6 @@
     "next": [
       {
         "n": 2303,
-        "head": "Security fix"
-      },
-      {
-        "n": 2310,
         "head": "Security fix"
       },
       {
@@ -4582,6 +4577,11 @@
         "detail": "Team picker on Hangtime: right after \"tap your own figure, you cross back\" passes, the guest's card is found back on the team it just left, so the phone drag starts and ends in one column"
       },
       {
+        "n": 2057,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SPLATFLAG with bots off and three friends: one of the pair is moved to the other team"
+      },
+      {
         "n": 2067,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "Sky Spike with friends, four smaller things Codex found that row 2063 did not touch: the jump-serve ring can coach a fault, a guest can't finish the walk lesson, guests never see a bot hitter's tell, "
@@ -4776,5 +4776,5 @@
       "2026-12-22": 6
     }
   },
-  "changed": "2026-12-22T18:54:17.905Z"
+  "changed": "2026-12-22T18:59:15.451Z"
 }
