@@ -3911,6 +3911,12 @@
         "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r",
         "lane": "arcade",
         "since": "2026-12-21 23:30"
+      },
+      {
+        "n": 2131,
+        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-22)",
+        "lane": "arcade2",
+        "since": "2026-12-22 07:05"
       }
     ],
     "next": [
@@ -4121,10 +4127,6 @@
       {
         "n": 2130,
         "head": "IceHockey's own dev/check.mjs went red (nightly instrument sweep, 2026-12-22)"
-      },
-      {
-        "n": 2131,
-        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-22)"
       }
     ],
     "waiting": [
@@ -4229,5 +4231,5 @@
       "2026-12-22": 1
     }
   },
-  "changed": "2026-12-22T13:04:25.732Z"
+  "changed": "2026-12-22T13:09:39.468Z"
 }
