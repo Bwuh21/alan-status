@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-22T20:22:23.341Z",
+  "updated": "2026-12-22T20:25:08.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Broadside Bay on a phone: the SAIL bars and the DRIVE button are back, alone and against a friend (row 2317)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: a phone player could steer and fire but had no way to change speed. Now tap a SAIL bar for more or less, or hold DRIVE for a burst; it dims when the crew are tired. The quick party round stays…"
+        },
         {
           "text": "Last Call with friends: a friend whose phone locks while walking stops, instead of striding off the table (row 2296)",
           "status": "done",
@@ -3956,6 +3961,12 @@
         "since": "2026-12-22 14:04"
       },
       {
+        "n": 2318,
+        "head": "Security fix",
+        "lane": "arcade2",
+        "since": "2026-12-22 14:24"
+      },
+      {
         "n": 2305,
         "head": "Security fix",
         "lane": "server",
@@ -3969,10 +3980,6 @@
       }
     ],
     "next": [
-      {
-        "n": 2318,
-        "head": "Security fix"
-      },
       {
         "n": 2297,
         "head": "Security fix"
@@ -4760,5 +4767,5 @@
       "2026-12-22": 15
     }
   },
-  "changed": "2026-12-22T20:24:14.645Z"
+  "changed": "2026-12-22T20:29:14.368Z"
 }
