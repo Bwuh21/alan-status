@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:25:08.000Z",
+  "updated": "2026-12-22T20:38:09.993Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -15,6 +15,11 @@
           "text": "Last Call with friends: a friend whose phone locks while walking stops, instead of striding off the table (row 2296)",
           "status": "done",
           "note": "Live 2026-12-22. Before: if a friend got a call or lost signal with their thumb on the stick, everyone saw them march in a straight line and fall off about 2 seconds later. Now they stop about half a second after their…"
+        },
+        {
+          "text": "Blend In with friends: a friend whose phone locks while walking stops, instead of walking on and getting caught (row 2312)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: if a friend got a call or lost signal with their thumb on the stick, their robot kept walking or running for as long as the phone was quiet, which gave them away. Now they stop about half a…"
         },
         {
           "text": "Blend In with friends: a friend who reloads no longer grabs whoever is next to them without pressing anything (row 2311)",
@@ -3977,12 +3982,6 @@
         "head": "Security fix",
         "lane": "server",
         "since": "2026-12-22 14:19"
-      },
-      {
-        "n": 2312,
-        "head": "Security fix",
-        "lane": "arcade2",
-        "since": "2026-12-22 14:14"
       }
     ],
     "next": [
@@ -4697,6 +4696,11 @@
         "date": "2026-12-22"
       },
       {
+        "n": 2312,
+        "head": "Security fix",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2311,
         "head": "Security fix",
         "date": "2026-12-22"
@@ -4750,15 +4754,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "SIDEWAYS with a friend: the host's phone locks for 11 seconds and the host's game hands him the win (\"YOU WIN / PLAYER 2 left the town to you\") while the friend sits on \"WAITING for PLAYER 1 to pull u",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2131,
-        "head": "waits counted loop turns not time, node-side steering overshot on 1-2 s reads, two kitchens software-drawn every frame; now raster off while",
-        "detail": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-22)",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1530,
+    "shippedTotal": 1531,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4766,8 +4764,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 15
+      "2026-12-22": 16
     }
   },
-  "changed": "2026-12-22T20:34:17.097Z"
+  "changed": "2026-12-22T20:39:15.615Z"
 }
