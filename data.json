@@ -3885,13 +3885,6 @@
   "stack": {
     "building": [
       {
-        "n": 2101,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "BAR AIR HOCKEY with a friend: a last-instant save is scored on, because the host judges the puck against where the friend's mallet was 0.1 to 0.2 s ago (second reviewer, 2026-12-21, checked against th",
-        "lane": "arcade",
-        "since": "2026-12-21 16:59"
-      },
-      {
         "n": 2102,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "TOY FURY cross-room queue: when one friend's join fails, the party splits and nothing brings them back together (second reviewer, 2026-12-21, checked against the committed arcade.html)",
@@ -4096,6 +4089,12 @@
     ],
     "shipped": [
       {
+        "n": 2101,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "BAR AIR HOCKEY with a friend: a last-instant save is scored on, because the host judges the puck against where the friend's mallet was 0.1 to 0.2 s ago (second reviewer, 2026-12-21, checked against th",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2100,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "BAR POOL and DARTS with three or four: a friend who reloads can end up out of step for the rest of the rack (second reviewer, 2026-12-21, checked against the committed arcade.html)",
@@ -4159,15 +4158,9 @@
         "n": 2089,
         "head": "promoted SKATE: the last landing counts when the session clock hits zero",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2077,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: two checks red on HEAD and on the row 2075 build alike",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1511,
+    "shippedTotal": 1512,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4175,8 +4168,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 22
+      "2026-12-21": 23
     }
   },
-  "changed": "2026-12-22T00:19:14.642Z"
+  "changed": "2026-12-22T01:29:15.392Z"
 }
