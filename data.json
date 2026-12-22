@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:28:00.000Z",
+  "updated": "2026-12-22T22:46:15.691Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -460,6 +460,11 @@
           "text": "Second Wind with friends: the other side started match 1 turned around and frozen for 2.2 seconds (row 2081)",
           "status": "done",
           "note": "Live 12-19. The first-round head start (the other team stands still with their backs to you) is a lesson for playing alone, and it was running with friends too: a friend on the other side started backwards and could not…"
+        },
+        {
+          "text": "Second Wind with a friend: while waiting for the host, the friend's phone said \"touch or press anything\" and tapping did nothing (row 932)",
+          "status": "done",
+          "note": "Live 12-22. The friend's screen now says \"You're in! Waiting for\" and the host's name, in plain gold words instead of a button. If the host leaves before starting, it says so, and a tap plays the robots. Playing alone…"
         },
         {
           "text": "Sky Spike with friends: after PLAY AGAIN, a friend who served first tossed the ball without pressing anything (row 2083)",
@@ -4003,13 +4008,6 @@
         "since": "2026-12-22 16:30"
       },
       {
-        "n": 932,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "Second Wind: a friend waiting for the host sees the solo title card, and the JOINING call is hidden (seen in row 733)",
-        "lane": "arcade2",
-        "since": "2026-12-22 15:39"
-      },
-      {
         "n": 2299,
         "head": "Security fix",
         "lane": "arcade",
@@ -4755,7 +4753,7 @@
         "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1538,
+    "shippedTotal": 1539,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4763,8 +4761,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 23
+      "2026-12-22": 24
     }
   },
-  "changed": "2026-12-22T22:34:17.513Z"
+  "changed": "2026-12-22T22:49:17.613Z"
 }
