@@ -4089,6 +4089,10 @@
       {
         "n": 2121,
         "head": "BestLine's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+      },
+      {
+        "n": 2122,
+        "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-22)"
       }
     ],
     "waiting": [
@@ -4194,5 +4198,5 @@
       "2026-12-21": 26
     }
   },
-  "changed": "2026-12-22T11:19:36.489Z"
+  "changed": "2026-12-22T11:34:34.132Z"
 }
