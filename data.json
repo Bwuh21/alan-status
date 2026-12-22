@@ -3910,6 +3910,12 @@
   "stack": {
     "building": [
       {
+        "n": 2295,
+        "head": "Security fix",
+        "lane": "server",
+        "since": "2026-12-22 12:49"
+      },
+      {
         "n": 1529,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "Sideways: a guest who joins but never sends a single packet leaves the host on WAITING",
@@ -3953,10 +3959,6 @@
       }
     ],
     "next": [
-      {
-        "n": 2295,
-        "head": "Security fix"
-      },
       {
         "n": 2303,
         "head": "Security fix"
@@ -4774,5 +4776,5 @@
       "2026-12-22": 6
     }
   },
-  "changed": "2026-12-22T18:49:22.410Z"
+  "changed": "2026-12-22T18:54:17.905Z"
 }
