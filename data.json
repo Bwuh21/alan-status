@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-22T22:46:15.691Z",
+  "updated": "2026-12-22T23:17:19.399Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Undercroft with friends: the party no longer gets stuck when the leader falls while a friend is upstairs (row 2145)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: if the leader died below while a friend was up in the guild hall, or still picking a job, the leader lay there until someone quit. Now, once everyone below has fallen, they go home with CONTRACT…"
+        },
         {
           "text": "Trap Doors with friends: a last-second tap now counts, or says TOO LATE (row 2305)",
           "status": "done",
@@ -4002,12 +4007,6 @@
         "since": "2026-12-22 15:29"
       },
       {
-        "n": 2145,
-        "head": "Security fix",
-        "lane": "arcade2",
-        "since": "2026-12-22 16:30"
-      },
-      {
         "n": 2299,
         "head": "Security fix",
         "lane": "arcade",
@@ -4755,7 +4754,7 @@
         "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1539,
+    "shippedTotal": 1540,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4763,8 +4762,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 24
+      "2026-12-22": 25
     }
   },
-  "changed": "2026-12-22T22:54:16.274Z"
+  "changed": "2026-12-22T23:19:17.349Z"
 }
