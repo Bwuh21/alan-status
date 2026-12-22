@@ -3890,6 +3890,13 @@
         "detail": "TOY FURY cross-room queue: when one friend's join fails, the party splits and nothing brings them back together (second reviewer, 2026-12-21, checked against the committed arcade.html)",
         "lane": "arcade",
         "since": "2026-12-21 18:14"
+      },
+      {
+        "n": 2103,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "TRAP DOORS with a friend: a host who leaves in the half second after winning takes the result with him (second reviewer, 2026-12-21, checked against the code)",
+        "lane": "arcade",
+        "since": "2026-12-21 19:29"
       }
     ],
     "next": [
@@ -4054,11 +4061,6 @@
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
       },
       {
-        "n": 2103,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "TRAP DOORS with a friend: a host who leaves in the half second after winning takes the result with him (second reviewer, 2026-12-21, checked against the code)"
-      },
-      {
         "n": 2104,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "LIVE WIRE with a friend: a quick flick the other way on a laggy line shoves the friend's figure the wrong way for a moment (second reviewer, 2026-12-21, checked against the code)"
@@ -4171,5 +4173,5 @@
       "2026-12-21": 23
     }
   },
-  "changed": "2026-12-22T01:29:15.392Z"
+  "changed": "2026-12-22T01:34:14.985Z"
 }
