@@ -3911,12 +3911,6 @@
         "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r",
         "lane": "arcade",
         "since": "2026-12-21 23:30"
-      },
-      {
-        "n": 2122,
-        "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-22 05:35"
       }
     ],
     "next": [
@@ -4111,6 +4105,10 @@
       {
         "n": 2126,
         "head": "Darts's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+      },
+      {
+        "n": 2127,
+        "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
       }
     ],
     "waiting": [
@@ -4132,6 +4130,11 @@
       }
     ],
     "shipped": [
+      {
+        "n": 2122,
+        "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-22)",
+        "date": "2026-12-22"
+      },
       {
         "n": 2104,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
@@ -4197,24 +4200,18 @@
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2092,
-        "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
-        "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate sideways: the Trick Book pill's \"first ollie\" note runs 7 px under the tutorial step line's corner at 844 ",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1515,
+    "shippedTotal": 1516,
     "shippedOn": {
-      "2026-12-14": 36,
       "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 26
+      "2026-12-21": 26,
+      "2026-12-22": 1
     }
   },
-  "changed": "2026-12-22T12:09:28.851Z"
+  "changed": "2026-12-22T12:14:34.906Z"
 }
