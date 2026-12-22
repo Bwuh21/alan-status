@@ -4075,6 +4075,46 @@
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
       },
       {
+        "n": 2137,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "SIDEWAYS with a friend: the host's phone locks for 11 seconds and the host's game hands him the win (\"YOU WIN / PLAYER 2 left the town to you\") while the friend sits on \"WAITING for PLAYER 1 to pull u"
+      },
+      {
+        "n": 2138,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "SNOW BOWL with friends: the host's phone locks for 11 seconds and the friend's game ends the match and puts him out; the host plays on alone (both tries) (friends table second run, row 2105, 2026-12-2"
+      },
+      {
+        "n": 2139,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "TURF POP with friends: the host's phone locks for 11 seconds and the friend's game ends the match and puts him out; the host plays on alone (both tries) (friends table second run, row 2105, 2026-12-22"
+      },
+      {
+        "n": 2140,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "RIPOSTE with a friend: after a 10 second break on the friend's line he is stuck on \"WAITING FOR THE HOST…\" at 0 – 0 while the host's screen is at 2 – 3 (red on 12-16 too) (friends table second run, ro"
+      },
+      {
+        "n": 2141,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "WRONG DOOR with friends: a friend who reloads his page ends the match for both, and his screen is three times as rough as the host's (3.1x, the worst on the floor) (friends table second run, row 2105,"
+      },
+      {
+        "n": 2142,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "PINATA RIOT with friends: after a 10 second break on a friend's own line the \"WAITING FOR THE HOST… / Their screen may be locked\" card stays over his game for good, though play has resumed underneath "
+      },
+      {
+        "n": 2143,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "STOMP with friends: after a 10 second break on a friend's own line the \"WAITING FOR THE HOST… / Their screen may be locked\" card stays over his game for good, though play has resumed underneath (frien"
+      },
+      {
+        "n": 2144,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "THE ROOM, three friends at one cabinet: the one who reloads his page is put in line behind his own match (\"IN USE · PLAYER 1 & PLAYER 2 · you are next\") while the other two play on (LastHex, Last Call"
+      },
+      {
         "n": 2115,
         "head": "AIR HOCKEY: a friend's mallet that has already swept away still saves the puck on a laggy connection (second reviewer, checked against the c"
       },
@@ -4245,5 +4285,5 @@
       "2026-12-22": 2
     }
   },
-  "changed": "2026-12-22T14:04:34.888Z"
+  "changed": "2026-12-22T15:34:25.086Z"
 }
