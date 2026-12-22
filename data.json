@@ -3920,6 +3920,12 @@
   "stack": {
     "building": [
       {
+        "n": 2295,
+        "head": "Security fix",
+        "lane": "arcade2",
+        "since": "2026-12-22 13:34"
+      },
+      {
         "n": 2303,
         "head": "Security fix",
         "lane": "arcade",
@@ -3938,11 +3944,10 @@
         "since": "2026-12-22 13:24"
       },
       {
-        "n": 1529,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "Sideways: a guest who joins but never sends a single packet leaves the host on WAITING",
+        "n": 2297,
+        "head": "Security fix",
         "lane": "server",
-        "since": "2026-12-22 12:43"
+        "since": "2026-12-22 13:34"
       },
       {
         "n": 2141,
@@ -3950,20 +3955,9 @@
         "detail": "WRONG DOOR with friends: a friend who reloads his page ends the match for both, and his screen is three times as rough as the host's (3.1x, the worst on the floor) (friends table second run, row 2105,",
         "lane": "arcade",
         "since": "2026-12-22 11:49"
-      },
-      {
-        "n": 2142,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "PINATA RIOT with friends: after a 10 second break on a friend's own line the \"WAITING FOR THE HOST… / Their screen may be locked\" card stays over his game for good, though play has resumed underneath ",
-        "lane": "arcade2",
-        "since": "2026-12-22 11:55"
       }
     ],
     "next": [
-      {
-        "n": 2295,
-        "head": "Security fix"
-      },
       {
         "n": 2296,
         "head": "Security fix"
@@ -3978,10 +3972,6 @@
       },
       {
         "n": 2318,
-        "head": "Security fix"
-      },
-      {
-        "n": 2297,
         "head": "Security fix"
       },
       {
@@ -4500,6 +4490,11 @@
         "detail": "Dark Room: a friend who misses the start message is started on seed 1 -- does their screen show a different room than the host's?"
       },
       {
+        "n": 1529,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Sideways: a guest who joins but never sends a single packet leaves the host on WAITING"
+      },
+      {
         "n": 1571,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- BOWLING with a friend: what a friend sees of the ball under delay was never mea"
@@ -4774,5 +4769,5 @@
       "2026-12-22": 8
     }
   },
-  "changed": "2026-12-22T19:29:15.141Z"
+  "changed": "2026-12-22T19:39:17.151Z"
 }
