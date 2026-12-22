@@ -4018,9 +4018,22 @@
         "since": "2026-12-22 15:44"
       },
       {
+        "n": 2319,
+        "head": "Security fix",
+        "lane": "arcade2",
+        "since": "2026-12-22 17:49"
+      },
+      {
         "n": 2146,
         "head": "Security fix",
         "lane": "arcade2",
+        "since": "2026-12-22 17:20"
+      },
+      {
+        "n": 2070,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SKIN KICK, what row 2065 left: a perfect corner bank pays less, a rebound kick turns into a shove, both sideways tricks cut backwards, a SLIDE tapped during a goal fires at kickoff, a guest starts the",
+        "lane": "server",
         "since": "2026-12-22 17:20"
       },
       {
@@ -4037,10 +4050,6 @@
         "detail": "KEYRACE: if the host's phone freezes or locks just before the lights go out, friends keep a free head start of up to a second (second reviewer, checked against the committed code by review-triage, 202"
       },
       {
-        "n": 2319,
-        "head": "Security fix"
-      },
-      {
         "n": 2053,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "HANGTIME'S TABLE CHIP: the lobby still offers four seats, so the three-against-three that shipped today cannot be reached by anyone"
@@ -4053,11 +4062,6 @@
       {
         "n": 2147,
         "head": "Security fix"
-      },
-      {
-        "n": 2070,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SKIN KICK, what row 2065 left: a perfect corner bank pays less, a rebound kick turns into a shove, both sideways tricks cut backwards, a SLIDE tapped during a goal fires at kickoff, a guest starts the"
       },
       {
         "n": 2334,
@@ -4083,6 +4087,10 @@
         "n": 2338,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "CLOUDSTREET: a friend who reloads mid-flight gets the title card back, with a dead \"WAITING ON THEM…\" button over a match that is still flying"
+      },
+      {
+        "n": 2341,
+        "head": "Security fix"
       },
       {
         "n": 2320,
@@ -4791,5 +4799,5 @@
       "2026-12-22": 26
     }
   },
-  "changed": "2026-12-22T23:49:15.203Z"
+  "changed": "2026-12-22T23:54:14.604Z"
 }
