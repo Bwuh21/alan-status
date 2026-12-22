@@ -4009,13 +4009,15 @@
         "detail": "Second Wind: a friend waiting for the host sees the solo title card, and the JOINING call is hidden (seen in row 733)",
         "lane": "arcade2",
         "since": "2026-12-22 15:39"
+      },
+      {
+        "n": 2299,
+        "head": "Security fix",
+        "lane": "arcade",
+        "since": "2026-12-22 15:44"
       }
     ],
     "next": [
-      {
-        "n": 2299,
-        "head": "Security fix"
-      },
       {
         "n": 2111,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
@@ -4763,5 +4765,5 @@
       "2026-12-22": 22
     }
   },
-  "changed": "2026-12-22T21:44:15.158Z"
+  "changed": "2026-12-22T21:49:16.250Z"
 }
