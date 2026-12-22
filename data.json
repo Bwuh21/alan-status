@@ -3907,6 +3907,13 @@
         "since": "2026-12-21 21:59"
       },
       {
+        "n": 2137,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "SIDEWAYS with a friend: the host's phone locks for 11 seconds and the host's game hands him the win (\"YOU WIN / PLAYER 2 left the town to you\") while the friend sits on \"WAITING for PLAYER 1 to pull u",
+        "lane": "arcade2",
+        "since": "2026-12-22 09:35"
+      },
+      {
         "n": 2114,
         "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r",
         "lane": "arcade",
@@ -4073,11 +4080,6 @@
       {
         "n": 2076,
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
-      },
-      {
-        "n": 2137,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "SIDEWAYS with a friend: the host's phone locks for 11 seconds and the host's game hands him the win (\"YOU WIN / PLAYER 2 left the town to you\") while the friend sits on \"WAITING for PLAYER 1 to pull u"
       },
       {
         "n": 2138,
@@ -4285,5 +4287,5 @@
       "2026-12-22": 2
     }
   },
-  "changed": "2026-12-22T15:34:25.086Z"
+  "changed": "2026-12-22T15:39:34.526Z"
 }
