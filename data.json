@@ -3929,6 +3929,13 @@
         "detail": "WRONG DOOR with friends: a friend who reloads his page ends the match for both, and his screen is three times as rough as the host's (3.1x, the worst on the floor) (friends table second run, row 2105,",
         "lane": "arcade",
         "since": "2026-12-22 11:49"
+      },
+      {
+        "n": 2142,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "PINATA RIOT with friends: after a 10 second break on a friend's own line the \"WAITING FOR THE HOST… / Their screen may be locked\" card stays over his game for good, though play has resumed underneath ",
+        "lane": "arcade2",
+        "since": "2026-12-22 11:55"
       }
     ],
     "next": [
@@ -4091,11 +4098,6 @@
       {
         "n": 2076,
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
-      },
-      {
-        "n": 2142,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "PINATA RIOT with friends: after a 10 second break on a friend's own line the \"WAITING FOR THE HOST… / Their screen may be locked\" card stays over his game for good, though play has resumed underneath "
       },
       {
         "n": 2143,
@@ -4277,5 +4279,5 @@
       "2026-12-22": 6
     }
   },
-  "changed": "2026-12-22T17:54:19.477Z"
+  "changed": "2026-12-22T17:59:37.360Z"
 }
