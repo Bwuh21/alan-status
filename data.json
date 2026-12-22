@@ -3914,6 +3914,13 @@
         "since": "2026-12-22 09:35"
       },
       {
+        "n": 2138,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "SNOW BOWL with friends: the host's phone locks for 11 seconds and the friend's game ends the match and puts him out; the host plays on alone (both tries) (friends table second run, row 2105, 2026-12-2",
+        "lane": "arcade2",
+        "since": "2026-12-22 09:45"
+      },
+      {
         "n": 2114,
         "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r",
         "lane": "arcade",
@@ -4080,11 +4087,6 @@
       {
         "n": 2076,
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
-      },
-      {
-        "n": 2138,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "SNOW BOWL with friends: the host's phone locks for 11 seconds and the friend's game ends the match and puts him out; the host plays on alone (both tries) (friends table second run, row 2105, 2026-12-2"
       },
       {
         "n": 2139,
@@ -4287,5 +4289,5 @@
       "2026-12-22": 2
     }
   },
-  "changed": "2026-12-22T15:39:34.526Z"
+  "changed": "2026-12-22T15:49:24.986Z"
 }
