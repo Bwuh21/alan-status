@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-22T19:25:00.000Z",
+  "updated": "2026-12-22T19:42:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Blend In: the blue clue arc pointed the wrong way when the other player was above or below you (row 2310)",
+          "status": "done",
+          "note": "Live 2026-12-22. The arc at your feet shows where he was. Left and right were correct, but up and down were swapped. Now it is right in all eight directions we measured, on phone and desktop. When he is up the screen it…"
+        },
         {
           "text": "Riposte with a friend: a friend whose signal drops for 10 seconds mid-duel is waited for, not dropped (row 2140)",
           "status": "done",
@@ -3932,12 +3937,6 @@
         "since": "2026-12-22 13:14"
       },
       {
-        "n": 2310,
-        "head": "Security fix",
-        "lane": "arcade2",
-        "since": "2026-12-22 13:24"
-      },
-      {
         "n": 2317,
         "head": "Security fix",
         "lane": "server",
@@ -4688,6 +4687,11 @@
     ],
     "shipped": [
       {
+        "n": 2310,
+        "head": "Security fix",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2140,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "RIPOSTE with a friend: after a 10 second break on the friend's line he is stuck on \"WAITING FOR THE HOST…\" at 0 – 0 while the host's screen is at 2 – 3 (red on 12-16 too) (friends table second run, ro",
@@ -4750,15 +4754,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "TOY FURY cross-room queue: when one friend's join fails, the party splits and nothing brings them back together (second reviewer, 2026-12-21, checked against the committed arcade.html)",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2101,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "BAR AIR HOCKEY with a friend: a last-instant save is scored on, because the host judges the puck against where the friend's mallet was 0.1 to 0.2 s ago (second reviewer, 2026-12-21, checked against th",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1523,
+    "shippedTotal": 1524,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4766,8 +4764,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 8
+      "2026-12-22": 9
     }
   },
-  "changed": "2026-12-22T19:39:17.151Z"
+  "changed": "2026-12-22T19:44:14.407Z"
 }
