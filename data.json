@@ -7,6 +7,11 @@
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
         {
+          "text": "Blend In with friends: a friend who reloads no longer grabs whoever is next to them without pressing anything (row 2311)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: if a friend had pressed TAG and then their page reloaded, their robot grabbed whoever was beside it, and next to a cleaner that knocked them out. Now a reload never presses anything: they stay…"
+        },
+        {
           "text": "Trap Doors with friends: a friend who left no longer comes back in the rematch as an empty body (row 2303)",
           "status": "done",
           "note": "Live 2026-12-22. Before: one of three friends quit, the other two pressed AGAIN, and the one who quit was back in the game with nobody playing him. Now a bot takes that place and picks its own tiles, and everyone else…"
@@ -3952,10 +3957,10 @@
         "since": "2026-12-22 13:54"
       },
       {
-        "n": 2311,
+        "n": 2304,
         "head": "Security fix",
-        "lane": "arcade2",
-        "since": "2026-12-22 13:44"
+        "lane": "arcade",
+        "since": "2026-12-22 14:04"
       },
       {
         "n": 2318,
@@ -3965,10 +3970,6 @@
       }
     ],
     "next": [
-      {
-        "n": 2304,
-        "head": "Security fix"
-      },
       {
         "n": 2297,
         "head": "Security fix"
@@ -4687,6 +4688,11 @@
     ],
     "shipped": [
       {
+        "n": 2311,
+        "head": "Security fix",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2310,
         "head": "Security fix",
         "date": "2026-12-22"
@@ -4746,15 +4752,9 @@
         "n": 2114,
         "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2105,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it and make sure network mulipla",
-        "detail": "EVERY GAME WITH FRIENDS, SECOND RUN: run the 12-16 friends table again on today's code, add the four cases it cannot see, and make it the release gate fable",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1527,
+    "shippedTotal": 1528,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4762,8 +4762,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 12
+      "2026-12-22": 13
     }
   },
-  "changed": "2026-12-22T20:04:14.404Z"
+  "changed": "2026-12-22T20:09:15.030Z"
 }
