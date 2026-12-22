@@ -3975,6 +3975,12 @@
   "stack": {
     "building": [
       {
+        "n": 2305,
+        "head": "Security fix",
+        "lane": "arcade2",
+        "since": "2026-12-22 15:24"
+      },
+      {
         "n": 2298,
         "head": "Security fix",
         "lane": "arcade",
@@ -3991,25 +3997,61 @@
         "head": "Security fix",
         "lane": "server",
         "since": "2026-12-22 15:19"
-      },
-      {
-        "n": 2285,
-        "head": "Security fix",
-        "lane": "arcade",
-        "since": "2026-12-22 14:49"
       }
     ],
     "next": [
       {
-        "n": 2305,
+        "n": 2049,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "THE RELOAD COLUMN for the other cabinets: a returning friend may land on the game's own title, and the friends count calls it \"back in\""
+      },
+      {
+        "n": 2145,
         "head": "Security fix"
+      },
+      {
+        "n": 932,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Second Wind: a friend waiting for the host sees the solo title card, and the JOINING call is hidden (seen in row 733)"
+      },
+      {
+        "n": 2111,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "KEYRACE: if the host's phone freezes or locks just before the lights go out, friends keep a free head start of up to a second (second reviewer, checked against the committed code by review-triage, 202"
       },
       {
         "n": 2319,
         "head": "Security fix"
       },
       {
+        "n": 2146,
+        "head": "Security fix"
+      },
+      {
+        "n": 2053,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "HANGTIME'S TABLE CHIP: the lobby still offers four seats, so the three-against-three that shipped today cannot be reached by anyone"
+      },
+      {
+        "n": 2117,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "TOY FURY: a room code the player types in after a failed party move gets cancelled by the game's own automatic retry (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
+      },
+      {
         "n": 2306,
+        "head": "Security fix"
+      },
+      {
+        "n": 2147,
+        "head": "Security fix"
+      },
+      {
+        "n": 2070,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SKIN KICK, what row 2065 left: a perfect corner bank pays less, a rebound kick turns into a shove, both sideways tricks cut backwards, a SLIDE tapped during a goal fires at kickoff, a guest starts the"
+      },
+      {
+        "n": 2153,
         "head": "Security fix"
       },
       {
@@ -4017,7 +4059,32 @@
         "head": "Security fix"
       },
       {
+        "n": 2148,
+        "head": "Security fix"
+      },
+      {
+        "n": 2108,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
+      },
+      {
+        "n": 2154,
+        "head": "Security fix"
+      },
+      {
         "n": 2307,
+        "head": "Security fix"
+      },
+      {
+        "n": 2149,
+        "head": "Security fix"
+      },
+      {
+        "n": 2120,
+        "head": "Security fix"
+      },
+      {
+        "n": 2155,
         "head": "Security fix"
       },
       {
@@ -4025,7 +4092,31 @@
         "head": "Security fix"
       },
       {
+        "n": 2150,
+        "head": "Security fix"
+      },
+      {
+        "n": 2175,
+        "head": "Security fix"
+      },
+      {
+        "n": 2156,
+        "head": "Security fix"
+      },
+      {
         "n": 2321,
+        "head": "Security fix"
+      },
+      {
+        "n": 2161,
+        "head": "Security fix"
+      },
+      {
+        "n": 2176,
+        "head": "Security fix"
+      },
+      {
+        "n": 2157,
         "head": "Security fix"
       },
       {
@@ -4033,11 +4124,27 @@
         "head": "Security fix"
       },
       {
+        "n": 2162,
+        "head": "Security fix"
+      },
+      {
+        "n": 2177,
+        "head": "Security fix"
+      },
+      {
+        "n": 2158,
+        "head": "Security fix"
+      },
+      {
         "n": 2315,
         "head": "Security fix"
       },
       {
-        "n": 2322,
+        "n": 2163,
+        "head": "Security fix"
+      },
+      {
+        "n": 2178,
         "head": "Security fix"
       },
       {
@@ -4045,11 +4152,19 @@
         "head": "Security fix"
       },
       {
-        "n": 2287,
+        "n": 2322,
         "head": "Security fix"
       },
       {
-        "n": 2289,
+        "n": 2164,
+        "head": "Security fix"
+      },
+      {
+        "n": 2195,
+        "head": "Security fix"
+      },
+      {
+        "n": 2287,
         "head": "Security fix"
       },
       {
@@ -4057,7 +4172,27 @@
         "head": "Security fix"
       },
       {
+        "n": 2165,
+        "head": "Security fix"
+      },
+      {
+        "n": 2196,
+        "head": "Security fix"
+      },
+      {
+        "n": 2289,
+        "head": "Security fix"
+      },
+      {
         "n": 2271,
+        "head": "Security fix"
+      },
+      {
+        "n": 2166,
+        "head": "Security fix"
+      },
+      {
+        "n": 2197,
         "head": "Security fix"
       },
       {
@@ -4065,7 +4200,23 @@
         "head": "Security fix"
       },
       {
+        "n": 2188,
+        "head": "Security fix"
+      },
+      {
+        "n": 2198,
+        "head": "Security fix"
+      },
+      {
         "n": 2265,
+        "head": "Security fix"
+      },
+      {
+        "n": 2189,
+        "head": "Security fix"
+      },
+      {
+        "n": 2199,
         "head": "Security fix"
       },
       {
@@ -4073,7 +4224,23 @@
         "head": "Security fix"
       },
       {
+        "n": 2190,
+        "head": "Security fix"
+      },
+      {
+        "n": 2202,
+        "head": "Security fix"
+      },
+      {
         "n": 2279,
+        "head": "Security fix"
+      },
+      {
+        "n": 2191,
+        "head": "Security fix"
+      },
+      {
+        "n": 2203,
         "head": "Security fix"
       },
       {
@@ -4081,7 +4248,19 @@
         "head": "Security fix"
       },
       {
+        "n": 2192,
+        "head": "Security fix"
+      },
+      {
+        "n": 2204,
+        "head": "Security fix"
+      },
+      {
         "n": 2273,
+        "head": "Security fix"
+      },
+      {
+        "n": 2205,
         "head": "Security fix"
       },
       {
@@ -4089,7 +4268,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2206,
+        "head": "Security fix"
+      },
+      {
         "n": 2267,
+        "head": "Security fix"
+      },
+      {
+        "n": 2207,
         "head": "Security fix"
       },
       {
@@ -4097,7 +4284,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2210,
+        "head": "Security fix"
+      },
+      {
         "n": 2281,
+        "head": "Security fix"
+      },
+      {
+        "n": 2211,
         "head": "Security fix"
       },
       {
@@ -4105,7 +4300,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2212,
+        "head": "Security fix"
+      },
+      {
         "n": 2275,
+        "head": "Security fix"
+      },
+      {
+        "n": 2213,
         "head": "Security fix"
       },
       {
@@ -4113,7 +4316,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2214,
+        "head": "Security fix"
+      },
+      {
         "n": 2269,
+        "head": "Security fix"
+      },
+      {
+        "n": 2217,
         "head": "Security fix"
       },
       {
@@ -4121,56 +4332,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2218,
+        "head": "Security fix"
+      },
+      {
         "n": 2283,
         "head": "Security fix"
       },
       {
-        "n": 2049,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "THE RELOAD COLUMN for the other cabinets: a returning friend may land on the game's own title, and the friends count calls it \"back in\""
-      },
-      {
-        "n": 2249,
-        "head": "Security fix"
-      },
-      {
-        "n": 2257,
-        "head": "Security fix"
-      },
-      {
-        "n": 2250,
-        "head": "Security fix"
-      },
-      {
-        "n": 2258,
-        "head": "Security fix"
-      },
-      {
-        "n": 2251,
-        "head": "Security fix"
-      },
-      {
-        "n": 2259,
-        "head": "Security fix"
-      },
-      {
-        "n": 2252,
-        "head": "Security fix"
-      },
-      {
-        "n": 2260,
-        "head": "Security fix"
-      },
-      {
-        "n": 2253,
-        "head": "Security fix"
-      },
-      {
-        "n": 2261,
-        "head": "Security fix"
-      },
-      {
-        "n": 2254,
+        "n": 2219,
         "head": "Security fix"
       },
       {
@@ -4178,7 +4348,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2220,
+        "head": "Security fix"
+      },
+      {
         "n": 2226,
+        "head": "Security fix"
+      },
+      {
+        "n": 2221,
         "head": "Security fix"
       },
       {
@@ -4186,7 +4364,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2222,
+        "head": "Security fix"
+      },
+      {
         "n": 2229,
+        "head": "Security fix"
+      },
+      {
+        "n": 2249,
         "head": "Security fix"
       },
       {
@@ -4194,7 +4380,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2250,
+        "head": "Security fix"
+      },
+      {
         "n": 2232,
+        "head": "Security fix"
+      },
+      {
+        "n": 2251,
         "head": "Security fix"
       },
       {
@@ -4202,7 +4396,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2252,
+        "head": "Security fix"
+      },
+      {
         "n": 2228,
+        "head": "Security fix"
+      },
+      {
+        "n": 2253,
         "head": "Security fix"
       },
       {
@@ -4210,7 +4412,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2254,
+        "head": "Security fix"
+      },
+      {
         "n": 2241,
+        "head": "Security fix"
+      },
+      {
+        "n": 2257,
         "head": "Security fix"
       },
       {
@@ -4218,7 +4428,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2258,
+        "head": "Security fix"
+      },
+      {
         "n": 2239,
+        "head": "Security fix"
+      },
+      {
+        "n": 2259,
         "head": "Security fix"
       },
       {
@@ -4226,7 +4444,15 @@
         "head": "Security fix"
       },
       {
+        "n": 2260,
+        "head": "Security fix"
+      },
+      {
         "n": 2231,
+        "head": "Security fix"
+      },
+      {
+        "n": 2261,
         "head": "Security fix"
       },
       {
@@ -4250,99 +4476,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2195,
-        "head": "Security fix"
-      },
-      {
-        "n": 2202,
-        "head": "Security fix"
-      },
-      {
-        "n": 2210,
-        "head": "Security fix"
-      },
-      {
-        "n": 2217,
-        "head": "Security fix"
-      },
-      {
-        "n": 2196,
-        "head": "Security fix"
-      },
-      {
-        "n": 2203,
-        "head": "Security fix"
-      },
-      {
-        "n": 2211,
-        "head": "Security fix"
-      },
-      {
-        "n": 2218,
-        "head": "Security fix"
-      },
-      {
-        "n": 2197,
-        "head": "Security fix"
-      },
-      {
-        "n": 2204,
-        "head": "Security fix"
-      },
-      {
-        "n": 2212,
-        "head": "Security fix"
-      },
-      {
-        "n": 2219,
-        "head": "Security fix"
-      },
-      {
-        "n": 2198,
-        "head": "Security fix"
-      },
-      {
-        "n": 2205,
-        "head": "Security fix"
-      },
-      {
-        "n": 2213,
-        "head": "Security fix"
-      },
-      {
-        "n": 2220,
-        "head": "Security fix"
-      },
-      {
-        "n": 2199,
-        "head": "Security fix"
-      },
-      {
-        "n": 2206,
-        "head": "Security fix"
-      },
-      {
-        "n": 2214,
-        "head": "Security fix"
-      },
-      {
-        "n": 2221,
-        "head": "Security fix"
-      },
-      {
-        "n": 2207,
-        "head": "Security fix"
-      },
-      {
-        "n": 2222,
-        "head": "Security fix"
-      },
-      {
         "n": 2170,
-        "head": "Security fix"
-      },
-      {
-        "n": 2175,
         "head": "Security fix"
       },
       {
@@ -4350,15 +4484,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2188,
-        "head": "Security fix"
-      },
-      {
         "n": 2171,
-        "head": "Security fix"
-      },
-      {
-        "n": 2176,
         "head": "Security fix"
       },
       {
@@ -4366,15 +4492,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2189,
-        "head": "Security fix"
-      },
-      {
         "n": 2172,
-        "head": "Security fix"
-      },
-      {
-        "n": 2177,
         "head": "Security fix"
       },
       {
@@ -4382,15 +4500,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2190,
-        "head": "Security fix"
-      },
-      {
         "n": 2173,
-        "head": "Security fix"
-      },
-      {
-        "n": 2178,
         "head": "Security fix"
       },
       {
@@ -4398,97 +4508,12 @@
         "head": "Security fix"
       },
       {
-        "n": 2191,
-        "head": "Security fix"
-      },
-      {
         "n": 2185,
-        "head": "Security fix"
-      },
-      {
-        "n": 2192,
         "head": "Security fix"
       },
       {
         "n": 2186,
         "head": "Security fix"
-      },
-      {
-        "n": 2145,
-        "head": "Security fix"
-      },
-      {
-        "n": 2153,
-        "head": "Security fix"
-      },
-      {
-        "n": 2146,
-        "head": "Security fix"
-      },
-      {
-        "n": 2154,
-        "head": "Security fix"
-      },
-      {
-        "n": 2147,
-        "head": "Security fix"
-      },
-      {
-        "n": 2155,
-        "head": "Security fix"
-      },
-      {
-        "n": 2148,
-        "head": "Security fix"
-      },
-      {
-        "n": 2156,
-        "head": "Security fix"
-      },
-      {
-        "n": 2149,
-        "head": "Security fix"
-      },
-      {
-        "n": 2157,
-        "head": "Security fix"
-      },
-      {
-        "n": 2150,
-        "head": "Security fix"
-      },
-      {
-        "n": 2158,
-        "head": "Security fix"
-      },
-      {
-        "n": 2161,
-        "head": "Security fix"
-      },
-      {
-        "n": 2162,
-        "head": "Security fix"
-      },
-      {
-        "n": 2163,
-        "head": "Security fix"
-      },
-      {
-        "n": 2164,
-        "head": "Security fix"
-      },
-      {
-        "n": 2165,
-        "head": "Security fix"
-      },
-      {
-        "n": 2166,
-        "head": "Security fix"
-      },
-      {
-        "n": 932,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "Second Wind: a friend waiting for the host sees the solo title card, and the JOINING call is hidden (seen in row 733)"
       },
       {
         "n": 947,
@@ -4566,11 +4591,6 @@
         "detail": "BAR DARTS after a long quiet: the house keeps throwing for a friend who came back, and Rusty plays a different game on each page"
       },
       {
-        "n": 2053,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "HANGTIME'S TABLE CHIP: the lobby still offers four seats, so the three-against-three that shipped today cannot be reached by anyone"
-      },
-      {
         "n": 2054,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "Team picker on Hangtime: right after \"tap your own figure, you cross back\" passes, the guest's card is found back on the team it just left, so the phone drag starts and ends in one column"
@@ -4591,11 +4611,6 @@
         "detail": "TRAP DOORS with friends, what row 2062 left: (a) the game's own PLAY A FRIEND room can never start, (b) a 5th-8th friend takes over seat 0, (c) in that own room a host leaving freezes the friend, (d) "
       },
       {
-        "n": 2070,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SKIN KICK, what row 2065 left: a perfect corner bank pays less, a rebound kick turns into a shove, both sideways tricks cut backwards, a SLIDE tapped during a goal fires at kickoff, a guest starts the"
-      },
-      {
         "n": 2071,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "SHOVE OFF with friends, what row 2066 left: (a) the countdown starts before a slow phone is in, (b) a phone whose party word arrives more than 3 s late plays a solo round instead"
@@ -4611,29 +4626,9 @@
         "detail": "THE ROOM, three friends at one cabinet: the one who reloads his page is put in line behind his own match (\"IN USE · PLAYER 1 & PLAYER 2 · you are next\") while the other two play on (LastHex, Last Call"
       },
       {
-        "n": 2108,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
-      },
-      {
         "n": 2109,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "DARTS: after a reload between legs, you stay stuck on the last leg's result while your friends throw the next one (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
-      },
-      {
-        "n": 2110,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "POOL: after a reload between racks, you stay on the finished rack while your friends break and play the next one (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
-      },
-      {
-        "n": 2111,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "KEYRACE: if the host's phone freezes or locks just before the lights go out, friends keep a free head start of up to a second (second reviewer, checked against the committed code by review-triage, 202"
-      },
-      {
-        "n": 2112,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "Toy Fury cross-room queue: the room a party walks to can start its race before a friend who is still catching up gets in"
       },
       {
         "n": 2115,
@@ -4644,18 +4639,19 @@
         "head": "TOY FURY: tapping Follow after a failed room move gets cancelled and drops the player back in the old room, apart from the party (second rev"
       },
       {
-        "n": 2117,
+        "n": 2110,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "TOY FURY: a room code the player types in after a failed party move gets cancelled by the game's own automatic retry (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
+        "detail": "POOL: after a reload between racks, you stay on the finished rack while your friends break and play the next one (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
+      },
+      {
+        "n": 2112,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Toy Fury cross-room queue: the room a party walks to can start its race before a friend who is still catching up gets in"
       },
       {
         "n": 2119,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "LIVE WIRE with a friend: a quick turn reaches the host up to 50 ms late, so the host runs the friend on the old stick for up to 3 ticks and their figure stops up to ~0.2 m from where the friend sees i"
-      },
-      {
-        "n": 2120,
-        "head": "Security fix"
       },
       {
         "n": 2130,
@@ -4744,19 +4740,18 @@
         "date": "2026-12-22"
       },
       {
+        "n": 2285,
+        "head": "Security fix",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2141,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "WRONG DOOR with friends: a friend who reloads his page ends the match for both, and his screen is three times as rough as the host's (3.1x, the worst on the floor) (friends table second run, row 2105,",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2140,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "RIPOSTE with a friend: after a 10 second break on the friend's line he is stuck on \"WAITING FOR THE HOST…\" at 0 – 0 while the host's screen is at 2 – 3 (red on 12-16 too) (friends table second run, ro",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1534,
+    "shippedTotal": 1535,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4764,8 +4759,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 19
+      "2026-12-22": 20
     }
   },
-  "changed": "2026-12-22T21:24:14.865Z"
+  "changed": "2026-12-22T21:29:15.264Z"
 }
