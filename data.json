@@ -3902,6 +3902,13 @@
         "since": "2026-12-21 21:09"
       },
       {
+        "n": 2105,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it and make sure network mulipla",
+        "detail": "EVERY GAME WITH FRIENDS, SECOND RUN: run the 12-16 friends table again on today's code, add the four cases it cannot see, and make it the release gate fable",
+        "lane": "arcade",
+        "since": "2026-12-21 21:59"
+      },
+      {
         "n": 2116,
         "head": "TOY FURY: tapping Follow after a failed room move gets cancelled and drops the player back in the old room, apart from the party (second rev",
         "lane": "arcade2",
@@ -4070,11 +4077,6 @@
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
       },
       {
-        "n": 2105,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it and make sure network mulipla",
-        "detail": "EVERY GAME WITH FRIENDS, SECOND RUN: run the 12-16 friends table again on today's code, add the four cases it cannot see, and make it the release gate fable"
-      },
-      {
         "n": 2114,
         "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r"
       },
@@ -4186,5 +4188,5 @@
       "2026-12-21": 25
     }
   },
-  "changed": "2026-12-22T03:59:14.104Z"
+  "changed": "2026-12-22T04:04:28.101Z"
 }
