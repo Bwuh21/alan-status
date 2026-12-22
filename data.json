@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-21T23:05:00.000Z",
+  "updated": "2026-12-22T03:20:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Toy Fury with friends: when one friend can't get into the room the party moved to, their screen says where the party went with a Follow button, and the friend who moved it sees who is missing (row 2102)",
+          "status": "done",
+          "note": "Live 2026-12-21. When the queue moved a party to another room, each phone joined on its own; if one friend's join failed, that friend walked back to the old, empty room and ended up alone. Now their phone keeps trying…"
+        },
         {
           "text": "Hangtime with friends: a host who presses PLAY AGAIN at once no longer makes a lagging friend skip the result, so a match for tickets settles straight away (row 2099)",
           "status": "done",
@@ -3885,13 +3890,6 @@
   "stack": {
     "building": [
       {
-        "n": 2102,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "TOY FURY cross-room queue: when one friend's join fails, the party splits and nothing brings them back together (second reviewer, 2026-12-21, checked against the committed arcade.html)",
-        "lane": "arcade",
-        "since": "2026-12-21 18:14"
-      },
-      {
         "n": 2103,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "TRAP DOORS with a friend: a host who leaves in the half second after winning takes the result with him (second reviewer, 2026-12-21, checked against the code)",
@@ -4091,6 +4089,12 @@
     ],
     "shipped": [
       {
+        "n": 2102,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "TOY FURY cross-room queue: when one friend's join fails, the party splits and nothing brings them back together (second reviewer, 2026-12-21, checked against the committed arcade.html)",
+        "date": "2026-12-21"
+      },
+      {
         "n": 2101,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "BAR AIR HOCKEY with a friend: a last-instant save is scored on, because the host judges the puck against where the friend's mallet was 0.1 to 0.2 s ago (second reviewer, 2026-12-21, checked against th",
@@ -4155,14 +4159,9 @@
         "head": "promoted SKATE: put the lesson on the street",
         "detail": "one next goal for the HUD and the goal list, and a turn a beginner can make",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2089,
-        "head": "promoted SKATE: the last landing counts when the session clock hits zero",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1512,
+    "shippedTotal": 1513,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4170,8 +4169,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 23
+      "2026-12-21": 24
     }
   },
-  "changed": "2026-12-22T01:34:14.985Z"
+  "changed": "2026-12-22T03:09:13.906Z"
 }
