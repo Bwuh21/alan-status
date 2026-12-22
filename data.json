@@ -3900,13 +3900,6 @@
   "stack": {
     "building": [
       {
-        "n": 2105,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it and make sure network mulipla",
-        "detail": "EVERY GAME WITH FRIENDS, SECOND RUN: run the 12-16 friends table again on today's code, add the four cases it cannot see, and make it the release gate fable",
-        "lane": "arcade",
-        "since": "2026-12-21 21:59"
-      },
-      {
         "n": 2137,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "SIDEWAYS with a friend: the host's phone locks for 11 seconds and the host's game hands him the win (\"YOU WIN / PLAYER 2 left the town to you\") while the friend sits on \"WAITING for PLAYER 1 to pull u",
@@ -4218,6 +4211,12 @@
         "date": "2026-12-22"
       },
       {
+        "n": 2105,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it and make sure network mulipla",
+        "detail": "EVERY GAME WITH FRIENDS, SECOND RUN: run the 12-16 friends table again on today's code, add the four cases it cannot see, and make it the release gate fable",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2104,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "LIVE WIRE with a friend: a quick flick the other way on a laggy line shoves the friend's figure the wrong way for a moment (second reviewer, 2026-12-21, checked against the code)",
@@ -4270,15 +4269,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "WRONG DOOR with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2095,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "STOMP with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1517,
+    "shippedTotal": 1518,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4286,8 +4279,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 2
+      "2026-12-22": 3
     }
   },
-  "changed": "2026-12-22T15:49:24.986Z"
+  "changed": "2026-12-22T16:44:16.175Z"
 }
