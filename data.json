@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-22T23:17:19.399Z",
+  "updated": "2026-12-22T23:44:51.821Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Trap Doors on a computer: you can now pick a tile with the keyboard (row 2306)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: Space started the game and after that no key did anything. Now arrows or WASD move a white frame over the tiles and Space picks. A full round was finished with keys only. Phones are unchanged.…"
+        },
         {
           "text": "Undercroft with friends: the party no longer gets stuck when the leader falls while a friend is upstairs (row 2145)",
           "status": "done",
@@ -4019,12 +4024,6 @@
         "since": "2026-12-22 17:20"
       },
       {
-        "n": 2306,
-        "head": "Security fix",
-        "lane": "arcade2",
-        "since": "2026-12-22 16:49"
-      },
-      {
         "n": 2153,
         "head": "Security fix",
         "lane": "server",
@@ -4059,6 +4058,31 @@
         "n": 2070,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "SKIN KICK, what row 2065 left: a perfect corner bank pays less, a rebound kick turns into a shove, both sideways tricks cut backwards, a SLIDE tapped during a goal fires at kickoff, a guest starts the"
+      },
+      {
+        "n": 2334,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "RIPOSTE: a friend who reloads his page comes back to a fencer that ignores him for as long as he had already played"
+      },
+      {
+        "n": 2335,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "BAR AIR HOCKEY and SHUFFLEBOARD: a friend who reloads mid-game is back at the table, but the host's table ignores his hand"
+      },
+      {
+        "n": 2336,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi"
+      },
+      {
+        "n": 2337,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "STRIKE CITY: a friend who reloads mid-game gets an empty score sheet at frame 1 while the host is in frame 4, and the game is stuck"
+      },
+      {
+        "n": 2338,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "CLOUDSTREET: a friend who reloads mid-flight gets the title card back, with a dead \"WAITING ON THEM…\" button over a match that is still flying"
       },
       {
         "n": 2320,
@@ -4726,6 +4750,11 @@
         "date": "2026-12-22"
       },
       {
+        "n": 2306,
+        "head": "Security fix",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2305,
         "head": "Security fix",
         "date": "2026-12-22"
@@ -4749,14 +4778,9 @@
         "n": 2297,
         "head": "Security fix",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2296,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1540,
+    "shippedTotal": 1541,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4764,8 +4788,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 25
+      "2026-12-22": 26
     }
   },
-  "changed": "2026-12-22T23:39:15.555Z"
+  "changed": "2026-12-22T23:49:15.203Z"
 }
