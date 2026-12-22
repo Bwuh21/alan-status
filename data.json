@@ -3922,6 +3922,13 @@
         "detail": "RIPOSTE with a friend: after a 10 second break on the friend's line he is stuck on \"WAITING FOR THE HOST…\" at 0 – 0 while the host's screen is at 2 – 3 (red on 12-16 too) (friends table second run, ro",
         "lane": "arcade2",
         "since": "2026-12-22 11:09"
+      },
+      {
+        "n": 2141,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "WRONG DOOR with friends: a friend who reloads his page ends the match for both, and his screen is three times as rough as the host's (3.1x, the worst on the floor) (friends table second run, row 2105,",
+        "lane": "arcade",
+        "since": "2026-12-22 11:49"
       }
     ],
     "next": [
@@ -4084,11 +4091,6 @@
       {
         "n": 2076,
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
-      },
-      {
-        "n": 2141,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "WRONG DOOR with friends: a friend who reloads his page ends the match for both, and his screen is three times as rough as the host's (3.1x, the worst on the floor) (friends table second run, row 2105,"
       },
       {
         "n": 2142,
@@ -4275,5 +4277,5 @@
       "2026-12-22": 6
     }
   },
-  "changed": "2026-12-22T17:49:16.479Z"
+  "changed": "2026-12-22T17:54:19.477Z"
 }
