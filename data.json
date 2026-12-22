@@ -12,6 +12,11 @@
           "note": "Live 2026-12-22. Before: a friend who dropped out and came back saw a clock several seconds behind the host, so the round seemed to end early, and only the host saw the last-man slow motion. Now both clocks agree and…"
         },
         {
+          "text": "Broadside Bay with three or more friends: the FIRE buttons answer your thumb (row 2318)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: your crew fired the moment a ship lined up, so the buttons were nearly always dead. Now the crew wait about a second and a half for you, and only fire if you do not. The how-to card stays up…"
+        },
+        {
           "text": "Trap Doors: tapping the tile you already chose no longer makes your score worse (row 2304)",
           "status": "done",
           "note": "Live 2026-12-22. Before: pick early for the bonus, tap the same tile again to be sure, and the bonus dropped as if you had only just decided. Now your first tap counts and extra taps on that tile change nothing.…"
@@ -3970,12 +3975,6 @@
   "stack": {
     "building": [
       {
-        "n": 2318,
-        "head": "Security fix",
-        "lane": "arcade2",
-        "since": "2026-12-22 14:24"
-      },
-      {
         "n": 2298,
         "head": "Security fix",
         "lane": "arcade",
@@ -3988,10 +3987,10 @@
         "since": "2026-12-22 14:39"
       },
       {
-        "n": 2307,
+        "n": 2299,
         "head": "Security fix",
         "lane": "server",
-        "since": "2026-12-22 15:09"
+        "since": "2026-12-22 15:19"
       },
       {
         "n": 2285,
@@ -4018,7 +4017,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2299,
+        "n": 2307,
         "head": "Security fix"
       },
       {
@@ -4695,6 +4694,11 @@
     ],
     "shipped": [
       {
+        "n": 2318,
+        "head": "Security fix",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2317,
         "head": "Security fix",
         "date": "2026-12-22"
@@ -4750,15 +4754,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "RIPOSTE with a friend: after a 10 second break on the friend's line he is stuck on \"WAITING FOR THE HOST…\" at 0 – 0 while the host's screen is at 2 – 3 (red on 12-16 too) (friends table second run, ro",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2139,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "TURF POP with friends: the host's phone locks for 11 seconds and the friend's game ends the match and puts him out; the host plays on alone (both tries) (friends table second run, row 2105, 2026-12-22",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1533,
+    "shippedTotal": 1534,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4766,8 +4764,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 18
+      "2026-12-22": 19
     }
   },
-  "changed": "2026-12-22T21:19:15.249Z"
+  "changed": "2026-12-22T21:24:14.865Z"
 }
