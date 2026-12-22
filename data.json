@@ -3905,6 +3905,12 @@
         "detail": "EVERY GAME WITH FRIENDS, SECOND RUN: run the 12-16 friends table again on today's code, add the four cases it cannot see, and make it the release gate fable",
         "lane": "arcade",
         "since": "2026-12-21 21:59"
+      },
+      {
+        "n": 2114,
+        "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r",
+        "lane": "arcade",
+        "since": "2026-12-21 23:30"
       }
     ],
     "next": [
@@ -4069,10 +4075,6 @@
         "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-19)"
       },
       {
-        "n": 2114,
-        "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r"
-      },
-      {
         "n": 2115,
         "head": "AIR HOCKEY: a friend's mallet that has already swept away still saves the puck on a laggy connection (second reviewer, checked against the c"
       },
@@ -4184,5 +4186,5 @@
       "2026-12-21": 26
     }
   },
-  "changed": "2026-12-22T05:29:20.126Z"
+  "changed": "2026-12-22T05:34:19.958Z"
 }
