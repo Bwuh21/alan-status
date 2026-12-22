@@ -7,7 +7,7 @@
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
         {
-          "text": "Trap Doors with friends: a host who closes the game right as he wins no longer takes the result with him (row 2103)",
+          "text": "Trap Doors with friends: a host who closes the game right as they win no longer takes the result with them (row 2103)",
           "status": "done",
           "note": "Live 2026-12-21. If the host left in the half second after the last round, the friend's phone threw away the final scores and played a round against bots, so the card showed the wrong numbers and the arcade never heard…"
         },
@@ -3900,6 +3900,12 @@
         "detail": "LIVE WIRE with a friend: a quick flick the other way on a laggy line shoves the friend's figure the wrong way for a moment (second reviewer, 2026-12-21, checked against the code)",
         "lane": "arcade",
         "since": "2026-12-21 21:09"
+      },
+      {
+        "n": 2116,
+        "head": "TOY FURY: tapping Follow after a failed room move gets cancelled and drops the player back in the old room, apart from the party (second rev",
+        "lane": "arcade2",
+        "since": "2026-12-21 21:54"
       }
     ],
     "next": [
@@ -4075,10 +4081,6 @@
       {
         "n": 2115,
         "head": "AIR HOCKEY: a friend's mallet that has already swept away still saves the puck on a laggy connection (second reviewer, checked against the c"
-      },
-      {
-        "n": 2116,
-        "head": "TOY FURY: tapping Follow after a failed room move gets cancelled and drops the player back in the old room, apart from the party (second rev"
       }
     ],
     "waiting": [
@@ -4184,5 +4186,5 @@
       "2026-12-21": 25
     }
   },
-  "changed": "2026-12-22T03:54:14.629Z"
+  "changed": "2026-12-22T03:59:14.104Z"
 }
