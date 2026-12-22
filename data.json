@@ -4131,6 +4131,10 @@
       {
         "n": 2132,
         "head": "LastCall's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+      },
+      {
+        "n": 2133,
+        "head": "LastHex's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
       }
     ],
     "waiting": [
@@ -4235,5 +4239,5 @@
       "2026-12-22": 1
     }
   },
-  "changed": "2026-12-22T13:24:27.506Z"
+  "changed": "2026-12-22T13:34:28.936Z"
 }
