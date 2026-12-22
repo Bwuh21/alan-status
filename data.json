@@ -4117,6 +4117,10 @@
       {
         "n": 2129,
         "head": "Haunt's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+      },
+      {
+        "n": 2130,
+        "head": "IceHockey's own dev/check.mjs went red (nightly instrument sweep, 2026-12-22)"
       }
     ],
     "waiting": [
@@ -4221,5 +4225,5 @@
       "2026-12-22": 1
     }
   },
-  "changed": "2026-12-22T12:44:31.579Z"
+  "changed": "2026-12-22T12:54:32.501Z"
 }
