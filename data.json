@@ -4127,6 +4127,10 @@
       {
         "n": 2130,
         "head": "IceHockey's own dev/check.mjs went red (nightly instrument sweep, 2026-12-22)"
+      },
+      {
+        "n": 2132,
+        "head": "LastCall's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
       }
     ],
     "waiting": [
@@ -4231,5 +4235,5 @@
       "2026-12-22": 1
     }
   },
-  "changed": "2026-12-22T13:09:39.468Z"
+  "changed": "2026-12-22T13:24:27.506Z"
 }
