@@ -3987,6 +3987,12 @@
         "head": "Security fix",
         "lane": "arcade2",
         "since": "2026-12-22 14:39"
+      },
+      {
+        "n": 2285,
+        "head": "Security fix",
+        "lane": "arcade",
+        "since": "2026-12-22 14:49"
       }
     ],
     "next": [
@@ -4032,10 +4038,6 @@
       },
       {
         "n": 2322,
-        "head": "Security fix"
-      },
-      {
-        "n": 2285,
         "head": "Security fix"
       },
       {
@@ -4767,5 +4769,5 @@
       "2026-12-22": 17
     }
   },
-  "changed": "2026-12-22T20:49:14.402Z"
+  "changed": "2026-12-22T20:54:16.907Z"
 }
