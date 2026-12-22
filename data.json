@@ -3924,12 +3924,6 @@
         "detail": "RIPOSTE with a friend: after a 10 second break on the friend's line he is stuck on \"WAITING FOR THE HOST…\" at 0 – 0 while the host's screen is at 2 – 3 (red on 12-16 too) (friends table second run, ro",
         "lane": "arcade2",
         "since": "2026-12-22 11:09"
-      },
-      {
-        "n": 2114,
-        "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r",
-        "lane": "arcade",
-        "since": "2026-12-21 23:30"
       }
     ],
     "next": [
@@ -4219,6 +4213,11 @@
         "date": "2026-12-22"
       },
       {
+        "n": 2114,
+        "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2105,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it and make sure network mulipla",
         "detail": "EVERY GAME WITH FRIENDS, SECOND RUN: run the 12-16 friends table again on today's code, add the four cases it cannot see, and make it the release gate fable",
@@ -4265,15 +4264,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "TOY FURY with friends, three: a friend who arrives mid-race is left out of the next one, MENU during the garage load freezes the menu, and a frozen host lets guests go before GO (second reviewer, 2026",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2097,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "BACK NINE with friends: two screens can name two different winners when a phone locks on the last hole (second reviewer, 2026-12-21, checked against the code)",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1519,
+    "shippedTotal": 1520,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4281,8 +4274,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 4
+      "2026-12-22": 5
     }
   },
-  "changed": "2026-12-22T17:14:22.840Z"
+  "changed": "2026-12-22T17:44:24.206Z"
 }
