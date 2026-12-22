@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-22T21:43:00.000Z",
+  "updated": "2026-12-22T22:28:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Trap Doors with friends: a last-second tap now counts, or says TOO LATE (row 2305)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: a friend could tap a tile while the fuse still showed time and nothing happened, or the card said LOCKED and their figure walked somewhere else. Now the fuse ends when picks really end, LOCKED…"
+        },
         {
           "text": "Last Call with friends: a friend who buys their way back onto the table stays on it (row 2298)",
           "status": "done",
@@ -3985,12 +3990,6 @@
   "stack": {
     "building": [
       {
-        "n": 2305,
-        "head": "Security fix",
-        "lane": "arcade2",
-        "since": "2026-12-22 15:24"
-      },
-      {
         "n": 2049,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "THE RELOAD COLUMN for the other cabinets: a returning friend may land on the game's own title, and the friends count calls it \"back in\"",
@@ -4724,6 +4723,11 @@
         "date": "2026-12-22"
       },
       {
+        "n": 2305,
+        "head": "Security fix",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2304,
         "head": "Security fix",
         "date": "2026-12-22"
@@ -4747,14 +4751,9 @@
         "n": 2296,
         "head": "Security fix",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2295,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1537,
+    "shippedTotal": 1538,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4762,8 +4761,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 22
+      "2026-12-22": 23
     }
   },
-  "changed": "2026-12-22T22:04:18.037Z"
+  "changed": "2026-12-22T22:29:17.936Z"
 }
