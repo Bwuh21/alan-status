@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-22T03:20:00.000Z",
+  "updated": "2026-12-22T03:56:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Trap Doors with friends: a host who closes the game right as he wins no longer takes the result with him (row 2103)",
+          "status": "done",
+          "note": "Live 2026-12-21. If the host left in the half second after the last round, the friend's phone threw away the final scores and played a round against bots, so the card showed the wrong numbers and the arcade never heard…"
+        },
         {
           "text": "Toy Fury with friends: when one friend can't get into the room the party moved to, their screen says where the party went with a Follow button, and the friend who moved it sees who is missing (row 2102)",
           "status": "done",
@@ -3890,13 +3895,6 @@
   "stack": {
     "building": [
       {
-        "n": 2103,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "TRAP DOORS with a friend: a host who leaves in the half second after winning takes the result with him (second reviewer, 2026-12-21, checked against the code)",
-        "lane": "arcade",
-        "since": "2026-12-21 19:29"
-      },
-      {
         "n": 2104,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "LIVE WIRE with a friend: a quick flick the other way on a laggy line shoves the friend's figure the wrong way for a moment (second reviewer, 2026-12-21, checked against the code)",
@@ -4069,6 +4067,18 @@
         "n": 2105,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it and make sure network mulipla",
         "detail": "EVERY GAME WITH FRIENDS, SECOND RUN: run the 12-16 friends table again on today's code, add the four cases it cannot see, and make it the release gate fable"
+      },
+      {
+        "n": 2114,
+        "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r"
+      },
+      {
+        "n": 2115,
+        "head": "AIR HOCKEY: a friend's mallet that has already swept away still saves the puck on a laggy connection (second reviewer, checked against the c"
+      },
+      {
+        "n": 2116,
+        "head": "TOY FURY: tapping Follow after a failed room move gets cancelled and drops the player back in the old room, apart from the party (second rev"
       }
     ],
     "waiting": [
@@ -4090,6 +4100,12 @@
       }
     ],
     "shipped": [
+      {
+        "n": 2103,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "TRAP DOORS with a friend: a host who leaves in the half second after winning takes the result with him (second reviewer, 2026-12-21, checked against the code)",
+        "date": "2026-12-21"
+      },
       {
         "n": 2102,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
@@ -4155,15 +4171,9 @@
         "head": "promoted (Zack, keyboard 2026-12-03: skate is the week of 12-21; flipped 2026-12-21 ~11:20 from the keyboard on his \"ok get to work\"",
         "detail": "the five rows promoted this morning all shipped and the lanes had no skate row left) -- Skate: skate-pro-check counts and skate-shared-check's join clock red on HEAD and on the row 2090 build alike",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2090,
-        "head": "promoted SKATE: put the lesson on the street",
-        "detail": "one next goal for the HUD and the goal list, and a turn a beginner can make",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1513,
+    "shippedTotal": 1514,
     "shippedOn": {
       "2026-12-14": 36,
       "2026-12-15": 11,
@@ -4171,8 +4181,8 @@
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
-      "2026-12-21": 24
+      "2026-12-21": 25
     }
   },
-  "changed": "2026-12-22T03:14:15.812Z"
+  "changed": "2026-12-22T03:54:14.629Z"
 }
