@@ -3911,12 +3911,6 @@
         "head": "AIR HOCKEY: after a friend's late save, the returned puck flies straight through the host's mallet and can go into the host's goal (second r",
         "lane": "arcade",
         "since": "2026-12-21 23:30"
-      },
-      {
-        "n": 2131,
-        "head": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-22 07:05"
       }
     ],
     "next": [
@@ -4161,6 +4155,12 @@
     ],
     "shipped": [
       {
+        "n": 2131,
+        "head": "waits counted loop turns not time, node-side steering overshot on 1-2 s reads, two kitchens software-drawn every frame; now raster off while",
+        "detail": "KitchenClash's own party-check.mjs went red (nightly instrument sweep, 2026-12-22)",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2122,
         "head": "BroadsideBay's own verify.mjs went red (nightly instrument sweep, 2026-12-22)",
         "date": "2026-12-22"
@@ -4224,15 +4224,9 @@
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "STOMP with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
         "date": "2026-12-21"
-      },
-      {
-        "n": 2094,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "PINATA RIOT with friends: a host whose phone locks for 10 seconds leaves every friend on HOST LEFT for good, even after the host is back (second reviewer, 2026-12-21, checked against the code)",
-        "date": "2026-12-21"
       }
     ],
-    "shippedTotal": 1516,
+    "shippedTotal": 1517,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4240,8 +4234,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 1
+      "2026-12-22": 2
     }
   },
-  "changed": "2026-12-22T13:39:35.032Z"
+  "changed": "2026-12-22T13:49:33.164Z"
 }
