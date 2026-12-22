@@ -3940,6 +3940,51 @@
     ],
     "next": [
       {
+        "n": 932,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Second Wind: a friend waiting for the host sees the solo title card, and the JOINING call is hidden (seen in row 733)"
+      },
+      {
+        "n": 947,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Dark Room: a friend who misses the start message is started on seed 1 -- does their screen show a different room than the host's?"
+      },
+      {
+        "n": 1529,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Sideways: a guest who joins but never sends a single packet leaves the host on WAITING"
+      },
+      {
+        "n": 1571,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- BOWLING with a friend: what a friend sees of the ball under delay was never mea"
+      },
+      {
+        "n": 1705,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- the phone friend's \"... is waiting at Lane 2\" call is gone before anyone can ta"
+      },
+      {
+        "n": 1720,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- BOWLING with a friend: a ball thrown early can be lost, and then both screens w"
+      },
+      {
+        "n": 1721,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- BOWLING play menu: three things row 1708 built but did not prove (found by row "
+      },
+      {
+        "n": 1722,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- BOWLING on a phone: while your friend bowls, your camera looks at the room, not"
+      },
+      {
+        "n": 1755,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- bowling party check: it still expects the lone bowler's button to read \"Bowl so"
+      },
+      {
         "n": 1860,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-07)"
       },
@@ -4024,12 +4069,37 @@
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-14)"
       },
       {
+        "n": 1983,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Party Planet: two friends who both press Join sometimes land in separate solo games"
+      },
+      {
         "n": 2010,
         "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-16)"
       },
       {
         "n": 2011,
         "head": "LastCall's own check.mjs went red (nightly instrument sweep, 2026-12-16)"
+      },
+      {
+        "n": 2019,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "WHAT THE FRIENDS TABLE COULD NOT MEASURE: Shove Off and OutOfTheSun end in seconds, and a second match would not start at two bar tables"
+      },
+      {
+        "n": 2022,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "the friends smoothness count takes a run where the guest never got into the match"
+      },
+      {
+        "n": 2027,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "A FRIEND MATCH AT A BAR TABLE is not counted as play time: air hockey with a friend logs nothing in player-pulse"
+      },
+      {
+        "n": 2029,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "BAR AIR HOCKEY, the friend's PUCK on a slow line: about four times as many small corrections as the host sees"
       },
       {
         "n": 2031,
@@ -4088,8 +4158,58 @@
         "head": "TopplePull's own check.mjs went red (nightly instrument sweep, 2026-12-17)"
       },
       {
+        "n": 2047,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "A FRIEND WHO RELOADS gets his seat back only in the same tab on the same road: a closed tab holds the seat a minute, a relay reload onto a new slot or a phone that switches roads is a stranger"
+      },
+      {
+        "n": 2048,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "BAR DARTS after a long quiet: the house keeps throwing for a friend who came back, and Rusty plays a different game on each page"
+      },
+      {
+        "n": 2049,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "THE RELOAD COLUMN for the other cabinets: a returning friend may land on the game's own title, and the friends count calls it \"back in\""
+      },
+      {
+        "n": 2053,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "HANGTIME'S TABLE CHIP: the lobby still offers four seats, so the three-against-three that shipped today cannot be reached by anyone"
+      },
+      {
+        "n": 2054,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Team picker on Hangtime: right after \"tap your own figure, you cross back\" passes, the guest's card is found back on the team it just left, so the phone drag starts and ends in one column"
+      },
+      {
+        "n": 2057,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SPLATFLAG with bots off and three friends: one of the pair is moved to the other team"
+      },
+      {
         "n": 2061,
         "head": "PinataRiot's own dev/check.mjs went red (nightly instrument sweep, 2026-12-18)"
+      },
+      {
+        "n": 2067,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Sky Spike with friends, four smaller things Codex found that row 2063 did not touch: the jump-serve ring can coach a fault, a guest can't finish the walk lesson, guests never see a bot hitter's tell, "
+      },
+      {
+        "n": 2068,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "TRAP DOORS with friends, what row 2062 left: (a) the game's own PLAY A FRIEND room can never start, (b) a 5th-8th friend takes over seat 0, (c) in that own room a host leaving freezes the friend, (d) "
+      },
+      {
+        "n": 2070,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SKIN KICK, what row 2065 left: a perfect corner bank pays less, a rebound kick turns into a shove, both sideways tricks cut backwards, a SLIDE tapped during a goal fires at kickoff, a guest starts the"
+      },
+      {
+        "n": 2071,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SHOVE OFF with friends, what row 2066 left: (a) the countdown starts before a slow phone is in, (b) a phone whose party word arrives more than 3 s late plays a solo round instead"
       },
       {
         "n": 2074,
@@ -4110,12 +4230,47 @@
         "detail": "THE ROOM, three friends at one cabinet: the one who reloads his page is put in line behind his own match (\"IN USE · PLAYER 1 & PLAYER 2 · you are next\") while the other two play on (LastHex, Last Call"
       },
       {
+        "n": 2108,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
+      },
+      {
+        "n": 2109,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "DARTS: after a reload between legs, you stay stuck on the last leg's result while your friends throw the next one (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
+      },
+      {
+        "n": 2110,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "POOL: after a reload between racks, you stay on the finished rack while your friends break and play the next one (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
+      },
+      {
+        "n": 2111,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "KEYRACE: if the host's phone freezes or locks just before the lights go out, friends keep a free head start of up to a second (second reviewer, checked against the committed code by review-triage, 202"
+      },
+      {
+        "n": 2112,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Toy Fury cross-room queue: the room a party walks to can start its race before a friend who is still catching up gets in"
+      },
+      {
         "n": 2115,
         "head": "AIR HOCKEY: a friend's mallet that has already swept away still saves the puck on a laggy connection (second reviewer, checked against the c"
       },
       {
         "n": 2116,
         "head": "TOY FURY: tapping Follow after a failed room move gets cancelled and drops the player back in the old room, apart from the party (second rev"
+      },
+      {
+        "n": 2117,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "TOY FURY: a room code the player types in after a failed party move gets cancelled by the game's own automatic retry (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
+      },
+      {
+        "n": 2119,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "LIVE WIRE with a friend: a quick turn reaches the host up to 50 ms late, so the host runs the friend on the old stick for up to 3 ticks and their figure stops up to ~0.2 m from where the friend sees i"
       },
       {
         "n": 2120,
@@ -4279,5 +4434,5 @@
       "2026-12-22": 6
     }
   },
-  "changed": "2026-12-22T18:04:39.676Z"
+  "changed": "2026-12-22T18:14:40.969Z"
 }
