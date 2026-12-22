@@ -4119,63 +4119,63 @@
       },
       {
         "n": 2120,
-        "head": "AirHockey's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2121,
-        "head": "BestLine's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2123,
-        "head": "Chalkline's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2124,
-        "head": "CornerPocket's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2125,
-        "head": "DarkRoom's own dev/check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2126,
-        "head": "Darts's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2127,
-        "head": "DeepLine's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2128,
-        "head": "GnomeWatch's own dev/check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2129,
-        "head": "Haunt's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2130,
-        "head": "IceHockey's own dev/check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2132,
-        "head": "LastCall's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2133,
-        "head": "LastHex's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2134,
-        "head": "LiarsDice's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2135,
-        "head": "PinataRiot's own dev/check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       },
       {
         "n": 2136,
-        "head": "RicochetTanks's own check.mjs went red (nightly instrument sweep, 2026-12-22)"
+        "head": "Security fix"
       }
     ],
     "waiting": [
@@ -4279,5 +4279,5 @@
       "2026-12-22": 6
     }
   },
-  "changed": "2026-12-22T17:59:37.360Z"
+  "changed": "2026-12-22T18:04:39.676Z"
 }
