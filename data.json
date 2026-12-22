@@ -32,6 +32,11 @@
           "note": "Live 2026-12-22. Before: if a friend got a call or lost signal with their thumb on the stick, everyone saw them march in a straight line and fall off about 2 seconds later. Now they stop about half a second after their…"
         },
         {
+          "text": "Blend In with friends: a tag the host makes or takes no longer stops the game for everyone else (row 2313)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: each time the host tagged someone, got tagged, or was walked past, all the friends' screens stood still for about half a second and then hurried to catch up. Now the game keeps moving. The host…"
+        },
+        {
           "text": "Blend In with friends: a friend whose phone locks while walking stops, instead of walking on and getting caught (row 2312)",
           "status": "done",
           "note": "Live 2026-12-22. Before: if a friend got a call or lost signal with their thumb on the stick, their robot kept walking or running for as long as the phone was quiet, which gave them away. Now they stop about half a…"
@@ -3981,38 +3986,40 @@
         "since": "2026-12-22 15:24"
       },
       {
+        "n": 2049,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "THE RELOAD COLUMN for the other cabinets: a returning friend may land on the game's own title, and the friends count calls it \"back in\"",
+        "lane": "arcade",
+        "since": "2026-12-22 15:29"
+      },
+      {
         "n": 2298,
         "head": "Security fix",
         "lane": "arcade",
         "since": "2026-12-22 15:14"
       },
       {
+        "n": 2145,
+        "head": "Security fix",
+        "lane": "server",
+        "since": "2026-12-22 15:29"
+      },
+      {
         "n": 2313,
         "head": "Security fix",
         "lane": "arcade2",
         "since": "2026-12-22 14:39"
-      },
-      {
-        "n": 2299,
-        "head": "Security fix",
-        "lane": "server",
-        "since": "2026-12-22 15:19"
       }
     ],
     "next": [
       {
-        "n": 2049,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "THE RELOAD COLUMN for the other cabinets: a returning friend may land on the game's own title, and the friends count calls it \"back in\""
-      },
-      {
-        "n": 2145,
-        "head": "Security fix"
-      },
-      {
         "n": 932,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "Second Wind: a friend waiting for the host sees the solo title card, and the JOINING call is hidden (seen in row 733)"
+      },
+      {
+        "n": 2299,
+        "head": "Security fix"
       },
       {
         "n": 2111,
@@ -4762,5 +4769,5 @@
       "2026-12-22": 20
     }
   },
-  "changed": "2026-12-22T21:29:15.264Z"
+  "changed": "2026-12-22T21:34:14.386Z"
 }
