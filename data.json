@@ -5116,6 +5116,10 @@
       {
         "n": 2514,
         "head": "StandStill's own check.mjs went red (nightly instrument sweep, 2026-12-23)"
+      },
+      {
+        "n": 2517,
+        "head": "THE ROOM: a FULL SCREEN button, so the browser bars go away on a PC, an Android phone and an iPad; on an iPhone it shows the \"Add to Home Sc"
       }
     ],
     "waiting": [
@@ -5221,5 +5225,5 @@
       "2026-12-23": 23
     }
   },
-  "changed": "2026-12-23T16:29:19.062Z"
+  "changed": "2026-12-23T16:39:30.349Z"
 }
