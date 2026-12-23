@@ -4077,6 +4077,13 @@
         "since": "2026-12-23 13:09"
       },
       {
+        "n": 2503,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "UNDERCROFT: the win card crashes for a friend who has not picked a hero yet (seen on a visitor's machine, 2026-12-04)",
+        "lane": "arcade",
+        "since": "2026-12-23 13:24"
+      },
+      {
         "n": 1983,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "Party Planet: two friends who both press Join sometimes land in separate solo games",
@@ -4092,11 +4099,6 @@
       }
     ],
     "next": [
-      {
-        "n": 2503,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "UNDERCROFT: the win card crashes for a friend who has not picked a hero yet (seen on a visitor's machine, 2026-12-04)"
-      },
       {
         "n": 2144,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
@@ -4601,10 +4603,6 @@
         "head": "Security fix"
       },
       {
-        "n": 2264,
-        "head": "Security fix"
-      },
-      {
         "n": 2165,
         "head": "Security fix"
       },
@@ -4637,10 +4635,6 @@
         "head": "Security fix"
       },
       {
-        "n": 2265,
-        "head": "Security fix"
-      },
-      {
         "n": 2189,
         "head": "Security fix"
       },
@@ -4661,10 +4655,6 @@
         "head": "Security fix"
       },
       {
-        "n": 2266,
-        "head": "Security fix"
-      },
-      {
         "n": 2192,
         "head": "Security fix"
       },
@@ -4678,10 +4668,6 @@
       },
       {
         "n": 2280,
-        "head": "Security fix"
-      },
-      {
-        "n": 2267,
         "head": "Security fix"
       },
       {
@@ -4710,10 +4696,6 @@
       },
       {
         "n": 2214,
-        "head": "Security fix"
-      },
-      {
-        "n": 2269,
         "head": "Security fix"
       },
       {
@@ -5192,5 +5174,5 @@
       "2026-12-23": 31
     }
   },
-  "changed": "2026-12-23T19:24:15.315Z"
+  "changed": "2026-12-23T19:29:17.546Z"
 }
