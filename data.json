@@ -4047,11 +4047,11 @@
         "since": "2026-12-22 19:44"
       },
       {
-        "n": 2108,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
+        "n": 2336,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi",
         "lane": "server",
-        "since": "2026-12-22 20:14"
+        "since": "2026-12-22 20:45"
       },
       {
         "n": 2120,
@@ -4075,11 +4075,6 @@
         "n": 2335,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "BAR AIR HOCKEY and SHUFFLEBOARD: a friend who reloads mid-game is back at the table, but the host's table ignores his hand"
-      },
-      {
-        "n": 2336,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi"
       },
       {
         "n": 2337,
@@ -4785,5 +4780,5 @@
       "2026-12-22": 33
     }
   },
-  "changed": "2026-12-23T02:34:17.342Z"
+  "changed": "2026-12-23T02:49:15.303Z"
 }
