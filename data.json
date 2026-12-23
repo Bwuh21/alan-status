@@ -5124,6 +5124,11 @@
         "n": 2302,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "LAST CALL: Broke on the rail means watching; a good knock should buy you back in"
+      },
+      {
+        "n": 2506,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "TOY FURY: its engine sounds are fetched from the far side every time, 1.7 MB for each player (rush check, 2026-12-23)"
       }
     ],
     "waiting": [
@@ -5224,5 +5229,5 @@
       "2026-12-23": 5
     }
   },
-  "changed": "2026-12-23T09:14:34.632Z"
+  "changed": "2026-12-23T09:29:35.150Z"
 }
