@@ -4094,14 +4094,16 @@
         "detail": "BARN BURNER and COMET CLASH: a friend can land on the other team than the one he picked, when bots are off and the sides are uneven (planner's finding, run on the games' own rules, 2026-12-23)",
         "lane": "arcade",
         "since": "2026-12-23 14:44"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2528,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "HANGTIME: a beginner who only walks around loses the ball to the 12 second shot clock 40 times in 40, and nothing explained the clock (planner's finding, run on the game's own rules, 2026-12-23)"
-      },
+        "detail": "HANGTIME: a beginner who only walks around loses the ball to the 12 second shot clock 40 times in 40, and nothing explained the clock (planner's finding, run on the game's own rules, 2026-12-23)",
+        "lane": "arcade2",
+        "since": "2026-12-23 15:19"
+      }
+    ],
+    "next": [
       {
         "n": 2523,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
@@ -5100,5 +5102,5 @@
       "2026-12-23": 54
     }
   },
-  "changed": "2026-12-23T21:19:19.759Z"
+  "changed": "2026-12-23T21:24:15.163Z"
 }
