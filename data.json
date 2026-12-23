@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:50:00.000Z",
+  "updated": "2026-12-23T16:17:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -120,6 +120,11 @@
           "text": "Turf Pop with friends: the host's phone locking for a moment no longer throws the friend out of the match (row 2139)",
           "status": "done",
           "note": "Live 2026-12-22. Before: the host's phone locked for 11 seconds and the friend's game ended the match and sent him back to the room. Now the friend sees HOST IS AWAY; when the host is back the card drops, THE HOST IS…"
+        },
+        {
+          "text": "Snow Bowl: the big words are only about you and the round, and they stay off your player (row 2454)",
+          "status": "done",
+          "note": "Live 2026-12-23. Before: every rival crown hit used the same big words as yours, and on a computer they covered your player. Now a rival's crown hit is one small line under the clock, the big words sit just under the…"
         },
         {
           "text": "Snow Bowl with friends: the host's phone locking for a moment no longer throws the friend out of the match (row 2138)",
@@ -4047,13 +4052,6 @@
         "since": "2026-12-23 08:50"
       },
       {
-        "n": 2454,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Snow Bowl: huge words cover the players, a rival's hit looks like yours, and the crown message is wrong (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-23 06:59"
-      },
-      {
         "n": 2457,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Wrong Door: after you go through a door, the wall hides your own character while others shove you (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5192,6 +5190,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2454,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Snow Bowl: huge words cover the players, a rival's hit looks like yours, and the crown message is wrong (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2453,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Snow Bowl: a giant snowball rolls straight through a rival for nothing, and nothing shows he was protected (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5202,15 +5206,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Snow Bowl: the bots knock a new player down every four seconds, starting before the first lesson is done (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2432,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Shove Off: on a phone your own fighter runs off the side of the screen, and in a crowd you cannot tell which one is you (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1578,
+    "shippedTotal": 1579,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5218,8 +5216,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 22
+      "2026-12-23": 23
     }
   },
-  "changed": "2026-12-23T15:59:34.573Z"
+  "changed": "2026-12-23T16:19:25.688Z"
 }
