@@ -4160,11 +4160,6 @@
         "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)"
       },
       {
-        "n": 2530,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BLEND IN: a reloaded friend is ignored when his phone clock steps back, or when an older tab is left open (planner's finding, read in the code, 2026-12-23)"
-      },
-      {
         "n": 2527,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM: Join is offered at a table that is already full, and the tap only says it is full (planner's finding, read in the code, 2026-12-23)"
@@ -4273,16 +4268,6 @@
         "detail": "Out of the Sun: the words on the screen are hard to read and forget the goal of four kills (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
-        "n": 2444,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Pinata Riot: when you are winning at the end, nobody comes after you (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2445,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Pinata Riot: big words cover the pinata, the candy and the scores just when you need to see them (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2446,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Sideways: on a phone, dragging the STEER knob does nothing (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4296,11 +4281,6 @@
         "n": 2448,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Out of the Sun: after a few turns the world stays tipped on its side (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2449,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Pinata Riot: you cannot tell who can be hit, who is who, or where you are behind the pinata (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2450,
@@ -4383,21 +4363,6 @@
         "detail": "Toy Fury on a phone: the stick and the buttons disappear on white and pale floors (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
-        "n": 2418,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Blend In: the hunter takes a life while you hide perfectly, with no warning, even during the lesson (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2419,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Blend In: no key starts a new game from the end screen, and the goal you picked is never explained or answered (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2420,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Blend In: the lesson points at rings that are not green, hides the big messages, and a missed tag says nothing (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2421,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Toy Fury: the results card seems to get your car's damage wrong, and the last driver vanishes from the list (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4406,11 +4371,6 @@
         "n": 2422,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Toy Fury on a phone: in tight bends you see the wall and not where the road goes (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2423,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Blend In: the phone view shows too little of the room, and the score and round title are drawn over or cut off (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2412,
@@ -4771,11 +4731,6 @@
         "n": 2475,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "WRONG DOOR with friends: its part of the 4 faults the party-wheel games share (rows 2226, 2227, 2228, 2229)"
-      },
-      {
-        "n": 2476,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PINATA RIOT with friends: its part of the 5 faults the party-wheel games share (rows 2226, 2227, 2228, 2229, 2230)"
       },
       {
         "n": 2477,
@@ -5176,5 +5131,5 @@
       "2026-12-23": 32
     }
   },
-  "changed": "2026-12-23T20:14:26.671Z"
+  "changed": "2026-12-23T20:19:17.872Z"
 }
