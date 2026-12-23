@@ -4075,13 +4075,6 @@
   "stack": {
     "building": [
       {
-        "n": 2503,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "UNDERCROFT: the win card crashes for a friend who has not picked a hero yet (seen on a visitor's machine, 2026-12-04)",
-        "lane": "arcade",
-        "since": "2026-12-23 13:24"
-      },
-      {
         "n": 2526,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM, backup line: a friend whose connection drops for a second is put out of the room and the match (planner's finding, read in the code by Alan, 2026-12-23)",
@@ -5019,6 +5012,12 @@
     ],
     "shipped": [
       {
+        "n": 2503,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "UNDERCROFT: the win card crashes for a friend who has not picked a hero yet (seen on a visitor's machine, 2026-12-04)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2479,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM: when your line breaks inside a game, nothing on the screen says so (14 games)",
@@ -5083,15 +5082,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Trap Doors: the gold tile is a trap, and ignoring everybody beats reading them (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2459,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Trap Doors: the big words cover the numbers while your clock runs, and cover the fall when two players drop (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1610,
+    "shippedTotal": 1611,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5099,8 +5092,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 54
+      "2026-12-23": 55
     }
   },
-  "changed": "2026-12-23T21:24:15.163Z"
+  "changed": "2026-12-23T21:29:15.537Z"
 }
