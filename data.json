@@ -4061,13 +4061,6 @@
         "detail": "BAR AIR HOCKEY and SHUFFLEBOARD: a friend who reloads mid-game is back at the table, but the host's table ignores his hand",
         "lane": "arcade",
         "since": "2026-12-22 21:22"
-      },
-      {
-        "n": 2336,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi",
-        "lane": "server",
-        "since": "2026-12-22 20:45"
       }
     ],
     "next": [
@@ -5164,6 +5157,12 @@
     ],
     "shipped": [
       {
+        "n": 2336,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2338,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "CLOUDSTREET: a friend who reloads mid-flight gets the title card back, with a dead \"WAITING ON THEM…\" button over a match that is still flying",
@@ -5219,23 +5218,18 @@
         "n": 2306,
         "head": "Security fix",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2305,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1556,
+    "shippedTotal": 1557,
     "shippedOn": {
-      "2026-12-15": 11,
       "2026-12-16": 6,
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 41
+      "2026-12-22": 41,
+      "2026-12-23": 1
     }
   },
-  "changed": "2026-12-23T05:57:28.693Z"
+  "changed": "2026-12-23T06:14:16.820Z"
 }
