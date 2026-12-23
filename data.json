@@ -4035,6 +4035,13 @@
   "stack": {
     "building": [
       {
+        "n": 2467,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Splatflag: the ending hides your winning hit, shows a loss in your own colour, and uses a tie rule nobody told you (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade",
+        "since": "2026-12-23 06:20"
+      },
+      {
         "n": 2469,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Turf Pop: opening How to play again ticks every step at once instead of teaching you (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4076,11 +4083,6 @@
         "n": 2473,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Stomp: when you are the giant, SPACE sometimes does nothing and nothing tells you why (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2467,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Splatflag: the ending hides your winning hit, shows a loss in your own colour, and uses a tie rule nobody told you (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2468,
@@ -5209,5 +5211,5 @@
       "2026-12-23": 10
     }
   },
-  "changed": "2026-12-23T12:14:23.895Z"
+  "changed": "2026-12-23T12:24:30.262Z"
 }
