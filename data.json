@@ -4035,6 +4035,13 @@
   "stack": {
     "building": [
       {
+        "n": 2463,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Turf Pop: on a computer nothing shows when your stamp is ready again (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade2",
+        "since": "2026-12-22 23:40"
+      },
+      {
         "n": 2432,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Shove Off: on a phone your own fighter runs off the side of the screen, and in a crowd you cannot tell which one is you (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4061,13 +4068,6 @@
         "detail": "BAR AIR HOCKEY and SHUFFLEBOARD: a friend who reloads mid-game is back at the table, but the host's table ignores his hand",
         "lane": "arcade",
         "since": "2026-12-22 21:22"
-      },
-      {
-        "n": 2336,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi",
-        "lane": "server",
-        "since": "2026-12-22 20:45"
       }
     ],
     "next": [
@@ -4090,11 +4090,6 @@
         "n": 2473,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Stomp: when you are the giant, SPACE sometimes does nothing and nothing tells you why (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2463,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Turf Pop: on a computer nothing shows when your stamp is ready again (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2464,
@@ -4583,11 +4578,6 @@
       {
         "n": 2320,
         "head": "Security fix"
-      },
-      {
-        "n": 2108,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
       },
       {
         "n": 2154,
@@ -5247,5 +5237,5 @@
       "2026-12-22": 41
     }
   },
-  "changed": "2026-12-23T05:39:24.332Z"
+  "changed": "2026-12-23T05:44:27.840Z"
 }
