@@ -4503,10 +4503,6 @@
         "detail": "Toy Fury: the NEXT: SCHOOL button does not take you to the School, and passing the toy robot blacks out a corner of the screen (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
-        "n": 2153,
-        "head": "Security fix"
-      },
-      {
         "n": 2337,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "STRIKE CITY: a friend who reloads mid-game gets an empty score sheet at frame 1 while the host is in frame 4, and the game is stuck"
@@ -4517,10 +4513,6 @@
       },
       {
         "n": 2320,
-        "head": "Security fix"
-      },
-      {
-        "n": 2154,
         "head": "Security fix"
       },
       {
@@ -4536,15 +4528,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2155,
-        "head": "Security fix"
-      },
-      {
         "n": 2314,
-        "head": "Security fix"
-      },
-      {
-        "n": 2156,
         "head": "Security fix"
       },
       {
@@ -4553,10 +4537,6 @@
       },
       {
         "n": 2176,
-        "head": "Security fix"
-      },
-      {
-        "n": 2157,
         "head": "Security fix"
       },
       {
@@ -4569,10 +4549,6 @@
       },
       {
         "n": 2177,
-        "head": "Security fix"
-      },
-      {
-        "n": 2158,
         "head": "Security fix"
       },
       {
@@ -5179,5 +5155,5 @@
       "2026-12-23": 31
     }
   },
-  "changed": "2026-12-23T19:34:35.290Z"
+  "changed": "2026-12-23T19:45:02.150Z"
 }
