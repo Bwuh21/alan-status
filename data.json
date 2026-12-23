@@ -4104,14 +4104,16 @@
         "detail": "LIVE WIRE: three things a second reader found in the build that went live on 2026-12-23, none checked yet",
         "lane": "arcade",
         "since": "2026-12-23 17:19"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2536,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "LAST CALL with friends: a friend is never told what was done to him; shoved or hauled off, his page says nothing or OFF THE EDGE as if he had walked off (planner's finding, read in the code, 2026-12-2"
-      },
+        "detail": "LAST CALL with friends: a friend is never told what was done to him; shoved or hauled off, his page says nothing or OFF THE EDGE as if he had walked off (planner's finding, read in the code, 2026-12-2",
+        "lane": "arcade2",
+        "since": "2026-12-23 17:34"
+      }
+    ],
+    "next": [
       {
         "n": 2470,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
@@ -5090,5 +5092,5 @@
       "2026-12-23": 59
     }
   },
-  "changed": "2026-12-23T23:34:17.135Z"
+  "changed": "2026-12-23T23:39:16.565Z"
 }
