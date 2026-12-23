@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:36:00.000Z",
+  "updated": "2026-12-23T17:42:40.246Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -135,6 +135,11 @@
           "text": "Snow Bowl: the big words are only about you and the round, and they stay off your player (row 2454)",
           "status": "done",
           "note": "Live 2026-12-23. Before: every rival crown hit used the same big words as yours, and on a computer they covered your player. Now a rival's crown hit is one small line under the clock, the big words sit just under the…"
+        },
+        {
+          "text": "Snow Bowl on an upright phone: arrows point to what is off the screen, and all four scores fit one row (row 2462)",
+          "status": "done",
+          "note": "Live 2026-12-23. Before: an upright phone shows less than half of the rink, so big balls rolled in with no warning and the game shouted about golden snow you could not see. Now a red arrow warns of a big ball about to…"
         },
         {
           "text": "Snow Bowl with friends: the host's phone locking for a moment no longer throws the friend out of the match (row 2138)",
@@ -4055,18 +4060,18 @@
   "stack": {
     "building": [
       {
+        "n": 2458,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Wrong Door: the how-to card gets stuck on 'Run into a door', and the top of the screen has small mess-ups (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade",
+        "since": "2026-12-23 11:39"
+      },
+      {
         "n": 2461,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Trap Doors: the game never says what HUNGRY or HOMEBODY mean, that you ran out of time, or that your bonus paid nothing (a blind first-time player, checked in the code, 2026-12-22)",
         "lane": "arcade2",
         "since": "2026-12-23 11:24"
-      },
-      {
-        "n": 2462,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Snow Bowl on a phone held upright: rivals, big balls and the golden snow are off the screen with nothing pointing to them (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-23 10:24"
       },
       {
         "n": 801,
@@ -4095,11 +4100,6 @@
         "n": 2473,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Stomp: when you are the giant, SPACE sometimes does nothing and nothing tells you why (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2458,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Wrong Door: the how-to card gets stuck on 'Run into a door', and the top of the screen has small mess-ups (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 656,
@@ -5177,6 +5177,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2462,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Snow Bowl on a phone held upright: rivals, big balls and the golden snow are off the screen with nothing pointing to them (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2460,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Trap Doors: the gold tile is a trap, and ignoring everybody beats reading them (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5199,15 +5205,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Wrong Door: on a phone you cannot see all the doors, and on a computer the hallway looks crooked (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2455,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Wrong Door: you run at an open door and stop dead on its frame (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1582,
+    "shippedTotal": 1583,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5215,8 +5215,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 26
+      "2026-12-23": 27
     }
   },
-  "changed": "2026-12-23T17:39:15.073Z"
+  "changed": "2026-12-23T17:44:14.717Z"
 }
