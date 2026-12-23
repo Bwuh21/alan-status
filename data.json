@@ -4042,25 +4042,11 @@
         "since": "2026-12-22 23:40"
       },
       {
-        "n": 2432,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Shove Off: on a phone your own fighter runs off the side of the screen, and in a crowd you cannot tell which one is you (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-22 23:10"
-      },
-      {
         "n": 2335,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "BAR AIR HOCKEY and SHUFFLEBOARD: a friend who reloads mid-game is back at the table, but the host's table ignores his hand",
         "lane": "arcade",
         "since": "2026-12-22 21:22"
-      },
-      {
-        "n": 2108,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
-        "lane": "server",
-        "since": "2026-12-22 20:14"
       }
     ],
     "next": [
@@ -5163,6 +5149,12 @@
     ],
     "shipped": [
       {
+        "n": 2432,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Shove Off: on a phone your own fighter runs off the side of the screen, and in a crowd you cannot tell which one is you (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2367,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Hangtime: a missed shot says 'GOOD - EARLY, WIDE OPEN 0%', which tells you nothing you can use (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5172,6 +5164,12 @@
         "n": 2336,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2108,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
         "date": "2026-12-23"
       },
       {
@@ -5215,19 +5213,9 @@
         "n": 2312,
         "head": "Security fix",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2311,
-        "head": "Security fix",
-        "date": "2026-12-22"
-      },
-      {
-        "n": 2310,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1558,
+    "shippedTotal": 1560,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5235,8 +5223,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 2
+      "2026-12-23": 4
     }
   },
-  "changed": "2026-12-23T07:34:38.841Z"
+  "changed": "2026-12-23T07:49:18.897Z"
 }
