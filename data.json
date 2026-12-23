@@ -4035,13 +4035,6 @@
   "stack": {
     "building": [
       {
-        "n": 2463,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Turf Pop: on a computer nothing shows when your stamp is ready again (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-22 23:40"
-      },
-      {
         "n": 2465,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Splatflag: the lessons tell you off for doing the right thing, and the arrow points away from the enemy it names (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5151,6 +5144,12 @@
     ],
     "shipped": [
       {
+        "n": 2463,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Turf Pop: on a computer nothing shows when your stamp is ready again (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2432,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Shove Off: on a phone your own fighter runs off the side of the screen, and in a crowd you cannot tell which one is you (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5210,14 +5209,9 @@
         "n": 2313,
         "head": "Security fix",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2312,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1560,
+    "shippedTotal": 1561,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5225,8 +5219,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 4
+      "2026-12-23": 5
     }
   },
-  "changed": "2026-12-23T08:09:22.187Z"
+  "changed": "2026-12-23T09:04:21.376Z"
 }
