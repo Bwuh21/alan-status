@@ -4070,6 +4070,20 @@
   "stack": {
     "building": [
       {
+        "n": 2479,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "THE ROOM: when your line breaks inside a game, nothing on the screen says so (14 games)",
+        "lane": "arcade",
+        "since": "2026-12-23 13:09"
+      },
+      {
+        "n": 1983,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "Party Planet: two friends who both press Join sometimes land in separate solo games",
+        "lane": "arcade2",
+        "since": "2026-12-23 13:09"
+      },
+      {
         "n": 2458,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Wrong Door: the how-to card gets stuck on 'Run into a door', and the top of the screen has small mess-ups (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4086,11 +4100,6 @@
     ],
     "next": [
       {
-        "n": 2479,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "THE ROOM: when your line breaks inside a game, nothing on the screen says so (14 games)"
-      },
-      {
         "n": 2503,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "UNDERCROFT: the win card crashes for a friend who has not picked a hero yet (seen on a visitor's machine, 2026-12-04)"
@@ -4099,11 +4108,6 @@
         "n": 2144,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM, three friends at one cabinet: the one who reloads his page is put in line behind his own match (\"IN USE · PLAYER 1 & PLAYER 2 · you are next\") while the other two play on (LastHex, Last Call"
-      },
-      {
-        "n": 1983,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "Party Planet: two friends who both press Join sometimes land in separate solo games"
       },
       {
         "n": 2470,
@@ -5195,5 +5199,5 @@
       "2026-12-23": 30
     }
   },
-  "changed": "2026-12-23T19:09:14.374Z"
+  "changed": "2026-12-23T19:14:20.286Z"
 }
