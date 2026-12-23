@@ -4035,13 +4035,6 @@
   "stack": {
     "building": [
       {
-        "n": 2467,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Splatflag: the ending hides your winning hit, shows a loss in your own colour, and uses a tie rule nobody told you (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade",
-        "since": "2026-12-23 06:20"
-      },
-      {
         "n": 2454,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Snow Bowl: huge words cover the players, a rival's hit looks like yours, and the crown message is wrong (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5127,6 +5120,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2467,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Splatflag: the ending hides your winning hit, shows a loss in your own colour, and uses a tie rule nobody told you (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2466,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Splatflag: big words and name tags cover the enemy you are shooting at, and your paint meter vanishes on your own floor (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5185,15 +5184,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2335,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "BAR AIR HOCKEY and SHUFFLEBOARD: a friend who reloads mid-game is back at the table, but the host's table ignores his hand",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1569,
+    "shippedTotal": 1570,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5201,8 +5194,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 13
+      "2026-12-23": 14
     }
   },
-  "changed": "2026-12-23T13:35:58.232Z"
+  "changed": "2026-12-23T14:39:24.871Z"
 }
