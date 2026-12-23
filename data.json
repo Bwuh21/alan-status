@@ -4085,6 +4085,61 @@
     ],
     "next": [
       {
+        "n": 2452,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Snow Bowl: the bots knock a new player down every four seconds, starting before the first lesson is done (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2453,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Snow Bowl: a giant snowball rolls straight through a rival for nothing, and nothing shows he was protected (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2454,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Snow Bowl: huge words cover the players, a rival's hit looks like yours, and the crown message is wrong (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2455,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Wrong Door: you run at an open door and stop dead on its frame (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2456,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Wrong Door: on a phone you cannot see all the doors, and on a computer the hallway looks crooked (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2457,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Wrong Door: after you go through a door, the wall hides your own character while others shove you (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2458,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Wrong Door: the how-to card gets stuck on 'Run into a door', and the top of the screen has small mess-ups (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2459,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Trap Doors: the big words cover the numbers while your clock runs, and cover the fall when two players drop (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2460,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Trap Doors: the gold tile is a trap, and ignoring everybody beats reading them (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2461,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Trap Doors: the game never says what HUNGRY or HOMEBODY mean, that you ran out of time, or that your bonus paid nothing (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2462,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Snow Bowl on a phone held upright: rivals, big balls and the golden snow are off the screen with nothing pointing to them (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
         "n": 656,
         "head": "Party island: boards are blank for seconds on arrival, the podium sign sits over the wheel, and a phone sees two boards of twelve (seen ship"
       },
@@ -5170,5 +5225,5 @@
       "2026-12-22": 41
     }
   },
-  "changed": "2026-12-23T05:24:37.399Z"
+  "changed": "2026-12-23T05:29:32.321Z"
 }
