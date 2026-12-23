@@ -4035,13 +4035,6 @@
   "stack": {
     "building": [
       {
-        "n": 2358,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "server",
-        "since": "2026-12-22 22:04"
-      },
-      {
         "n": 2378,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Back Nine: if you click SWIPE or let go halfway, the game says nothing, and on a phone the how-to card covers the scorecard (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4084,6 +4077,11 @@
       }
     ],
     "next": [
+      {
+        "n": 2358,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)"
+      },
       {
         "n": 2432,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
@@ -5126,5 +5124,5 @@
       "2026-12-22": 41
     }
   },
-  "changed": "2026-12-23T04:59:22.274Z"
+  "changed": "2026-12-23T05:05:03.099Z"
 }
