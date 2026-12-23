@@ -4084,13 +4084,6 @@
         "since": "2026-12-23 13:09"
       },
       {
-        "n": 2458,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Wrong Door: the how-to card gets stuck on 'Run into a door', and the top of the screen has small mess-ups (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade",
-        "since": "2026-12-23 11:39"
-      },
-      {
         "n": 2443,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Pinata Riot: when you knock candy out of someone, most of it goes straight back to them or to somebody else (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5182,13 +5175,13 @@
         "date": "2026-12-23"
       },
       {
-        "n": 2457,
+        "n": 2458,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Wrong Door: after you go through a door, the wall hides your own character while others shove you (a blind first-time player, checked in the code, 2026-12-22)",
+        "detail": "Wrong Door: the how-to card gets stuck on 'Run into a door', and the top of the screen has small mess-ups (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1586,
+    "shippedTotal": 1587,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5196,8 +5189,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 30
+      "2026-12-23": 31
     }
   },
-  "changed": "2026-12-23T19:14:20.286Z"
+  "changed": "2026-12-23T19:24:15.315Z"
 }
