@@ -4078,6 +4078,12 @@
         "head": "Out of the Sun wears no aura: the pilot in the seat is your skin, and the fire stops at the door (the list in row 347, 2026-11-13)",
         "lane": "arcade",
         "since": "2026-12-23 11:19"
+      },
+      {
+        "n": 859,
+        "head": "ShoveOff: the game's own camera meter sums 9 frames on some frames and 10 on others, so it under-reads by up to 10% (row 671, 2026-11-16)",
+        "lane": "arcade2",
+        "since": "2026-12-23 11:44"
       }
     ],
     "next": [
@@ -4108,10 +4114,6 @@
       {
         "n": 849,
         "head": "Party island: put Cloud Street back in the random-game rotation (row 654 earned it, 2026-11-16)"
-      },
-      {
-        "n": 859,
-        "head": "ShoveOff: the game's own camera meter sums 9 frames on some frames and 10 on others, so it under-reads by up to 10% (row 671, 2026-11-16)"
       },
       {
         "n": 860,
@@ -5218,5 +5220,5 @@
       "2026-12-23": 27
     }
   },
-  "changed": "2026-12-23T17:44:14.717Z"
+  "changed": "2026-12-23T17:49:18.924Z"
 }
