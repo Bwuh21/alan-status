@@ -4040,20 +4040,6 @@
         "detail": "Turf Pop: giant words cover the floor you are fighting over, and the same word means you hit someone or you got hit (a blind first-time player, checked in the code, 2026-12-22)",
         "lane": "arcade2",
         "since": "2026-12-23 03:12"
-      },
-      {
-        "n": 2465,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Splatflag: the lessons tell you off for doing the right thing, and the arrow points away from the enemy it names (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-23 02:05"
-      },
-      {
-        "n": 2335,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "BAR AIR HOCKEY and SHUFFLEBOARD: a friend who reloads mid-game is back at the table, but the host's table ignores his hand",
-        "lane": "arcade",
-        "since": "2026-12-22 21:22"
       }
     ],
     "next": [
@@ -5151,6 +5137,12 @@
     ],
     "shipped": [
       {
+        "n": 2465,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Splatflag: the lessons tell you off for doing the right thing, and the arrow points away from the enemy it names (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2463,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Turf Pop: on a computer nothing shows when your stamp is ready again (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5172,6 +5164,12 @@
         "n": 2336,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2335,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "BAR AIR HOCKEY and SHUFFLEBOARD: a friend who reloads mid-game is back at the table, but the host's table ignores his hand",
         "date": "2026-12-23"
       },
       {
@@ -5206,19 +5204,9 @@
         "n": 2318,
         "head": "Security fix",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2317,
-        "head": "Security fix",
-        "date": "2026-12-22"
-      },
-      {
-        "n": 2313,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1561,
+    "shippedTotal": 1563,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5226,8 +5214,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 5
+      "2026-12-23": 7
     }
   },
-  "changed": "2026-12-23T09:29:35.150Z"
+  "changed": "2026-12-23T10:49:16.337Z"
 }
