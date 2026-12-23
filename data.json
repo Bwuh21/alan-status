@@ -4064,13 +4064,6 @@
         "since": "2026-12-22 20:59"
       },
       {
-        "n": 2108,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
-        "lane": "server",
-        "since": "2026-12-22 20:14"
-      },
-      {
         "n": 2150,
         "head": "Security fix",
         "lane": "server",
@@ -4139,6 +4132,11 @@
       {
         "n": 2320,
         "head": "Security fix"
+      },
+      {
+        "n": 2108,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
       },
       {
         "n": 2154,
@@ -4833,5 +4831,5 @@
       "2026-12-22": 37
     }
   },
-  "changed": "2026-12-23T03:44:23.147Z"
+  "changed": "2026-12-23T03:54:29.886Z"
 }
