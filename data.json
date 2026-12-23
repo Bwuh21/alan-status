@@ -4092,6 +4092,46 @@
     ],
     "next": [
       {
+        "n": 2416,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Toy Fury: in your first race the game never tells you that your dart or spring hit someone (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2417,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Toy Fury on a phone: the stick and the buttons disappear on white and pale floors (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2418,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Blend In: the hunter takes a life while you hide perfectly, with no warning, even during the lesson (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2419,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Blend In: no key starts a new game from the end screen, and the goal you picked is never explained or answered (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2420,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Blend In: the lesson points at rings that are not green, hides the big messages, and a missed tag says nothing (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2421,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Toy Fury: the results card seems to get your car's damage wrong, and the last driver vanishes from the list (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2422,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Toy Fury on a phone: in tight bends you see the wall and not where the road goes (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2423,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Blend In: the phone view shows too little of the room, and the score and round title are drawn over or cut off (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
         "n": 2409,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Cloud Street: doing exactly what the lesson says flies a new player into the ground in about six seconds (a blind first-time player, checked in the code, 2026-12-22)"
@@ -5026,5 +5066,5 @@
       "2026-12-22": 38
     }
   },
-  "changed": "2026-12-23T04:29:16.120Z"
+  "changed": "2026-12-23T04:34:16.452Z"
 }
