@@ -4120,6 +4120,11 @@
         "detail": "THE ROOM, three friends at one cabinet: the one who reloads his page is put in line behind his own match (\"IN USE · PLAYER 1 & PLAYER 2 · you are next\") while the other two play on (LastHex, Last Call"
       },
       {
+        "n": 2550,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "LIVE WIRE: three things a second reader found in the build that went live on 2026-12-23, none checked yet"
+      },
+      {
         "n": 2536,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "LAST CALL with friends: a friend is never told what was done to him; shoved or hauled off, his page says nothing or OFF THE EDGE as if he had walked off (planner's finding, read in the code, 2026-12-2"
@@ -4997,10 +5002,6 @@
       {
         "n": 2517,
         "head": "THE ROOM: a FULL SCREEN button, so the browser bars go away on a PC, an Android phone and an iPad; on an iPhone it shows the \"Add to Home Sc"
-      },
-      {
-        "n": 2519,
-        "head": "Barn Burner with a friend: five friends faults read in the code, NONE PROVEN YET; one can leave a staked match unreported"
       }
     ],
     "waiting": [
@@ -5095,7 +5096,7 @@
         "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1608,
+    "shippedTotal": 1609,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5103,8 +5104,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 52
+      "2026-12-23": 53
     }
   },
-  "changed": "2026-12-23T20:54:18.665Z"
+  "changed": "2026-12-23T20:59:21.240Z"
 }
