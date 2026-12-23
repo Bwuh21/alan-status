@@ -4035,13 +4035,6 @@
   "stack": {
     "building": [
       {
-        "n": 2466,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Splatflag: big words and name tags cover the enemy you are shooting at, and your paint meter vanishes on your own floor (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade",
-        "since": "2026-12-23 04:49"
-      },
-      {
         "n": 2469,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Turf Pop: opening How to play again ticks every step at once instead of teaching you (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5133,6 +5126,12 @@
     ],
     "shipped": [
       {
+        "n": 2466,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Splatflag: big words and name tags cover the enemy you are shooting at, and your paint meter vanishes on your own floor (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2465,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Splatflag: the lessons tell you off for doing the right thing, and the arrow points away from the enemy it names (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5197,14 +5196,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "RIPOSTE: a friend who reloads his page comes back to a fencer that ignores him for as long as he had already played",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2321,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1565,
+    "shippedTotal": 1566,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5212,8 +5206,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 9
+      "2026-12-23": 10
     }
   },
-  "changed": "2026-12-23T12:04:44.516Z"
+  "changed": "2026-12-23T12:14:23.895Z"
 }
