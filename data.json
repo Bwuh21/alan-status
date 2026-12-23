@@ -4064,6 +4064,13 @@
         "detail": "Trap Doors: the gold tile is a trap, and ignoring everybody beats reading them (a blind first-time player, checked in the code, 2026-12-22)",
         "lane": "arcade2",
         "since": "2026-12-23 09:55"
+      },
+      {
+        "n": 2462,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Snow Bowl on a phone held upright: rivals, big balls and the golden snow are off the screen with nothing pointing to them (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade2",
+        "since": "2026-12-23 10:24"
       }
     ],
     "next": [
@@ -4096,11 +4103,6 @@
         "n": 2461,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Trap Doors: the game never says what HUNGRY or HOMEBODY mean, that you ran out of time, or that your bonus paid nothing (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2462,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Snow Bowl on a phone held upright: rivals, big balls and the golden snow are off the screen with nothing pointing to them (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 656,
@@ -5219,5 +5221,5 @@
       "2026-12-23": 23
     }
   },
-  "changed": "2026-12-23T16:19:25.688Z"
+  "changed": "2026-12-23T16:29:19.062Z"
 }
