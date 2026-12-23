@@ -4094,6 +4094,13 @@
         "detail": "HANGTIME: a beginner who only walks around loses the ball to the 12 second shot clock 40 times in 40, and nothing explained the clock (planner's finding, run on the game's own rules, 2026-12-23)",
         "lane": "arcade2",
         "since": "2026-12-23 15:19"
+      },
+      {
+        "n": 2144,
+        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
+        "detail": "THE ROOM, three friends at one cabinet: the one who reloads his page is put in line behind his own match (\"IN USE · PLAYER 1 & PLAYER 2 · you are next\") while the other two play on (LastHex, Last Call",
+        "lane": "arcade",
+        "since": "2026-12-23 15:34"
       }
     ],
     "next": [
@@ -4101,11 +4108,6 @@
         "n": 2523,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "EIGHTEEN GAMES: on a busy phone a friend can end up playing alone without a word (planner's finding, read in the code by Alan, 2026-12-23)"
-      },
-      {
-        "n": 2144,
-        "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
-        "detail": "THE ROOM, three friends at one cabinet: the one who reloads his page is put in line behind his own match (\"IN USE · PLAYER 1 & PLAYER 2 · you are next\") while the other two play on (LastHex, Last Call"
       },
       {
         "n": 2550,
@@ -5095,5 +5097,5 @@
       "2026-12-23": 55
     }
   },
-  "changed": "2026-12-23T21:29:15.537Z"
+  "changed": "2026-12-23T21:39:15.897Z"
 }
