@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-22T23:44:51.821Z",
+  "updated": "2026-12-23T01:28:04.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Last Call: after your dive is caught, your next dive works again (row 2299)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: if someone braced and caught your dive, your next dive went straight through everyone and broke nothing. Now it pulls a player off or smashes the plank, like any other dive. The game is no…"
+        },
         {
           "text": "Trap Doors on a computer: you can now pick a tile with the keyboard (row 2306)",
           "status": "done",
@@ -4005,12 +4010,6 @@
   "stack": {
     "building": [
       {
-        "n": 2299,
-        "head": "Security fix",
-        "lane": "arcade",
-        "since": "2026-12-22 15:44"
-      },
-      {
         "n": 2111,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "KEYRACE: if the host's phone freezes or locks just before the lights go out, friends keep a free head start of up to a second (second reviewer, checked against the committed code by review-triage, 202",
@@ -4762,17 +4761,17 @@
         "date": "2026-12-22"
       },
       {
-        "n": 2298,
+        "n": 2299,
         "head": "Security fix",
         "date": "2026-12-22"
       },
       {
-        "n": 2297,
+        "n": 2298,
         "head": "Security fix",
         "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1544,
+    "shippedTotal": 1545,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4780,8 +4779,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 29
+      "2026-12-22": 30
     }
   },
-  "changed": "2026-12-23T01:19:21.880Z"
+  "changed": "2026-12-23T01:29:18.000Z"
 }
