@@ -4049,13 +4049,6 @@
         "since": "2026-12-23 06:59"
       },
       {
-        "n": 2456,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Wrong Door: on a phone you cannot see all the doors, and on a computer the hallway looks crooked (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade",
-        "since": "2026-12-23 06:54"
-      },
-      {
         "n": 2459,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Trap Doors: the big words cover the numbers while your clock runs, and cover the fall when two players drop (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5179,6 +5172,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2456,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Wrong Door: on a phone you cannot see all the doors, and on a computer the hallway looks crooked (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2455,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Wrong Door: you run at an open door and stop dead on its frame (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5207,15 +5206,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Hangtime: a missed shot says 'GOOD - EARLY, WIDE OPEN 0%', which tells you nothing you can use (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2336,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1570,
+    "shippedTotal": 1571,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5223,8 +5216,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 14
+      "2026-12-23": 15
     }
   },
-  "changed": "2026-12-23T14:54:31.626Z"
+  "changed": "2026-12-23T15:09:27.798Z"
 }
