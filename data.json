@@ -5095,6 +5095,10 @@
       {
         "n": 2513,
         "head": "SecondWind's own check.mjs went red (nightly instrument sweep, 2026-12-23)"
+      },
+      {
+        "n": 2514,
+        "head": "StandStill's own check.mjs went red (nightly instrument sweep, 2026-12-23)"
       }
     ],
     "waiting": [
@@ -5200,5 +5204,5 @@
       "2026-12-23": 13
     }
   },
-  "changed": "2026-12-23T13:19:22.616Z"
+  "changed": "2026-12-23T13:35:58.232Z"
 }
