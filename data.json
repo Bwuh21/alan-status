@@ -4075,13 +4075,6 @@
   "stack": {
     "building": [
       {
-        "n": 2526,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "THE ROOM, backup line: a friend whose connection drops for a second is put out of the room and the match (planner's finding, read in the code by Alan, 2026-12-23)",
-        "lane": "arcade2",
-        "since": "2026-12-23 14:06"
-      },
-      {
         "n": 2531,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BARN BURNER and COMET CLASH: a friend can land on the other team than the one he picked, when bots are off and the sides are uneven (planner's finding, run on the games' own rules, 2026-12-23)",
@@ -5014,6 +5007,12 @@
     ],
     "shipped": [
       {
+        "n": 2526,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "THE ROOM, backup line: a friend whose connection drops for a second is put out of the room and the match (planner's finding, read in the code by Alan, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2503,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "UNDERCROFT: the win card crashes for a friend who has not picked a hero yet (seen on a visitor's machine, 2026-12-04)",
@@ -5078,15 +5077,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Trap Doors: the game never says what HUNGRY or HOMEBODY mean, that you ran out of time, or that your bonus paid nothing (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2460,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Trap Doors: the gold tile is a trap, and ignoring everybody beats reading them (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1611,
+    "shippedTotal": 1613,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5094,8 +5087,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 55
+      "2026-12-23": 57
     }
   },
-  "changed": "2026-12-23T21:39:15.897Z"
+  "changed": "2026-12-23T22:59:19.848Z"
 }
