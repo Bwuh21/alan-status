@@ -4049,13 +4049,6 @@
         "since": "2026-12-23 05:35"
       },
       {
-        "n": 2452,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Snow Bowl: the bots knock a new player down every four seconds, starting before the first lesson is done (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-23 04:49"
-      },
-      {
         "n": 2455,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Wrong Door: you run at an open door and stop dead on its frame (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5156,6 +5149,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2452,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Snow Bowl: the bots knock a new player down every four seconds, starting before the first lesson is done (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2432,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Shove Off: on a phone your own fighter runs off the side of the screen, and in a crowd you cannot tell which one is you (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5201,14 +5200,9 @@
         "n": 2321,
         "head": "Security fix",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2319,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1564,
+    "shippedTotal": 1565,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5216,8 +5210,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 8
+      "2026-12-23": 9
     }
   },
-  "changed": "2026-12-23T11:39:19.509Z"
+  "changed": "2026-12-23T11:54:20.670Z"
 }
