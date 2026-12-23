@@ -4075,13 +4075,6 @@
   "stack": {
     "building": [
       {
-        "n": 2479,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "THE ROOM: when your line breaks inside a game, nothing on the screen says so (14 games)",
-        "lane": "arcade",
-        "since": "2026-12-23 13:09"
-      },
-      {
         "n": 2503,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "UNDERCROFT: the win card crashes for a friend who has not picked a hero yet (seen on a visitor's machine, 2026-12-04)",
@@ -5028,6 +5021,12 @@
     ],
     "shipped": [
       {
+        "n": 2479,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "THE ROOM: when your line breaks inside a game, nothing on the screen says so (14 games)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2469,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Turf Pop: opening How to play again ticks every step at once instead of teaching you (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5092,15 +5091,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Trap Doors: the big words cover the numbers while your clock runs, and cover the fall when two players drop (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2458,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Wrong Door: the how-to card gets stuck on 'Run into a door', and the top of the screen has small mess-ups (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1596,
+    "shippedTotal": 1603,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5108,8 +5101,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 40
+      "2026-12-23": 47
     }
   },
-  "changed": "2026-12-23T20:34:19.167Z"
+  "changed": "2026-12-23T20:44:16.911Z"
 }
