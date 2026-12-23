@@ -4074,9 +4074,31 @@
         "head": "Security fix",
         "lane": "arcade2",
         "since": "2026-12-22 20:59"
+      },
+      {
+        "n": 2108,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
+        "lane": "server",
+        "since": "2026-12-22 20:14"
       }
     ],
     "next": [
+      {
+        "n": 2429,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Live Wire: the camera swings round by itself while you steer, so the key you press stops pointing at the bomb (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2430,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Live Wire: you touch the robot with the bomb and nothing happens, and the screen shouts TAKE IT! when it can no longer be taken (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2431,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Live Wire: the how-to card and big doubled words cover the bomb just when you need to see it (a blind first-time player, checked in the code, 2026-12-22)"
+      },
       {
         "n": 2425,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
@@ -5064,5 +5086,5 @@
       "2026-12-22": 41
     }
   },
-  "changed": "2026-12-23T04:49:22.125Z"
+  "changed": "2026-12-23T04:54:29.031Z"
 }
