@@ -4404,6 +4404,21 @@
         "detail": "Skin Kick: you and the bot are both orange, and the near wall hides your feet, so you lose yourself in a scramble (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
+        "n": 2398,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Sky Spike: the first serve is on you before the game has told you which button hits the ball (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2399,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Sky Spike: on EASY the two opponents stand on the same spot, so they look like one player with a smudged name (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2400,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Sky Spike: on a computer nothing says what SPACE will do or why you got OOF, and some words are hidden or confusing (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
         "n": 2401,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Sky Spike: pressing How to play in a match sends you back to lesson one, and later cancels a point you won (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4691,11 +4706,23 @@
         "head": "Security fix"
       },
       {
+        "n": 2210,
+        "head": "Security fix"
+      },
+      {
         "n": 2281,
         "head": "Security fix"
       },
       {
+        "n": 2211,
+        "head": "Security fix"
+      },
+      {
         "n": 2268,
+        "head": "Security fix"
+      },
+      {
+        "n": 2212,
         "head": "Security fix"
       },
       {
@@ -5197,5 +5224,5 @@
       "2026-12-23": 14
     }
   },
-  "changed": "2026-12-23T14:39:24.871Z"
+  "changed": "2026-12-23T14:44:20.832Z"
 }
