@@ -4115,6 +4115,11 @@
     ],
     "next": [
       {
+        "n": 2329,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "PINATA RIOT with friends: a friend who reloads mid-round starts counting their moves and swings from nought again, so their screen may swing on its own on the way back and their first moves may be ign"
+      },
+      {
         "n": 2470,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Stomp: the giant hides you and the coins, and near the edge the camera shows mostly empty purple (a blind first-time player, checked in the code, 2026-12-22)"
@@ -5039,6 +5044,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2476,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "PINATA RIOT with friends: its part of the 5 faults the party-wheel games share (rows 2226, 2227, 2228, 2229, 2230)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2469,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Turf Pop: opening How to play again ticks every step at once instead of teaching you (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5073,15 +5084,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Turf Pop: giant words cover the floor you are fighting over, and the same word means you hit someone or you got hit (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2463,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Turf Pop: on a computer nothing shows when your stamp is ready again (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1615,
+    "shippedTotal": 1619,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5089,8 +5094,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 59
+      "2026-12-23": 63
     }
   },
-  "changed": "2026-12-23T23:39:16.565Z"
+  "changed": "2026-12-23T23:44:20.281Z"
 }
