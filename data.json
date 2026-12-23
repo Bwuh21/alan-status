@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:35:22.000Z",
+  "updated": "2026-12-23T02:22:34.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -135,6 +135,11 @@
           "text": "Hangtime with friends: a host who presses PLAY AGAIN at once no longer makes a lagging friend skip the result, so a match for tickets settles straight away (row 2099)",
           "status": "done",
           "note": "Live 2026-12-21. If your friend's phone stutters as the match ends and you hit PLAY AGAIN fast, their screen went straight into the rematch and never reported who won. A match for tickets then sat until the arcade's…"
+        },
+        {
+          "text": "Toy Fury with friends: if the host's phone freezes or locks just before the lights go out, nobody gets a head start (row 2111)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: the host's phone stalled at the last light, friends drove off, and the host started up to 2 seconds behind. Now the host's lights go back to 1, friends go back to the line, and everyone starts…"
         },
         {
           "text": "Toy Fury with friends: a friend who joins mid-race makes the next race, MENU during the garage load, and a frozen host letting guests go early (row 2098)",
@@ -4015,13 +4020,6 @@
   "stack": {
     "building": [
       {
-        "n": 2111,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "KEYRACE: if the host's phone freezes or locks just before the lights go out, friends keep a free head start of up to a second (second reviewer, checked against the committed code by review-triage, 202",
-        "lane": "arcade",
-        "since": "2026-12-22 19:14"
-      },
-      {
         "n": 2053,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "HANGTIME'S TABLE CHIP: the lobby still offers four seats, so the three-against-three that shipped today cannot be reached by anyone",
@@ -4770,7 +4768,7 @@
         "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1547,
+    "shippedTotal": 1548,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4778,8 +4776,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 32
+      "2026-12-22": 33
     }
   },
-  "changed": "2026-12-23T02:19:16.710Z"
+  "changed": "2026-12-23T02:24:19.877Z"
 }
