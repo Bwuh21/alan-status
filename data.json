@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-23T03:11:34.479Z",
+  "updated": "2026-12-23T04:28:42.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Riposte with a friend: a friend who reloads their page can fight again at once (row 2334)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: a friend who reloaded mid-duel came back to a fencer that ignored them for as long as they had already been playing, with nothing on screen to say why. Now their fencer answers as soon as they…"
+        },
         {
           "text": "Last Call: after your dive is caught, your next dive works again (row 2299)",
           "status": "done",
@@ -4087,6 +4092,31 @@
     ],
     "next": [
       {
+        "n": 2409,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Cloud Street: doing exactly what the lesson says flies a new player into the ground in about six seconds (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2412,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Broadside Bay: your own crew takes your shot, and the game says FIRE! when your guns are empty (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2413,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Broadside Bay: you cannot see the ship you are shooting at, and the camera goes inside islands (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2414,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Broadside Bay: you cannot tell how hurt the enemy is, and what is drawn on the water is hard to read (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2415,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Broadside Bay: sailor words, an unexplained DRIVE button, a leftover score, and boxes on top of text (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
         "n": 2406,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Last Call: buying your way back in drops you on a plank that falls at once, and the button does nothing for two seconds without saying why (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4996,5 +5026,5 @@
       "2026-12-22": 38
     }
   },
-  "changed": "2026-12-23T04:24:17.729Z"
+  "changed": "2026-12-23T04:29:16.120Z"
 }
