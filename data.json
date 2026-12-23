@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-23T17:21:00.000Z",
+  "updated": "2026-12-23T17:36:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Wrong Door: a wall you have run through drops out of the way, so you can see yourself (row 2457)",
+          "status": "done",
+          "note": "Live 2026-12-23. Before: you ran through a door and vanished behind the wall while others shoved you. Now that wall drops to a low step behind you and stands up again if you are knocked back. With friends, each screen…"
+        },
         {
           "text": "Trap Doors: the gold tile is worth going for, and watching the others now nearly matches grabbing a tile at once (row 2460)",
           "status": "done",
@@ -4050,13 +4055,6 @@
   "stack": {
     "building": [
       {
-        "n": 2457,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Wrong Door: after you go through a door, the wall hides your own character while others shove you (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade",
-        "since": "2026-12-23 09:15"
-      },
-      {
         "n": 2461,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Trap Doors: the game never says what HUNGRY or HOMEBODY mean, that you ran out of time, or that your bonus paid nothing (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5191,6 +5189,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2457,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Wrong Door: after you go through a door, the wall hides your own character while others shove you (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2456,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Wrong Door: on a phone you cannot see all the doors, and on a computer the hallway looks crooked (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5201,15 +5205,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Wrong Door: you run at an open door and stop dead on its frame (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2454,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Snow Bowl: huge words cover the players, a rival's hit looks like yours, and the crown message is wrong (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1581,
+    "shippedTotal": 1582,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5217,8 +5215,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 25
+      "2026-12-23": 26
     }
   },
-  "changed": "2026-12-23T17:29:17.691Z"
+  "changed": "2026-12-23T17:39:15.073Z"
 }
