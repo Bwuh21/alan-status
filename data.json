@@ -4145,11 +4145,6 @@
         "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)"
       },
       {
-        "n": 2534,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PARTY PLANET with nine or ten friends: no wheel game seats more than eight, so somebody is left out (planner's finding, 2026-12-23)"
-      },
-      {
         "n": 2471,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Stomp: the bots reach everything first, so a new player nearly always comes last (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4516,11 +4511,6 @@
         "n": 2350,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Toy Fury: the NEXT: SCHOOL button does not take you to the School, and passing the toy robot blacks out a corner of the screen (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2337,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "STRIKE CITY: a friend who reloads mid-game gets an empty score sheet at frame 1 while the host is in frame 4, and the game is stuck"
       },
       {
         "n": 2341,
@@ -4921,16 +4911,6 @@
         "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- the phone friend's \"... is waiting at Lane 2\" call is gone before anyone can ta"
       },
       {
-        "n": 1720,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- BOWLING with a friend: a ball thrown early can be lost, and then both screens w"
-      },
-      {
-        "n": 1721,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- BOWLING play menu: three things row 1708 built but did not prove (found by row "
-      },
-      {
         "n": 1722,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "pool hall, then Toy Fury 12-07, sports AND party games 12-14, skate 12-21; flip back to TODO on its week or his word) -- BOWLING on a phone: while your friend bowls, your camera looks at the room, not"
@@ -5131,5 +5111,5 @@
       "2026-12-23": 40
     }
   },
-  "changed": "2026-12-23T20:29:15.488Z"
+  "changed": "2026-12-23T20:34:19.167Z"
 }
