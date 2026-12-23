@@ -4094,13 +4094,6 @@
         "detail": "BARN BURNER and COMET CLASH: a friend can land on the other team than the one he picked, when bots are off and the sides are uneven (planner's finding, run on the games' own rules, 2026-12-23)",
         "lane": "arcade",
         "since": "2026-12-23 14:44"
-      },
-      {
-        "n": 1983,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "Party Planet: two friends who both press Join sometimes land in separate solo games",
-        "lane": "arcade2",
-        "since": "2026-12-23 13:09"
       }
     ],
     "next": [
@@ -5096,7 +5089,7 @@
         "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1609,
+    "shippedTotal": 1610,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5104,8 +5097,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 53
+      "2026-12-23": 54
     }
   },
-  "changed": "2026-12-23T20:59:21.240Z"
+  "changed": "2026-12-23T21:19:19.759Z"
 }
