@@ -4082,6 +4082,13 @@
         "head": "ShoveOff: the game's own camera meter sums 9 frames on some frames and 10 on others, so it under-reads by up to 10% (row 671, 2026-11-16)",
         "lane": "arcade2",
         "since": "2026-12-23 11:44"
+      },
+      {
+        "n": 2443,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Pinata Riot: when you knock candy out of someone, most of it goes straight back to them or to somebody else (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade2",
+        "since": "2026-12-23 12:49"
       }
     ],
     "next": [
@@ -4187,11 +4194,6 @@
         "n": 2442,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Out of the Sun: the words on the screen are hard to read and forget the goal of four kills (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2443,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Pinata Riot: when you knock candy out of someone, most of it goes straight back to them or to somebody else (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2444,
@@ -5222,5 +5224,5 @@
       "2026-12-23": 28
     }
   },
-  "changed": "2026-12-23T18:49:15.878Z"
+  "changed": "2026-12-23T18:54:17.056Z"
 }
