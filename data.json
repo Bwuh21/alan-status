@@ -4805,23 +4805,36 @@
         "head": "Security fix"
       },
       {
-        "n": 2226,
-        "head": "Security fix"
+        "n": 2474,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "SNOW BOWL with friends: its part of the 6 faults the party-wheel games share (rows 2226, 2227, 2228, 2229, 2230, 2231)"
+      },
+      {
+        "n": 2475,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "WRONG DOOR with friends: its part of the 4 faults the party-wheel games share (rows 2226, 2227, 2228, 2229)"
+      },
+      {
+        "n": 2476,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "PINATA RIOT with friends: its part of the 5 faults the party-wheel games share (rows 2226, 2227, 2228, 2229, 2230)"
+      },
+      {
+        "n": 2477,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "TURF POP with friends: its part of the 4 faults the party-wheel games share (rows 2227, 2228, 2229, 2231)"
+      },
+      {
+        "n": 2478,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "STOMP with friends: its part of the 4 faults the party-wheel games share (rows 2227, 2228, 2230, 2231)"
       },
       {
         "n": 2221,
         "head": "Security fix"
       },
       {
-        "n": 2227,
-        "head": "Security fix"
-      },
-      {
         "n": 2222,
-        "head": "Security fix"
-      },
-      {
-        "n": 2229,
         "head": "Security fix"
       },
       {
@@ -4837,15 +4850,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2228,
-        "head": "Security fix"
-      },
-      {
         "n": 2253,
-        "head": "Security fix"
-      },
-      {
-        "n": 2230,
         "head": "Security fix"
       },
       {
@@ -4878,10 +4883,6 @@
       },
       {
         "n": 2260,
-        "head": "Security fix"
-      },
-      {
-        "n": 2231,
         "head": "Security fix"
       },
       {
@@ -5087,6 +5088,11 @@
         "detail": "SHOVE OFF with friends, what row 2066 left: (a) the countdown starts before a slow phone is in, (b) a phone whose party word arrives more than 3 s late plays a solo round instead"
       },
       {
+        "n": 2479,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "THE ROOM: when your line breaks inside a game, nothing on the screen says so (14 games)"
+      },
+      {
         "n": 2144,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM, three friends at one cabinet: the one who reloads his page is put in line behind his own match (\"IN USE · PLAYER 1 & PLAYER 2 · you are next\") while the other two play on (LastHex, Last Call"
@@ -5232,5 +5238,5 @@
       "2026-12-23": 2
     }
   },
-  "changed": "2026-12-23T06:19:26.549Z"
+  "changed": "2026-12-23T06:35:08.930Z"
 }
