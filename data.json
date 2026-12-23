@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:34:00.000Z",
+  "updated": "2026-12-23T23:12:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -2263,6 +2263,11 @@
           "text": "Barn Burner with a friend: if the host's page reloaded, the friend was stuck on WAITING FOR THE HOST for good (row 1996)",
           "status": "done",
           "note": "Live 12-17. If the host's page reloaded (after PLAY AGAIN, or the reload button when the graphics are lost), the friend's screen ignored the host from then on and sat on the end card with no way out. It turned out a…"
+        },
+        {
+          "text": "Barn Burner: with bots off and uneven sides, a friend landed on the other team than the one they picked (row 2531)",
+          "status": "done",
+          "note": "Live 12-23. Every friend now plays on the side they picked, bots on or off, and a rematch keeps the sides. Before, the game read the team off the order people sat down in, so 120 of 274 possible line-ups of 2 to 6…"
         }
       ]
     },
@@ -2329,6 +2334,11 @@
           "text": "Comet Clash: a tied round on the clock is decided by hits from EARLIER rounds, the catch is taught too late, and the wait between rounds drags (row 1545, Codex sports review 11-26)",
           "status": "done",
           "note": "Live 12-01. A round that runs out the clock with the same number standing now goes to whoever hit more in THAT round. Before, it counted the whole match, so a team that won round 1 3-0 took a later round it lost 0-2.…"
+        },
+        {
+          "text": "Comet Clash: with bots off and uneven sides, a friend landed on the other team than the one they picked (row 2531)",
+          "status": "done",
+          "note": "Live 12-23. Same fault and same cure as Barn Burner: every friend plays on the side they picked, and a rematch keeps the sides. Before, 530 of 1,059 possible line-ups of 2 to 6 friends put somebody on the wrong side;…"
         }
       ]
     },
@@ -4075,13 +4085,6 @@
   "stack": {
     "building": [
       {
-        "n": 2531,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BARN BURNER and COMET CLASH: a friend can land on the other team than the one he picked, when bots are off and the sides are uneven (planner's finding, run on the games' own rules, 2026-12-23)",
-        "lane": "arcade",
-        "since": "2026-12-23 14:44"
-      },
-      {
         "n": 2528,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "HANGTIME: a beginner who only walks around loses the ball to the 12 second shot clock 40 times in 40, and nothing explained the clock (planner's finding, run on the game's own rules, 2026-12-23)",
@@ -5009,6 +5012,12 @@
     ],
     "shipped": [
       {
+        "n": 2531,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BARN BURNER and COMET CLASH: a friend can land on the other team than the one he picked, when bots are off and the sides are uneven (planner's finding, run on the games' own rules, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2526,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM, backup line: a friend whose connection drops for a second is put out of the room and the match (planner's finding, read in the code by Alan, 2026-12-23)",
@@ -5073,15 +5082,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Snow Bowl on a phone held upright: rivals, big balls and the golden snow are off the screen with nothing pointing to them (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2461,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Trap Doors: the game never says what HUNGRY or HOMEBODY mean, that you ran out of time, or that your bonus paid nothing (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1613,
+    "shippedTotal": 1614,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5089,8 +5092,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 57
+      "2026-12-23": 58
     }
   },
-  "changed": "2026-12-23T23:09:15.570Z"
+  "changed": "2026-12-23T23:14:17.316Z"
 }
