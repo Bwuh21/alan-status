@@ -4079,6 +4079,36 @@
     ],
     "next": [
       {
+        "n": 2358,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2359,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Undercroft: you do what the fight tells you, ROLL! or KICK, and get hurt without knowing why (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2360,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Undercroft: when you finish a contract nothing tells you where to go, and it calls a run you died in CLEAN (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2367,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Hangtime: a missed shot says 'GOOD - EARLY, WIDE OPEN 0%', which tells you nothing you can use (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2373,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Hangtime: the camera drops under the court when you jump by the hoop, and the first lesson talks about a ball you do not have (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2374,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Skin Kick on a phone: a big, nearly empty white box covers your end of the pitch (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
         "n": 2347,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Toy Fury: the arrow signs point right on every left-hand bend, and the REPAIR sign is buried in the wall (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4087,11 +4117,6 @@
         "n": 2348,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Toy Fury: the toy bar says you can fire when you cannot, and the dart lesson comes when there is nobody to shoot (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2349,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Toy Fury: the last lesson sends you to a '?' button that is not on the screen, and the guest message covers the 3-2-1 (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2350,
@@ -4808,5 +4833,5 @@
       "2026-12-22": 37
     }
   },
-  "changed": "2026-12-23T03:39:22.746Z"
+  "changed": "2026-12-23T03:44:23.147Z"
 }
