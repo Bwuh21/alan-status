@@ -4064,10 +4064,17 @@
         "since": "2026-12-22 20:59"
       },
       {
-        "n": 2149,
+        "n": 2108,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
+        "lane": "server",
+        "since": "2026-12-22 20:14"
+      },
+      {
+        "n": 2150,
         "head": "Security fix",
         "lane": "server",
-        "since": "2026-12-22 21:14"
+        "since": "2026-12-22 21:25"
       },
       {
         "n": 2176,
@@ -4103,6 +4110,10 @@
         "head": "Security fix"
       },
       {
+        "n": 2149,
+        "head": "Security fix"
+      },
+      {
         "n": 2120,
         "head": "Security fix"
       },
@@ -4112,10 +4123,6 @@
       },
       {
         "n": 2314,
-        "head": "Security fix"
-      },
-      {
-        "n": 2150,
         "head": "Security fix"
       },
       {
@@ -4532,9 +4539,19 @@
         "detail": "Dark Room: a friend who misses the start message is started on seed 1 -- does their screen show a different room than the host's?"
       },
       {
+        "n": 1733,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; its database file went live 2026-",
+        "detail": "THE PLAY MENU: prove the OTHER-LOBBY list on the LIVE site with two real accounts (found by row 1710, 2026-11-30) fable region-lobby"
+      },
+      {
         "n": 1529,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "Sideways: a guest who joins but never sends a single packet leaves the host on WAITING"
+      },
+      {
+        "n": 1815,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; its database file went live 2026-",
+        "detail": "POOL: run the friend-rack bar on two real accounts"
       },
       {
         "n": 1571,
@@ -4773,5 +4790,5 @@
       "2026-12-22": 37
     }
   },
-  "changed": "2026-12-23T03:24:23.291Z"
+  "changed": "2026-12-23T03:29:30.219Z"
 }
