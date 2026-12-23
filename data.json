@@ -5204,13 +5204,13 @@
         "date": "2026-12-23"
       },
       {
-        "n": 2367,
+        "n": 2405,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Hangtime: a missed shot says 'GOOD - EARLY, WIDE OPEN 0%', which tells you nothing you can use (a blind first-time player, checked in the code, 2026-12-22)",
+        "detail": "Undercroft: on a phone the tips tell you to use a keyboard and a mouse (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1571,
+    "shippedTotal": 1577,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5218,8 +5218,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 15
+      "2026-12-23": 21
     }
   },
-  "changed": "2026-12-23T15:19:20.473Z"
+  "changed": "2026-12-23T15:40:32.089Z"
 }
