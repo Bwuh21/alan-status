@@ -4089,6 +4089,13 @@
         "since": "2026-12-23 13:24"
       },
       {
+        "n": 2526,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "THE ROOM, backup line: a friend whose connection drops for a second is put out of the room and the match (planner's finding, read in the code by Alan, 2026-12-23)",
+        "lane": "arcade2",
+        "since": "2026-12-23 14:06"
+      },
+      {
         "n": 1983,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "Party Planet: two friends who both press Join sometimes land in separate solo games",
@@ -4116,6 +4123,11 @@
         "n": 2471,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Stomp: the bots reach everything first, so a new player nearly always comes last (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2527,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "THE ROOM: Join is offered at a table that is already full, and the tap only says it is full (planner's finding, read in the code, 2026-12-23)"
       },
       {
         "n": 2472,
@@ -4949,29 +4961,9 @@
         "detail": "the friends smoothness count takes a run where the guest never got into the match"
       },
       {
-        "n": 2027,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "A FRIEND MATCH AT A BAR TABLE is not counted as play time: air hockey with a friend logs nothing in player-pulse"
-      },
-      {
-        "n": 2029,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "BAR AIR HOCKEY, the friend's PUCK on a slow line: about four times as many small corrections as the host sees"
-      },
-      {
         "n": 2047,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "A FRIEND WHO RELOADS gets his seat back only in the same tab on the same road: a closed tab holds the seat a minute, a relay reload onto a new slot or a phone that switches roads is a stranger"
-      },
-      {
-        "n": 2048,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "BAR DARTS after a long quiet: the house keeps throwing for a friend who came back, and Rusty plays a different game on each page"
-      },
-      {
-        "n": 2054,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "Team picker on Hangtime: right after \"tap your own figure, you cross back\" passes, the guest's card is found back on the team it just left, so the phone drag starts and ends in one column"
       },
       {
         "n": 2057,
@@ -4992,20 +4984,6 @@
         "n": 2071,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "SHOVE OFF with friends, what row 2066 left: (a) the countdown starts before a slow phone is in, (b) a phone whose party word arrives more than 3 s late plays a solo round instead"
-      },
-      {
-        "n": 2109,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "DARTS: after a reload between legs, you stay stuck on the last leg's result while your friends throw the next one (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
-      },
-      {
-        "n": 2115,
-        "head": "AIR HOCKEY: a friend's mallet that has already swept away still saves the puck on a laggy connection (second reviewer, checked against the c"
-      },
-      {
-        "n": 2110,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "POOL: after a reload between racks, you stay on the finished rack while your friends break and play the next one (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
       },
       {
         "n": 2112,
@@ -5163,5 +5141,5 @@
       "2026-12-23": 32
     }
   },
-  "changed": "2026-12-23T19:59:30.619Z"
+  "changed": "2026-12-23T20:09:17.893Z"
 }
