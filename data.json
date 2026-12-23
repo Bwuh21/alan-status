@@ -4085,13 +4085,6 @@
   "stack": {
     "building": [
       {
-        "n": 2528,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "HANGTIME: a beginner who only walks around loses the ball to the 12 second shot clock 40 times in 40, and nothing explained the clock (planner's finding, run on the game's own rules, 2026-12-23)",
-        "lane": "arcade2",
-        "since": "2026-12-23 15:19"
-      },
-      {
         "n": 2523,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "EIGHTEEN GAMES: on a busy phone a friend can end up playing alone without a word (planner's finding, read in the code by Alan, 2026-12-23)",
@@ -5020,6 +5013,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2528,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "HANGTIME: a beginner who only walks around loses the ball to the 12 second shot clock 40 times in 40, and nothing explained the clock (planner's finding, run on the game's own rules, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2526,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM, backup line: a friend whose connection drops for a second is put out of the room and the match (planner's finding, read in the code by Alan, 2026-12-23)",
@@ -5078,15 +5077,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Turf Pop: on a computer nothing shows when your stamp is ready again (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2462,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Snow Bowl on a phone held upright: rivals, big balls and the golden snow are off the screen with nothing pointing to them (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1614,
+    "shippedTotal": 1615,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5094,8 +5087,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 58
+      "2026-12-23": 59
     }
   },
-  "changed": "2026-12-23T23:24:21.732Z"
+  "changed": "2026-12-23T23:34:17.135Z"
 }
