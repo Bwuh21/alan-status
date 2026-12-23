@@ -4035,13 +4035,6 @@
   "stack": {
     "building": [
       {
-        "n": 2464,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Turf Pop: giant words cover the floor you are fighting over, and the same word means you hit someone or you got hit (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-23 03:12"
-      },
-      {
         "n": 2466,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Splatflag: big words and name tags cover the enemy you are shooting at, and your paint meter vanishes on your own floor (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5149,6 +5142,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2464,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Turf Pop: giant words cover the floor you are fighting over, and the same word means you hit someone or you got hit (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2463,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Turf Pop: on a computer nothing shows when your stamp is ready again (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5205,14 +5204,9 @@
         "n": 2319,
         "head": "Security fix",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2318,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1563,
+    "shippedTotal": 1564,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5220,8 +5214,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 7
+      "2026-12-23": 8
     }
   },
-  "changed": "2026-12-23T10:59:25.611Z"
+  "changed": "2026-12-23T11:34:22.958Z"
 }
