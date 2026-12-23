@@ -4035,13 +4035,6 @@
   "stack": {
     "building": [
       {
-        "n": 2117,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "TOY FURY: a room code the player types in after a failed party move gets cancelled by the game's own automatic retry (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
-        "lane": "arcade",
-        "since": "2026-12-22 20:30"
-      },
-      {
         "n": 2358,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4077,17 +4070,17 @@
         "since": "2026-12-22 21:22"
       },
       {
+        "n": 2336,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi",
+        "lane": "server",
+        "since": "2026-12-22 20:45"
+      },
+      {
         "n": 2148,
         "head": "Security fix",
         "lane": "arcade2",
         "since": "2026-12-22 20:59"
-      },
-      {
-        "n": 2108,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
-        "lane": "server",
-        "since": "2026-12-22 20:14"
       }
     ],
     "next": [
@@ -4349,11 +4342,6 @@
       {
         "n": 2153,
         "head": "Security fix"
-      },
-      {
-        "n": 2336,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi"
       },
       {
         "n": 2337,
@@ -4934,10 +4922,6 @@
         "head": "AIR HOCKEY: a friend's mallet that has already swept away still saves the puck on a laggy connection (second reviewer, checked against the c"
       },
       {
-        "n": 2116,
-        "head": "TOY FURY: tapping Follow after a failed room move gets cancelled and drops the player back in the old room, apart from the party (second rev"
-      },
-      {
         "n": 2110,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "POOL: after a reload between racks, you stay on the finished rack while your friends break and play the next one (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
@@ -5055,7 +5039,7 @@
         "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1553,
+    "shippedTotal": 1555,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -5063,8 +5047,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 38
+      "2026-12-22": 40
     }
   },
-  "changed": "2026-12-23T04:34:16.452Z"
+  "changed": "2026-12-23T04:39:17.699Z"
 }
