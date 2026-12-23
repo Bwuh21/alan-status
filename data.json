@@ -4042,13 +4042,6 @@
         "since": "2026-12-23 06:20"
       },
       {
-        "n": 2469,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Turf Pop: opening How to play again ticks every step at once instead of teaching you (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-23 05:35"
-      },
-      {
         "n": 2453,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Snow Bowl: a giant snowball rolls straight through a rival for nothing, and nothing shows he was protected (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5128,6 +5121,12 @@
     ],
     "shipped": [
       {
+        "n": 2469,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Turf Pop: opening How to play again ticks every step at once instead of teaching you (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2466,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Splatflag: big words and name tags cover the enemy you are shooting at, and your paint meter vanishes on your own floor (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5192,15 +5191,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "CLOUDSTREET: a friend who reloads mid-flight gets the title card back, with a dead \"WAITING ON THEM…\" button over a match that is still flying",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2334,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "RIPOSTE: a friend who reloads his page comes back to a fencer that ignores him for as long as he had already played",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1566,
+    "shippedTotal": 1567,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5208,8 +5201,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 10
+      "2026-12-23": 11
     }
   },
-  "changed": "2026-12-23T12:24:30.262Z"
+  "changed": "2026-12-23T12:39:22.526Z"
 }
