@@ -4024,6 +4024,12 @@
         "since": "2026-12-22 17:49"
       },
       {
+        "n": 2147,
+        "head": "Security fix",
+        "lane": "arcade2",
+        "since": "2026-12-22 18:54"
+      },
+      {
         "n": 2334,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "RIPOSTE: a friend who reloads his page comes back to a fencer that ignores him for as long as he had already played",
@@ -4046,10 +4052,6 @@
         "n": 2117,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "TOY FURY: a room code the player types in after a failed party move gets cancelled by the game's own automatic retry (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
-      },
-      {
-        "n": 2147,
-        "head": "Security fix"
       },
       {
         "n": 2153,
@@ -4786,5 +4788,5 @@
       "2026-12-22": 28
     }
   },
-  "changed": "2026-12-23T00:54:14.123Z"
+  "changed": "2026-12-23T00:59:14.085Z"
 }
