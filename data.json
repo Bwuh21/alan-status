@@ -4035,6 +4035,13 @@
         "since": "2026-12-22 18:54"
       },
       {
+        "n": 2334,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "RIPOSTE: a friend who reloads his page comes back to a fencer that ignores him for as long as he had already played",
+        "lane": "arcade2",
+        "since": "2026-12-22 19:44"
+      },
+      {
         "n": 2338,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "CLOUDSTREET: a friend who reloads mid-flight gets the title card back, with a dead \"WAITING ON THEM…\" button over a match that is still flying",
@@ -4051,11 +4058,6 @@
       {
         "n": 2153,
         "head": "Security fix"
-      },
-      {
-        "n": 2334,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "RIPOSTE: a friend who reloads his page comes back to a fencer that ignores him for as long as he had already played"
       },
       {
         "n": 2335,
@@ -4783,5 +4785,5 @@
       "2026-12-22": 31
     }
   },
-  "changed": "2026-12-23T01:40:19.775Z"
+  "changed": "2026-12-23T01:49:16.498Z"
 }
