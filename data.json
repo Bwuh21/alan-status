@@ -4035,6 +4035,13 @@
   "stack": {
     "building": [
       {
+        "n": 2464,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Turf Pop: giant words cover the floor you are fighting over, and the same word means you hit someone or you got hit (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade2",
+        "since": "2026-12-23 03:12"
+      },
+      {
         "n": 2465,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Splatflag: the lessons tell you off for doing the right thing, and the arrow points away from the enemy it names (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4069,11 +4076,6 @@
         "n": 2473,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Stomp: when you are the giant, SPACE sometimes does nothing and nothing tells you why (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2464,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Turf Pop: giant words cover the floor you are fighting over, and the same word means you hit someone or you got hit (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2466,
@@ -5222,5 +5224,5 @@
       "2026-12-23": 5
     }
   },
-  "changed": "2026-12-23T09:04:21.376Z"
+  "changed": "2026-12-23T09:14:34.632Z"
 }
