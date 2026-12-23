@@ -4068,16 +4068,64 @@
         "detail": "TOY FURY: a friend who reloads mid-race is out of the race, and the menu blames his wifi",
         "lane": "server",
         "since": "2026-12-22 20:45"
-      },
-      {
-        "n": 2108,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
-        "lane": "server",
-        "since": "2026-12-22 20:14"
       }
     ],
     "next": [
+      {
+        "n": 2470,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Stomp: the giant hides you and the coins, and near the edge the camera shows mostly empty purple (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2471,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Stomp: the bots reach everything first, so a new player nearly always comes last (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2472,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Stomp: big words cover the arena at the start and at your big moment, and two of the messages mislead (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2473,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Stomp: when you are the giant, SPACE sometimes does nothing and nothing tells you why (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2463,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Turf Pop: on a computer nothing shows when your stamp is ready again (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2464,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Turf Pop: giant words cover the floor you are fighting over, and the same word means you hit someone or you got hit (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2465,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Splatflag: the lessons tell you off for doing the right thing, and the arrow points away from the enemy it names (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2466,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Splatflag: big words and name tags cover the enemy you are shooting at, and your paint meter vanishes on your own floor (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2467,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Splatflag: the ending hides your winning hit, shows a loss in your own colour, and uses a tie rule nobody told you (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2468,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Splatflag: with a wall behind you the camera jams into your own head and you cannot see who is shooting you (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2469,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Turf Pop: opening How to play again ticks every step at once instead of teaching you (a blind first-time player, checked in the code, 2026-12-22)"
+      },
       {
         "n": 2452,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
@@ -4535,6 +4583,11 @@
       {
         "n": 2320,
         "head": "Security fix"
+      },
+      {
+        "n": 2108,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
       },
       {
         "n": 2154,
@@ -5194,5 +5247,5 @@
       "2026-12-22": 41
     }
   },
-  "changed": "2026-12-23T05:34:28.808Z"
+  "changed": "2026-12-23T05:39:24.332Z"
 }
