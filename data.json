@@ -4070,12 +4070,6 @@
         "since": "2026-12-22 20:45"
       },
       {
-        "n": 2148,
-        "head": "Security fix",
-        "lane": "arcade2",
-        "since": "2026-12-22 20:59"
-      },
-      {
         "n": 2108,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
@@ -4416,21 +4410,6 @@
         "detail": "Last Call: your score drops without a word, and the lesson about being knocked off comes and goes before you need it (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
-        "n": 2403,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Undercroft: in the dungeon nothing shows you where the next enemy for your job is, or which enemies count (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2404,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Undercroft: on a phone, words and boxes cover the enemy in your first fights (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2405,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Undercroft: on a phone the tips tell you to use a keyboard and a mouse (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2394,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Skin Kick: pressing KICK a step short of the ball throws you past it and leaves your goal open (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4454,11 +4433,6 @@
         "n": 2401,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Sky Spike: pressing How to play in a match sends you back to lesson one, and later cancels a point you won (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2393,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "UNDERCROFT: with the leader's phone locked, a friend's blows still pile up and all land at once when he comes back (second reader on row 2150, 2026-12-22)"
       },
       {
         "n": 2375,
@@ -4514,11 +4488,6 @@
         "n": 2359,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Undercroft: you do what the fight tells you, ROLL! or KICK, and get hurt without knowing why (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2360,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Undercroft: when you finish a contract nothing tells you where to go, and it calls a run you died in CLEAN (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2369,
@@ -5225,5 +5194,5 @@
       "2026-12-22": 41
     }
   },
-  "changed": "2026-12-23T05:29:32.321Z"
+  "changed": "2026-12-23T05:34:28.808Z"
 }
