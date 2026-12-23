@@ -4042,11 +4042,10 @@
         "since": "2026-12-22 19:44"
       },
       {
-        "n": 2338,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "CLOUDSTREET: a friend who reloads mid-flight gets the title card back, with a dead \"WAITING ON THEM…\" button over a match that is still flying",
+        "n": 2320,
+        "head": "Security fix",
         "lane": "server",
-        "since": "2026-12-22 19:30"
+        "since": "2026-12-22 19:51"
       }
     ],
     "next": [
@@ -4076,10 +4075,6 @@
       },
       {
         "n": 2341,
-        "head": "Security fix"
-      },
-      {
-        "n": 2320,
         "head": "Security fix"
       },
       {
@@ -4714,6 +4709,12 @@
     ],
     "shipped": [
       {
+        "n": 2338,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
+        "detail": "CLOUDSTREET: a friend who reloads mid-flight gets the title card back, with a dead \"WAITING ON THEM…\" button over a match that is still flying",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2319,
         "head": "Security fix",
         "date": "2026-12-22"
@@ -4767,14 +4768,9 @@
         "n": 2303,
         "head": "Security fix",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2299,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1546,
+    "shippedTotal": 1547,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4782,8 +4778,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 31
+      "2026-12-22": 32
     }
   },
-  "changed": "2026-12-23T01:49:16.498Z"
+  "changed": "2026-12-23T01:55:52.420Z"
 }
