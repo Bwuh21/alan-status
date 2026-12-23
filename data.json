@@ -4105,6 +4105,16 @@
     ],
     "next": [
       {
+        "n": 2531,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BARN BURNER and COMET CLASH: a friend can land on the other team than the one he picked, when bots are off and the sides are uneven (planner's finding, run on the games' own rules, 2026-12-23)"
+      },
+      {
+        "n": 2528,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "HANGTIME: a beginner who only walks around loses the ball to the 12 second shot clock 40 times in 40, and nothing explained the clock (planner's finding, run on the game's own rules, 2026-12-23)"
+      },
+      {
         "n": 2523,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "EIGHTEEN GAMES: on a busy phone a friend can end up playing alone without a word (planner's finding, read in the code by Alan, 2026-12-23)"
@@ -4115,14 +4125,44 @@
         "detail": "THE ROOM, three friends at one cabinet: the one who reloads his page is put in line behind his own match (\"IN USE · PLAYER 1 & PLAYER 2 · you are next\") while the other two play on (LastHex, Last Call"
       },
       {
+        "n": 2536,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "LAST CALL with friends: a friend is never told what was done to him; shoved or hauled off, his page says nothing or OFF THE EDGE as if he had walked off (planner's finding, read in the code, 2026-12-2"
+      },
+      {
         "n": 2470,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Stomp: the giant hides you and the coins, and near the edge the camera shows mostly empty purple (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
+        "n": 2532,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "SNOW BOWL and TURF POP: a friend who reloads mid-round may throw or leap by himself, and his first real moves are ignored (planner's finding, read in the code, 2026-12-23)"
+      },
+      {
+        "n": 2533,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)"
+      },
+      {
+        "n": 2534,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "PARTY PLANET with nine or ten friends: no wheel game seats more than eight, so somebody is left out (planner's finding, 2026-12-23)"
+      },
+      {
         "n": 2471,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Stomp: the bots reach everything first, so a new player nearly always comes last (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2529,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)"
+      },
+      {
+        "n": 2530,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BLEND IN: a reloaded friend is ignored when his phone clock steps back, or when an older tab is left open (planner's finding, read in the code, 2026-12-23)"
       },
       {
         "n": 2527,
@@ -4371,11 +4411,6 @@
         "n": 2423,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Blend In: the phone view shows too little of the room, and the score and round title are drawn over or cut off (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2409,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Cloud Street: doing exactly what the lesson says flies a new player into the ground in about six seconds (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2412,
@@ -5141,5 +5176,5 @@
       "2026-12-23": 32
     }
   },
-  "changed": "2026-12-23T20:09:17.893Z"
+  "changed": "2026-12-23T20:14:26.671Z"
 }
