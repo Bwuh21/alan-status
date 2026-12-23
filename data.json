@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:22:34.000Z",
+  "updated": "2026-12-23T03:00:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -15,6 +15,11 @@
           "text": "Trap Doors on a computer: you can now pick a tile with the keyboard (row 2306)",
           "status": "done",
           "note": "Live 2026-12-22. Before: Space started the game and after that no key did anything. Now arrows or WASD move a white frame over the tiles and Space picks. A full round was finished with keys only. Phones are unchanged.…"
+        },
+        {
+          "text": "Undercroft with friends: a friend whose phone was away when the party went home is brought home too (row 2147)",
+          "status": "done",
+          "note": "Live 2026-12-22. Before: if a friend's phone was away at the moment the party went home, they came back alone below, or under a win card that never closed. Now they are back with the party about a second after their…"
         },
         {
           "text": "Undercroft with friends: the party no longer gets stuck when the leader falls while a friend is upstairs (row 2145)",
@@ -4034,12 +4039,6 @@
         "since": "2026-12-22 20:30"
       },
       {
-        "n": 2147,
-        "head": "Security fix",
-        "lane": "arcade2",
-        "since": "2026-12-22 18:54"
-      },
-      {
         "n": 2334,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "RIPOSTE: a friend who reloads his page comes back to a fencer that ignores him for as long as he had already played",
@@ -4054,16 +4053,16 @@
         "since": "2026-12-22 20:45"
       },
       {
-        "n": 2120,
-        "head": "Security fix",
-        "lane": "server",
-        "since": "2026-12-22 20:25"
-      },
-      {
         "n": 2175,
         "head": "Security fix",
         "lane": "server",
         "since": "2026-12-22 20:49"
+      },
+      {
+        "n": 2321,
+        "head": "Security fix",
+        "lane": "server",
+        "since": "2026-12-22 20:54"
       }
     ],
     "next": [
@@ -4106,6 +4105,10 @@
         "head": "Security fix"
       },
       {
+        "n": 2120,
+        "head": "Security fix"
+      },
+      {
         "n": 2155,
         "head": "Security fix"
       },
@@ -4119,10 +4122,6 @@
       },
       {
         "n": 2156,
-        "head": "Security fix"
-      },
-      {
-        "n": 2321,
         "head": "Security fix"
       },
       {
@@ -4769,7 +4768,7 @@
         "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1548,
+    "shippedTotal": 1549,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4777,8 +4776,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 33
+      "2026-12-22": 34
     }
   },
-  "changed": "2026-12-23T02:54:16.640Z"
+  "changed": "2026-12-23T02:59:15.786Z"
 }
