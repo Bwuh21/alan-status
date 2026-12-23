@@ -4089,6 +4089,13 @@
         "since": "2026-12-23 15:19"
       },
       {
+        "n": 2523,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "EIGHTEEN GAMES: on a busy phone a friend can end up playing alone without a word (planner's finding, read in the code by Alan, 2026-12-23)",
+        "lane": "arcade2",
+        "since": "2026-12-23 17:04"
+      },
+      {
         "n": 2144,
         "head": "promoted (Zack, keyboard, 2026-12-21: \"main goal is bwuh games ... make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM, three friends at one cabinet: the one who reloads his page is put in line behind his own match (\"IN USE · PLAYER 1 & PLAYER 2 · you are next\") while the other two play on (LastHex, Last Call",
@@ -4097,11 +4104,6 @@
       }
     ],
     "next": [
-      {
-        "n": 2523,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "EIGHTEEN GAMES: on a busy phone a friend can end up playing alone without a word (planner's finding, read in the code by Alan, 2026-12-23)"
-      },
       {
         "n": 2550,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
@@ -5090,5 +5092,5 @@
       "2026-12-23": 57
     }
   },
-  "changed": "2026-12-23T22:59:19.848Z"
+  "changed": "2026-12-23T23:09:15.570Z"
 }
