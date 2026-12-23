@@ -4064,19 +4064,40 @@
         "since": "2026-12-22 20:59"
       },
       {
+        "n": 2108,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
+        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
+        "lane": "server",
+        "since": "2026-12-22 20:14"
+      },
+      {
         "n": 2150,
         "head": "Security fix",
         "lane": "server",
         "since": "2026-12-22 21:25"
-      },
-      {
-        "n": 2176,
-        "head": "Security fix",
-        "lane": "server",
-        "since": "2026-12-22 21:23"
       }
     ],
     "next": [
+      {
+        "n": 2347,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Toy Fury: the arrow signs point right on every left-hand bend, and the REPAIR sign is buried in the wall (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2348,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Toy Fury: the toy bar says you can fire when you cannot, and the dart lesson comes when there is nobody to shoot (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2349,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Toy Fury: the last lesson sends you to a '?' button that is not on the screen, and the guest message covers the 3-2-1 (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2350,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Toy Fury: the NEXT: SCHOOL button does not take you to the School, and passing the toy robot blacks out a corner of the screen (a blind first-time player, checked in the code, 2026-12-22)"
+      },
       {
         "n": 2153,
         "head": "Security fix"
@@ -4093,11 +4114,6 @@
       {
         "n": 2320,
         "head": "Security fix"
-      },
-      {
-        "n": 2108,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)"
       },
       {
         "n": 2154,
@@ -4129,6 +4145,10 @@
       },
       {
         "n": 2161,
+        "head": "Security fix"
+      },
+      {
+        "n": 2176,
         "head": "Security fix"
       },
       {
@@ -4788,5 +4808,5 @@
       "2026-12-22": 37
     }
   },
-  "changed": "2026-12-23T03:34:17.726Z"
+  "changed": "2026-12-23T03:39:22.746Z"
 }
