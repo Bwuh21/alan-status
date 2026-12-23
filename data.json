@@ -4049,11 +4049,11 @@
         "since": "2026-12-23 05:59"
       },
       {
-        "n": 2455,
+        "n": 2459,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Wrong Door: you run at an open door and stop dead on its frame (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade",
-        "since": "2026-12-23 04:55"
+        "detail": "Trap Doors: the big words cover the numbers while your clock runs, and cover the fall when two players drop (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade2",
+        "since": "2026-12-23 06:45"
       }
     ],
     "next": [
@@ -4101,11 +4101,6 @@
         "n": 2458,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Wrong Door: the how-to card gets stuck on 'Run into a door', and the top of the screen has small mess-ups (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2459,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Trap Doors: the big words cover the numbers while your clock runs, and cover the fall when two players drop (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2460,
@@ -5151,6 +5146,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2455,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Wrong Door: you run at an open door and stop dead on its frame (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2452,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Snow Bowl: the bots knock a new player down every four seconds, starting before the first lesson is done (a blind first-time player, checked in the code, 2026-12-22)",
@@ -5185,15 +5186,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "SPACEGOLF: after a phone locks on the last green, two screens can still name different winners. (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2338,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
-        "detail": "CLOUDSTREET: a friend who reloads mid-flight gets the title card back, with a dead \"WAITING ON THEM…\" button over a match that is still flying",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1567,
+    "shippedTotal": 1568,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5201,8 +5196,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 11
+      "2026-12-23": 12
     }
   },
-  "changed": "2026-12-23T12:39:22.526Z"
+  "changed": "2026-12-23T12:49:35.612Z"
 }
