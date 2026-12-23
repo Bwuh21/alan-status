@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:00:00.000Z",
+  "updated": "2026-12-23T03:11:34.479Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -135,6 +135,11 @@
           "text": "Toy Fury with friends: when one friend can't get into the room the party moved to, their screen says where the party went with a Follow button, and the friend who moved it sees who is missing (row 2102)",
           "status": "done",
           "note": "Live 2026-12-21. When the queue moved a party to another room, each phone joined on its own; if one friend's join failed, that friend walked back to the old, empty room and ended up alone. Now their phone keeps trying…"
+        },
+        {
+          "text": "Hangtime with friends: three against three is ready to try (row 2053)",
+          "status": "done",
+          "note": "Live 2026-12-22 on a trial link: open bwuhgames.com/?six=1, open a room, send the invite, sit at Hangtime first and tap 3v3. Bots fill empty places. Everyone else still sees 1v1 and 2v2, because six real people have not…"
         },
         {
           "text": "Hangtime with friends: a host who presses PLAY AGAIN at once no longer makes a lagging friend skip the result, so a match for tickets settles straight away (row 2099)",
@@ -4025,13 +4030,6 @@
   "stack": {
     "building": [
       {
-        "n": 2053,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "HANGTIME'S TABLE CHIP: the lobby still offers four seats, so the three-against-three that shipped today cannot be reached by anyone",
-        "lane": "arcade",
-        "since": "2026-12-22 19:30"
-      },
-      {
         "n": 2117,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "TOY FURY: a room code the player types in after a failed party move gets cancelled by the game's own automatic retry (second reviewer, checked against the committed code by review-triage, 2026-12-21)",
@@ -4059,16 +4057,16 @@
         "since": "2026-12-22 20:59"
       },
       {
+        "n": 2149,
+        "head": "Security fix",
+        "lane": "server",
+        "since": "2026-12-22 21:14"
+      },
+      {
         "n": 2175,
         "head": "Security fix",
         "lane": "server",
         "since": "2026-12-22 20:49"
-      },
-      {
-        "n": 2321,
-        "head": "Security fix",
-        "lane": "server",
-        "since": "2026-12-22 20:54"
       }
     ],
     "next": [
@@ -4100,10 +4098,6 @@
       },
       {
         "n": 2307,
-        "head": "Security fix"
-      },
-      {
-        "n": 2149,
         "head": "Security fix"
       },
       {
@@ -4715,6 +4709,11 @@
         "date": "2026-12-22"
       },
       {
+        "n": 2321,
+        "head": "Security fix",
+        "date": "2026-12-22"
+      },
+      {
         "n": 2319,
         "head": "Security fix",
         "date": "2026-12-22"
@@ -4763,14 +4762,9 @@
         "n": 2304,
         "head": "Security fix",
         "date": "2026-12-22"
-      },
-      {
-        "n": 2303,
-        "head": "Security fix",
-        "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1549,
+    "shippedTotal": 1551,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4778,8 +4772,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 34
+      "2026-12-22": 36
     }
   },
-  "changed": "2026-12-23T03:04:16.678Z"
+  "changed": "2026-12-23T03:14:16.226Z"
 }
