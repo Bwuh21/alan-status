@@ -4579,6 +4579,10 @@
         "head": "Security fix"
       },
       {
+        "n": 2264,
+        "head": "Security fix"
+      },
+      {
         "n": 2165,
         "head": "Security fix"
       },
@@ -4611,6 +4615,10 @@
         "head": "Security fix"
       },
       {
+        "n": 2265,
+        "head": "Security fix"
+      },
+      {
         "n": 2189,
         "head": "Security fix"
       },
@@ -4631,6 +4639,10 @@
         "head": "Security fix"
       },
       {
+        "n": 2266,
+        "head": "Security fix"
+      },
+      {
         "n": 2192,
         "head": "Security fix"
       },
@@ -4644,6 +4656,10 @@
       },
       {
         "n": 2280,
+        "head": "Security fix"
+      },
+      {
+        "n": 2267,
         "head": "Security fix"
       },
       {
@@ -4672,6 +4688,10 @@
       },
       {
         "n": 2214,
+        "head": "Security fix"
+      },
+      {
+        "n": 2269,
         "head": "Security fix"
       },
       {
@@ -5097,5 +5117,5 @@
       "2026-12-23": 63
     }
   },
-  "changed": "2026-12-23T23:44:20.281Z"
+  "changed": "2026-12-23T23:54:17.123Z"
 }
