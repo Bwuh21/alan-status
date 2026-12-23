@@ -4059,6 +4059,13 @@
         "detail": "Wrong Door: after you go through a door, the wall hides your own character while others shove you (a blind first-time player, checked in the code, 2026-12-22)",
         "lane": "arcade",
         "since": "2026-12-23 09:15"
+      },
+      {
+        "n": 2460,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Trap Doors: the gold tile is a trap, and ignoring everybody beats reading them (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade2",
+        "since": "2026-12-23 09:55"
       }
     ],
     "next": [
@@ -4086,11 +4093,6 @@
         "n": 2458,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Wrong Door: the how-to card gets stuck on 'Run into a door', and the top of the screen has small mess-ups (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2460,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Trap Doors: the gold tile is a trap, and ignoring everybody beats reading them (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2461,
@@ -5219,5 +5221,5 @@
       "2026-12-23": 22
     }
   },
-  "changed": "2026-12-23T15:54:17.254Z"
+  "changed": "2026-12-23T15:59:34.573Z"
 }
