@@ -4085,6 +4085,26 @@
     ],
     "next": [
       {
+        "n": 2425,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Last Hex: a robot on the floor above turns into a giant and hides your own character (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2426,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Last Hex: the lessons contradict the screen, and on a phone the look-around lesson can refuse to finish (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2427,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Last Hex: on a phone the big messages print on top of the small text about your tile (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2428,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Last Hex: on the bottom floor the edge flashes red as if it will fall, but it never does (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
         "n": 2416,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Toy Fury: in your first race the game never tells you that your dart or spring hit someone (a blind first-time player, checked in the code, 2026-12-22)"
@@ -5050,5 +5070,5 @@
       "2026-12-22": 40
     }
   },
-  "changed": "2026-12-23T04:39:17.699Z"
+  "changed": "2026-12-23T04:44:25.668Z"
 }
