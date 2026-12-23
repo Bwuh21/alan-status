@@ -4037,6 +4037,20 @@
         "since": "2026-12-22 20:30"
       },
       {
+        "n": 2358,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "server",
+        "since": "2026-12-22 22:04"
+      },
+      {
+        "n": 2367,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Hangtime: a missed shot says 'GOOD - EARLY, WIDE OPEN 0%', which tells you nothing you can use (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "server",
+        "since": "2026-12-22 22:04"
+      },
+      {
         "n": 2334,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22)",
         "detail": "RIPOSTE: a friend who reloads his page comes back to a fencer that ignores him for as long as he had already played",
@@ -4062,19 +4076,88 @@
         "head": "Security fix",
         "lane": "arcade2",
         "since": "2026-12-22 20:59"
-      },
-      {
-        "n": 2150,
-        "head": "Security fix",
-        "lane": "server",
-        "since": "2026-12-22 21:25"
       }
     ],
     "next": [
       {
-        "n": 2358,
+        "n": 2375,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)"
+        "detail": "Hangtime: the how-to card hides the hoop, and the bots rob you while it is still teaching you to move (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2376,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Hangtime: dashing right through the man with the ball, as the lesson says, almost never steals it (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2378,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Back Nine: if you click SWIPE or let go halfway, the game says nothing, and on a phone the how-to card covers the scorecard (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2379,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Back Nine: at the tee you cannot see your ball, and the line showing your aim is almost invisible (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2380,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Riposte: one repeated rush beats Normal and Hard every time, so you never need to parry or feint (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2381,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Riposte: the parry lesson gives advice that cannot work, and you lose real points while trying it (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2382,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Riposte: nothing tells you the bars are breath, and on a phone the PARRY button looks switched off (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2383,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Barn Burner: on a computer you cannot see whether you have the puck, so you press shoot and fall over instead (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2384,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Barn Burner: the lessons point at a ring you cannot pick out and a pass that never comes, and several first-match messages are cut off or wrong (a blind first-time player, checked in the code, 2026-12"
+      },
+      {
+        "n": 2385,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Barn Burner: a new player is orange, the same colour as the team they are playing against (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2387,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Comet Clash: a first-time player is knocked out before the lesson lets them touch a comet (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2388,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Comet Clash: when they throw at you and miss, the comet bounces back to them, so your side never gets one (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2389,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Comet Clash: the lesson card and the camera hide the people throwing at you, and the star comet is never explained (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2390,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Hangtime: the end card says you shot 0 of 1 when you scored 5 points and made two dunks (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2391,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Back Nine: choosing the putter on the tee throws the camera behind the trees and you lose your golfer (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2392,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Riposte: black scribbles from the crowd are drawn across the glowing sword tip and the fighters' names (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2359,
@@ -4085,11 +4168,6 @@
         "n": 2360,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Undercroft: when you finish a contract nothing tells you where to go, and it calls a run you died in CLEAN (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2367,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Hangtime: a missed shot says 'GOOD - EARLY, WIDE OPEN 0%', which tells you nothing you can use (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2373,
@@ -4820,7 +4898,7 @@
         "date": "2026-12-22"
       }
     ],
-    "shippedTotal": 1552,
+    "shippedTotal": 1553,
     "shippedOn": {
       "2026-12-15": 11,
       "2026-12-16": 6,
@@ -4828,8 +4906,8 @@
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
-      "2026-12-22": 37
+      "2026-12-22": 38
     }
   },
-  "changed": "2026-12-23T03:54:29.886Z"
+  "changed": "2026-12-23T04:09:18.284Z"
 }
