@@ -4219,6 +4219,13 @@
         "since": "2026-12-24 12:49"
       },
       {
+        "n": 2617,
+        "head": "promoted (Alan, from the 12-24 round on Barn Burner)",
+        "detail": "BARN BURNER: passing should win you matches, and four small things you see on a phone",
+        "lane": "arcade",
+        "since": "2026-12-24 14:04"
+      },
+      {
         "n": 2407,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Last Call: giant news about the bots, the how-to card and a hanging lamp cover the table while you are trying to fight on it (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4236,11 +4243,6 @@
         "n": 2613,
         "head": "promoted (Alan, from Zack's 12-24 note on Back Nine)",
         "detail": "BACK NINE: in the trees on hole 3 a trunk or a bush fills the whole picture and you swing blind"
-      },
-      {
-        "n": 2617,
-        "head": "promoted (Alan, from the 12-24 round on Barn Burner)",
-        "detail": "BARN BURNER: passing should win you matches, and four small things you see on a phone"
       },
       {
         "n": 2622,
@@ -4767,6 +4769,12 @@
         "date": "2026-12-24"
       },
       {
+        "n": 2590,
+        "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00, from his own play on 12-23 evening)",
+        "detail": "COMET CLASH: the line at the start throws you back, and the others get a head start",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2589,
         "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00, from his own play on 12-23 evening)",
         "detail": "BACK NINE: putting is insanely hard because nothing tells you how far or how hard",
@@ -4806,15 +4814,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "SHOVE OFF with friends: three small points left at the release of 2026-12-23 22:42 (second reader and tester; not proven yet: check them first)",
         "date": "2026-12-24"
-      },
-      {
-        "n": 2575,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "EVERY TABLE, backup line: a friend whose phone is locked loses his seat after the usual silence, on the direct line he keeps it (second reader and tester, 2026-12-23)",
-        "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1763,
+    "shippedTotal": 1766,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4822,8 +4824,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 70
+      "2026-12-24": 73
     }
   },
-  "changed": "2026-12-24T20:04:17.269Z"
+  "changed": "2026-12-24T20:09:16.380Z"
 }
