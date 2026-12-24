@@ -4113,21 +4113,6 @@
     ],
     "next": [
       {
-        "n": 2552,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "BLEND IN: the hunter can stand right beside you and do nothing for up to half a minute (met by the builder on a phone, 2026-12-23)"
-      },
-      {
-        "n": 2555,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BLEND IN with a friend: the host leaves right after the last tag and the wrong friend is named the winner (the second agent of row 2418, 2026-12-23)"
-      },
-      {
-        "n": 2556,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "BLEND IN alone: the hardest goal (beat the hunter 5 times, 9 tickets) is now sure for a quick player (the second agent of row 2418, 2026-12-23)"
-      },
-      {
         "n": 2532,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "SNOW BOWL and TURF POP: a friend who reloads mid-round may throw or leap by himself, and his first real moves are ignored (planner's finding, read in the code, 2026-12-23)"
@@ -4381,11 +4366,6 @@
         "detail": "Skin Kick: you and the bot are both orange, and the near wall hides your feet, so you lose yourself in a scramble (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
-        "n": 2401,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Sky Spike: pressing How to play in a match sends you back to lesson one, and later cancels a point you won (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2375,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Hangtime: the how-to card hides the hoop, and the bots rob you while it is still teaching you to move (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4486,10 +4466,6 @@
         "head": "Security fix"
       },
       {
-        "n": 2314,
-        "head": "Security fix"
-      },
-      {
         "n": 2161,
         "head": "Security fix"
       },
@@ -4507,10 +4483,6 @@
       },
       {
         "n": 2177,
-        "head": "Security fix"
-      },
-      {
-        "n": 2315,
         "head": "Security fix"
       },
       {
@@ -4626,15 +4598,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2213,
-        "head": "Security fix"
-      },
-      {
         "n": 2282,
-        "head": "Security fix"
-      },
-      {
-        "n": 2214,
         "head": "Security fix"
       },
       {
@@ -4894,11 +4858,6 @@
         "detail": "SPLATFLAG with bots off and three friends: one of the pair is moved to the other team"
       },
       {
-        "n": 2067,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
-        "detail": "Sky Spike with friends, four smaller things Codex found that row 2063 did not touch: the jump-serve ring can coach a fault, a guest can't finish the walk lesson, guests never see a bot hitter's tell, "
-      },
-      {
         "n": 2068,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\"; released 2026-12-22 to use the we",
         "detail": "TRAP DOORS with friends, what row 2062 left: (a) the game's own PLAY A FRIEND room can never start, (b) a 5th-8th friend takes over seat 0, (c) in that own room a host leaving freezes the friend, (d) "
@@ -5060,5 +5019,5 @@
       "2026-12-23": 70
     }
   },
-  "changed": "2026-12-24T01:04:20.696Z"
+  "changed": "2026-12-24T01:09:23.018Z"
 }
