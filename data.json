@@ -4113,6 +4113,21 @@
     ],
     "next": [
       {
+        "n": 2552,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "BLEND IN: the hunter can stand right beside you and do nothing for up to half a minute (met by the builder on a phone, 2026-12-23)"
+      },
+      {
+        "n": 2555,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BLEND IN with a friend: the host leaves right after the last tag and the wrong friend is named the winner (the second agent of row 2418, 2026-12-23)"
+      },
+      {
+        "n": 2556,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "BLEND IN alone: the hardest goal (beat the hunter 5 times, 9 tickets) is now sure for a quick player (the second agent of row 2418, 2026-12-23)"
+      },
+      {
         "n": 2532,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "SNOW BOWL and TURF POP: a friend who reloads mid-round may throw or leap by himself, and his first real moves are ignored (planner's finding, read in the code, 2026-12-23)"
@@ -4968,6 +4983,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2530,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BLEND IN: a reloaded friend is ignored when his phone clock steps back, or when an older tab is left open (planner's finding, read in the code, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2528,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "HANGTIME: a beginner who only walks around loses the ball to the 12 second shot clock 40 times in 40, and nothing explained the clock (planner's finding, run on the game's own rules, 2026-12-23)",
@@ -5026,15 +5047,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Splatflag: big words and name tags cover the enemy you are shooting at, and your paint meter vanishes on your own floor (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2465,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Splatflag: the lessons tell you off for doing the right thing, and the arrow points away from the enemy it names (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1621,
+    "shippedTotal": 1626,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5042,8 +5057,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 65
+      "2026-12-23": 70
     }
   },
-  "changed": "2026-12-24T00:50:31.579Z"
+  "changed": "2026-12-24T01:04:20.696Z"
 }
