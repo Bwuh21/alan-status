@@ -4195,6 +4195,13 @@
   "stack": {
     "building": [
       {
+        "n": 2581,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "LIVE WIRE with friends: when the host reloads or leaves, the match ends and each friend plays on alone with robots (builder of row 2273, 2026-12-23)",
+        "lane": "arcade2",
+        "since": "2026-12-24 12:30"
+      },
+      {
         "n": 2451,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Sideways: when your nose is stuck in a hedge or wall, nothing tells you to back up (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4217,11 +4224,6 @@
       }
     ],
     "next": [
-      {
-        "n": 2581,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "LIVE WIRE with friends: when the host reloads or leaves, the match ends and each friend plays on alone with robots (builder of row 2273, 2026-12-23)"
-      },
       {
         "n": 2610,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
@@ -4900,5 +4902,5 @@
       "2026-12-24": 39
     }
   },
-  "changed": "2026-12-24T18:29:17.768Z"
+  "changed": "2026-12-24T18:34:20.048Z"
 }
