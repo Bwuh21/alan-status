@@ -4142,6 +4142,13 @@
         "since": "2026-12-24 01:30"
       },
       {
+        "n": 2585,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BLEND IN with friends: four small points left at the release of 2026-12-23 23:33 (second reader; not proven: check them first)",
+        "lane": "arcade2",
+        "since": "2026-12-24 03:54"
+      },
+      {
         "n": 2597,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "STOMP with friends: what is left at the release of 2026-12-24 00:05 (second reader and tester; check each first)",
@@ -4161,11 +4168,6 @@
         "n": 2572,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "COMET CLASH with friends: five narrow cases left open by rows 2387-2389, 2249, 2250, 2252 (second reader, 2026-12-23; line numbers of hand-in 2387tmy0y9eyh)"
-      },
-      {
-        "n": 2585,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BLEND IN with friends: four small points left at the release of 2026-12-23 23:33 (second reader; not proven: check them first)"
       },
       {
         "n": 656,
@@ -4895,5 +4897,5 @@
       "2026-12-24": 17
     }
   },
-  "changed": "2026-12-24T09:54:15.184Z"
+  "changed": "2026-12-24T09:59:18.555Z"
 }
