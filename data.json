@@ -4169,6 +4169,13 @@
         "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)",
         "lane": "arcade2",
         "since": "2026-12-24 05:29"
+      },
+      {
+        "n": 2436,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Second Wind: a first-time player is killed twice while the how-to card is still teaching how to kill (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade",
+        "since": "2026-12-24 05:39"
       }
     ],
     "next": [
@@ -4265,11 +4272,6 @@
         "n": 2451,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Sideways: when your nose is stuck in a hedge or wall, nothing tells you to back up (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2436,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Second Wind: a first-time player is killed twice while the how-to card is still teaching how to kill (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2437,
@@ -4891,5 +4893,5 @@
       "2026-12-24": 20
     }
   },
-  "changed": "2026-12-24T11:39:15.514Z"
+  "changed": "2026-12-24T11:44:17.108Z"
 }
