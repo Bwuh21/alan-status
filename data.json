@@ -4187,6 +4187,13 @@
         "since": "2026-12-24 08:44"
       },
       {
+        "n": 2438,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Second Wind: once you are out you wait over a minute, with no way to the result and no word on what you can still do (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade2",
+        "since": "2026-12-24 10:09"
+      },
+      {
         "n": 2406,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Last Call: buying your way back in drops you on a plank that falls at once, and the button does nothing for two seconds without saying why (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4278,11 +4285,6 @@
         "n": 2451,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Sideways: when your nose is stuck in a hedge or wall, nothing tells you to back up (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2438,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Second Wind: once you are out you wait over a minute, with no way to the result and no word on what you can still do (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2439,
@@ -4888,5 +4890,5 @@
       "2026-12-24": 27
     }
   },
-  "changed": "2026-12-24T16:04:15.360Z"
+  "changed": "2026-12-24T16:14:14.481Z"
 }
