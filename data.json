@@ -4155,6 +4155,15 @@
         "detail": "SHOVE OFF with friends: three small points left at the release of 2026-12-23 22:42 (second reader and tester; not proven yet: check them first)"
       },
       {
+        "n": 2583,
+        "head": "BLEND IN: the chase in rounds 4 and 5 is mostly luck (tester of row 2556, 2026-12-23)"
+      },
+      {
+        "n": 2585,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BLEND IN with friends: four small points left at the release of 2026-12-23 23:33 (second reader; not proven: check them first)"
+      },
+      {
         "n": 2529,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)"
@@ -4863,6 +4872,30 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2557,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BLEND IN and DODGEBALL: on a busy phone a friend can end up playing alone without a word (the two games row 2523 had to leave out, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2556,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "BLEND IN alone: the hardest goal (beat the hunter 5 times, 9 tickets) is now sure for a quick player (the second agent of row 2418, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2555,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BLEND IN with a friend: the host leaves right after the last tag and the wrong friend is named the winner (the second agent of row 2418, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2552,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "BLEND IN: the hunter can stand right beside you and do nothing for up to half a minute (met by the builder on a phone, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2550,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "LIVE WIRE: three things a second reader found in the build that went live on 2026-12-23, none checked yet",
@@ -4903,33 +4936,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "LANES AND TABLES: a Leave or a match start said while the line is being redialled is lost for good (desk hunt, 2026-12-23)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2543,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "SHUFFLEBOARD with friends: after a line break a friend watches the next game as if it were his match, or can never shoot again (desk hunt, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2542,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BOWLING with friends: the room host switches tab on his turn and everybody waits for ever (desk hunt, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2541,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "AIR HOCKEY: the far table is dead for good when the near end goes silent just as a puck drops (desk hunt, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2540,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PING PONG AND SHUFFLEBOARD: one tap too many on the last point throws the result away and takes a coin (desk hunt, 2026-12-23)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1683,
+    "shippedTotal": 1689,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -4937,8 +4946,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 127
+      "2026-12-23": 133
     }
   },
-  "changed": "2026-12-24T05:19:15.979Z"
+  "changed": "2026-12-24T05:34:20.594Z"
 }
