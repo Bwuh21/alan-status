@@ -4207,6 +4207,13 @@
         "since": "2026-12-24 12:30"
       },
       {
+        "n": 2610,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "LAST HEX with one friend: he reloads while the host's phone is asleep, and sits on JOINING THE FLOOR",
+        "lane": "arcade",
+        "since": "2026-12-24 12:49"
+      },
+      {
         "n": 2451,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Sideways: when your nose is stuck in a hedge or wall, nothing tells you to back up (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4222,11 +4229,6 @@
       }
     ],
     "next": [
-      {
-        "n": 2610,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "LAST HEX with one friend: he reloads while the host's phone is asleep, and sits on JOINING THE FLOOR"
-      },
       {
         "n": 2611,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
@@ -4900,5 +4902,5 @@
       "2026-12-24": 51
     }
   },
-  "changed": "2026-12-24T18:49:17.233Z"
+  "changed": "2026-12-24T18:54:23.576Z"
 }
