@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-24T02:42:00.000Z",
+  "updated": "2026-12-24T04:35:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Snow Bowl and Turf Pop with friends: a reload no longer throws or leaps for you, and every screen tells the same result (rows 2532, 2474, 2477, 2326)",
+          "status": "done",
+          "note": "Live 2026-12-23. Before: a friend who reloaded mid-round threw or leapt once by themselves, a host who reloaded left the friend stuck on the old round, a slow friend missed the 3-2-1, and a host who left at the end…"
+        },
         {
           "text": "Pinata Riot with friends: a reload or a locked phone no longer moves or swings for you (row 2329)",
           "status": "done",
@@ -4928,5 +4933,5 @@
       "2026-12-23": 119
     }
   },
-  "changed": "2026-12-24T04:34:31.684Z"
+  "changed": "2026-12-24T04:39:28.026Z"
 }
