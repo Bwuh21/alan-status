@@ -4225,6 +4225,11 @@
         "detail": "LIVE WIRE with friends: when the host reloads or leaves, the match ends and each friend plays on alone with robots (builder of row 2273, 2026-12-23)"
       },
       {
+        "n": 2610,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "LAST HEX with one friend: he reloads while the host's phone is asleep, and sits on JOINING THE FLOOR"
+      },
+      {
         "n": 2611,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "LIVE WIRE: a friend away on the results board while a whole rematch is played keeps the old board"
@@ -4868,6 +4873,12 @@
         "date": "2026-12-24"
       },
       {
+        "n": 2553,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "LAST HEX with friends: two ways the winner is never named to the arcade, so a stake waits for the refund (the second agent of row 2264, 2026-12-23)",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2533,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)",
@@ -4878,15 +4889,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)",
         "date": "2026-12-24"
-      },
-      {
-        "n": 2524,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "TOY FURY: the Up arrow fires the spring, so a newcomer who drives with the arrow keys spends 40% of his toy bar by accident (planner's finding, read in the code, 2026-12-23)",
-        "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1725,
+    "shippedTotal": 1731,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4894,8 +4899,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 32
+      "2026-12-24": 38
     }
   },
-  "changed": "2026-12-24T18:09:30.463Z"
+  "changed": "2026-12-24T18:19:24.813Z"
 }
