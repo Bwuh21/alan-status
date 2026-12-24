@@ -4135,6 +4135,16 @@
     ],
     "next": [
       {
+        "n": 2562,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "DARTS with three friends: after heavy line trouble two boards can stay one dart apart, or show a different score until the leg ends (the second agent of rows 2048, 2537, 2026-12-23)"
+      },
+      {
+        "n": 2554,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "AIR HOCKEY and PING PONG at the bar: the loser can read \"You win 2-7!\" when his page reloads while the result is up (the bar-friends builder, 2026-12-23)"
+      },
+      {
         "n": 2568,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "PARTY PLANET: two small gaps left open at its landing (2026-12-23)"
@@ -4158,6 +4168,21 @@
         "n": 2572,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "COMET CLASH with friends: five narrow cases left open by rows 2387-2389, 2249, 2250, 2252 (second reader, 2026-12-23; line numbers of hand-in 2387tmy0y9eyh)"
+      },
+      {
+        "n": 2573,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "AIR HOCKEY, PING PONG, SHUFFLEBOARD: after a match with a friend there is no button for another one (tester of the bar tables, 2026-12-23)"
+      },
+      {
+        "n": 2574,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BAR DARTS with friends: two rare cases left open at the landing of 2026-12-23 21:23"
+      },
+      {
+        "n": 2575,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "EVERY TABLE, backup line: a friend whose phone is locked loses his seat after the usual silence, on the direct line he keeps it (second reader and tester, 2026-12-23)"
       },
       {
         "n": 2529,
@@ -4954,25 +4979,25 @@
         "date": "2026-12-23"
       },
       {
-        "n": 2536,
+        "n": 2541,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "LAST CALL with friends: a friend is never told what was done to him; shoved or hauled off, his page says nothing or OFF THE EDGE as if he had walked off (planner's finding, read in the code, 2026-12-2",
+        "detail": "AIR HOCKEY: the far table is dead for good when the near end goes silent just as a puck drops (desk hunt, 2026-12-23)",
         "date": "2026-12-23"
       },
       {
-        "n": 2534,
+        "n": 2540,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PARTY PLANET with nine or ten friends: no wheel game seats more than eight, so somebody is left out (planner's finding, 2026-12-23)",
+        "detail": "PING PONG AND SHUFFLEBOARD: one tap too many on the last point throws the result away and takes a coin (desk hunt, 2026-12-23)",
         "date": "2026-12-23"
       },
       {
-        "n": 2531,
+        "n": 2539,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BARN BURNER and COMET CLASH: a friend can land on the other team than the one he picked, when bots are off and the sides are uneven (planner's finding, run on the games' own rules, 2026-12-23)",
+        "detail": "PING PONG plays on against a friend who is frozen, reloading or cut off, and he loses the match while his seat is held (desk hunt, 2026-12-23)",
         "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1659,
+    "shippedTotal": 1671,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -4980,8 +5005,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 103
+      "2026-12-23": 115
     }
   },
-  "changed": "2026-12-24T03:04:14.287Z"
+  "changed": "2026-12-24T03:24:23.901Z"
 }
