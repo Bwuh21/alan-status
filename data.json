@@ -4112,6 +4112,13 @@
         "since": "2026-12-23 19:54"
       },
       {
+        "n": 2567,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "THE ROOM, every game: Esc in the half second of the fly-in leaves you seated in a match you never enter (tester of Party Planet, 2026-12-23)",
+        "lane": "arcade2",
+        "since": "2026-12-23 20:59"
+      },
+      {
         "n": 2532,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "SNOW BOWL and TURF POP: a friend who reloads mid-round may throw or leap by himself, and his first real moves are ignored (planner's finding, read in the code, 2026-12-23)",
@@ -4127,11 +4134,6 @@
       }
     ],
     "next": [
-      {
-        "n": 2567,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "THE ROOM, every game: Esc in the half second of the fly-in leaves you seated in a match you never enter (tester of Party Planet, 2026-12-23)"
-      },
       {
         "n": 2568,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
@@ -4981,5 +4983,5 @@
       "2026-12-23": 103
     }
   },
-  "changed": "2026-12-24T02:59:15.939Z"
+  "changed": "2026-12-24T03:04:14.287Z"
 }
