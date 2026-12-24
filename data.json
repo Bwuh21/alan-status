@@ -4138,6 +4138,13 @@
         "head": "BLEND IN: the chase in rounds 4 and 5 is mostly luck (tester of row 2556, 2026-12-23)",
         "lane": "arcade2",
         "since": "2026-12-24 00:30"
+      },
+      {
+        "n": 2584,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "SKY SPIKE with friends: what is left after the match waits for a dropped friend (tester, 2026-12-23)",
+        "lane": "arcade",
+        "since": "2026-12-24 01:30"
       }
     ],
     "next": [
@@ -4145,11 +4152,6 @@
         "n": 2572,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "COMET CLASH with friends: five narrow cases left open by rows 2387-2389, 2249, 2250, 2252 (second reader, 2026-12-23; line numbers of hand-in 2387tmy0y9eyh)"
-      },
-      {
-        "n": 2584,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "SKY SPIKE with friends: what is left after the match waits for a dropped friend (tester, 2026-12-23)"
       },
       {
         "n": 2585,
@@ -4895,5 +4897,5 @@
       "2026-12-24": 7
     }
   },
-  "changed": "2026-12-24T06:35:21.338Z"
+  "changed": "2026-12-24T07:35:04.324Z"
 }
