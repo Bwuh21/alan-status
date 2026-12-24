@@ -4140,6 +4140,11 @@
         "detail": "PARTY PLANET: two small gaps left open at its landing (2026-12-23)"
       },
       {
+        "n": 2569,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BOWLING AND SHUFFLEBOARD with friends: four rare cases left open at the landing of 2026-12-23 20:38 (second reader; checked by Alan: none is worse than the page before)"
+      },
+      {
         "n": 2529,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)"
@@ -4928,6 +4933,24 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2544,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "LANES AND TABLES: a Leave or a match start said while the line is being redialled is lost for good (desk hunt, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2543,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "SHUFFLEBOARD with friends: after a line break a friend watches the next game as if it were his match, or can never shoot again (desk hunt, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2542,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BOWLING with friends: the room host switches tab on his turn and everybody waits for ever (desk hunt, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2536,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "LAST CALL with friends: a friend is never told what was done to him; shoved or hauled off, his page says nothing or OFF THE EDGE as if he had walked off (planner's finding, read in the code, 2026-12-2",
@@ -4944,27 +4967,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BARN BURNER and COMET CLASH: a friend can land on the other team than the one he picked, when bots are off and the sides are uneven (planner's finding, run on the games' own rules, 2026-12-23)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2530,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BLEND IN: a reloaded friend is ignored when his phone clock steps back, or when an older tab is left open (planner's finding, read in the code, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2528,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "HANGTIME: a beginner who only walks around loses the ball to the 12 second shot clock 40 times in 40, and nothing explained the clock (planner's finding, run on the game's own rules, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2526,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "THE ROOM, backup line: a friend whose connection drops for a second is put out of the room and the match (planner's finding, read in the code by Alan, 2026-12-23)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1646,
+    "shippedTotal": 1652,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -4972,8 +4977,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 90
+      "2026-12-23": 96
     }
   },
-  "changed": "2026-12-24T02:14:17.807Z"
+  "changed": "2026-12-24T02:39:22.139Z"
 }
