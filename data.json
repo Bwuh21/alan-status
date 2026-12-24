@@ -4161,6 +4161,13 @@
         "head": "Party island: put Cloud Street back in the random-game rotation (row 654 earned it, 2026-11-16)",
         "lane": "arcade",
         "since": "2026-12-24 04:39"
+      },
+      {
+        "n": 2446,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Sideways: on a phone, dragging the STEER knob does nothing (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade",
+        "since": "2026-12-24 05:24"
       }
     ],
     "next": [
@@ -4242,11 +4249,6 @@
         "n": 2442,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Out of the Sun: the words on the screen are hard to read and forget the goal of four kills (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2446,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Sideways: on a phone, dragging the STEER knob does nothing (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2447,
@@ -4893,5 +4895,5 @@
       "2026-12-24": 20
     }
   },
-  "changed": "2026-12-24T11:24:18.676Z"
+  "changed": "2026-12-24T11:29:19.298Z"
 }
