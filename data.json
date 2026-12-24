@@ -4174,13 +4174,6 @@
         "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)",
         "lane": "arcade2",
         "since": "2026-12-24 05:29"
-      },
-      {
-        "n": 2436,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Second Wind: a first-time player is killed twice while the how-to card is still teaching how to kill (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade",
-        "since": "2026-12-24 05:39"
       }
     ],
     "next": [
@@ -4789,6 +4782,10 @@
       {
         "n": 2577,
         "head": "LAST HEX: when the host's phone locks and goes silent, the round freezes for everybody and no friend takes over (second reviewer, checked ag"
+      },
+      {
+        "n": 2607,
+        "head": "TrapDoors's own dev/check.mjs went red (nightly instrument sweep, 2026-12-24)"
       }
     ],
     "waiting": [
@@ -4882,7 +4879,7 @@
         "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1714,
+    "shippedTotal": 1715,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4890,8 +4887,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 21
+      "2026-12-24": 22
     }
   },
-  "changed": "2026-12-24T12:24:18.566Z"
+  "changed": "2026-12-24T13:24:24.013Z"
 }
