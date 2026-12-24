@@ -4220,11 +4220,6 @@
     ],
     "next": [
       {
-        "n": 2572,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "COMET CLASH with friends: five narrow cases left open by rows 2387-2389, 2249, 2250, 2252 (second reader, 2026-12-23; line numbers of hand-in 2387tmy0y9eyh)"
-      },
-      {
         "n": 656,
         "head": "Party island: boards are blank for seconds on arrival, the podium sign sits over the wheel, and a phone sees two boards of twelve (seen ship"
       },
@@ -4892,5 +4887,5 @@
       "2026-12-24": 29
     }
   },
-  "changed": "2026-12-24T16:59:17.175Z"
+  "changed": "2026-12-24T17:25:36.618Z"
 }
