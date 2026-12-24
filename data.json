@@ -4209,6 +4209,13 @@
         "detail": "Broadside Bay: you cannot see the ship you are shooting at, and the camera goes inside islands (a blind first-time player, checked in the code, 2026-12-22)",
         "lane": "arcade",
         "since": "2026-12-24 10:14"
+      },
+      {
+        "n": 2407,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Last Call: giant news about the bots, the how-to card and a hanging lamp cover the table while you are trying to fight on it (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade2",
+        "since": "2026-12-24 10:54"
       }
     ],
     "next": [
@@ -4305,11 +4312,6 @@
         "n": 2415,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Broadside Bay: sailor words, an unexplained DRIVE button, a leftover score, and boxes on top of text (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2407,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Last Call: giant news about the bots, the how-to card and a hanging lamp cover the table while you are trying to fight on it (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2408,
@@ -4890,5 +4892,5 @@
       "2026-12-24": 29
     }
   },
-  "changed": "2026-12-24T16:54:14.589Z"
+  "changed": "2026-12-24T16:59:17.175Z"
 }
