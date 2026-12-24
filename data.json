@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-24T01:59:00.000Z",
+  "updated": "2026-12-24T02:42:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Pinata Riot with friends: a reload or a locked phone no longer moves or swings for you (row 2329)",
+          "status": "done",
+          "note": "Live 2026-12-23. Before: a friend who reloaded mid-round swung once by themselves, a friend whose phone locked kept running, a tap before GO could swing at GO, and the pinata jumped back when the host's phone stalled.…"
+        },
         {
           "text": "Last Call with friends: your friend's screen says what was done to them (row 2536)",
           "status": "done",
@@ -4107,13 +4112,6 @@
         "since": "2026-12-23 19:54"
       },
       {
-        "n": 2329,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PINATA RIOT with friends: a friend who reloads mid-round starts counting their moves and swings from nought again, so their screen may swing on its own on the way back and their first moves may be ign",
-        "lane": "arcade2",
-        "since": "2026-12-23 18:40"
-      },
-      {
         "n": 2532,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "SNOW BOWL and TURF POP: a friend who reloads mid-round may throw or leap by himself, and his first real moves are ignored (planner's finding, read in the code, 2026-12-23)",
@@ -4979,7 +4977,7 @@
         "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1652,
+    "shippedTotal": 1653,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -4987,8 +4985,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 96
+      "2026-12-23": 97
     }
   },
-  "changed": "2026-12-24T02:44:21.504Z"
+  "changed": "2026-12-24T02:49:35.278Z"
 }
