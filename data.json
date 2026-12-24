@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-24T18:49:00.000Z",
+  "updated": "2026-12-24T20:10:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Sideways: with your nose stuck in a wall the game tells you to back up (row 2451)",
+          "status": "done",
+          "note": "Live 2026-12-24. Before: nose in a hedge, the car just sat there while the cops closed in, and nothing said the brake also backs you out. Now HOLD BRAKE TO BACK UP comes up in the middle of the screen in about a second…"
+        },
         {
           "text": "Broadside Bay: the picture turns to keep the ship you are shooting at on the screen, and the camera never goes inside an island (row 2413)",
           "status": "done",
@@ -4797,19 +4802,19 @@
         "date": "2026-12-24"
       },
       {
+        "n": 2580,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "SHOVE OFF with friends: three small points left at the release of 2026-12-23 22:42 (second reader and tester; not proven yet: check them first)",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2575,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "EVERY TABLE, backup line: a friend whose phone is locked loses his seat after the usual silence, on the direct line he keeps it (second reader and tester, 2026-12-23)",
         "date": "2026-12-24"
-      },
-      {
-        "n": 2573,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "AIR HOCKEY, PING PONG, SHUFFLEBOARD: after a match with a friend there is no button for another one (tester of the bar tables, 2026-12-23)",
-        "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1759,
+    "shippedTotal": 1763,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4817,8 +4822,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 66
+      "2026-12-24": 70
     }
   },
-  "changed": "2026-12-24T19:59:19.552Z"
+  "changed": "2026-12-24T20:04:17.269Z"
 }
