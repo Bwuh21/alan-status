@@ -4250,21 +4250,6 @@
         "detail": "LOBBY: small leftovers of the 12-24 landing (rematch, pots, darts, shuffleboard)"
       },
       {
-        "n": 2613,
-        "head": "promoted (Alan, from Zack's 12-24 note on Back Nine)",
-        "detail": "BACK NINE: in the trees on hole 3 a trunk or a bush fills the whole picture and you swing blind"
-      },
-      {
-        "n": 2614,
-        "head": "promoted (Alan, from the 12-24 round on Shove Off)",
-        "detail": "SHOVE OFF: you fight your way back for more than five seconds, fall, and read \"You walked off. Nobody touched you.\""
-      },
-      {
-        "n": 2615,
-        "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00: \"deep dive into what can make the game more fun\"; the pick of that dive)",
-        "detail": "COMET CLASH: three comets instead of four in two against two, so somebody has to race for one"
-      },
-      {
         "n": 2622,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "SLAB CITY on an upright phone: the how-to and goals panels lie over the goal signs and the names of the districts"
@@ -4367,16 +4352,6 @@
         "n": 2397,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Skin Kick: you and the bot are both orange, and the near wall hides your feet, so you lose yourself in a scramble (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2379,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Back Nine: at the tee you cannot see your ball, and the line showing your aim is almost invisible (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2391,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Back Nine: choosing the putter on the tee throws the camera behind the trees and you lose your golfer (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2359,
@@ -4523,15 +4498,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2257,
-        "head": "Security fix"
-      },
-      {
         "n": 2246,
-        "head": "Security fix"
-      },
-      {
-        "n": 2258,
         "head": "Security fix"
       },
       {
@@ -4765,6 +4732,12 @@
     ],
     "shipped": [
       {
+        "n": 2614,
+        "head": "promoted (Alan, from the 12-24 round on Shove Off)",
+        "detail": "SHOVE OFF: you fight your way back for more than five seconds, fall, and read \"You walked off. Nobody touched you.\"",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2597,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "STOMP with friends: what is left at the release of 2026-12-24 00:05 (second reader and tester; check each first)",
@@ -4780,6 +4753,12 @@
         "n": 2594,
         "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00, from his own play on 12-23 evening)",
         "detail": "AIR HOCKEY in the bar: the puck is so fast you cannot react",
+        "date": "2026-12-24"
+      },
+      {
+        "n": 2593,
+        "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00, from his own play on 12-23 evening)",
+        "detail": "SKIN KICK: you cannot control the ball, you only hit it",
         "date": "2026-12-24"
       },
       {
@@ -4823,20 +4802,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BLEND IN with friends: four small points left at the release of 2026-12-23 23:33 (second reader; not proven: check them first)",
         "date": "2026-12-24"
-      },
-      {
-        "n": 2584,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "SKY SPIKE with friends: what is left after the match waits for a dropped friend (tester, 2026-12-23)",
-        "date": "2026-12-24"
-      },
-      {
-        "n": 2583,
-        "head": "BLEND IN: the chase in rounds 4 and 5 is mostly luck (tester of row 2556, 2026-12-23)",
-        "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1767,
+    "shippedTotal": 1772,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4844,8 +4812,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 74
+      "2026-12-24": 79
     }
   },
-  "changed": "2026-12-24T20:14:20.195Z"
+  "changed": "2026-12-24T20:19:15.635Z"
 }
