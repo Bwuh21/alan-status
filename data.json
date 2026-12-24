@@ -4162,6 +4162,13 @@
         "since": "2026-12-24 03:54"
       },
       {
+        "n": 2447,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Sideways: beating your target gets no message, the lesson card covers the big words and the road, and the small text at the top left is hard to read (a blind first-time player, checked in the code, 20",
+        "lane": "arcade",
+        "since": "2026-12-24 06:19"
+      },
+      {
         "n": 2358,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4255,11 +4262,6 @@
         "n": 2442,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Out of the Sun: the words on the screen are hard to read and forget the goal of four kills (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2447,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Sideways: beating your target gets no message, the lesson card covers the big words and the road, and the small text at the top left is hard to read (a blind first-time player, checked in the code, 20"
       },
       {
         "n": 2450,
@@ -4891,5 +4893,5 @@
       "2026-12-24": 21
     }
   },
-  "changed": "2026-12-24T12:14:22.338Z"
+  "changed": "2026-12-24T12:24:18.566Z"
 }
