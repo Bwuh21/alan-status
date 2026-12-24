@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:35:00.000Z",
+  "updated": "2026-12-24T04:54:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -2293,6 +2293,11 @@
           "text": "Barn Burner: with bots off and uneven sides, a friend landed on the other team than the one they picked (row 2531)",
           "status": "done",
           "note": "Live 12-23. Every friend now plays on the side they picked, bots on or off, and a rematch keeps the sides. Before, the game read the team off the order people sat down in, so 120 of 274 possible line-ups of 2 to 6…"
+        },
+        {
+          "text": "Barn Burner with friends: a phone call or the pull-down shade let a wound-up shot go, and four smaller things (row 2563)",
+          "status": "done",
+          "note": "Live 12-23. A call or the shade now puts your stick down: nothing flies and you keep the puck. A tap on GAME PAUSED does nothing. A friend whose line was down at the final horn now gets 2.5 s to read who won, and with…"
         }
       ]
     },
@@ -4110,13 +4115,6 @@
   "stack": {
     "building": [
       {
-        "n": 2563,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BARN BURNER with friends: a call or the pull-down shade lets a wound-up shot go, and four smaller things (second reader on the release of rows 2519, 2549, 2026-12-23)",
-        "lane": "arcade2",
-        "since": "2026-12-23 19:54"
-      },
-      {
         "n": 2567,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM, every game: Esc in the half second of the fly-in leaves you seated in a match you never enter (tester of Party Planet, 2026-12-23)",
@@ -4855,6 +4853,12 @@
     ],
     "shipped": [
       {
+        "n": 2563,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BARN BURNER with friends: a call or the pull-down shade lets a wound-up shot go, and four smaller things (second reader on the release of rows 2519, 2549, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2550,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "LIVE WIRE: three things a second reader found in the build that went live on 2026-12-23, none checked yet",
@@ -4919,15 +4923,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "PING PONG AND SHUFFLEBOARD: one tap too many on the last point throws the result away and takes a coin (desk hunt, 2026-12-23)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2539,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PING PONG plays on against a friend who is frozen, reloading or cut off, and he loses the match while his seat is held (desk hunt, 2026-12-23)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1682,
+    "shippedTotal": 1683,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -4935,8 +4933,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 126
+      "2026-12-23": 127
     }
   },
-  "changed": "2026-12-24T04:44:23.176Z"
+  "changed": "2026-12-24T04:54:25.810Z"
 }
