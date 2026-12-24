@@ -4309,11 +4309,6 @@
         "detail": "Out of the Sun: the words on the screen are hard to read and forget the goal of four kills (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
-        "n": 2439,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Second Wind: in a close fight your partner's back looks just like an enemy's, and a big red warning is printed over the fighters (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2414,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Broadside Bay: you cannot tell how hurt the enemy is, and what is drawn on the water is hard to read (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4334,49 +4329,14 @@
         "detail": "Skin Kick: you and the bot are both orange, and the near wall hides your feet, so you lose yourself in a scramble (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
-        "n": 2375,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Hangtime: the how-to card hides the hoop, and the bots rob you while it is still teaching you to move (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2376,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Hangtime: dashing right through the man with the ball, as the lesson says, almost never steals it (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2379,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Back Nine: at the tee you cannot see your ball, and the line showing your aim is almost invisible (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
-        "n": 2380,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Riposte: one repeated rush beats Normal and Hard every time, so you never need to parry or feint (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2381,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Riposte: the parry lesson gives advice that cannot work, and you lose real points while trying it (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2382,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Riposte: nothing tells you the bars are breath, and on a phone the PARRY button looks switched off (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2390,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Hangtime: the end card says you shot 0 of 1 when you scored 5 points and made two dunks (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2391,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Back Nine: choosing the putter on the tee throws the camera behind the trees and you lose your golfer (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2392,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Riposte: black scribbles from the crowd are drawn across the glowing sword tip and the fighters' names (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2359,
@@ -4392,21 +4352,6 @@
         "n": 2373,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Hangtime: the camera drops under the court when you jump by the hoop, and the first lesson talks about a ball you do not have (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2347,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Toy Fury: the arrow signs point right on every left-hand bend, and the REPAIR sign is buried in the wall (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2348,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Toy Fury: the toy bar says you can fire when you cannot, and the dart lesson comes when there is nobody to shoot (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2350,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Toy Fury: the NEXT: SCHOOL button does not take you to the School, and passing the toy robot blacks out a corner of the screen (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2341,
@@ -4433,10 +4378,6 @@
         "head": "Security fix"
       },
       {
-        "n": 2176,
-        "head": "Security fix"
-      },
-      {
         "n": 2300,
         "head": "Security fix"
       },
@@ -4445,19 +4386,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2177,
-        "head": "Security fix"
-      },
-      {
         "n": 2163,
-        "head": "Security fix"
-      },
-      {
-        "n": 2178,
-        "head": "Security fix"
-      },
-      {
-        "n": 2286,
         "head": "Security fix"
       },
       {
@@ -4473,19 +4402,11 @@
         "head": "Security fix"
       },
       {
-        "n": 2287,
-        "head": "Security fix"
-      },
-      {
         "n": 2165,
         "head": "Security fix"
       },
       {
         "n": 2196,
-        "head": "Security fix"
-      },
-      {
-        "n": 2289,
         "head": "Security fix"
       },
       {
@@ -4533,23 +4454,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2217,
-        "head": "Security fix"
-      },
-      {
-        "n": 2218,
-        "head": "Security fix"
-      },
-      {
-        "n": 2219,
-        "head": "Security fix"
-      },
-      {
         "n": 2225,
-        "head": "Security fix"
-      },
-      {
-        "n": 2220,
         "head": "Security fix"
       },
       {
@@ -4832,6 +4737,18 @@
         "date": "2026-12-24"
       },
       {
+        "n": 2589,
+        "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00, from his own play on 12-23 evening)",
+        "detail": "BACK NINE: putting is insanely hard because nothing tells you how far or how hard",
+        "date": "2026-12-24"
+      },
+      {
+        "n": 2588,
+        "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00, from his own play on 12-23 evening)",
+        "detail": "BACK NINE: the golf clubs look terrible",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2586,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "TOY FURY: the yellow arrow boards point the wrong way on every left-hand bend",
@@ -4877,21 +4794,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "UNDERCROFT: four points from the full read of the release of rows 2148 and others (vault d2bb2e47)",
         "date": "2026-12-24"
-      },
-      {
-        "n": 2569,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BOWLING AND SHUFFLEBOARD with friends: four rare cases left open at the landing of 2026-12-23 20:38 (second reader; checked by Alan: none is worse than the page before)",
-        "date": "2026-12-24"
-      },
-      {
-        "n": 2568,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PARTY PLANET: two small gaps left open at its landing (2026-12-23)",
-        "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1744,
+    "shippedTotal": 1749,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4899,8 +4804,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 51
+      "2026-12-24": 56
     }
   },
-  "changed": "2026-12-24T18:54:23.576Z"
+  "changed": "2026-12-24T19:29:28.060Z"
 }
