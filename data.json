@@ -4194,6 +4194,13 @@
         "since": "2026-12-24 10:09"
       },
       {
+        "n": 2413,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Broadside Bay: you cannot see the ship you are shooting at, and the camera goes inside islands (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade",
+        "since": "2026-12-24 10:14"
+      },
+      {
         "n": 2406,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Last Call: buying your way back in drops you on a plank that falls at once, and the button does nothing for two seconds without saying why (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4290,11 +4297,6 @@
         "n": 2439,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Second Wind: in a close fight your partner's back looks just like an enemy's, and a big red warning is printed over the fighters (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2413,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Broadside Bay: you cannot see the ship you are shooting at, and the camera goes inside islands (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2414,
@@ -4890,5 +4892,5 @@
       "2026-12-24": 27
     }
   },
-  "changed": "2026-12-24T16:14:14.481Z"
+  "changed": "2026-12-24T16:19:17.271Z"
 }
