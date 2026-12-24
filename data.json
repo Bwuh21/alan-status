@@ -4150,13 +4150,13 @@
         "detail": "COMET CLASH with friends: five narrow cases left open by rows 2387-2389, 2249, 2250, 2252 (second reader, 2026-12-23; line numbers of hand-in 2387tmy0y9eyh)"
       },
       {
-        "n": 2580,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "SHOVE OFF with friends: three small points left at the release of 2026-12-23 22:42 (second reader and tester; not proven yet: check them first)"
-      },
-      {
         "n": 2583,
         "head": "BLEND IN: the chase in rounds 4 and 5 is mostly luck (tester of row 2556, 2026-12-23)"
+      },
+      {
+        "n": 2584,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "SKY SPIKE with friends: what is left after the match waits for a dropped friend (tester, 2026-12-23)"
       },
       {
         "n": 2585,
@@ -4547,15 +4547,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2280,
-        "head": "Security fix"
-      },
-      {
         "n": 2207,
-        "head": "Security fix"
-      },
-      {
-        "n": 2282,
         "head": "Security fix"
       },
       {
@@ -4564,10 +4556,6 @@
       },
       {
         "n": 2218,
-        "head": "Security fix"
-      },
-      {
-        "n": 2283,
         "head": "Security fix"
       },
       {
@@ -4938,7 +4926,7 @@
         "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1689,
+    "shippedTotal": 1693,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -4946,8 +4934,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 133
+      "2026-12-23": 137
     }
   },
-  "changed": "2026-12-24T05:34:20.594Z"
+  "changed": "2026-12-24T05:45:00.045Z"
 }
