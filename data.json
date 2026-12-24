@@ -4119,13 +4119,6 @@
         "since": "2026-12-23 20:59"
       },
       {
-        "n": 2532,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "SNOW BOWL and TURF POP: a friend who reloads mid-round may throw or leap by himself, and his first real moves are ignored (planner's finding, read in the code, 2026-12-23)",
-        "lane": "arcade",
-        "since": "2026-12-23 19:19"
-      },
-      {
         "n": 2533,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)",
@@ -4223,11 +4216,6 @@
         "head": "Second Wind: the party check's \"blink through a blackout\" line is carried by a robot, because the friend sits on the OTHER team"
       },
       {
-        "n": 2440,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Out of the Sun: your own plane hides the enemy you are chasing (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2441,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Out of the Sun: the how-to card gets stuck on turning, covers the fight, and explains the sun too late (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4246,11 +4234,6 @@
         "n": 2447,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Sideways: beating your target gets no message, the lesson card covers the big words and the road, and the small text at the top left is hard to read (a blind first-time player, checked in the code, 20"
-      },
-      {
-        "n": 2448,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Out of the Sun: after a few turns the world stays tipped on its side (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2450,
@@ -4579,19 +4562,9 @@
         "head": "Security fix"
       },
       {
-        "n": 2474,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "SNOW BOWL with friends: its part of the 6 faults the party-wheel games share (rows 2226, 2227, 2228, 2229, 2230, 2231)"
-      },
-      {
         "n": 2475,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "WRONG DOOR with friends: its part of the 4 faults the party-wheel games share (rows 2226, 2227, 2228, 2229)"
-      },
-      {
-        "n": 2477,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "TURF POP with friends: its part of the 4 faults the party-wheel games share (rows 2227, 2228, 2229, 2231)"
       },
       {
         "n": 2221,
@@ -4678,15 +4651,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2181,
-        "head": "Security fix"
-      },
-      {
         "n": 2171,
-        "head": "Security fix"
-      },
-      {
-        "n": 2182,
         "head": "Security fix"
       },
       {
@@ -4722,15 +4687,7 @@
         "head": "SECOND WIND: THE YARD becomes the floor for everyone, once Zack says yes (row 771's second half, 2026-11-18)"
       },
       {
-        "n": 2183,
-        "head": "Security fix"
-      },
-      {
         "n": 2173,
-        "head": "Security fix"
-      },
-      {
-        "n": 2184,
         "head": "Security fix"
       },
       {
@@ -4960,7 +4917,7 @@
         "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1671,
+    "shippedTotal": 1675,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -4968,8 +4925,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 115
+      "2026-12-23": 119
     }
   },
-  "changed": "2026-12-24T04:00:44.137Z"
+  "changed": "2026-12-24T04:34:31.684Z"
 }
