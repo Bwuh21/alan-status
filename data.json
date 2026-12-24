@@ -4129,6 +4129,13 @@
         "since": "2026-12-23 23:04"
       },
       {
+        "n": 2571,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BARN BURNER: five points from the full read of the release of row 2383 (vault 769f8afd)",
+        "lane": "arcade",
+        "since": "2026-12-23 23:14"
+      },
+      {
         "n": 2533,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)",
@@ -4137,11 +4144,6 @@
       }
     ],
     "next": [
-      {
-        "n": 2571,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BARN BURNER: five points from the full read of the release of row 2383 (vault 769f8afd)"
-      },
       {
         "n": 2572,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
@@ -4938,5 +4940,5 @@
       "2026-12-23": 127
     }
   },
-  "changed": "2026-12-24T05:09:17.952Z"
+  "changed": "2026-12-24T05:19:15.979Z"
 }
