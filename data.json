@@ -4135,26 +4135,6 @@
     ],
     "next": [
       {
-        "n": 2562,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "DARTS with three friends: after heavy line trouble two boards can stay one dart apart, or show a different score until the leg ends (the second agent of rows 2048, 2537, 2026-12-23)"
-      },
-      {
-        "n": 2554,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "AIR HOCKEY and PING PONG at the bar: the loser can read \"You win 2-7!\" when his page reloads while the result is up (the bar-friends builder, 2026-12-23)"
-      },
-      {
-        "n": 2568,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PARTY PLANET: two small gaps left open at its landing (2026-12-23)"
-      },
-      {
-        "n": 2569,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BOWLING AND SHUFFLEBOARD with friends: four rare cases left open at the landing of 2026-12-23 20:38 (second reader; checked by Alan: none is worse than the page before)"
-      },
-      {
         "n": 2570,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "UNDERCROFT: four points from the full read of the release of rows 2148 and others (vault d2bb2e47)"
@@ -4170,29 +4150,9 @@
         "detail": "COMET CLASH with friends: five narrow cases left open by rows 2387-2389, 2249, 2250, 2252 (second reader, 2026-12-23; line numbers of hand-in 2387tmy0y9eyh)"
       },
       {
-        "n": 2573,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "AIR HOCKEY, PING PONG, SHUFFLEBOARD: after a match with a friend there is no button for another one (tester of the bar tables, 2026-12-23)"
-      },
-      {
-        "n": 2574,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BAR DARTS with friends: two rare cases left open at the landing of 2026-12-23 21:23"
-      },
-      {
-        "n": 2575,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "EVERY TABLE, backup line: a friend whose phone is locked loses his seat after the usual silence, on the direct line he keeps it (second reader and tester, 2026-12-23)"
-      },
-      {
         "n": 2529,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)"
-      },
-      {
-        "n": 2527,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "THE ROOM: Join is offered at a table that is already full, and the tap only says it is full (planner's finding, read in the code, 2026-12-23)"
       },
       {
         "n": 656,
@@ -5008,5 +4968,5 @@
       "2026-12-23": 115
     }
   },
-  "changed": "2026-12-24T03:24:23.901Z"
+  "changed": "2026-12-24T03:29:21.413Z"
 }
