@@ -4164,6 +4164,11 @@
         "detail": "BLEND IN with friends: four small points left at the release of 2026-12-23 23:33 (second reader; not proven: check them first)"
       },
       {
+        "n": 2597,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "STOMP with friends: what is left at the release of 2026-12-24 00:05 (second reader and tester; check each first)"
+      },
+      {
         "n": 2529,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)"
@@ -4327,21 +4332,6 @@
         "detail": "Last Call: your score drops without a word, and the lesson about being knocked off comes and goes before you need it (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
-        "n": 2394,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Skin Kick: pressing KICK a step short of the ball throws you past it and leaves your goal open (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2395,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Skin Kick: the bot scores on you while you are still reading how to run (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2396,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Skin Kick: the best moves and the gold ball are never explained when you need them, and How to play shows no list (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2397,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Skin Kick: you and the bot are both orange, and the near wall hides your feet, so you lose yourself in a scramble (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4375,11 +4365,6 @@
         "n": 2382,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Riposte: nothing tells you the bars are breath, and on a phone the PARRY button looks switched off (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2385,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Barn Burner: a new player is orange, the same colour as the team they are playing against (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2390,
@@ -4588,15 +4573,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2251,
-        "head": "Security fix"
-      },
-      {
         "n": 2238,
-        "head": "Security fix"
-      },
-      {
-        "n": 2253,
         "head": "Security fix"
       },
       {
@@ -4620,19 +4597,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2259,
-        "head": "Security fix"
-      },
-      {
         "n": 2234,
-        "head": "Security fix"
-      },
-      {
-        "n": 2260,
-        "head": "Security fix"
-      },
-      {
-        "n": 2261,
         "head": "Security fix"
       },
       {
@@ -4854,6 +4819,36 @@
     ],
     "shipped": [
       {
+        "n": 2478,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "STOMP with friends: its part of the 4 faults the party-wheel games share (rows 2227, 2228, 2230, 2231)",
+        "date": "2026-12-24"
+      },
+      {
+        "n": 2473,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Stomp: when you are the giant, SPACE sometimes does nothing and nothing tells you why (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-24"
+      },
+      {
+        "n": 2472,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Stomp: big words cover the arena at the start and at your big moment, and two of the messages mislead (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-24"
+      },
+      {
+        "n": 2471,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Stomp: the bots reach everything first, so a new player nearly always comes last (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-24"
+      },
+      {
+        "n": 2470,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Stomp: the giant hides you and the coins, and near the edge the camera shows mostly empty purple (a blind first-time player, checked in the code, 2026-12-22)",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2563,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BARN BURNER with friends: a call or the pull-down shade lets a wound-up shot go, and four smaller things (second reader on the release of rows 2519, 2549, 2026-12-23)",
@@ -4894,48 +4889,18 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BARN BURNER: five small things a second reader found in the build that went live on 2026-12-23, none checked yet",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2548,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PARTY PLANET: pressing Join while a party is running never lets you in, and an old card can lie over the running game (desk hunt, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2547,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "EVERY GAME IN A ROOM: after HOST LEFT the big BACK TO THE ARCADE button does nothing (desk hunt, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2546,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PARTY PLANET: the friend who opened the room leaves or reloads, and everybody else stands on a dead card for good (desk hunt, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2545,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PARTY PLANET: one friend reloads, looks away or loses his line, and all the others wait up to three minutes after every round (desk hunt, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2544,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "LANES AND TABLES: a Leave or a match start said while the line is being redialled is lost for good (desk hunt, 2026-12-23)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1693,
+    "shippedTotal": 1698,
     "shippedOn": {
-      "2026-12-16": 6,
       "2026-12-17": 19,
       "2026-12-18": 19,
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 137
+      "2026-12-23": 137,
+      "2026-12-24": 5
     }
   },
-  "changed": "2026-12-24T05:45:00.045Z"
+  "changed": "2026-12-24T06:09:23.318Z"
 }
