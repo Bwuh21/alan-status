@@ -4109,14 +4109,16 @@
         "detail": "PINATA RIOT with friends: a friend who reloads mid-round starts counting their moves and swings from nought again, so their screen may swing on its own on the way back and their first moves may be ign",
         "lane": "arcade2",
         "since": "2026-12-23 18:40"
-      }
-    ],
-    "next": [
+      },
       {
         "n": 2532,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "SNOW BOWL and TURF POP: a friend who reloads mid-round may throw or leap by himself, and his first real moves are ignored (planner's finding, read in the code, 2026-12-23)"
-      },
+        "detail": "SNOW BOWL and TURF POP: a friend who reloads mid-round may throw or leap by himself, and his first real moves are ignored (planner's finding, read in the code, 2026-12-23)",
+        "lane": "arcade",
+        "since": "2026-12-23 19:19"
+      }
+    ],
+    "next": [
       {
         "n": 2533,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
@@ -4131,11 +4133,6 @@
         "n": 2527,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM: Join is offered at a table that is already full, and the tap only says it is full (planner's finding, read in the code, 2026-12-23)"
-      },
-      {
-        "n": 2524,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "TOY FURY: the Up arrow fires the spring, so a newcomer who drives with the arrow keys spends 40% of his toy bar by accident (planner's finding, read in the code, 2026-12-23)"
       },
       {
         "n": 656,
@@ -4289,26 +4286,6 @@
         "n": 2428,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Last Hex: on the bottom floor the edge flashes red as if it will fall, but it never does (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2416,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Toy Fury: in your first race the game never tells you that your dart or spring hit someone (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2417,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Toy Fury on a phone: the stick and the buttons disappear on white and pale floors (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2421,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Toy Fury: the results card seems to get your car's damage wrong, and the last driver vanishes from the list (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2422,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Toy Fury on a phone: in tight bends you see the wall and not where the road goes (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2412,
@@ -5008,7 +4985,7 @@
         "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1626,
+    "shippedTotal": 1632,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -5016,8 +4993,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 70
+      "2026-12-23": 76
     }
   },
-  "changed": "2026-12-24T01:09:23.018Z"
+  "changed": "2026-12-24T01:24:21.077Z"
 }
