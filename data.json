@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-24T14:30:00.000Z",
+  "updated": "2026-12-24T15:10:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "The Undercroft: your own hero no longer vanishes in a close fight (row 2358)",
+          "status": "done",
+          "note": "Live 2026-12-24. Before: whenever you stood between the camera and the enemy you were locked on to, your hero was switched off. Now he turns see-through with his outline still there, so you see yourself and the enemy…"
+        },
         {
           "text": "Sideways: beating your target says so, and the lesson card and the big words keep out of each other's way (row 2447)",
           "status": "done",
@@ -4172,13 +4177,6 @@
         "since": "2026-12-24 08:44"
       },
       {
-        "n": 2358,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-24 05:29"
-      },
-      {
         "n": 2437,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Second Wind: on a computer nothing shows when your dash is ready or would hit, and a miss says nothing (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4881,7 +4879,7 @@
         "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1717,
+    "shippedTotal": 1718,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4889,8 +4887,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 24
+      "2026-12-24": 25
     }
   },
-  "changed": "2026-12-24T14:49:20.881Z"
+  "changed": "2026-12-24T15:04:17.089Z"
 }
