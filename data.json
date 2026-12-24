@@ -4119,13 +4119,30 @@
         "detail": "SNOW BOWL and TURF POP: a friend who reloads mid-round may throw or leap by himself, and his first real moves are ignored (planner's finding, read in the code, 2026-12-23)",
         "lane": "arcade",
         "since": "2026-12-23 19:19"
+      },
+      {
+        "n": 2533,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)",
+        "lane": "arcade",
+        "since": "2026-12-23 20:05"
       }
     ],
     "next": [
       {
-        "n": 2533,
+        "n": 2553,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)"
+        "detail": "LAST HEX with friends: two ways the winner is never named to the arcade, so a stake waits for the refund (the second agent of row 2264, 2026-12-23)"
+      },
+      {
+        "n": 2567,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "THE ROOM, every game: Esc in the half second of the fly-in leaves you seated in a match you never enter (tester of Party Planet, 2026-12-23)"
+      },
+      {
+        "n": 2568,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "PARTY PLANET: two small gaps left open at its landing (2026-12-23)"
       },
       {
         "n": 2529,
@@ -4928,9 +4945,39 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2548,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "PARTY PLANET: pressing Join while a party is running never lets you in, and an old card can lie over the running game (desk hunt, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2547,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "EVERY GAME IN A ROOM: after HOST LEFT the big BACK TO THE ARCADE button does nothing (desk hunt, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2546,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "PARTY PLANET: the friend who opened the room leaves or reloads, and everybody else stands on a dead card for good (desk hunt, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2545,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "PARTY PLANET: one friend reloads, looks away or loses his line, and all the others wait up to three minutes after every round (desk hunt, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2536,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "LAST CALL with friends: a friend is never told what was done to him; shoved or hauled off, his page says nothing or OFF THE EDGE as if he had walked off (planner's finding, read in the code, 2026-12-2",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2534,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "PARTY PLANET with nine or ten friends: no wheel game seats more than eight, so somebody is left out (planner's finding, 2026-12-23)",
         "date": "2026-12-23"
       },
       {
@@ -4956,38 +5003,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM, backup line: a friend whose connection drops for a second is put out of the room and the match (planner's finding, read in the code by Alan, 2026-12-23)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2523,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "EIGHTEEN GAMES: on a busy phone a friend can end up playing alone without a word (planner's finding, read in the code by Alan, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2519,
-        "head": "Barn Burner with a friend: five friends faults read in the code, NONE PROVEN YET; one can leave a staked match unreported",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2503,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "UNDERCROFT: the win card crashes for a friend who has not picked a hero yet (seen on a visitor's machine, 2026-12-04)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2479,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "THE ROOM: when your line breaks inside a game, nothing on the screen says so (14 games)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2476,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "PINATA RIOT with friends: its part of the 5 faults the party-wheel games share (rows 2226, 2227, 2228, 2229, 2230)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1636,
+    "shippedTotal": 1646,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -4995,8 +5013,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 80
+      "2026-12-23": 90
     }
   },
-  "changed": "2026-12-24T01:59:15.759Z"
+  "changed": "2026-12-24T02:09:21.114Z"
 }
