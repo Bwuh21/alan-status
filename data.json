@@ -4148,6 +4148,13 @@
         "detail": "STOMP with friends: what is left at the release of 2026-12-24 00:05 (second reader and tester; check each first)",
         "lane": "arcade2",
         "since": "2026-12-24 02:45"
+      },
+      {
+        "n": 2529,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)",
+        "lane": "arcade",
+        "since": "2026-12-24 02:54"
       }
     ],
     "next": [
@@ -4160,11 +4167,6 @@
         "n": 2585,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BLEND IN with friends: four small points left at the release of 2026-12-23 23:33 (second reader; not proven: check them first)"
-      },
-      {
-        "n": 2529,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)"
       },
       {
         "n": 656,
@@ -4895,5 +4897,5 @@
       "2026-12-24": 9
     }
   },
-  "changed": "2026-12-24T08:54:19.849Z"
+  "changed": "2026-12-24T08:59:15.888Z"
 }
