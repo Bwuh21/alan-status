@@ -4240,6 +4240,21 @@
         "detail": "BACK NINE: in the trees on hole 3 a trunk or a bush fills the whole picture and you swing blind"
       },
       {
+        "n": 2617,
+        "head": "promoted (Alan, from the 12-24 round on Barn Burner)",
+        "detail": "BARN BURNER: passing should win you matches, and four small things you see on a phone"
+      },
+      {
+        "n": 2622,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "SLAB CITY on an upright phone: the how-to and goals panels lie over the goal signs and the names of the districts"
+      },
+      {
+        "n": 2623,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "LOBBY: a host who reloads in the middle of a match: now and then his friend is not told for 30 seconds; and a fourth player whose game never opened"
+      },
+      {
         "n": 656,
         "head": "Party island: boards are blank for seconds on arrival, the podium sign sits over the wheel, and a phone sees two boards of twelve (seen ship"
       },
@@ -4742,6 +4757,18 @@
         "date": "2026-12-24"
       },
       {
+        "n": 2592,
+        "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00, from his own play on 12-23 evening)",
+        "detail": "BARN BURNER: the camera must show the whole rink at all times",
+        "date": "2026-12-24"
+      },
+      {
+        "n": 2591,
+        "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00, from his own play on 12-23 evening)",
+        "detail": "BARN BURNER: too easy, the goalie is a pushover",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2589,
         "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00, from his own play on 12-23 evening)",
         "detail": "BACK NINE: putting is insanely hard because nothing tells you how far or how hard",
@@ -4787,21 +4814,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "AIR HOCKEY, PING PONG, SHUFFLEBOARD: after a match with a friend there is no button for another one (tester of the bar tables, 2026-12-23)",
         "date": "2026-12-24"
-      },
-      {
-        "n": 2571,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BARN BURNER: five points from the full read of the release of row 2383 (vault 769f8afd)",
-        "date": "2026-12-24"
-      },
-      {
-        "n": 2570,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "UNDERCROFT: four points from the full read of the release of rows 2148 and others (vault d2bb2e47)",
-        "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1749,
+    "shippedTotal": 1752,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4809,8 +4824,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 56
+      "2026-12-24": 59
     }
   },
-  "changed": "2026-12-24T19:34:17.985Z"
+  "changed": "2026-12-24T19:39:31.001Z"
 }
