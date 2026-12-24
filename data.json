@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:42:00.000Z",
+  "updated": "2026-12-24T08:52:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -2308,6 +2308,11 @@
           "text": "Barn Burner with friends: a phone call or the pull-down shade let a wound-up shot go, and four smaller things (row 2563)",
           "status": "done",
           "note": "Live 12-23. A call or the shade now puts your stick down: nothing flies and you keep the puck. A tap on GAME PAUSED does nothing. A friend whose line was down at the final horn now gets 2.5 s to read who won, and with…"
+        },
+        {
+          "text": "Barn Burner with friends: when the host lost the room he played on against players who stood still, and the lesson asked a lone player for a pass (row 2571)",
+          "status": "done",
+          "note": "Live 12-24. If the host's line to the room dies, he now reads THE ROOM CLOSED and bots skate the empty seats, in this match and the rematch. Before, his friends' players stood still for good. The first lesson no longer…"
         }
       ]
     },
@@ -4125,13 +4130,6 @@
   "stack": {
     "building": [
       {
-        "n": 2571,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BARN BURNER: five points from the full read of the release of row 2383 (vault 769f8afd)",
-        "lane": "arcade",
-        "since": "2026-12-23 23:14"
-      },
-      {
         "n": 2583,
         "head": "BLEND IN: the chase in rounds 4 and 5 is mostly luck (tester of row 2556, 2026-12-23)",
         "lane": "arcade2",
@@ -4814,6 +4812,12 @@
     ],
     "shipped": [
       {
+        "n": 2571,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BARN BURNER: five points from the full read of the release of row 2383 (vault 769f8afd)",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2570,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "UNDERCROFT: four points from the full read of the release of rows 2148 and others (vault d2bb2e47)",
@@ -4878,15 +4882,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "BLEND IN alone: the hardest goal (beat the hunter 5 times, 9 tickets) is now sure for a quick player (the second agent of row 2418, 2026-12-23)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2555,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BLEND IN with a friend: the host leaves right after the last tag and the wrong friend is named the winner (the second agent of row 2418, 2026-12-23)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1701,
+    "shippedTotal": 1702,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4894,8 +4892,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 8
+      "2026-12-24": 9
     }
   },
-  "changed": "2026-12-24T08:49:18.090Z"
+  "changed": "2026-12-24T08:54:19.849Z"
 }
