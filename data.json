@@ -4159,6 +4159,12 @@
         "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)",
         "lane": "arcade",
         "since": "2026-12-24 02:54"
+      },
+      {
+        "n": 849,
+        "head": "Party island: put Cloud Street back in the random-game rotation (row 654 earned it, 2026-11-16)",
+        "lane": "arcade",
+        "since": "2026-12-24 04:39"
       }
     ],
     "next": [
@@ -4170,10 +4176,6 @@
       {
         "n": 656,
         "head": "Party island: boards are blank for seconds on arrival, the podium sign sits over the wheel, and a phone sees two boards of twelve (seen ship"
-      },
-      {
-        "n": 849,
-        "head": "Party island: put Cloud Street back in the random-game rotation (row 654 earned it, 2026-11-16)"
       },
       {
         "n": 860,
@@ -4895,5 +4897,5 @@
       "2026-12-24": 18
     }
   },
-  "changed": "2026-12-24T10:09:16.144Z"
+  "changed": "2026-12-24T10:44:17.828Z"
 }
