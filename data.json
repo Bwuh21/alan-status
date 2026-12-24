@@ -4524,10 +4524,6 @@
         "head": "Security fix"
       },
       {
-        "n": 2278,
-        "head": "Security fix"
-      },
-      {
         "n": 2188,
         "head": "Security fix"
       },
@@ -4548,10 +4544,6 @@
         "head": "Security fix"
       },
       {
-        "n": 2279,
-        "head": "Security fix"
-      },
-      {
         "n": 2191,
         "head": "Security fix"
       },
@@ -4569,10 +4561,6 @@
       },
       {
         "n": 2207,
-        "head": "Security fix"
-      },
-      {
-        "n": 2281,
         "head": "Security fix"
       },
       {
@@ -4993,5 +4981,5 @@
       "2026-12-23": 103
     }
   },
-  "changed": "2026-12-24T02:54:23.627Z"
+  "changed": "2026-12-24T02:59:15.939Z"
 }
