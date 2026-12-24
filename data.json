@@ -4224,13 +4224,6 @@
         "detail": "BARN BURNER: passing should win you matches, and four small things you see on a phone",
         "lane": "arcade",
         "since": "2026-12-24 14:04"
-      },
-      {
-        "n": 2407,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Last Call: giant news about the bots, the how-to card and a hanging lamp cover the table while you are trying to fight on it (a blind first-time player, checked in the code, 2026-12-22)",
-        "lane": "arcade2",
-        "since": "2026-12-24 10:54"
       }
     ],
     "next": [
@@ -4804,7 +4797,7 @@
         "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1772,
+    "shippedTotal": 1774,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4812,8 +4805,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 79
+      "2026-12-24": 81
     }
   },
-  "changed": "2026-12-24T20:19:15.635Z"
+  "changed": "2026-12-24T20:29:15.493Z"
 }
