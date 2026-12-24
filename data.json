@@ -4113,11 +4113,6 @@
     ],
     "next": [
       {
-        "n": 2470,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Stomp: the giant hides you and the coins, and near the edge the camera shows mostly empty purple (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2532,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "SNOW BOWL and TURF POP: a friend who reloads mid-round may throw or leap by himself, and his first real moves are ignored (planner's finding, read in the code, 2026-12-23)"
@@ -4126,11 +4121,6 @@
         "n": 2533,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)"
-      },
-      {
-        "n": 2471,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Stomp: the bots reach everything first, so a new player nearly always comes last (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2529,
@@ -4143,24 +4133,9 @@
         "detail": "THE ROOM: Join is offered at a table that is already full, and the tap only says it is full (planner's finding, read in the code, 2026-12-23)"
       },
       {
-        "n": 2472,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Stomp: big words cover the arena at the start and at your big moment, and two of the messages mislead (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
         "n": 2524,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "TOY FURY: the Up arrow fires the spring, so a newcomer who drives with the arrow keys spends 40% of his toy bar by accident (planner's finding, read in the code, 2026-12-23)"
-      },
-      {
-        "n": 2525,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "SHOVE OFF: nothing says a friend has left; he is just gone from the rock (planner's finding, read in the code, 2026-12-23)"
-      },
-      {
-        "n": 2473,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Stomp: when you are the giant, SPACE sometimes does nothing and nothing tells you why (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 656,
@@ -4274,21 +4249,6 @@
         "n": 2358,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2433,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Shove Off: a bot that is facing you blocks nearly every dash, faster than anyone could react (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2434,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Shove Off: the game tells you wrong or useless things in the middle of the fight (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2435,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Shove Off: the end table says you made 0 shoves after you threw people off the rock (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2436,
@@ -4464,11 +4424,6 @@
         "n": 2359,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Undercroft: you do what the fight tells you, ROLL! or KICK, and get hurt without knowing why (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2369,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Shove Off: holding brace does not protect you, and once you are out the OUT sign covers the fight (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2371,
@@ -5090,5 +5045,5 @@
       "2026-12-23": 65
     }
   },
-  "changed": "2026-12-24T00:44:19.316Z"
+  "changed": "2026-12-24T00:50:31.579Z"
 }
