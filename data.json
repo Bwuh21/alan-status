@@ -4594,11 +4594,6 @@
         "detail": "TURF POP with friends: its part of the 4 faults the party-wheel games share (rows 2227, 2228, 2229, 2231)"
       },
       {
-        "n": 2478,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "STOMP with friends: its part of the 4 faults the party-wheel games share (rows 2227, 2228, 2230, 2231)"
-      },
-      {
         "n": 2221,
         "head": "Security fix"
       },
@@ -4968,5 +4963,5 @@
       "2026-12-23": 115
     }
   },
-  "changed": "2026-12-24T03:29:21.413Z"
+  "changed": "2026-12-24T03:44:19.861Z"
 }
