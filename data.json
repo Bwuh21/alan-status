@@ -4130,11 +4130,6 @@
     ],
     "next": [
       {
-        "n": 2553,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "LAST HEX with friends: two ways the winner is never named to the arcade, so a stake waits for the refund (the second agent of row 2264, 2026-12-23)"
-      },
-      {
         "n": 2567,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "THE ROOM, every game: Esc in the half second of the fly-in leaves you seated in a match you never enter (tester of Party Planet, 2026-12-23)"
@@ -4286,26 +4281,6 @@
         "n": 2439,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Second Wind: in a close fight your partner's back looks just like an enemy's, and a big red warning is printed over the fighters (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2425,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Last Hex: a robot on the floor above turns into a giant and hides your own character (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2426,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Last Hex: the lessons contradict the screen, and on a phone the look-around lesson can refuse to finish (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2427,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Last Hex: on a phone the big messages print on top of the small text about your tile (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2428,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Last Hex: on the bottom floor the edge flashes red as if it will fall, but it never does (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2412,
@@ -4571,10 +4546,6 @@
         "head": "Security fix"
       },
       {
-        "n": 2273,
-        "head": "Security fix"
-      },
-      {
         "n": 2280,
         "head": "Security fix"
       },
@@ -4583,15 +4554,7 @@
         "head": "Security fix"
       },
       {
-        "n": 2274,
-        "head": "Security fix"
-      },
-      {
         "n": 2281,
-        "head": "Security fix"
-      },
-      {
-        "n": 2268,
         "head": "Security fix"
       },
       {
@@ -4600,10 +4563,6 @@
       },
       {
         "n": 2217,
-        "head": "Security fix"
-      },
-      {
-        "n": 2276,
         "head": "Security fix"
       },
       {
@@ -5016,5 +4975,5 @@
       "2026-12-23": 90
     }
   },
-  "changed": "2026-12-24T02:09:21.114Z"
+  "changed": "2026-12-24T02:14:17.807Z"
 }
