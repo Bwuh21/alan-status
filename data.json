@@ -7,6 +7,11 @@
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
         {
+          "text": "Broadside Bay: the picture turns to keep the ship you are shooting at on the screen, and the camera never goes inside an island (row 2413)",
+          "status": "done",
+          "note": "Live 2026-12-24. Before: in a fight on a phone the other ship was well in view on 37% of the moments you could fire, and close round an island the camera was inside it two thirds of the time. Now it is 94%, and never.…"
+        },
+        {
           "text": "Last Call: buying back in lands you on a plank that holds, and one early press is enough (row 2406)",
           "status": "done",
           "note": "Live 2026-12-24. Before: you could pay 2 and be put on a plank with a beer on it, which fell half a second later, and a press in the first two seconds did nothing and said nothing. Now you land on a sound plank whenever…"
@@ -4826,6 +4831,12 @@
         "date": "2026-12-24"
       },
       {
+        "n": 2594,
+        "head": "promoted (Zack himself, keyboard, 2026-12-24 00:00, from his own play on 12-23 evening)",
+        "detail": "AIR HOCKEY in the bar: the puck is so fast you cannot react",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2586,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "TOY FURY: the yellow arrow boards point the wrong way on every left-hand bend",
@@ -4849,6 +4860,18 @@
         "date": "2026-12-24"
       },
       {
+        "n": 2575,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "EVERY TABLE, backup line: a friend whose phone is locked loses his seat after the usual silence, on the direct line he keeps it (second reader and tester, 2026-12-23)",
+        "date": "2026-12-24"
+      },
+      {
+        "n": 2573,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "AIR HOCKEY, PING PONG, SHUFFLEBOARD: after a match with a friend there is no button for another one (tester of the bar tables, 2026-12-23)",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2571,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BARN BURNER: five points from the full read of the release of row 2383 (vault 769f8afd)",
@@ -4861,37 +4884,19 @@
         "date": "2026-12-24"
       },
       {
-        "n": 2567,
+        "n": 2569,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "THE ROOM, every game: Esc in the half second of the fly-in leaves you seated in a match you never enter (tester of Party Planet, 2026-12-23)",
+        "detail": "BOWLING AND SHUFFLEBOARD with friends: four rare cases left open at the landing of 2026-12-23 20:38 (second reader; checked by Alan: none is worse than the page before)",
         "date": "2026-12-24"
       },
       {
-        "n": 2558,
+        "n": 2568,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "TOY FURY with friends: a phone clock set forward makes everybody's laps too long (what the second agent of rows 2153-2158 left open, 2026-12-23)",
-        "date": "2026-12-24"
-      },
-      {
-        "n": 2553,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "LAST HEX with friends: two ways the winner is never named to the arcade, so a stake waits for the refund (the second agent of row 2264, 2026-12-23)",
-        "date": "2026-12-24"
-      },
-      {
-        "n": 2533,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)",
-        "date": "2026-12-24"
-      },
-      {
-        "n": 2529,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)",
+        "detail": "PARTY PLANET: two small gaps left open at its landing (2026-12-23)",
         "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1732,
+    "shippedTotal": 1743,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4899,8 +4904,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 39
+      "2026-12-24": 50
     }
   },
-  "changed": "2026-12-24T18:34:20.048Z"
+  "changed": "2026-12-24T18:44:19.174Z"
 }
