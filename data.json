@@ -4145,6 +4145,16 @@
         "detail": "BOWLING AND SHUFFLEBOARD with friends: four rare cases left open at the landing of 2026-12-23 20:38 (second reader; checked by Alan: none is worse than the page before)"
       },
       {
+        "n": 2570,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "UNDERCROFT: four points from the full read of the release of rows 2148 and others (vault d2bb2e47)"
+      },
+      {
+        "n": 2571,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BARN BURNER: five points from the full read of the release of row 2383 (vault 769f8afd)"
+      },
+      {
         "n": 2529,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "UNDERCROFT with friends: only the host is told THE FOG THINS; the gate opens for everyone but a friend gets no word (planner's finding, read in the code, 2026-12-23)"
@@ -4980,5 +4990,5 @@
       "2026-12-23": 96
     }
   },
-  "changed": "2026-12-24T02:39:22.139Z"
+  "changed": "2026-12-24T02:44:21.504Z"
 }
