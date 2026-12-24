@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:10:00.000Z",
+  "updated": "2026-12-24T20:42:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
@@ -2073,6 +2073,11 @@
           "text": "Ghost crack loose ends: a refused tap gives no answer; a guest the host keeps standing stays stuck on YOU ARE OUT (row 1580)",
           "status": "done",
           "note": "Live 12-14. Once you're out, a tap that can't crack anything (a cracked tile, empty air, or still recharging) now gives a small grey ring and a dull click. Before, nothing happened. The 6-second recharge is untouched.…"
+        },
+        {
+          "text": "Playing with one friend: he reloaded while the host's phone was asleep and sat on JOINING THE FLOOR (row 2610)",
+          "status": "done",
+          "note": "Live 12-24. After about 3 seconds he now reads WAITING FOR THE HOST, their screen may be locked. If the host wakes up, both are in the same round again. If the room lets the host go, he gets a floor of his own with…"
         }
       ]
     },
@@ -4212,11 +4217,11 @@
         "since": "2026-12-24 12:30"
       },
       {
-        "n": 2610,
+        "n": 2612,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "LAST HEX with one friend: he reloads while the host's phone is asleep, and sits on JOINING THE FLOOR",
-        "lane": "arcade",
-        "since": "2026-12-24 12:49"
+        "detail": "LOBBY: small leftovers of the 12-24 landing (rematch, pots, darts, shuffleboard)",
+        "lane": "arcade2",
+        "since": "2026-12-24 14:34"
       },
       {
         "n": 2617,
@@ -4236,11 +4241,6 @@
         "n": 2611,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "LIVE WIRE: a friend away on the results board while a whole rematch is played keeps the old board"
-      },
-      {
-        "n": 2612,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "LOBBY: small leftovers of the 12-24 landing (rematch, pots, darts, shuffleboard)"
       },
       {
         "n": 2622,
@@ -4731,6 +4731,12 @@
         "date": "2026-12-24"
       },
       {
+        "n": 2610,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "LAST HEX with one friend: he reloads while the host's phone is asleep, and sits on JOINING THE FLOOR",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2597,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "STOMP with friends: what is left at the release of 2026-12-24 00:05 (second reader and tester; check each first)",
@@ -4789,15 +4795,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "TOY FURY: the yellow arrow boards point the wrong way on every left-hand bend",
         "date": "2026-12-24"
-      },
-      {
-        "n": 2585,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BLEND IN with friends: four small points left at the release of 2026-12-23 23:33 (second reader; not proven: check them first)",
-        "date": "2026-12-24"
       }
     ],
-    "shippedTotal": 1774,
+    "shippedTotal": 1775,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4805,8 +4805,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 81
+      "2026-12-24": 82
     }
   },
-  "changed": "2026-12-24T20:29:15.493Z"
+  "changed": "2026-12-24T20:39:16.022Z"
 }
