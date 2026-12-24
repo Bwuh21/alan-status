@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-24T08:52:00.000Z",
+  "updated": "2026-12-24T09:50:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Blend In: the chase in rounds 4 and 5 is won by looking up, not by luck (row 2583)",
+          "status": "done",
+          "note": "Live 2026-12-24. Before: from round 4 the hunter always ran to wherever you were not looking, so looking up hardly helped. Now he picks one way round, and an orange mark at your feet shows where he is running to: push…"
+        },
         {
           "text": "Undercroft: honest CLEAN runs with friends, no late hits after the leader's phone slept, and arrows that follow their target (row 2570)",
           "status": "done",
@@ -4130,12 +4135,6 @@
   "stack": {
     "building": [
       {
-        "n": 2583,
-        "head": "BLEND IN: the chase in rounds 4 and 5 is mostly luck (tester of row 2556, 2026-12-23)",
-        "lane": "arcade2",
-        "since": "2026-12-24 00:30"
-      },
-      {
         "n": 2584,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "SKY SPIKE with friends: what is left after the match waits for a dropped friend (tester, 2026-12-23)",
@@ -4814,6 +4813,11 @@
     ],
     "shipped": [
       {
+        "n": 2583,
+        "head": "BLEND IN: the chase in rounds 4 and 5 is mostly luck (tester of row 2556, 2026-12-23)",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2571,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BARN BURNER: five points from the full read of the release of row 2383 (vault 769f8afd)",
@@ -4878,15 +4882,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BLEND IN and DODGEBALL: on a busy phone a friend can end up playing alone without a word (the two games row 2523 had to leave out, 2026-12-23)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2556,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "BLEND IN alone: the hardest goal (beat the hunter 5 times, 9 tickets) is now sure for a quick player (the second agent of row 2418, 2026-12-23)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1702,
+    "shippedTotal": 1703,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4894,8 +4892,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 9
+      "2026-12-24": 10
     }
   },
-  "changed": "2026-12-24T08:59:15.888Z"
+  "changed": "2026-12-24T09:49:36.782Z"
 }
