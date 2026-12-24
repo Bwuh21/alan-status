@@ -4120,6 +4120,11 @@
     ],
     "next": [
       {
+        "n": 2563,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BARN BURNER with friends: a call or the pull-down shade lets a wound-up shot go, and four smaller things (second reader on the release of rows 2519, 2549, 2026-12-23)"
+      },
+      {
         "n": 2533,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)"
@@ -4913,6 +4918,12 @@
     ],
     "shipped": [
       {
+        "n": 2549,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "BARN BURNER: five small things a second reader found in the build that went live on 2026-12-23, none checked yet",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2531,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BARN BURNER and COMET CLASH: a friend can land on the other team than the one he picked, when bots are off and the sides are uneven (planner's finding, run on the games' own rules, 2026-12-23)",
@@ -4940,6 +4951,11 @@
         "n": 2523,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "EIGHTEEN GAMES: on a busy phone a friend can end up playing alone without a word (planner's finding, read in the code by Alan, 2026-12-23)",
+        "date": "2026-12-23"
+      },
+      {
+        "n": 2519,
+        "head": "Barn Burner with a friend: five friends faults read in the code, NONE PROVEN YET; one can leave a staked match unreported",
         "date": "2026-12-23"
       },
       {
@@ -4971,21 +4987,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Splatflag: with a wall behind you the camera jams into your own head and you cannot see who is shooting you (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2467,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Splatflag: the ending hides your winning hit, shows a loss in your own colour, and uses a tie rule nobody told you (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2466,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Splatflag: big words and name tags cover the enemy you are shooting at, and your paint meter vanishes on your own floor (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1632,
+    "shippedTotal": 1634,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -4993,8 +4997,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 76
+      "2026-12-23": 78
     }
   },
-  "changed": "2026-12-24T01:24:21.077Z"
+  "changed": "2026-12-24T01:49:16.889Z"
 }
