@@ -597,6 +597,11 @@
           "note": "Live 12-16. On a phone line the friend's screen was 5 times rougher than the host's; now under 2 times (1.8x and 1.9x in two runs). The other players and a comet rolling loose now glide to where the host has them right…"
         },
         {
+          "text": "Second Wind: the game shows when your dash is ready and when it will land, and a miss says so (row 2437)",
+          "status": "doing",
+          "note": "First version live 2026-12-24, one small correction still to go out."
+        },
+        {
           "text": "Second Wind with a friend: on the friend's phone the other robots stepped and their own robot got tugged back (row 2015)",
           "status": "done",
           "note": "Live 12-17. On a phone line the friend's screen now measures as smooth as the host's (0.8 times on average, and the roughest single thing 1.04 times; it was 1.5 tonight and 4.4 when first found). The other robots glide…"
@@ -4892,5 +4897,5 @@
       "2026-12-24": 25
     }
   },
-  "changed": "2026-12-24T15:09:16.945Z"
+  "changed": "2026-12-24T15:44:17.726Z"
 }
