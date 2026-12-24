@@ -4813,6 +4813,12 @@
     ],
     "shipped": [
       {
+        "n": 2586,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "TOY FURY: the yellow arrow boards point the wrong way on every left-hand bend",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2583,
         "head": "BLEND IN: the chase in rounds 4 and 5 is mostly luck (tester of row 2556, 2026-12-23)",
         "date": "2026-12-24"
@@ -4836,9 +4842,21 @@
         "date": "2026-12-24"
       },
       {
+        "n": 2558,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "TOY FURY with friends: a phone clock set forward makes everybody's laps too long (what the second agent of rows 2153-2158 left open, 2026-12-23)",
+        "date": "2026-12-24"
+      },
+      {
         "n": 2533,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "CLOUD STREET and SPLATFLAG: when the host reloads, his friend's screen ignores the new match for up to about 50 seconds (planner's finding, 2026-12-23)",
+        "date": "2026-12-24"
+      },
+      {
+        "n": 2524,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "TOY FURY: the Up arrow fires the spring, so a newcomer who drives with the arrow keys spends 40% of his toy bar by accident (planner's finding, read in the code, 2026-12-23)",
         "date": "2026-12-24"
       },
       {
@@ -4864,27 +4882,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Stomp: the bots reach everything first, so a new player nearly always comes last (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-24"
-      },
-      {
-        "n": 2470,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Stomp: the giant hides you and the coins, and near the edge the camera shows mostly empty purple (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-24"
-      },
-      {
-        "n": 2563,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BARN BURNER with friends: a call or the pull-down shade lets a wound-up shot go, and four smaller things (second reader on the release of rows 2519, 2549, 2026-12-23)",
-        "date": "2026-12-23"
-      },
-      {
-        "n": 2557,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "BLEND IN and DODGEBALL: on a busy phone a friend can end up playing alone without a word (the two games row 2523 had to leave out, 2026-12-23)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1703,
+    "shippedTotal": 1710,
     "shippedOn": {
       "2026-12-17": 19,
       "2026-12-18": 19,
@@ -4892,8 +4892,8 @@
       "2026-12-21": 26,
       "2026-12-22": 41,
       "2026-12-23": 137,
-      "2026-12-24": 10
+      "2026-12-24": 17
     }
   },
-  "changed": "2026-12-24T09:49:36.782Z"
+  "changed": "2026-12-24T09:54:15.184Z"
 }
