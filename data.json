@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-24T00:42:00.000Z",
+  "updated": "2026-12-24T01:55:00.000Z",
   "mainPoints": [
     {
       "title": "The Arcade — polish pass",
       "status": "doing",
       "insight": "Self-feeding queue (polish-chain.ps1) -- it restarts itself the moment one item ships, no prompt needed. 11-03: it could hand the same job to two workers; today it did, and about 35 minutes went on a job already finished. It now asks a worker what it is holding before giving it anything, with a test that fails if that comes back.",
       "subtasks": [
+        {
+          "text": "Last Call with friends: your friend's screen says what was done to them (row 2536)",
+          "status": "done",
+          "note": "Live 2026-12-23. Before: a friend who was shoved or hauled off saw nothing, or was told they had walked off the edge. Now their screen says SHOVED OFF THE TABLE, HAULED OFF BY THE RAIL or YOUR STOOL IS TAKEN, once, in…"
+        },
         {
           "text": "Three friends in one match: the one who reloads his page is put back in it (row 2144)",
           "status": "done",
@@ -4097,13 +4102,6 @@
         "since": "2026-12-23 17:19"
       },
       {
-        "n": 2536,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
-        "detail": "LAST CALL with friends: a friend is never told what was done to him; shoved or hauled off, his page says nothing or OFF THE EDGE as if he had walked off (planner's finding, read in the code, 2026-12-2",
-        "lane": "arcade2",
-        "since": "2026-12-23 17:34"
-      },
-      {
         "n": 2329,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "PINATA RIOT with friends: a friend who reloads mid-round starts counting their moves and swings from nought again, so their screen may swing on its own on the way back and their first moves may be ign",
@@ -4924,6 +4922,12 @@
         "date": "2026-12-23"
       },
       {
+        "n": 2536,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
+        "detail": "LAST CALL with friends: a friend is never told what was done to him; shoved or hauled off, his page says nothing or OFF THE EDGE as if he had walked off (planner's finding, read in the code, 2026-12-2",
+        "date": "2026-12-23"
+      },
+      {
         "n": 2531,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "BARN BURNER and COMET CLASH: a friend can land on the other team than the one he picked, when bots are off and the sides are uneven (planner's finding, run on the games' own rules, 2026-12-23)",
@@ -4981,15 +4985,9 @@
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Turf Pop: opening How to play again ticks every step at once instead of teaching you (a blind first-time player, checked in the code, 2026-12-22)",
         "date": "2026-12-23"
-      },
-      {
-        "n": 2468,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Splatflag: with a wall behind you the camera jams into your own head and you cannot see who is shooting you (a blind first-time player, checked in the code, 2026-12-22)",
-        "date": "2026-12-23"
       }
     ],
-    "shippedTotal": 1634,
+    "shippedTotal": 1635,
     "shippedOn": {
       "2026-12-16": 6,
       "2026-12-17": 19,
@@ -4997,8 +4995,8 @@
       "2026-12-19": 14,
       "2026-12-21": 26,
       "2026-12-22": 41,
-      "2026-12-23": 78
+      "2026-12-23": 79
     }
   },
-  "changed": "2026-12-24T01:49:16.889Z"
+  "changed": "2026-12-24T01:54:16.761Z"
 }
