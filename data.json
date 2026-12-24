@@ -4165,6 +4165,13 @@
   "stack": {
     "building": [
       {
+        "n": 2450,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Sideways: the very first run can be over at 21 seconds, while the lesson is still telling you to fetch the donut that fixes the car (a blind first-time player, checked in the code, 2026-12-22)",
+        "lane": "arcade",
+        "since": "2026-12-24 08:44"
+      },
+      {
         "n": 2358,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Undercroft: your own character vanishes from the screen in close fights (a blind first-time player, checked in the code, 2026-12-22)",
@@ -4265,11 +4272,6 @@
         "n": 2442,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Out of the Sun: the words on the screen are hard to read and forget the goal of four kills (a blind first-time player, checked in the code, 2026-12-22)"
-      },
-      {
-        "n": 2450,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "Sideways: the very first run can be over at 21 seconds, while the lesson is still telling you to fetch the donut that fixes the car (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2451,
@@ -4890,5 +4892,5 @@
       "2026-12-24": 24
     }
   },
-  "changed": "2026-12-24T14:34:17.111Z"
+  "changed": "2026-12-24T14:49:20.881Z"
 }
