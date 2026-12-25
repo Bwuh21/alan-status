@@ -4229,6 +4229,13 @@
         "detail": "BARN BURNER: passing should win you matches, and four small things you see on a phone",
         "lane": "arcade",
         "since": "2026-12-24 14:04"
+      },
+      {
+        "n": 2622,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "SLAB CITY on an upright phone: the how-to and goals panels lie over the goal signs and the names of the districts",
+        "lane": "arcade",
+        "since": "2026-12-24 14:54"
       }
     ],
     "next": [
@@ -4241,11 +4248,6 @@
         "n": 2611,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"make sure network muliplayer on all games is super smooth\")",
         "detail": "LIVE WIRE: a friend away on the results board while a whole rematch is played keeps the old board"
-      },
-      {
-        "n": 2622,
-        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
-        "detail": "SLAB CITY on an upright phone: the how-to and goals panels lie over the goal signs and the names of the districts"
       },
       {
         "n": 2623,
@@ -4317,6 +4319,31 @@
         "head": "Second Wind: the party check's \"blink through a blackout\" line is carried by a robot, because the friend sits on the OTHER team"
       },
       {
+        "n": 2351,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Bwuh Games: the red carpet leads every new visitor to party game stands that ignore them, and the tour card gets stuck there (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2352,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Bwuh Games: in your first minute on a phone the tour card hides your own character, and other signs and cards sit on top of each other (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2353,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Party Planet: the signs tell you to walk up to a game and play, but only the wheel starts anything (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2354,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Party Planet: when a wheel game ends, nothing tells you the next one is coming (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2355,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Slab City: when a session ends on a computer, the RUN IT BACK button does nothing, and nothing says how to get your mouse back (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
         "n": 2441,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Out of the Sun: the how-to card gets stuck on turning, covers the fight, and explains the sun too late (a blind first-time player, checked in the code, 2026-12-22)"
@@ -4347,9 +4374,54 @@
         "detail": "Skin Kick: you and the bot are both orange, and the near wall hides your feet, so you lose yourself in a scramble (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
+        "n": 2377,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Hangtime and other games: a message about signing in lands on top of the play in the middle of a game (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2386,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Barn Burner: on a computer the 'Sign in for tickets' box lands in the middle of the ice just as the game starts (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
         "n": 2359,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Undercroft: you do what the fight tells you, ROLL! or KICK, and get hurt without knowing why (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2361,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Bar pool: the strip of balls at the top hides real balls and a pocket, and nothing tells you how to get your mouse back (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2362,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "The bar: the lamp light looks like solid beige cones, and two PARTY signs are tangled behind the pool lamps (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2363,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Bar ping pong: a beginner's second ball can already be a smash they cannot return (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2364,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Orbit Stadium and every other game stand: 'Play a bot' does nothing if you have been looking around with the mouse (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2365,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Orbit Stadium: the island names over the gates are unlit, so you cannot tell which way the sports are (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2366,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Bwuh Games: on a computer, once the mouse is captured nothing on screen tells you how to get it back (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2368,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Party Planet: playing the wheel alone, Broadside Bay and Blend In are not the game the card just promised (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2371,
@@ -4357,9 +4429,24 @@
         "detail": "Undercroft: Esc does not close the level-up screen, and boxes cover each other on a small laptop screen (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
+        "n": 2372,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Shuffleboard and bowling in the bar: a loose arm floats over the board, the little map is jammed under a button, and bowling tells mouse players to swipe the screen (a blind first-time player, checked"
+      },
+      {
         "n": 2373,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "Hangtime: the camera drops under the court when you jump by the hoop, and the first lesson talks about a ball you do not have (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2374,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Skin Kick on a phone: a big, nearly empty white box covers your end of the pitch (a blind first-time player, checked in the code, 2026-12-22)"
+      },
+      {
+        "n": 2349,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "Toy Fury: the last lesson sends you to a '?' button that is not on the screen, and the guest message covers the 3-2-1 (a blind first-time player, checked in the code, 2026-12-22)"
       },
       {
         "n": 2341,
@@ -4676,6 +4763,120 @@
         "detail": "LAST CALL: Broke on the rail means watching; a good knock should buy you back in"
       },
       {
+        "n": 2481,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "THE ROOM: a visitor is put next to a stranger while still standing at the front door, and on a busy evening everybody without a lobby rushes at the same phone (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2482,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "THE ROOM: when a host on a phone puts the browser away, the whole lobby stands still for about 70 seconds; a guest who does so keeps his place for a minute (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2483,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "THE ROOM: most strangers stand in an empty hall, because only a player with an account can open a public lobby (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2484,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "THE ROOM: anybody can call himself BWUH or ALAN, most bad words pass with a doubled letter, and a changed page can write any 40 letters over its head (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2485,
+        "head": "Security fix"
+      },
+      {
+        "n": 2486,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "REPORT A PLAYER: the page promises that a person reads every report, and guests cannot report at all (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2487,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "A LINK TO A GAME: first the whole room is built, then the front door lies over the game, and a slow phone waits 20 seconds instead of 7 (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2488,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "A LINK WITH A WRONG NAME ends in 20 seconds of waiting; names as they stand on the signs do not work (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2489,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "THE FIRST VISIT ON A PHONE: 8 to 13 seconds until the door stands (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2490,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "TITLE CARDS IN THE ROOM: Sideways is cut off on the right on a phone, others may be on short screens (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2491,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "COUNTING VISITS: a phone whose page dies in the first five seconds is never counted, and nobody can tell an iPhone from an Android (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2492,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "A PHONE THAT SAVES BATTERY gets the blurriest room, and an old iPhone is told the wrong reason (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2493,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "FINDING A GAME: three games stand nowhere in the arcade and fifteen come only by lot; the finished list of all games lost its door (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2494,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "PARTY PLANET: the big toys carry the names of games and the sign says \"walk up to one and play\", but nothing happens (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2495,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "SHARE A GAME: seven taps to an invite, and nothing sends the game itself (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2496,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "THE BACK SWIPE closes the whole site or leaves a white page (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2497,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "TWO FRIENDS ARE SENT TO A HALL THAT IS CLOSED, and the Discord offer sends phones away before they have played (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2498,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "SHORT ADDRESSES: bwuhgames.com/sideways and /toyfury answer \"not found\" (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2499,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "ABOUT PAGE: two sentences are not true any more (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2500,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "A GAME OPENED ON ITS OWN PAGE ends with only AGAIN: no way to another game, and the visit is not counted (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2501,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "15 GAMES WAIT FOR A FILE FROM TELEGRAM before they start (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2502,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "THE TICKET SHOP IS OPEN IN REHEARSAL: whoever signs in can take 6,500 tickets with a test card, and an honest buyer's card is refused (rush check, 2026-12-23)"
+      },
+      {
+        "n": 2504,
+        "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
+        "detail": "THE ROOM'S MUSIC: three whole songs stay in the phone's memory under every game, and each hop between islands fetches another 1.5 MB (rush check, 2026-12-23)"
+      },
+      {
         "n": 2506,
         "head": "promoted (Alan on Zack, keyboard, 2026-12-21: \"main goal is bwuh games whats the next steps to be ready to realease it\")",
         "detail": "TOY FURY: its engine sounds are fetched from the far side every time, 1.7 MB for each player (rush check, 2026-12-23)"
@@ -4808,5 +5009,5 @@
       "2026-12-24": 82
     }
   },
-  "changed": "2026-12-24T20:39:16.022Z"
+  "changed": "2026-12-25T12:39:14.694Z"
 }
